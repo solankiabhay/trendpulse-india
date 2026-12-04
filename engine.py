@@ -384,6 +384,7 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
         return None
     translated = dict(candidate)
     translated["lang"] = "hi"
+    translated["machine_translated"] = True
     translated["image_search_title"] = candidate.get("title", "")
     # Keep the source-language headline for relevance matching while the reader-facing
     # title and excerpts are Hindi. Without this, English publisher paragraphs are
@@ -1407,6 +1408,7 @@ def build_post(c, now) -> dict:
         "sources": [{"title": s["title"], "url": s["url"], "publisher": s["publisher"]} for s in c["sources"]],
         "image_url": safe_url(c.get("image_url", "")) or "",
         "image_search_title": c.get("image_search_title", ""),
+        "machine_translated": bool(c.get("machine_translated") or c.get("translated_from") == "en"),
     }
 
 
@@ -1863,6 +1865,16 @@ def market_pages(cfg, market, posts, now=None) -> dict:
     return files
 
 
+def is_machine_translated(p) -> bool:
+    """Identify Hindi editions produced from an English source candidate."""
+    return bool(
+        p.get("machine_translated")
+        or p.get("translated_from") == "en"
+        or (p.get("lang") == "hi" and p.get("image_search_title")
+            and p.get("image_search_title") != p.get("title"))
+    )
+
+
 def card(p, up, compact=False, priority=False):
     L = T[p["lang"]]
     category = p.get("category", "trending")
@@ -1874,9 +1886,11 @@ def card(p, up, compact=False, priority=False):
         visual = f'<img class="card-image" src="{esc(up + image_path)}" alt="{esc(p["title"])}" width="640" height="360" loading="{"eager" if priority else "lazy"}" decoding="async"{" fetchpriority=\"high\"" if priority else ""} data-fallback-category="{esc(category)}" data-fallback-label="{esc(cat)}">'
     else:
         visual = f'<div class="card-image card-image-fallback cat-{esc(category)}" aria-hidden="true"><span>{esc(cat)}</span></div>'
+    translation_badge = (' <span class="badge badge-translation">मशीन अनुवाद</span>'
+                          if is_machine_translated(p) else "")
     return (f'<article class="card{" compact" if compact else ""}" lang="{p["lang"]}" data-cat="{esc(category)}" data-text="{esc(text)}">'
             f'<a class="card-visual" href="{esc(up + p["url"])}" tabindex="-1" aria-hidden="true">{visual}</a>'
-            f'<p class="meta"><span class="badge badge-{esc(category)}">{esc(cat)}</span> <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
+            f'<p class="meta"><span class="badge badge-{esc(category)}">{esc(cat)}</span>{translation_badge} <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
             f'<h3><a href="{esc(up + p["url"])}">{esc(p["title"])}</a></h3>'
             f'<p>{esc(tidy(p["summary"]))}</p><p class="src">{esc(L["sources"])}: {esc(names)}</p>'
             f'<a class="more" href="{esc(up + p["url"])}">{esc(L["read_more"])}<span class="sr"> — {esc(p["title"])}</span></a></article>')
@@ -2366,10 +2380,18 @@ def article_page(cfg, p, posts):
     hero_path = p.get("image_path", "")
     hero = (f'<figure class="post-hero"><img src="../{esc(hero_path)}" alt="{esc(p["title"])}" loading="eager" fetchpriority="high" decoding="async"></figure>'
             if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path) else "")
+    translation_notice = (
+        '<p class="translation-note">यह संस्करण अंग्रेज़ी स्रोतों से मशीन-अनुवादित है। मूल विवरण के लिए नीचे दिए गए स्रोत देखें।</p>'
+        if is_machine_translated(p) else ""
+    )
+    translation_badge = (
+        ' <span class="badge badge-translation">मशीन अनुवाद</span>'
+        if is_machine_translated(p) else ""
+    )
     body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
-            f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span> '
+            f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
-            f'<p class="notice">{esc(L["disclaimer"])}</p>{fs}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{fs}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
