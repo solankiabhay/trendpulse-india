@@ -1164,6 +1164,25 @@ T = {
         "reader_checklist": "Before you share or act on this story", "check_date": "Open the original reports and check their publication and update times.",
         "check_primary": "Look for the original document, data, court filing or official statement behind the report.",
         "check_independent": "Compare the reported facts across publishers; repeated headlines alone are not independent confirmation.",
+        "context_title": "Why this topic may matter", "context_method": "Editorial lens only: this is category-level guidance, not an independent assessment of this event or its outcome.",
+        "context_india": "For public-policy or governance stories, check the original ministry, regulator, court or government notice before assuming a proposal is in force.",
+        "context_world": "Early international reports can change. Compare dated updates and statements from the relevant authorities.",
+        "context_business": "Separate company announcements from audited results, regulatory filings and market-price moves; they answer different questions.",
+        "context_technology": "Check official release notes, security advisories and independent testing before treating a product claim as established.",
+        "context_sports": "Distinguish previews, live updates and final results; use the governing body or team's official update for the confirmed outcome.",
+        "context_science": "Look for the original paper, study design, sample size and whether other researchers have replicated the result.",
+        "context_health": "A single report is not personal medical guidance. Check the underlying study and public-health authority advice.",
+        "context_politics": "Check the actual bill, order, court ruling or election authority release; a political statement is not the same as an implemented decision.",
+        "context_entertainment": "Separate confirmed announcements from casting, release-date or celebrity speculation.",
+        "context_gaming": "Check official patch notes, platform availability and developer announcements; leaks are not confirmations.",
+        "context_default": "The significance depends on what primary records and follow-up reporting confirm; avoid drawing conclusions from a headline alone.",
+        "watch_title": "What to watch next", "watch_primary": "A dated update from the relevant primary authority or organisation.",
+        "watch_record": "The underlying document, dataset, filing, result or official release.", "watch_followup": "A follow-up report that makes clear what changed since this digest.",
+        "headline_signals": "Repeated headline terms", "headline_signals_note": "Terms shown appear in headlines from at least two listed publishers. This is a wording signal, not proof of factual agreement.",
+        "headline_signals_empty": "No repeated non-generic headline terms were found across multiple listed publishers.",
+        "timeline_title": "Earlier coverage in this archive", "timeline_empty": "No earlier closely matching digest was found in the current archive. That does not prove the topic is new.",
+        "timeline_note": "Matches use headline-word overlap within the same language and category. The archive is not comprehensive.",
+
         "un_headline": "Only headlines and short feed summaries were available. Details beyond them are not confirmed here; read the original reports.",
         "un_single": "Only one publisher is cited so far, so this has not been cross-checked against other reports.",
         "un_differ": "These sources word the story differently, so check their reports for exact details: {names}.",
@@ -1191,6 +1210,25 @@ T = {
         "reader_checklist": "इस खबर को साझा करने या उस पर कदम उठाने से पहले", "check_date": "मूल रिपोर्ट खोलें और उसके प्रकाशित होने तथा अपडेट होने का समय देखें।",
         "check_primary": "रिपोर्ट के पीछे मौजूद मूल दस्तावेज़, आँकड़े, अदालती रिकॉर्ड या आधिकारिक बयान खोजें।",
         "check_independent": "अलग-अलग प्रकाशकों में रिपोर्ट किए गए तथ्यों की तुलना करें; एक जैसी सुर्खियाँ स्वतंत्र पुष्टि नहीं होतीं।",
+        "context_title": "यह विषय क्यों महत्वपूर्ण हो सकता है", "context_method": "यह केवल संपादकीय संदर्भ है: यह श्रेणी-आधारित मार्गदर्शन है, इस घटना या उसके नतीजे का स्वतंत्र आकलन नहीं।",
+        "context_india": "नीति या शासन से जुड़ी खबरों में यह मानने से पहले कि कोई प्रस्ताव लागू हो गया है, संबंधित मंत्रालय, नियामक, अदालत या सरकारी अधिसूचना देखें।",
+        "context_world": "अंतरराष्ट्रीय खबरों की शुरुआती जानकारी बदल सकती है। तारीख़ सहित अपडेट और संबंधित अधिकारियों के बयान मिलाकर देखें।",
+        "context_business": "कंपनी की घोषणा, ऑडिट किए गए नतीजे, नियामकीय फाइलिंग और बाज़ार भाव अलग-अलग बातें बताते हैं; इन्हें एक न समझें।",
+        "context_technology": "किसी उत्पाद के दावे को पक्का मानने से पहले आधिकारिक रिलीज़ नोट, सुरक्षा सलाह और स्वतंत्र परीक्षण देखें।",
+        "context_sports": "मैच के पूर्वावलोकन, लाइव अपडेट और अंतिम नतीजे अलग रखें; पुष्टि के लिए संबंधित संस्था या टीम का आधिकारिक अपडेट देखें।",
+        "context_science": "मूल शोध-पत्र, अध्ययन की पद्धति, नमूने का आकार और दूसरे शोधकर्ताओं द्वारा दोहराए गए नतीजे देखें।",
+        "context_health": "एक खबर व्यक्तिगत चिकित्सा सलाह नहीं होती। मूल अध्ययन और सार्वजनिक स्वास्थ्य प्राधिकरण की सलाह देखें।",
+        "context_politics": "मूल विधेयक, आदेश, अदालत का फैसला या चुनाव प्राधिकरण की सूचना देखें; राजनीतिक बयान और लागू हो चुका निर्णय एक बात नहीं हैं।",
+        "context_entertainment": "पुष्ट घोषणाओं को कलाकारों, रिलीज़ की तारीख़ या सेलिब्रिटी से जुड़ी अटकलों से अलग रखें।",
+        "context_gaming": "आधिकारिक पैच नोट, प्लेटफ़ॉर्म पर उपलब्धता और डेवलपर की घोषणा देखें; लीक पुष्टि नहीं होते।",
+        "context_default": "इस खबर का महत्व मूल रिकॉर्ड और आगे की रिपोर्टिंग से स्पष्ट होगा; केवल सुर्खी के आधार पर निष्कर्ष न निकालें।",
+        "watch_title": "आगे किन बातों पर नज़र रखें", "watch_primary": "संबंधित प्राधिकरण या संस्था का तारीख़ सहित अपडेट।",
+        "watch_record": "मूल दस्तावेज़, आँकड़े, फाइलिंग, नतीजा या आधिकारिक घोषणा।", "watch_followup": "ऐसी अगली रिपोर्ट जो बताए कि इस डाइजेस्ट के बाद क्या बदला।",
+        "headline_signals": "सुर्खियों में बार-बार आने वाले शब्द", "headline_signals_note": "दिखाए गए शब्द कम-से-कम दो सूचीबद्ध प्रकाशकों की सुर्खियों में हैं। यह भाषा का संकेत है, तथ्यों पर सहमति का प्रमाण नहीं।",
+        "headline_signals_empty": "कई प्रकाशकों की सुर्खियों में कोई दोहराया गया सामान्य शब्द नहीं मिला।",
+        "timeline_title": "इस आर्काइव में पहले की कवरेज", "timeline_empty": "मौजूदा आर्काइव में इससे काफ़ी मिलती-जुलती पुरानी खबर नहीं मिली। इसका मतलब यह नहीं कि विषय नया है।",
+        "timeline_note": "मिलान एक ही भाषा और श्रेणी की सुर्खियों में शब्दों के मेल पर आधारित है। आर्काइव में हर खबर शामिल नहीं है।",
+
         "un_headline": "सिर्फ़ सुर्खियाँ और छोटे फ़ीड सारांश उपलब्ध थे। उनसे आगे की जानकारी यहाँ पुष्ट नहीं है; मूल रिपोर्ट पढ़ें।",
         "un_single": "अभी सिर्फ़ एक प्रकाशक का हवाला है, इसलिए इसे दूसरी रिपोर्टों से मिलाकर नहीं देखा गया है।",
         "un_differ": "ये स्रोत खबर को अलग-अलग शब्दों में बताते हैं, इसलिए सटीक ब्योरे के लिए उनकी रिपोर्ट देखें: {names}।",
@@ -2043,6 +2081,87 @@ def coverage_snapshot(sources, title, lang):
     )
 
 
+def editorial_context_panel(post, lang):
+    """Add a cautious category lens and a repeat-headline signal; never infer event outcomes."""
+    L = T[lang]
+    category = post.get("category", "other")
+    context_key = "context_" + category if "context_" + category in L else "context_default"
+    sources = post.get("sources", [])
+    stop = {
+        "en": {"the", "and", "for", "with", "from", "after", "over", "into", "has", "have", "was", "were", "are", "will", "this", "that", "india", "indian", "new", "latest", "live", "update", "report", "reports"},
+        "hi": {"और", "का", "की", "के", "में", "से", "पर", "को", "है", "हैं", "था", "थी", "थे", "यह", "वह", "एक", "अब", "बाद", "लिए", "भारत", "भारतीय", "नई", "नया", "अपडेट", "रिपोर्ट"},
+    }[lang]
+    publisher_terms = {}
+    for source in sources:
+        publisher = normalize_text(source.get("publisher", "")).casefold()
+        if not publisher:
+            continue
+        publisher_terms.setdefault(publisher, set()).update(
+            term for term in tokens(source.get("title", ""))
+            if term not in stop and not term.isdigit() and len(term) >= 2
+        )
+    term_counts = {}
+    for terms in publisher_terms.values():
+        for term in terms:
+            term_counts[term] = term_counts.get(term, 0) + 1
+    repeated = sorted((term for term, count in term_counts.items() if count >= 2),
+                      key=lambda term: (-term_counts[term], -len(term), term))[:5]
+    if repeated:
+        signal_html = '<ul class="headline-signal-list">' + "".join(f'<li>{esc(term)}</li>' for term in repeated) + '</ul>'
+    else:
+        signal_html = f'<p class="editorial-muted">{esc(L["headline_signals_empty"])}</p>'
+    return (
+        f'<section class="editorial-context" aria-labelledby="context-title">'
+        f'<h2 id="context-title">{esc(L["context_title"])}</h2><p>{esc(L[context_key])}</p>'
+        f'<p class="editorial-muted">{esc(L["context_method"])}</p>'
+        f'<h3>{esc(L["watch_title"])}</h3><ul class="watch-list">'
+        f'<li>{esc(L["watch_primary"])}</li><li>{esc(L["watch_record"])}</li><li>{esc(L["watch_followup"])}</li></ul>'
+        f'<h3>{esc(L["headline_signals"])}</h3>{signal_html}'
+        f'<p class="editorial-muted">{esc(L["headline_signals_note"])}</p></section>'
+    )
+
+
+def story_timeline_panel(post, posts, lang):
+    """Link prior same-language/category stories using conservative headline overlap."""
+    L = T[lang]
+    stop = {
+        "en": {"the", "and", "for", "with", "from", "after", "over", "into", "has", "have", "was", "were", "are", "will", "this", "that", "india", "indian", "new", "latest", "live", "update", "report", "reports"},
+        "hi": {"और", "का", "की", "के", "में", "से", "पर", "को", "है", "हैं", "था", "थी", "थे", "यह", "वह", "एक", "अब", "बाद", "लिए", "भारत", "भारतीय", "नई", "नया", "अपडेट", "रिपोर्ट"},
+    }[lang]
+    current_tokens = tokens(post.get("title", "")) - stop
+    current_date = parse_date(post.get("published_at", ""))
+    matches = []
+    if len(current_tokens) >= 2 and current_date:
+        for candidate in posts:
+            if candidate.get("id") == post.get("id") or candidate.get("lang") != lang:
+                continue
+            if candidate.get("category") != post.get("category"):
+                continue
+            candidate_date = parse_date(candidate.get("published_at", ""))
+            if not candidate_date or candidate_date >= current_date:
+                continue
+            candidate_tokens = tokens(candidate.get("title", "")) - stop
+            shared = len(current_tokens & candidate_tokens)
+            similarity = jaccard(current_tokens, candidate_tokens)
+            if shared >= 2 and similarity >= 0.18:
+                matches.append((candidate_date, similarity, candidate))
+    matches.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    if matches:
+        items = "".join(
+            f'<li><time datetime="{esc(item[2]["published_at"])}">{esc(ist_date(item[2]["published_at"]))}</time> '
+            f'<a href="{esc(item[2]["url"].rsplit("/", 1)[-1])}">{esc(item[2]["title"])}</a></li>'
+            for item in matches[:3]
+        )
+        content = f'<ul class="story-timeline-list">{items}</ul>'
+    else:
+        content = f'<p>{esc(L["timeline_empty"])}</p>'
+    return (
+        f'<section class="story-timeline" aria-labelledby="timeline-title">'
+        f'<h2 id="timeline-title">{esc(L["timeline_title"])}</h2>{content}'
+        f'<p class="editorial-muted">{esc(L["timeline_note"])}</p></section>'
+    )
+
+
 def article_page(cfg, p, posts):
     lang, L, path = p["lang"], T[p["lang"]], p["url"]
     rel = [q for q in posts if q["lang"] == lang and q["category"] == p["category"] and q["id"] != p["id"]]
@@ -2098,6 +2217,8 @@ def article_page(cfg, p, posts):
         unc += f'<li>{esc(L["un_differ"].format(names=", ".join(dict.fromkeys(differ))))}</li>'
     fs = f'<h2>{esc(L["what_happened"])}</h2>{happened_html}'
     coverage_html = coverage_snapshot(sources, p["title"], lang)
+    context_html = editorial_context_panel(p, lang)
+    timeline_html = story_timeline_panel(p, posts, lang)
     rl = ""
     if rel:
         rl = f'<h2>{esc(L["related"])}</h2><ul>' + "".join(f'<li><a href="{esc(q["url"].rsplit("/", 1)[-1])}">{esc(q["title"])}</a></li>' for q in rel) + "</ul>"
@@ -2107,7 +2228,7 @@ def article_page(cfg, p, posts):
     body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span> '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
-            f'<p class="notice">{esc(L["disclaimer"])}</p>{fs}{coverage_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'<p class="notice">{esc(L["disclaimer"])}</p>{fs}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
