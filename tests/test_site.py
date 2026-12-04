@@ -198,15 +198,30 @@ class ProjectFiles(unittest.TestCase):
 
     def test_no_api_fallback_uses_short_attributed_source_excerpts(self):
         evidence = [
-            {"publisher": "Example News", "paragraphs": ["Officials announced the new plan today after a meeting. More detail follows."]},
-            {"publisher": "Daily Report", "paragraphs": ["The department said the rollout begins next month in several regions."]},
+            {"publisher": "Example News", "paragraphs": [
+                "Officials announced the new plan today after a meeting. More detail follows.",
+                "The department will publish implementation guidelines after consulting regional authorities.",
+            ]},
+            {"publisher": "Daily Report", "paragraphs": [
+                "The department said the rollout begins next month in several regions."
+            ]},
         ]
         body = engine.build_evidence_digest(evidence)
         self.assertIn("Example News:", body)
+        self.assertIn("Example News (additional detail):", body)
         self.assertIn("Daily Report:", body)
-        self.assertEqual(len(body.split("\n\n")), 2)
-        for paragraph in body.split("\n\n"):
-            self.assertLessEqual(len(paragraph.split()), 26)  # publisher label + 22-word excerpt + quote marks
+        self.assertEqual(len(body.split("\\n\\n")), 3)
+        for paragraph in body.split("\\n\\n"):
+            self.assertLessEqual(len(paragraph.split()), 30)
+
+    def test_evidence_digest_drops_repeated_paragraphs_across_publishers(self):
+        repeated = "Officials announced the new plan after a meeting with regional leaders today."
+        evidence = [
+            {"publisher": "Publisher One", "paragraphs": [repeated]},
+            {"publisher": "Publisher Two", "paragraphs": [repeated]},
+        ]
+        body = engine.build_evidence_digest(evidence)
+        self.assertEqual(len(body.split("\\n\\n")), 1)
 
 
 class HtmlSeo(unittest.TestCase):
