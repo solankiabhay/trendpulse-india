@@ -380,6 +380,10 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
     """Create a Hindi edition using the locally installed Argos model only."""
     if candidate.get("lang") != "en" or not cfg.get("translate_english_to_hindi", True):
         return None
+    # Some English-language feeds include Hindi-script headlines. They are
+    # already native Hindi candidates and must not be relabelled as machine translations.
+    if deva_ratio(candidate.get("title", "")) >= 0.35:
+        return None
     title = translate_to_hindi(candidate.get("title", ""))
     summary = translate_to_hindi(candidate.get("summary", ""))
     # Headline translation must be clearly Hindi; a mixed feed teaser can be
