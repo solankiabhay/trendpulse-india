@@ -130,7 +130,8 @@
       "url": "https://trends.google.com/trending/rss?geo=IN",
       "lang": "en",
       "category": "trending",
-      "weight": 10
+      "weight": 10,
+      "market": "IN"
     },
     {
       "name": "Google News POLITICS (en)",
