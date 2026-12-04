@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "provider_status": "ok",
+  "series": {
+    "NIFTY50.INR.IDX": [
+      {
+        "date": "2026-12-02",
+        "value": 25670.0,
+        "change_pct": null
+      }
+    ],
+    "NIFTYBANK.INR.IDX": [
+      {
+        "date": "2026-12-02",
+        "value": 63785.55,
+        "change_pct": null
+      }
+    ],
+    "XAG.INR.KG": [
+      {
+        "date": "2026-12-02",
+        "value": 170000.0,
+        "change_pct": -2.8571
+      }
+    ],
+    "XAU.22K.INR.G": [
+      {
+        "date": "2026-12-02",
+        "value": 11615.0,
+        "change_pct": 0.5628
+      }
+    ],
+    "XAU.24K.INR.G": [
+      {
+        "date": "2026-12-02",
+        "value": 12671.0,
+        "change_pct": 0.5635
+      }
+    ]
+  },
+  "updated": "2026-12-04T05:51:43+00:00"
+}
