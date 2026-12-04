@@ -186,6 +186,11 @@ def indexable(p, cfg) -> bool:
     inflate a short teaser. Keep weak article pages noindex until enrichment
     adds at least 60 words of non-boilerplate source-attributed context.
     """
+    # Machine-translated Hindi pages stay out of search indexes until a person
+    # approves the translation against its original English headline and sources.
+    if ((p.get("machine_translated") or p.get("translated_from") == "en")
+            and not p.get("translation_reviewed")):
+        return False
     raw_summary = p.get("source_summary", "") or ""
     summary = tidy(raw_summary)
     if len(summary) < cfg["min_summary_chars"] or summary_needs_refresh(summary):
@@ -1411,6 +1416,7 @@ def build_post(c, now) -> dict:
         "source_title": c.get("source_title", ""),
         "translated_from": c.get("translated_from", ""),
         "machine_translated": bool(c.get("machine_translated") or c.get("translated_from") == "en"),
+        "translation_reviewed": bool(c.get("translation_reviewed")),
     }
 
 
@@ -1470,6 +1476,7 @@ def approve(root, item_id, now=None) -> dict:
     c = {"title": it["title"], "keyword": it.get("keyword"), "published": parse_date(it["published_at"]), "summary": it["summary"],
          "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": 0,
          "market": it.get("market", "IN"), "machine_translated": bool(it.get("machine_translated")),
+         "translation_reviewed": bool(it.get("machine_translated")),
          "translated_from": it.get("translated_from", ""), "source_title": it.get("source_title", ""),
          "image_search_title": it.get("image_search_title", "")}
     if is_duplicate(c, known_entries(posts_doc, pub_doc), cfg["duplicate_similarity"]):

@@ -81,7 +81,7 @@ git add -A && git commit -m "Approve reviewed topic" && git push
 ```
 
 ## Search-engine hygiene
-- **Discovery and indexing rule:** a digest appears in public home/language listings and is offered to search engines only if its source summary is substantive (160+ characters and not generic boilerplate). Thin digests are hidden from public listings, marked `noindex,follow`, and excluded from `sitemap.xml`; their direct URLs remain accessible and may reappear after enrichment. Publisher count alone does not qualify a thin digest.
+- **Discovery and indexing rule:** a digest appears in public home/language listings and is offered to search engines only if its source summary is substantive (160+ characters and not generic boilerplate). Thin digests are hidden from public listings, marked `noindex,follow`, and excluded from `sitemap.xml`; their direct URLs remain accessible and may reappear after enrichment. Machine-translated Hindi editions also remain `noindex` and out of listings/sitemaps until a person approves the translation. Publisher count alone does not qualify a thin digest.
   Listing pages are always indexable. This lowers the risk of the site being judged as thin auto-generated content. It does not promise rankings.
 - **Teaser clean-up:** "Read more at: <url>" lines, tracking URLs and mid-word cuts (`..`) are removed from feed text, including text stored earlier.
 - **Language gate:** English posts must be mostly Latin script and Hindi posts mostly Devanagari. Other scripts (Telugu, Gujarati, ...) are rejected. English posts that are written in another Latin-script language (Spanish, French, Italian, German, Dutch, Portuguese, Turkish) are also rejected, based on common function words in the title and the first 300 characters of the summary. The check is deliberately conservative: it does not flag English text that merely contains foreign names.
@@ -104,7 +104,7 @@ git add -A && git commit -m "Approve reviewed topic" && git push
 
 ## Status: what is verified where
 - **A. Automated tests:** CI checks Python compilation, JavaScript syntax, unit/integration tests, static HTML/link checks, and generated-file consistency. Test counts change as coverage grows; use the latest GitHub Actions run to confirm the current revision.
-- **B. Hindi translation:** optional local Argos English→Hindi drafts are held for human review, not auto-published. This is intentional: a Devanagari-script check cannot guarantee that a translation preserves the original meaning. Native Hindi RSS stories remain eligible for publication under the normal quality checks.
+- **B. Hindi translation:** optional local Argos English→Hindi drafts are held for human review, not auto-published. Existing unreviewed machine translations are noindex until approved. This is intentional: a Devanagari-script check cannot guarantee that a translation preserves the original meaning. Native Hindi RSS stories remain eligible for publication under the normal quality checks.
 - **C. Deployment:** check the latest [GitHub Pages deployment run](https://github.com/solankiabhay/trendpulse-india/actions/workflows/pages-build-deployment) after content-refresh commits to confirm the live site has the newest generated files.
 - **D. Needs domain/DNS:** only if you use a custom domain.
 - **E. Needs external credentials:** none. (AdSense later needs your own account; update the Privacy Policy before enabling ads or analytics.)
