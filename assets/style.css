@@ -669,3 +669,75 @@ main > section[aria-labelledby="archive"] {
   content-visibility: auto;
   contain-intrinsic-size: auto 1400px;
 }
+
+
+/* Evidence-first editorial layer: show source breadth and headline framing transparently. */
+.coverage-panel {
+  margin: 1.6rem 0;
+  padding: 1.15rem;
+  border: 1px solid var(--line, #dbe3ec);
+  border-radius: 14px;
+  background: var(--surface, #f7f9fc);
+}
+.coverage-panel > h2 { margin-top: 0; }
+.coverage-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+  margin: .85rem 0 1.2rem;
+}
+.coverage-stat {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  min-width: 0;
+  padding: .8rem;
+  border: 1px solid var(--line, #dbe3ec);
+  border-radius: 10px;
+  background: var(--card, #fff);
+}
+.coverage-stat strong { font-size: 1.45rem; line-height: 1.1; }
+.coverage-stat span, .coverage-wording, .coverage-method {
+  color: var(--muted, #58677a);
+  font-size: .84rem;
+  line-height: 1.45;
+}
+.coverage-source-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+  margin: .65rem 0;
+  padding: 0;
+  list-style: none;
+}
+.coverage-source-list li {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  min-width: 0;
+  padding: .75rem;
+  border: 1px solid var(--line, #dbe3ec);
+  border-radius: 10px;
+  background: var(--card, #fff);
+}
+.coverage-source-list strong { font-size: .94rem; }
+.coverage-headline { font-size: .9rem; line-height: 1.45; overflow-wrap: anywhere; }
+.coverage-wording { font-weight: 650; }
+.coverage-method { margin-bottom: 0; }
+.reader-checklist {
+  margin: 1.2rem 0;
+  padding: 1rem 1.15rem;
+  border-left: 3px solid var(--accent, #e59a36);
+  border-radius: 8px;
+  background: var(--surface, #f7f9fc);
+}
+.reader-checklist h3 { margin: 0 0 .55rem; font-size: 1.05rem; }
+.reader-checklist ul { margin: 0; padding-left: 1.25rem; }
+.reader-checklist li { margin: .4rem 0; line-height: 1.55; }
+@media (max-width: 38rem) {
+  .coverage-stats { gap: .4rem; }
+  .coverage-stat { padding: .6rem; }
+  .coverage-stat strong { font-size: 1.2rem; }
+  .coverage-stat span { font-size: .75rem; }
+  .coverage-source-list { grid-template-columns: minmax(0, 1fr); }
+}
