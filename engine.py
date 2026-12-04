@@ -382,6 +382,10 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
     translated = dict(candidate)
     translated["lang"] = "hi"
     translated["image_search_title"] = candidate.get("title", "")
+    # Keep the source-language headline for relevance matching while the reader-facing
+    # title and excerpts are Hindi. Without this, English publisher paragraphs are
+    # compared against a translated Devanagari title and useful evidence is discarded.
+    translated["source_title"] = candidate.get("title", "")
     translated["title"] = title
     translated["summary"] = summary
     translated["keyword"] = translate_to_hindi(candidate.get("keyword") or "")
@@ -950,14 +954,15 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
                 conflicting_titles.add(normalize_text(right.get("title", "")).casefold())
                 log.warning("Conflicting event identifiers across sources; excluding both from article evidence: %s | %s", left.get("title", "")[:100], right.get("title", "")[:100])
     # A preview/prediction for a future meeting must not be mixed into a match-result digest.
-    story_is_preview = source_is_preview(c.get("title", ""))
+    story_title = c.get("source_title") or c.get("title", "")
+    story_is_preview = source_is_preview(story_title)
     source_has_result = any(source_title_reports_result(s.get("title", "")) for s in sources)
     for source in sources:
         source_title = normalize_text(source.get("title", ""))
         if source_title.casefold() in conflicting_titles:
             continue
         source_preview = source_is_preview(source_title)
-        if source_is_unanchored_result_for_highlights(c.get("title", ""), source_title):
+        if source_is_unanchored_result_for_highlights(story_title, source_title):
             log.info("Excluding outcome report without a matching event identifier from generic highlights story: %s", source_title[:100])
             continue
         if source_preview and source_has_result and not story_is_preview:
@@ -1006,13 +1011,13 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
             for option in options:
                 option = tidy(option)
                 if (len(option) < 40
-                        or option.casefold() == c.get("title", "").casefold()
-                        or not _snippet_matches_story(option, c.get("title", ""), source.get("title", ""))
+                        or option.casefold() == story_title.casefold()
+                        or not _snippet_matches_story(option, story_title, source.get("title", ""))
                         or is_boilerplate_summary(option)
                         or is_generic_sports_boilerplate(option)):
                     continue
                 terms = {w for w in tokens(option) if len(w) >= 4}
-                story_terms = {w for w in tokens(c.get("title", "") + " " + source.get("title", "")) if len(w) >= 4}
+                story_terms = {w for w in tokens(story_title + " " + source.get("title", "")) if len(w) >= 4}
                 score = len(terms & story_terms)
                 # Prefer useful context over a one-line teaser or a repeated headline.
                 ranked.append((score, min(len(option.split()), 80), option))
