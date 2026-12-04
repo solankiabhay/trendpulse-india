@@ -210,8 +210,8 @@ class ProjectFiles(unittest.TestCase):
         self.assertIn("Example News:", body)
         self.assertIn("Example News (additional detail):", body)
         self.assertIn("Daily Report:", body)
-        self.assertEqual(len(body.split("\\n\\n")), 3)
-        for paragraph in body.split("\\n\\n"):
+        self.assertEqual(len(body.split("\n\n")), 3)
+        for paragraph in body.split("\n\n"):
             self.assertLessEqual(len(paragraph.split()), 30)
 
     def test_evidence_digest_drops_repeated_paragraphs_across_publishers(self):
@@ -221,7 +221,7 @@ class ProjectFiles(unittest.TestCase):
             {"publisher": "Publisher Two", "paragraphs": [repeated]},
         ]
         body = engine.build_evidence_digest(evidence)
-        self.assertEqual(len(body.split("\\n\\n")), 1)
+        self.assertEqual(len(body.split("\n\n")), 1)
 
 
 class HtmlSeo(unittest.TestCase):
