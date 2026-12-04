@@ -2051,7 +2051,9 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
     body = f"""{market_snapshot}{hero}
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
   <div class="category-heading"><span class="category-kicker">TRENDPULSE</span><strong>{esc(L['categories'])}</strong><span class="category-hint">{esc(L['cats_label'])}</span></div>
+  <label class="category-search" for="story-search"><span class="sr">{esc(L['search'])}</span><input id="story-search" type="search" placeholder="{esc(L['search_ph'])}" autocomplete="off" aria-label="{esc(L['search_ph'])}"></label>
   <nav id="categories" aria-label="{esc(L['cats_label'])}" class="cats">{btns}</nav>
+  <p id="search-status" class="category-hint" role="status" aria-live="polite"></p>
 </section>
 {trending}
 <section aria-labelledby="latest"><h2 id="latest">{esc(L['latest'])}</h2>{grid}</section>

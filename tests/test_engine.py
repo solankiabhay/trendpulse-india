@@ -78,6 +78,9 @@ class PremiumHomepageTests(unittest.TestCase):
         self.assertIn('class="hero-cta hero-cta-primary"', rendered)
         self.assertIn('href="hi/index.html"', rendered)
         self.assertIn("Original source links", rendered)
+        self.assertIn('id="story-search"', rendered)
+        self.assertIn('type="search"', rendered)
+        self.assertIn('id="search-status"', rendered)
 
     def test_hindi_homepage_uses_hindi_hero_copy(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
