@@ -46,7 +46,7 @@ class ProjectFiles(unittest.TestCase):
             "Oman were bowled out during the chase after losing early wickets."
         ]}]
         digest = engine.build_evidence_digest(evidence, max_words=22)
-        excerpts = [part.split(": ", 1)[1].strip("“”") for part in digest.split("\\n\\n")]
+        excerpts = [part.split(": ", 1)[1].strip("“”") for part in digest.split("\n\n")]
         self.assertEqual(len(excerpts), 2)
         self.assertLessEqual(sum(len(part.split()) for part in excerpts), 22)
 
