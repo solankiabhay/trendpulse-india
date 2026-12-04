@@ -130,7 +130,8 @@
       "url": "https://trends.google.com/trending/rss?geo=IN",
       "lang": "en",
       "category": "trending",
-      "weight": 10
+      "weight": 10,
+      "market": "IN"
     },
     {
       "name": "Google News POLITICS (en)",
@@ -187,6 +188,46 @@
       "lang": "hi",
       "category": "entertainment",
       "weight": 3
+    },
+    {
+      "name": "Google Trends United States",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "lang": "en",
+      "category": "trending",
+      "weight": 7,
+      "market": "US"
+    },
+    {
+      "name": "Google Trends United Kingdom",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "lang": "en",
+      "category": "trending",
+      "weight": 6,
+      "market": "GB"
+    },
+    {
+      "name": "Google Trends Canada",
+      "url": "https://trends.google.com/trending/rss?geo=CA",
+      "lang": "en",
+      "category": "trending",
+      "weight": 5,
+      "market": "CA"
+    },
+    {
+      "name": "Google Trends Australia",
+      "url": "https://trends.google.com/trending/rss?geo=AU",
+      "lang": "en",
+      "category": "trending",
+      "weight": 5,
+      "market": "AU"
+    },
+    {
+      "name": "Google Trends United Arab Emirates",
+      "url": "https://trends.google.com/trending/rss?geo=AE",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "AE"
     }
   ],
   "max_review_items_per_run": 20,
