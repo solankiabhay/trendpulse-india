@@ -172,6 +172,50 @@ class ImageLookupTests(unittest.TestCase):
             result = engine.translate_candidate_to_hindi(candidate, {"translate_english_to_hindi": True, "min_title_chars": 12})
         self.assertIsNotNone(result)
         self.assertEqual(result["image_search_title"], candidate["title"])
+        self.assertEqual(result["source_title"], candidate["title"])
+
+    def test_translated_hindi_candidate_accepts_mixed_teaser_for_enrichment(self):
+        candidate = {
+            "lang": "en",
+            "title": "Indian parliament budget session begins soon",
+            "summary": "The Indian parliament budget session will begin next week and officials have announced the schedule.",
+            "sources": [],
+        }
+        translations = {
+            candidate["title"]: "भारतीय संसद का बजट सत्र जल्द शुरू होगा",
+            candidate["summary"]: "हिंदी हिंदी हिंदी English English English English English English",
+        }
+        with mock.patch.object(engine, "translate_to_hindi", side_effect=lambda value: translations.get(value, value)):
+            result = engine.translate_candidate_to_hindi(
+                candidate, {"translate_english_to_hindi": True, "min_title_chars": 12})
+        self.assertIsNotNone(result)
+        self.assertGreaterEqual(engine.deva_ratio(result["summary"]), 0.20)
+        self.assertLess(engine.deva_ratio(result["summary"]), 0.35)
+
+    def test_hindi_translation_uses_original_english_title_for_source_matching(self):
+        source_title = "Parliament budget session to begin next week"
+        candidate = {
+            "lang": "hi",
+            "title": "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा",
+            "source_title": source_title,
+            "summary": "यह प्रारंभिक हिंदी सारांश उपलब्ध है। " * 8,
+            "sources": [{
+                "title": source_title,
+                "url": "https://publisher.example/story",
+                "publisher": "Publisher",
+            }],
+        }
+        page = b"""<html><body>
+        <p>Officials confirmed the Parliament budget session will begin next week and
+        the committee will publish its agenda before the opening day.</p>
+        </body></html>"""
+        hindi = "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा और समिति एजेंडा प्रकाशित करेगी।"
+        with mock.patch.object(engine, "fetch_source_page",
+                               return_value=("https://publisher.example/story", page)), \
+             mock.patch.object(engine, "translate_to_hindi", return_value=hindi):
+            engine.enrich_candidate_summary(candidate, {**engine.DEFAULTS, "timeout_seconds": 5})
+        self.assertIn("भारतीय संसद", candidate["summary"])
+        self.assertIn("Publisher:", candidate["summary"])
 
 
 class ParsingTests(unittest.TestCase):
@@ -1342,6 +1386,11 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
             self.assertIn("geo=" + market, feeds[market]["url"])
             self.assertEqual(feeds[market]["lang"], "en")
             self.assertEqual(feeds[market]["category"], "trending")
+
+    def test_feed_urls_are_ascii_encoded_for_urllib(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        for feed in cfg["feeds"]:
+            self.assertTrue(all(ord(char) < 128 for char in feed["url"]), feed["name"])
 
     def test_market_code_is_preserved_from_feed_to_post(self):
         candidate = engine.parse_feed(rss([GOOD_EN]), {**FEED_EN, "market": "US"})[0]

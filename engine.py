@@ -376,12 +376,18 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
         return None
     title = translate_to_hindi(candidate.get("title", ""))
     summary = translate_to_hindi(candidate.get("summary", ""))
+    # Headline translation must be clearly Hindi; a mixed feed teaser can be
+    # improved by source enrichment, which translates matched publisher evidence too.
     if (not title or deva_ratio(title) < 0.40 or len(title) < cfg["min_title_chars"]
-            or len(title) > 160 or not summary or deva_ratio(summary) < 0.35):
+            or len(title) > 160 or not summary or deva_ratio(summary) < 0.20):
         return None
     translated = dict(candidate)
     translated["lang"] = "hi"
     translated["image_search_title"] = candidate.get("title", "")
+    # Keep the source-language headline for relevance matching while the reader-facing
+    # title and excerpts are Hindi. Without this, English publisher paragraphs are
+    # compared against a translated Devanagari title and useful evidence is discarded.
+    translated["source_title"] = candidate.get("title", "")
     translated["title"] = title
     translated["summary"] = summary
     translated["keyword"] = translate_to_hindi(candidate.get("keyword") or "")
@@ -419,10 +425,11 @@ def balanced_candidates(candidates):
 
 
 def clean_hindi_excerpt(text: str) -> str:
-    """Keep Hindi-script source text; remove appended English headline translations.
+    """Keep Hindi-script excerpts and reject English leftovers in translated editions.
 
-    The no-key translation endpoint is not reliably reachable from GitHub Actions.
-    Prefer genuine Hindi-source material to silently publishing English as Hindi.
+    English publisher evidence is translated locally with Argos before rendering;
+    this final script check prevents untranslated English from appearing under a
+    Hindi language label.
     """
     text = normalize_text(text)
     if not text:
@@ -950,14 +957,15 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
                 conflicting_titles.add(normalize_text(right.get("title", "")).casefold())
                 log.warning("Conflicting event identifiers across sources; excluding both from article evidence: %s | %s", left.get("title", "")[:100], right.get("title", "")[:100])
     # A preview/prediction for a future meeting must not be mixed into a match-result digest.
-    story_is_preview = source_is_preview(c.get("title", ""))
+    story_title = c.get("source_title") or c.get("title", "")
+    story_is_preview = source_is_preview(story_title)
     source_has_result = any(source_title_reports_result(s.get("title", "")) for s in sources)
     for source in sources:
         source_title = normalize_text(source.get("title", ""))
         if source_title.casefold() in conflicting_titles:
             continue
         source_preview = source_is_preview(source_title)
-        if source_is_unanchored_result_for_highlights(c.get("title", ""), source_title):
+        if source_is_unanchored_result_for_highlights(story_title, source_title):
             log.info("Excluding outcome report without a matching event identifier from generic highlights story: %s", source_title[:100])
             continue
         if source_preview and source_has_result and not story_is_preview:
@@ -1006,13 +1014,13 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
             for option in options:
                 option = tidy(option)
                 if (len(option) < 40
-                        or option.casefold() == c.get("title", "").casefold()
-                        or not _snippet_matches_story(option, c.get("title", ""), source.get("title", ""))
+                        or option.casefold() == story_title.casefold()
+                        or not _snippet_matches_story(option, story_title, source.get("title", ""))
                         or is_boilerplate_summary(option)
                         or is_generic_sports_boilerplate(option)):
                     continue
                 terms = {w for w in tokens(option) if len(w) >= 4}
-                story_terms = {w for w in tokens(c.get("title", "") + " " + source.get("title", "")) if len(w) >= 4}
+                story_terms = {w for w in tokens(story_title + " " + source.get("title", "")) if len(w) >= 4}
                 score = len(terms & story_terms)
                 # Prefer useful context over a one-line teaser or a repeated headline.
                 ranked.append((score, min(len(option.split()), 80), option))
@@ -1046,9 +1054,21 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
     parts.extend(additions)
     combined = []
     for part in parts:
-        if part and not any(part.casefold() in old.casefold() or old.casefold() in part.casefold()
-                            for old in combined):
+        if not part:
+            continue
+        # Compare the excerpt body separately from its publisher prefix. If a
+        # source-attributed excerpt repeats the feed teaser, keep the attributed
+        # version rather than silently discarding the publisher label.
+        part_body = re.sub(r"^[^:]{2,100}:\s*", "", part).casefold()
+        duplicate_index = next((
+            index for index, old in enumerate(combined)
+            if re.sub(r"^[^:]{2,100}:\s*", "", old).casefold() == part_body
+        ), None)
+        if duplicate_index is None:
             combined.append(part)
+        elif re.match(r"^[^:]{2,100}:\s*", part) and not re.match(
+                r"^[^:]{2,100}:\s*", combined[duplicate_index]):
+            combined[duplicate_index] = part
     if not combined and c.get("lang") == "hi":
         # If source pages block extraction, translate source headlines with attribution.
         for source in sources[:5]:
@@ -1072,7 +1092,13 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
                     cleaned_parts.append(excerpt)
         combined = cleaned_parts
     if combined:
-        if len(tidy(c.get("summary", ""))) < cfg["min_summary_chars"]: c["summary"] = "\n\n".join(combined)[:2400]
+        current_summary = tidy(c.get("summary", ""))
+        # Character count alone can make a short translated teaser look complete.
+        # Replace thin teasers with source-attributed excerpts so the Hindi edition
+        # has enough readable context to qualify for the public listing/index gate.
+        if (len(current_summary) < cfg["min_summary_chars"]
+                or summary_needs_refresh(current_summary)):
+            c["summary"] = "\n\n".join(combined)[:2400]
         c["boilerplate_summary"] = False
     if source_evidence:
         c["source_evidence"] = source_evidence
