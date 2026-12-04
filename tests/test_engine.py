@@ -83,7 +83,8 @@ class PremiumHomepageTests(unittest.TestCase):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
         rendered = engine.list_page(cfg, "hi", [], "hi/index.html", now=NOW)
         self.assertIn("भारत में क्या चर्चा में है", rendered)
-        self.assertIn("हिंदी संस्करण", rendered)
+        self.assertIn("ताज़ा खबरें पढ़ें", rendered)
+        self.assertIn("English edition", rendered)
         self.assertIn("मूल स्रोतों के लिंक", rendered)
 
 
