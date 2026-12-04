@@ -1420,7 +1420,11 @@ def load_review(path):
 def review_item(c, now, reasons) -> dict:
     return {"id": make_id(c["lang"], c["title"]), "lang": c["lang"], "title": c["title"], "category": c["category"],
             "published_at": c["published"].isoformat(), "summary": c["summary"], "sources": c["sources"],
-            "market": c.get("market", "IN"),
+            "market": c.get("market", "IN"), "keyword": c.get("keyword"),
+            "machine_translated": bool(c.get("machine_translated")),
+            "translated_from": c.get("translated_from", ""),
+            "source_title": c.get("source_title", ""),
+            "image_search_title": c.get("image_search_title", ""),
             "queued_at": now.isoformat(), "reasons": reasons}
 
 
@@ -1461,8 +1465,11 @@ def approve(root, item_id, now=None) -> dict:
     if not it:
         raise KeyError(f"no review item with id {item_id}")
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
-    c = {"title": it["title"], "keyword": None, "published": parse_date(it["published_at"]), "summary": it["summary"],
-         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": 0}
+    c = {"title": it["title"], "keyword": it.get("keyword"), "published": parse_date(it["published_at"]), "summary": it["summary"],
+         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": 0,
+         "market": it.get("market", "IN"), "machine_translated": bool(it.get("machine_translated")),
+         "translated_from": it.get("translated_from", ""), "source_title": it.get("source_title", ""),
+         "image_search_title": it.get("image_search_title", "")}
     if is_duplicate(c, known_entries(posts_doc, pub_doc), cfg["duplicate_similarity"]):
         raise ValueError("already published or near-duplicate of a published topic")
     post = build_post(c, now)
@@ -2841,13 +2848,22 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         enrich_candidate_summary(c, cfg)
                         c["score"] = score(c, cfg, now)
                     reasons = check_quality(c, cfg, now)
+                    duplicate = is_duplicate(c, known, cfg["duplicate_similarity"])
+                    if c.get("machine_translated"):
+                        # Local MT quality is not reliable enough for automatic publication.
+                        # Keep a human-review copy instead of risking a misleading Hindi headline.
+                        review_reasons = sorted(set(reasons + ["machine_translation_review"]))
+                        if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
+                            queue.append(review_item(c, now, review_reasons))
+                        stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
+                        continue
                     if reasons:
                         if (reasons == ["insufficient_value"]
                                 and len(queue) < cfg.get("max_review_items_per_run", 20)
-                                and not is_duplicate(c, known, cfg["duplicate_similarity"])):
+                                and not duplicate):
                             queue.append(review_item(c, now, reasons))  # bounded queue for human review
                         stats["rejected"].append({"title": c["title"], "reasons": reasons}); continue
-                    if is_duplicate(c, known, cfg["duplicate_similarity"]):
+                    if duplicate:
                         stats["duplicates"] += 1; continue
                     post = build_post(c, now)
                     if not valid_post(post):
