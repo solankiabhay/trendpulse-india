@@ -898,6 +898,8 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=22, lang="en
             selected.append(candidate)
             if len(selected) == 2:
                 break
+        if not selected:
+            continue
         # The total source excerpt remains within max_words, even when two
         # distinct details are shown. Publisher labels are not source quotations.
         per_excerpt = max(1, max_words // len(selected))
