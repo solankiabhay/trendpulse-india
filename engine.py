@@ -1469,6 +1469,36 @@ def unpublish(root, post_id) -> dict:
     return post
 
 
+def purge_unreviewed_translations(root) -> list:
+    """Remove unreviewed machine-translated editions from public content, preserving backups."""
+    root = Path(root)
+    cfg = load_config(root / "config.json")
+    doc = load_posts(root / "posts.json")
+    victims = [p for p in doc["posts"]
+               if (p.get("machine_translated") or p.get("translated_from") == "en")
+               and not p.get("translation_reviewed")]
+    if not victims:
+        return []
+    backup = load_json(root / "unpublished.json", {"version": 1, "items": []},
+                       lambda d: isinstance(d, dict) and isinstance(d.get("items"), list))
+    existing = {item.get("id") for item in backup["items"]}
+    now = datetime.now(timezone.utc).isoformat()
+    for post in victims:
+        if post.get("id") not in existing:
+            backup["items"].append({**post, "unpublished_at": now,
+                                    "unpublish_reason": "unreviewed_machine_translation"})
+        url = post.get("url", "")
+        if POST_URL_RE.match(url):
+            (root / url).unlink(missing_ok=True)
+    # Persist backups before changing the public post store.
+    write_json(root / "unpublished.json", backup)
+    victim_ids = {p["id"] for p in victims}
+    remaining = [p for p in doc["posts"] if p.get("id") not in victim_ids]
+    write_json(root / "posts.json", {"version": 1, "posts": remaining})
+    render_site(root, cfg, remaining)
+    return victims
+
+
 def approve(root, item_id, now=None) -> dict:
     """Publish one reviewed item from review.json (a human decision; the quality gate is not re-run)."""
     root = Path(root); cfg = load_config(root / "config.json"); now = now or datetime.now(timezone.utc)
@@ -3035,6 +3065,7 @@ def main(argv=None) -> int:
     ap.add_argument("--list-review", action="store_true", help="show items waiting for manual review")
     ap.add_argument("--approve", metavar="ID", help="publish one item from review.json after you checked its sources")
     ap.add_argument("--unpublish", metavar="ID", help="remove one published post (backup kept in unpublished.json)")
+    ap.add_argument("--purge-unreviewed-translations", action="store_true", help="remove unreviewed machine-translated editions from public content")
     ap.add_argument("-v", "--verbose", action="store_true")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if a.verbose else logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -3050,6 +3081,9 @@ def main(argv=None) -> int:
                 print("unpublished:", unpublish(a.root, a.unpublish)["title"]); return 0
             except (KeyError, ValueError) as e:
                 log.error("cannot unpublish: %s", e); return 4
+        if a.purge_unreviewed_translations:
+            removed = purge_unreviewed_translations(a.root)
+            print("removed unreviewed machine translations:", len(removed)); return 0
         if a.approve:
             try:
                 print("published:", approve(a.root, a.approve)["url"]); return 0
