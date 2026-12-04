@@ -5582,7 +5582,7 @@
         }
       ],
       "image_url": "https://thenewsmill.com/tnm-og/611789.jpg",
-      "summary_refresh_attempted_at": "2026-11-02T10:57:49.874128+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
       "summary_refresh_version": 21,
       "image_lookup_attempted_at": "2026-11-02T12:33:46.884472+00:00",
       "image_lookup_version": 2,
@@ -8200,7 +8200,7 @@
       "image_credit": "Betseeker",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/e3d0815d047c2fc7b8ce.jpg",
-      "summary_refresh_attempted_at": "2026-11-04T05:52:35.423809+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
       "summary_refresh_version": 21
     },
     {
@@ -9225,14 +9225,14 @@
           "publisher": "Squawka"
         }
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
+      "image_url": "",
       "image_search_title": "",
       "image_lookup_version": 2,
       "image_source": "https://www.bbc.com/sport/football/live/c679py38w41yt",
       "image_credit": "BBC",
-      "image_lookup_attempted_at": "2026-11-29T10:11:42.933543+00:00",
       "summary_refresh_attempted_at": "2026-12-04T11:33:10.507432+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
     },
     {
       "id": "en-f18e6bb89a",
@@ -9430,7 +9430,9 @@
       "image_search_title": "",
       "image_lookup_attempted_at": "2026-11-07T16:20:11.420873+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/91d0c8a4b523563a9920.jpg"
+      "image_path": "assets/news-images/91d0c8a4b523563a9920.jpg",
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-c18de2ef18",
@@ -10354,7 +10356,9 @@
       "image_lookup_version": 2,
       "image_source": "https://www.tradingview.com/news/seekingalpha:3fb69fa37094b:0-european-markets-advance-with-germany-s-dax-nearing-record-levels/",
       "image_credit": "TradingView",
-      "image_lookup_attempted_at": "2026-12-04T08:14:39.776559+00:00"
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
     },
     {
       "id": "en-66f75b6e4c",
@@ -11602,7 +11606,9 @@
       "image_search_title": "",
       "image_lookup_attempted_at": "2026-11-17T20:48:29.107473+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/25b0194777dc87f0b6a5.jpg"
+      "image_path": "assets/news-images/25b0194777dc87f0b6a5.jpg",
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-ac880cb447",
@@ -14162,7 +14168,9 @@
       "image_url": "",
       "image_search_title": "",
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-11-29T10:11:42.933543+00:00"
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
     },
     {
       "id": "en-00552d1ac7",
@@ -14875,12 +14883,12 @@
           "publisher": "Binance"
         }
       ],
-      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "image_url": "",
       "image_search_title": "",
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-04T08:14:39.776559+00:00",
       "summary_refresh_attempted_at": "2026-12-04T11:33:10.507432+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
     },
     {
       "id": "en-eb7318ef01",
@@ -15799,12 +15807,12 @@
       "slug": "c0ef48f427",
       "url": "hi/posts/c0ef48f427.html",
       "title": "गोल्ड कोस्ट इवेंट में क्रिस हेम्सवर्थ में मैन फेफड़े",
-      "summary": "Nine.com.au: मैन ने गोल्ड कोस्ट इवेंट में क्रिस हेम्सवर्थ में फेफड़ों का सामना किया। 9News\n\nThe Age: एक आदमी को गोल्ड कोस्ट रेड कार्पेट इवेंट से निपटा और हटा दिया गया जिसमें ऑस्ट्रेलियाई अभिनेता…",
-      "source_summary": "Nine.com.au: मैन ने गोल्ड कोस्ट इवेंट में क्रिस हेम्सवर्थ में फेफड़ों का सामना किया। 9News\n\nThe Age: एक आदमी को गोल्ड कोस्ट रेड कार्पेट इवेंट से निपटा और हटा दिया गया जिसमें ऑस्ट्रेलियाई अभिनेता क्रिस हेम्सवर्थ को बैरिकेड में फेफड़ों के बाद दिखाया गया था।",
-      "article_body": "Nine.com.au: “मैन ने गोल्ड कोस्ट इवेंट में क्रिस हेम्सवर्थ में फेफड़ों का सामना किया। 9News”\n\nNine.com.au (additional detail): “एक आदमी ने क्रिस हेम्सवर्थ में एक बैरिकेड को कूद दिया है और फेफड़ों को...”\n\nThe Age: “एक आदमी को एक गोल्ड कोस्ट रेड से निपटा और हटा दिया गया था।”\n\nThe Age (additional detail): “हेम्सवर्थ ने सिर्फ एवेंजर्स में बधाई प्रशंसकों के लिए बाहर चली थी।”",
+      "summary": "Nine.com.au: गोल्ड कोस्ट इवेंट में क्रिस हेम्सवर्थ में मैन फेफरी। 9News\n\nThe Age: एक आदमी को गोल्ड कोस्ट रेड कार्पेट इवेंट से निपटा और हटा दिया गया जिसमें ऑस्ट्रेलियाई अभिनेता क्रिस हेम्सवर्थ को…",
+      "source_summary": "Nine.com.au: गोल्ड कोस्ट इवेंट में क्रिस हेम्सवर्थ में मैन फेफरी। 9News\n\nThe Age: एक आदमी को गोल्ड कोस्ट रेड कार्पेट इवेंट से निपटा और हटा दिया गया जिसमें ऑस्ट्रेलियाई अभिनेता क्रिस हेम्सवर्थ को बैरिकेड में फेफड़ों के बाद दिखाया गया था।",
+      "article_body": "Nine.com.au: “गोल्ड कोस्ट इवेंट में क्रिस हेम्सवर्थ में मैन फेफरी। 9News”\n\nNine.com.au (additional detail): “एक आदमी ने क्रिस हेम्सवर्थ में एक बैरिकेड को कूद दिया है और फेफड़ों को...”\n\nThe Age: “एक आदमी को एक गोल्ड कोस्ट रेड से निपटा और हटा दिया गया था।”\n\nThe Age (additional detail): “हेम्सवर्थ ने सिर्फ एवेंजर्स में बधाई प्रशंसकों के लिए बाहर चली थी।”",
       "category": "trending",
       "published_at": "2026-12-04T11:20:00+00:00",
-      "generated_at": "2026-12-04T11:33:10.507432+00:00",
+      "generated_at": "2026-12-04T11:47:41.025384+00:00",
       "kind": "digest",
       "keyword": "क्रिस hemsworth",
       "score": 86.88,
@@ -15830,9 +15838,11 @@
       "image_search_title": "Man lunges at Chris Hemsworth at Gold Coast event",
       "machine_translated": true,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-04T11:34:03.323320+00:00",
-      "image_path": "assets/news-images/c919fa664e11ffdcbd69.svg",
-      "image_kind": "generated-fallback"
+      "image_kind": "generated-fallback",
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00",
+      "image_path": "assets/news-images/c919fa664e11ffdcbd69.svg"
     },
     {
       "id": "en-ee82e498ee",
@@ -15871,7 +15881,9 @@
       "image_search_title": "",
       "machine_translated": false,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-04T11:34:03.323320+00:00"
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
     },
     {
       "id": "hi-91cd6c219c",
@@ -15879,12 +15891,12 @@
       "slug": "91cd6c219c",
       "url": "hi/posts/91cd6c219c.html",
       "title": "नेटफ्लिक्स प्राइड और प्रीजुडेस श्रृंखला एक 'विशाल जिम्मेदारी' है, का कहना है कि वेल्श निर्देशक यूरो लिन",
-      "summary": "BBC: नए नेटफ्लिक्स प्राइड और प्रीजुडिस श्रृंखला के निदेशक ने कहा है कि उन्होंने \"इसे न्याय करने की एक बड़ी जिम्मेदारी\" महसूस की है।\n\nThe Guardian: यदि बेननेट महिलाओं पर देखभाल और ध्यान देने के लिए…",
-      "source_summary": "BBC: नए नेटफ्लिक्स प्राइड और प्रीजुडिस श्रृंखला के निदेशक ने कहा है कि उन्होंने \"इसे न्याय करने की एक बड़ी जिम्मेदारी\" महसूस की है।\n\nThe Guardian: यदि बेननेट महिलाओं पर देखभाल और ध्यान देने के लिए कोई नकारात्मक पक्ष है तो यह है कि पुरुष पात्र कभी – कभी थोड़ा कमजोर महसूस करते हैं। हालांकि थोड़ा अधिक मांस विखम की हड्डियों पर डाल दिया जाता है, लेकिन प्रसिद्ध रूप से स्वीकार्य श्री के साथ कुछ नया किया जाता है।\n\nThe New Yorker: हर पीढ़ी अपनी खुद की छवि में \"दुल्हन और Prejudice\" को याद करती है। 1995 miniseries, जेनिफर Ehle और एक drenched Colin Firth, दिन के रोमांटिक कॉमेडी के साथ ठीक फिट, जबकि Joe Wright के चित्रकार 2005 फिल्म, Keira Knightley और एक recessive Matthew Macfadyen विशेषता।",
-      "article_body": "BBC: “नए नेटफ्लिक्स प्राइड और प्रेसुडिस श्रृंखला के निदेशक ने...”\n\nBBC (additional detail): “Euros Lyn ने Neflix की गौरव और Prejudice श्रृंखला का निर्देशन किया, जो जैक ...”\n\nThe Guardian: “यदि देखभाल और ध्यान देने के लिए कोई नकारात्मक पक्ष नहीं है ...”\n\nThe Guardian (additional detail): “मैं विरोध नहीं कर सकता। मुझे क्षमा करें, लेकिन यह सार्वभौमिक रूप से एक सच है ...”\n\nThe New Yorker: “हर पीढ़ी अपनी खुद की छवि में \"दुल्हन और Prejudice\" को याद करती है। ......”\n\nThe New Yorker (additional detail): “नवीनतम अनुकूलन ऑस्टेन की साजिश में चिपक जाती है लेकिन यह करने के लिए ...”",
+      "summary": "BBC: नए नेटफ्लिक्स प्राइड और प्रीजुडेस श्रृंखला के निदेशक ने कहा है कि उन्होंने \"इसे न्याय करने की भारी जिम्मेदारी\" महसूस की है।\n\nThe Guardian: यदि बेननेट महिलाओं पर देखभाल और ध्यान देने के लिए कोई…",
+      "source_summary": "BBC: नए नेटफ्लिक्स प्राइड और प्रीजुडेस श्रृंखला के निदेशक ने कहा है कि उन्होंने \"इसे न्याय करने की भारी जिम्मेदारी\" महसूस की है।\n\nThe Guardian: यदि बेननेट महिलाओं पर देखभाल और ध्यान देने के लिए कोई नकारात्मक पक्ष है तो यह है कि पुरुष पात्र कभी – कभी थोड़ा कमजोर महसूस करते हैं। हालांकि थोड़ा अधिक मांस विखम की हड्डियों पर डाल दिया जाता है, लेकिन प्रसिद्ध रूप से स्वीकार्य श्री के साथ कुछ नया किया जाता है।\n\nThe New Yorker: हर पीढ़ी अपनी खुद की छवि में \"दुल्हन और Prejudice\" को याद करती है। 1995 miniseries, जेनिफर Ehle और एक drenched Colin Firth starring, सही दिन के रोमांटिक कॉमेडी के साथ फिट, जबकि जो राइट के चित्रकार 2005 फिल्म, Keira Knightley और एक recessive Matthew Macfadyen…",
+      "article_body": "BBC: “नए नेटफ्लिक्स प्राइड और प्रेसुडिस श्रृंखला के निदेशक ने...”\n\nBBC (additional detail): “Euros Lyn ने Neflix की गौरव और Prejudice श्रृंखला का निर्देशन किया, जो जैक ...”\n\nThe Guardian: “यदि देखभाल और ध्यान देने के लिए कोई नकारात्मक पक्ष है तो...”\n\nThe Guardian (additional detail): “मैं विरोध नहीं कर सकता। मुझे क्षमा करें, लेकिन यह सार्वभौमिक रूप से एक सच है ...”\n\nThe New Yorker: “हर पीढ़ी अपनी खुद की छवि में \"दुल्हन और Prejudice\" को याद करती है। ......”\n\nThe New Yorker (additional detail): “कम से कम \"दुल्हन और Prejudice\" की बारहमासी अपील कभी नहीं है ...”",
       "category": "trending",
       "published_at": "2026-12-04T11:10:00+00:00",
-      "generated_at": "2026-12-04T11:33:10.507432+00:00",
+      "generated_at": "2026-12-04T11:47:41.025384+00:00",
       "kind": "digest",
       "keyword": "rufus sewell",
       "score": 84.79,
@@ -15910,9 +15922,11 @@
       "image_search_title": "Netflix Pride and Prejudice series a 'huge responsibility', says Welsh director Euros Lyn",
       "machine_translated": true,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-04T11:34:03.323320+00:00",
-      "image_path": "assets/news-images/8b77bf72534d07b394dd.svg",
-      "image_kind": "generated-fallback"
+      "image_kind": "generated-fallback",
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00",
+      "image_path": "assets/news-images/8b77bf72534d07b394dd.svg"
     },
     {
       "id": "en-01fefd8014",
@@ -15951,7 +15965,51 @@
       "image_search_title": "",
       "machine_translated": false,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-04T11:34:03.323320+00:00"
+      "summary_refresh_attempted_at": "2026-12-04T11:47:41.025384+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
+    },
+    {
+      "id": "en-10aac7ef7f",
+      "lang": "en",
+      "slug": "ncis-new-york-cupertino-renewed-for-season-2-by-cbs-10aac7ef7f",
+      "url": "en/posts/ncis-new-york-cupertino-renewed-for-season-2-by-cbs-10aac7ef7f.html",
+      "title": "‘NCIS: New York’ & ‘Cupertino’ Renewed For Season 2 By CBS",
+      "summary": "Deadline: You can set the clock by CBS . On Dec. 3, 2025, the network gave early Season 2 renewals to its two new fall drama series, Sheriff Country and Boston Blue , while deferring decision on its…",
+      "source_summary": "Deadline: You can set the clock by CBS . On Dec. 3, 2025, the network gave early Season 2 renewals to its two new fall drama series, Sheriff Country and Boston Blue , while deferring decision on its new fall comedy, DMV. Exactly a year later…\n\nYahoo: CBS has renewed NCIS: New York and Cupertino for second seasons, with both shows set to return in 2027-28. The renewals mark the first for any new series this season and the network's first orders for next year.\n\nThe Hollywood Reporter: The network has renewed NCIS: New York and Cupertino for second seasons in 2027-28. The renewals are the first for any new series so far this season and CBS’ first orders for next year.",
+      "article_body": "Deadline: “You can set the clock by CBS . On Dec. 3…”\n\nDeadline (additional detail): “The early pickups of Cupertino , which is on a different…”\n\nYahoo: “CBS has renewed NCIS: New York and Cupertino for second seasons…”\n\nYahoo (additional detail): “CBS is bringing back two successful television shows for Season 2.…”\n\nThe Hollywood Reporter: “CBS has renewed its first-year dramas 'NCIS: New York' and 'Cupertino'…”\n\nThe Hollywood Reporter (additional detail): ““We couldn’t be more pleased with NCIS: New York and Cupertino…”",
+      "category": "trending",
+      "published_at": "2026-12-04T11:30:00+00:00",
+      "generated_at": "2026-12-04T11:47:41.025384+00:00",
+      "kind": "digest",
+      "keyword": "cbs renews ncis new york cupertino",
+      "score": 86.84,
+      "market": "US",
+      "sources": [
+        {
+          "title": "‘NCIS: New York’ & ‘Cupertino’ Renewed For Season 2 By CBS",
+          "url": "https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/",
+          "publisher": "Deadline"
+        },
+        {
+          "title": "Two Popular CBS Shows Get Season 2 Renewals, Release Date Windows",
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/two-popular-cbs-shows-season-192459138.html",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "‘NCIS: New York’ and ‘Cupertino’ Renewed for Second Seasons at CBS",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/ncis-new-york-cupertino-renewed-cbs-2027-28-1236768793/",
+          "publisher": "The Hollywood Reporter"
+        }
+      ],
+      "image_url": "https://deadline.com/wp-content/uploads/2026/12/NICS-New-York-Cupertino.jpg?w=1024",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/777eb3f711ca8c6b7371.jpg"
     }
   ]
 }
