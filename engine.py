@@ -881,24 +881,37 @@ def source_titles_conflict(left: str, right: str) -> bool:
     return bool(da and db and da != db)
 
 
-def build_evidence_digest(source_evidence, max_sources=5, max_words=45, lang="en"):
-    """Build a clearly attributed extractive digest when no language model is configured.
+def build_evidence_digest(source_evidence, max_sources=5, max_words=22, lang="en"):
+    """Build a compact evidence-led digest from distinct, source-attributed excerpts.
 
-    Keep each publisher's copied excerpt short; do not pad with invented context.
+    Select at most two non-redundant paragraphs per publisher. Short excerpts
+    preserve attribution and avoid presenting copied publisher text as original
+    TrendPulse reporting. No connective facts or causal claims are generated.
     """
     paragraphs = []
+    selected_global = []
     for item in source_evidence[:max_sources]:
         available = [tidy(x) for x in item.get("paragraphs", []) if tidy(x)]
         if not available:
             continue
         publisher = normalize_text(item.get("publisher", "Publisher")) or "Publisher"
-        excerpt = _short_attributed_text(available[0], max_words=max_words)
-        if lang == "hi":
-            excerpt = clean_hindi_excerpt(translate_to_hindi(excerpt))
-        if excerpt:
-            paragraphs.append(f'{publisher}: “{excerpt}”')
+        selected = []
+        for candidate in available:
+            if any(jaccard(tokens(candidate), tokens(previous)) >= 0.58
+                   for previous in selected + selected_global):
+                continue
+            selected.append(candidate)
+            if len(selected) == 2:
+                break
+        for index, candidate in enumerate(selected):
+            excerpt = _short_attributed_text(candidate, max_words=max_words)
+            if lang == "hi":
+                excerpt = clean_hindi_excerpt(translate_to_hindi(excerpt))
+            if excerpt:
+                label = publisher if index == 0 else f"{publisher} (additional detail)"
+                paragraphs.append(f'{label}: “{excerpt}”')
+                selected_global.append(candidate)
     return "\n\n".join(paragraphs)
-
 
 def generate_ai_article(title, lang, source_evidence):
     """Paid hosted text-generation is intentionally disabled.
