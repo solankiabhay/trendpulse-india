@@ -275,6 +275,40 @@ class HtmlSeo(unittest.TestCase):
             self.assertIn('class="reader-checklist"', html)
             self.assertIn(engine.T[lang]["check_independent"], html)
 
+    def test_editorial_context_and_timeline_are_localized_and_cautious(self):
+        posts = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
+        for lang in ("en", "hi"):
+            current = next(p for p in posts if p.get("lang") == lang and len(p.get("sources", [])) >= 2)
+            title = "India electric vehicle policy update" if lang == "en" else "भारत इलेक्ट्रिक वाहन नीति अपडेट"
+            current = dict(current, id="current-test", title=title, category="business",
+                           published_at="2026-12-04T10:00:00+00:00",
+                           sources=[{"publisher": "Publisher A", "title": title + " electric vehicle policy", "url": "https://publisher-a.example/story"},
+                                    {"publisher": "Publisher B", "title": title + " electric vehicle policy details", "url": "https://publisher-b.example/story"}])
+            earlier_title = "India electric vehicle policy announced" if lang == "en" else "भारत इलेक्ट्रिक वाहन नीति की घोषणा"
+            earlier = dict(current, id="earlier-test", title=earlier_title,
+                           url=f"{lang}/posts/earlier-test.html", published_at="2026-12-03T10:00:00+00:00")
+            page = engine.article_page(self.cfg, current, [current, earlier])
+            self.assertIn('class="editorial-context"', page)
+            self.assertIn(engine.T[lang]["context_title"], page)
+            self.assertIn(engine.T[lang]["watch_title"], page)
+            self.assertIn(engine.T[lang]["headline_signals"], page)
+            self.assertIn('class="story-timeline"', page)
+            self.assertIn(engine.T[lang]["timeline_title"], page)
+            self.assertIn("earlier-test.html", page)
+            self.assertIn(engine.T[lang]["timeline_note"], page)
+
+    def test_story_timeline_excludes_future_and_weakly_related_posts(self):
+        current = {"id": "now", "lang": "en", "category": "business", "title": "Electric vehicle battery recall",
+                   "published_at": "2026-12-04T10:00:00+00:00"}
+        future = dict(current, id="future", title="Electric vehicle battery recall update",
+                      url="en/posts/future.html", published_at="2026-12-05T10:00:00+00:00")
+        unrelated = dict(current, id="unrelated", title="Cricket team wins final match",
+                         url="en/posts/unrelated.html", published_at="2026-12-03T10:00:00+00:00")
+        page = engine.story_timeline_panel(current, [current, future, unrelated], "en")
+        self.assertNotIn("future.html", page)
+        self.assertNotIn("unrelated.html", page)
+        self.assertIn(engine.T["en"]["timeline_empty"], page)
+
     def test_card_images_reserve_space_and_prioritize_only_featured_image(self):
         post = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
         post = next(p for p in post if p.get("image_path"))
