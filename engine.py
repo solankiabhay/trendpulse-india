@@ -54,6 +54,7 @@ DEFAULTS = {
     "min_title_chars": 12, "min_sources": 2, "min_summary_chars": 160,
     "max_list_items": 60, "index_min_publishers": 3,
     "max_enrich_candidates_per_run": 10, "max_refresh_attempts_per_run": 10,
+    "max_hindi_translation_candidates_per_run": 24,
     "max_review_items_per_run": 20, "max_review_items": 100, "feeds": [],
     "market_enabled": True,
     "market_endpoint": "https://snapdata.dev/api/v1/all/in/latest.json",
@@ -422,6 +423,18 @@ def balanced_candidates(candidates):
                 if languages.get(language):
                     ordered.append(languages[language].pop(0))
     return ordered
+
+
+def hindi_translation_sources(candidates, limit=24):
+    """Choose a bounded, market-balanced set of English candidates for Hindi editions.
+
+    Translating every RSS candidate is wasteful: only a handful can be published
+    per run. Reuse market-first ordering so a large India feed cannot starve the
+    smaller international markets.
+    """
+    limit = max(0, int(limit))
+    return [candidate for candidate in balanced_candidates(candidates)
+            if candidate.get("lang") == "en"][:limit]
 
 
 def clean_hindi_excerpt(text: str) -> str:
@@ -2768,19 +2781,26 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     new_posts, queue = [], []
     if not render_only and not refresh_only:
         cands = collect(cfg, fetcher, stats)
-        # Build Hindi editions from English feed items with the offline Argos model.
-        # Native Hindi feed candidates are kept; translated editions retain original source links.
+        if not stats["all_feeds_failed"]:
+            for c in cands:
+                c["score"] = score(c, cfg, now)
+        # Translate only a bounded, market-balanced shortlist. Translating every
+        # English RSS item made each scheduled run spend minutes on stories that
+        # could never be published in this batch.
         translated = []
-        for source_candidate in cands:
-            if source_candidate.get("lang") == "en":
-                try:
-                    hindi_candidate = translate_candidate_to_hindi(source_candidate, cfg)
-                    if hindi_candidate:
-                        translated.append(hindi_candidate)
-                except Exception as exc:
-                    log.warning("local Hindi translation skipped for %s: %s", source_candidate.get("title", "")[:90], exc)
+        translation_sources = hindi_translation_sources(
+            cands, cfg.get("max_hindi_translation_candidates_per_run", 24)
+        )
+        for source_candidate in translation_sources:
+            try:
+                hindi_candidate = translate_candidate_to_hindi(source_candidate, cfg)
+                if hindi_candidate:
+                    translated.append(hindi_candidate)
+            except Exception as exc:
+                log.warning("local Hindi translation skipped for %s: %s", source_candidate.get("title", "")[:90], exc)
         cands.extend(translated)
         stats["translated_hindi_candidates"] = len(translated)
+        stats["translation_candidates_considered"] = len(translation_sources)
         stats["candidates"] = len(cands)
         for candidate in cands:
             market = candidate.get("market", "IN")
