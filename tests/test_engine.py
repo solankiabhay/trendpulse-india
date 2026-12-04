@@ -181,6 +181,7 @@ class ImageLookupTests(unittest.TestCase):
         candidate = engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0]
         candidate["machine_translated"] = True
         candidate["image_search_title"] = "Original English publisher headline"
+        candidate["source_title"] = "Original English publisher headline"
         post = engine.build_post(candidate, NOW)
         self.assertTrue(post["machine_translated"])
         card = engine.card(post, "../")
@@ -188,6 +189,7 @@ class ImageLookupTests(unittest.TestCase):
         self.assertIn("मशीन अनुवाद", card)
         self.assertIn("मशीन अनुवाद", article)
         self.assertIn("अंग्रेज़ी स्रोतों से मशीन-अनुवादित", article)
+        self.assertIn("मूल अंग्रेज़ी शीर्षक: Original English publisher headline", article)
 
         native = dict(post)
         native.pop("machine_translated", None)
