@@ -56,6 +56,34 @@ class HindiPipelineTests(unittest.TestCase):
         self.assertEqual(result["sources"][0]["url"], candidate["sources"][0]["url"])
         self.assertEqual(candidate["lang"], "en")
 
+    def test_source_linked_trend_can_get_hindi_copy_without_feed_summary(self):
+        candidate = {
+            "lang": "en",
+            "title": "New technology trend draws attention across the United States",
+            "summary": "",
+            "keyword": "new technology",
+            "category": "trending",
+            "feed": "US Google Trends",
+            "market": "US",
+            "sources": [
+                {"title": "New technology trend draws attention across the United States",
+                 "url": "https://news.example/story-1", "publisher": "Example One"},
+                {"title": "Technology story gains attention in the United States",
+                 "url": "https://news.example/story-2", "publisher": "Example Two"},
+            ],
+        }
+        hindi_title = "अमेरिका में नई तकनीक के रुझान ने लोगों का ध्यान खींचा"
+        with mock.patch.object(engine, "translate_to_hindi",
+                               side_effect=lambda value: hindi_title if value == candidate["title"] else value):
+            result = engine.translate_candidate_to_hindi(
+                candidate, {"translate_english_to_hindi": True, "min_title_chars": 12})
+        self.assertIsNotNone(result)
+        self.assertEqual(result["lang"], "hi")
+        self.assertEqual(result["market"], "US")
+        self.assertEqual(result["source_title"], candidate["title"])
+        self.assertEqual(result["summary"], "")
+        self.assertEqual(result["sources"], candidate["sources"])
+
     def test_english_candidate_is_not_labelled_hindi_if_translation_fails(self):
         candidate = {
             "lang": "en", "title": "Government announces a new public transport policy",
