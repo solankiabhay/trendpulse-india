@@ -173,6 +173,26 @@ class ImageLookupTests(unittest.TestCase):
         self.assertIsNotNone(result)
         self.assertEqual(result["image_search_title"], candidate["title"])
         self.assertEqual(result["source_title"], candidate["title"])
+        self.assertTrue(result["machine_translated"])
+
+    def test_machine_translated_hindi_story_is_disclosed_on_card_and_article(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        candidate = engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0]
+        candidate["machine_translated"] = True
+        candidate["image_search_title"] = "Original English publisher headline"
+        post = engine.build_post(candidate, NOW)
+        self.assertTrue(post["machine_translated"])
+        card = engine.card(post, "../")
+        article = engine.article_page(cfg, post, [post])
+        self.assertIn("मशीन अनुवाद", card)
+        self.assertIn("मशीन अनुवाद", article)
+        self.assertIn("अंग्रेज़ी स्रोतों से मशीन-अनुवादित", article)
+
+        native = dict(post)
+        native.pop("machine_translated", None)
+        native.pop("image_search_title", None)
+        self.assertNotIn("मशीन अनुवाद", engine.card(native, "../"))
 
     def test_translated_hindi_candidate_accepts_mixed_teaser_for_enrichment(self):
         candidate = {
