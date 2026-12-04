@@ -1158,6 +1158,12 @@ T = {
         "coverage": "Coverage from {n} sources: {names}.", "reported_by": "Reported by",
         "feed_summary": "Summary from the source feed", "published": "Published",
         "what_happened": "What happened", "each_source": "What each source reports", "unconfirmed": "What is not confirmed",
+        "coverage_snapshot": "Coverage snapshot", "publisher_count": "Independent publishers", "source_link_count": "Original source links",
+        "headline_wording": "Headline wording comparison", "similar_wording": "closely matches the topic wording",
+        "different_wording": "uses a different headline angle", "coverage_method": "This comparison checks wording overlap only. It does not establish that publishers independently verified the same facts or agree on every detail.",
+        "reader_checklist": "Before you share or act on this story", "check_date": "Open the original reports and check their publication and update times.",
+        "check_primary": "Look for the original document, data, court filing or official statement behind the report.",
+        "check_independent": "Compare the reported facts across publishers; repeated headlines alone are not independent confirmation.",
         "un_headline": "Only headlines and short feed summaries were available. Details beyond them are not confirmed here; read the original reports.",
         "un_single": "Only one publisher is cited so far, so this has not been cross-checked against other reports.",
         "un_differ": "These sources word the story differently, so check their reports for exact details: {names}.",
@@ -1179,6 +1185,12 @@ T = {
         "coverage": "{n} स्रोतों की रिपोर्ट: {names}।", "reported_by": "रिपोर्ट करने वाले स्रोत",
         "feed_summary": "स्रोत फ़ीड का सारांश", "published": "प्रकाशित",
         "what_happened": "क्या हुआ", "each_source": "हर स्रोत क्या रिपोर्ट करता है", "unconfirmed": "क्या पुष्टि नहीं हुई है",
+        "coverage_snapshot": "कवरेज की झलक", "publisher_count": "अलग-अलग प्रकाशक", "source_link_count": "मूल स्रोतों के लिंक",
+        "headline_wording": "सुर्खियों की भाषा की तुलना", "similar_wording": "विषय की भाषा से काफ़ी मेल खाती है",
+        "different_wording": "सुर्खी में अलग पहलू सामने रखता है", "coverage_method": "यह तुलना केवल शब्दों के मेल पर आधारित है। इससे यह साबित नहीं होता कि प्रकाशकों ने तथ्यों की स्वतंत्र पुष्टि की है या हर विवरण पर सहमत हैं।",
+        "reader_checklist": "इस खबर को साझा करने या उस पर कदम उठाने से पहले", "check_date": "मूल रिपोर्ट खोलें और उसके प्रकाशित होने तथा अपडेट होने का समय देखें।",
+        "check_primary": "रिपोर्ट के पीछे मौजूद मूल दस्तावेज़, आँकड़े, अदालती रिकॉर्ड या आधिकारिक बयान खोजें।",
+        "check_independent": "अलग-अलग प्रकाशकों में रिपोर्ट किए गए तथ्यों की तुलना करें; एक जैसी सुर्खियाँ स्वतंत्र पुष्टि नहीं होतीं।",
         "un_headline": "सिर्फ़ सुर्खियाँ और छोटे फ़ीड सारांश उपलब्ध थे। उनसे आगे की जानकारी यहाँ पुष्ट नहीं है; मूल रिपोर्ट पढ़ें।",
         "un_single": "अभी सिर्फ़ एक प्रकाशक का हवाला है, इसलिए इसे दूसरी रिपोर्टों से मिलाकर नहीं देखा गया है।",
         "un_differ": "ये स्रोत खबर को अलग-अलग शब्दों में बताते हैं, इसलिए सटीक ब्योरे के लिए उनकी रिपोर्ट देखें: {names}।",
@@ -1991,6 +2003,46 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
                 active={"all": "home"}.get(scope, scope), app=True)
 
 
+def coverage_snapshot(sources, title, lang):
+    """Summarise source breadth and compare headline wording without claiming fact verification."""
+    L = T[lang]
+    publishers = {normalize_text(s.get("publisher", "")).casefold()
+                  for s in sources if normalize_text(s.get("publisher", ""))}
+    close_count = 0
+    different_count = 0
+    rows = []
+    for source in sources:
+        source_title = normalize_text(source.get("title", "")) or normalize_text(source.get("publisher", ""))
+        overlap = jaccard(tokens(source_title), tokens(title))
+        is_close = overlap >= 0.4
+        close_count += int(is_close)
+        different_count += int(not is_close)
+        label = L["similar_wording"] if is_close else L["different_wording"]
+        rows.append(
+            f'<li><strong>{esc(normalize_text(source.get("publisher", "Publisher")))}</strong>'
+            f'<span class="coverage-wording">{esc(label)}</span>'
+            f'<span class="coverage-headline">{esc(source_title)}</span></li>'
+        )
+    stats = (
+        f'<div class="coverage-stat"><strong>{len(publishers)}</strong><span>{esc(L["publisher_count"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{len(sources)}</strong><span>{esc(L["source_link_count"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{different_count}</strong><span>{esc(L["different_wording"])}</span></div>'
+    )
+    rows_html = "".join(rows)
+    checklist = (
+        f'<aside class="reader-checklist"><h3>{esc(L["reader_checklist"])}</h3><ul>'
+        f'<li>{esc(L["check_date"])}</li><li>{esc(L["check_primary"])}</li>'
+        f'<li>{esc(L["check_independent"])}</li></ul></aside>'
+    )
+    return (
+        f'<section class="coverage-panel" aria-labelledby="coverage-title">'
+        f'<h2 id="coverage-title">{esc(L["coverage_snapshot"])}</h2>'
+        f'<div class="coverage-stats">{stats}</div>'
+        f'<h3>{esc(L["headline_wording"])}</h3><ul class="coverage-source-list">{rows_html}</ul>'
+        f'<p class="coverage-method">{esc(L["coverage_method"])}</p></section>{checklist}'
+    )
+
+
 def article_page(cfg, p, posts):
     lang, L, path = p["lang"], T[p["lang"]], p["url"]
     rel = [q for q in posts if q["lang"] == lang and q["category"] == p["category"] and q["id"] != p["id"]]
@@ -2045,6 +2097,7 @@ def article_page(cfg, p, posts):
     if differ:
         unc += f'<li>{esc(L["un_differ"].format(names=", ".join(dict.fromkeys(differ))))}</li>'
     fs = f'<h2>{esc(L["what_happened"])}</h2>{happened_html}'
+    coverage_html = coverage_snapshot(sources, p["title"], lang)
     rl = ""
     if rel:
         rl = f'<h2>{esc(L["related"])}</h2><ul>' + "".join(f'<li><a href="{esc(q["url"].rsplit("/", 1)[-1])}">{esc(q["title"])}</a></li>' for q in rel) + "</ul>"
@@ -2054,7 +2107,7 @@ def article_page(cfg, p, posts):
     body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span> '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
-            f'<p class="notice">{esc(L["disclaimer"])}</p>{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'<p class="notice">{esc(L["disclaimer"])}</p>{fs}{coverage_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
