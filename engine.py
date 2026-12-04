@@ -423,10 +423,11 @@ def balanced_candidates(candidates):
 
 
 def clean_hindi_excerpt(text: str) -> str:
-    """Keep Hindi-script source text; remove appended English headline translations.
+    """Keep Hindi-script excerpts and reject English leftovers in translated editions.
 
-    The no-key translation endpoint is not reliably reachable from GitHub Actions.
-    Prefer genuine Hindi-source material to silently publishing English as Hindi.
+    English publisher evidence is translated locally with Argos before rendering;
+    this final script check prevents untranslated English from appearing under a
+    Hindi language label.
     """
     text = normalize_text(text)
     if not text:
