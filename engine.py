@@ -376,8 +376,10 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
         return None
     title = translate_to_hindi(candidate.get("title", ""))
     summary = translate_to_hindi(candidate.get("summary", ""))
+    # Headline translation must be clearly Hindi; a mixed feed teaser can be
+    # improved by source enrichment, which translates matched publisher evidence too.
     if (not title or deva_ratio(title) < 0.40 or len(title) < cfg["min_title_chars"]
-            or len(title) > 160 or not summary or deva_ratio(summary) < 0.35):
+            or len(title) > 160 or not summary or deva_ratio(summary) < 0.20):
         return None
     translated = dict(candidate)
     translated["lang"] = "hi"
@@ -1078,7 +1080,13 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
                     cleaned_parts.append(excerpt)
         combined = cleaned_parts
     if combined:
-        if len(tidy(c.get("summary", ""))) < cfg["min_summary_chars"]: c["summary"] = "\n\n".join(combined)[:2400]
+        current_summary = tidy(c.get("summary", ""))
+        # Character count alone can make a short translated teaser look complete.
+        # Replace thin teasers with source-attributed excerpts so the Hindi edition
+        # has enough readable context to qualify for the public listing/index gate.
+        if (len(current_summary) < cfg["min_summary_chars"]
+                or summary_needs_refresh(current_summary)):
+            c["summary"] = "\n\n".join(combined)[:2400]
         c["boilerplate_summary"] = False
     if source_evidence:
         c["source_evidence"] = source_evidence
