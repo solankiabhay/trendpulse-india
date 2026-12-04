@@ -1311,3 +1311,25 @@ class EntertainmentFeedConfigTests(unittest.TestCase):
         self.assertTrue(any(f.get("lang") == "en" and "Bollywood" in f.get("name", "") for f in feeds))
         self.assertTrue(any(f.get("lang") == "hi" and "Bollywood" in f.get("name", "") for f in feeds))
         self.assertTrue(all(f.get("weight", 0) > 0 for f in feeds if "Google News " in f.get("name", "") and ("Bollywood" in f["name"] or "OTT" in f["name"])))
+
+
+class GlobalTrendDiscoveryTests(unittest.TestCase):
+    def test_global_google_trends_feeds_cover_target_markets(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        feeds = {feed.get("market"): feed for feed in cfg["feeds"] if feed.get("name", "").startswith("Google Trends ")}
+        self.assertEqual(set(feeds), {"IN", "US", "GB", "CA", "AU", "AE"})
+        for market in ("US", "GB", "CA", "AU", "AE"):
+            self.assertIn("geo=" + market, feeds[market]["url"])
+            self.assertEqual(feeds[market]["lang"], "en")
+            self.assertEqual(feeds[market]["category"], "trending")
+
+    def test_market_code_is_preserved_from_feed_to_post(self):
+        candidate = engine.parse_feed(rss([GOOD_EN]), {**FEED_EN, "market": "US"})[0]
+        self.assertEqual(candidate["market"], "US")
+        post = engine.build_post(candidate, NOW)
+        self.assertEqual(post["market"], "US")
+
+    def test_existing_feeds_default_to_india_market(self):
+        candidate = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
+        self.assertEqual(candidate["market"], "IN")
+        self.assertEqual(engine.build_post(candidate, NOW)["market"], "IN")
