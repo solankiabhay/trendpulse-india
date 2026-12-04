@@ -77,6 +77,21 @@ class HindiPipelineTests(unittest.TestCase):
         self.assertEqual([c["lang"] for c in ordered], ["hi", "en", "hi", "en", "en"])
         self.assertEqual([c["score"] for c in ordered], [80, 100, 70, 90, 60])
 
+    def test_hindi_translation_shortlist_is_bounded_and_market_balanced(self):
+        candidates = []
+        for market in ("IN", "US", "GB", "CA", "AU", "AE"):
+            candidates.append({"market": market, "lang": "hi", "score": 200})
+            for score in (100, 90, 80, 70):
+                candidates.append({"market": market, "lang": "en", "score": score})
+        selected = engine.hindi_translation_sources(candidates, 12)
+        self.assertEqual(len(selected), 12)
+        self.assertTrue(all(item["lang"] == "en" for item in selected))
+        counts = {}
+        for item in selected:
+            counts[item["market"]] = counts.get(item["market"], 0) + 1
+        self.assertEqual(counts, {"IN": 2, "US": 2, "GB": 2, "CA": 2, "AU": 2, "AE": 2})
+        self.assertEqual(engine.hindi_translation_sources(candidates, 0), [])
+
 
 if __name__ == "__main__":
     unittest.main()
