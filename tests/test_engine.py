@@ -448,6 +448,7 @@ class PipelineTests(unittest.TestCase):
 
         approved = engine.approve(self.root, hindi_item["id"], now=NOW)
         self.assertTrue(approved["machine_translated"])
+        self.assertTrue(approved["translation_reviewed"])
         self.assertEqual(approved["market"], "IN")
         self.assertEqual(approved["source_title"], original_title)
 
@@ -950,6 +951,10 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertFalse(engine.indexable({"lang": "hi", "source_summary": english}, cfg))
         self.assertFalse(engine.indexable({"lang": "en", "source_summary": hindi}, cfg))
         self.assertTrue(engine.indexable({"lang": "hi", "source_summary": hindi}, cfg))
+        machine_translation = {"lang": "hi", "source_summary": hindi, "machine_translated": True}
+        self.assertFalse(engine.indexable(machine_translation, cfg))
+        machine_translation["translation_reviewed"] = True
+        self.assertTrue(engine.indexable(machine_translation, cfg))
 
     def test_only_substantive_pages_are_indexable(self):
         root = make_root(); cfg = engine.load_config(root / "config.json")
