@@ -406,7 +406,10 @@ class Accessibility(unittest.TestCase):
         for needle in ('class="skip"', 'aria-label="Main navigation"', '<main id="main"'): self.assertIn(needle, p)
         self.assertNotIn('for="q"', p)
         self.assertNotIn('role="search"', p)
-        self.assertNotIn('role="status"', p)
+        self.assertIn('for="story-search"', p)
+        self.assertIn('id="search-status"', p)
+        self.assertIn('role="status"', p)
+        self.assertIn('aria-live="polite"', p)
         self.assertIn('width=device-width, initial-scale=1', p)
 
     def test_no_external_requests_in_pages(self):
