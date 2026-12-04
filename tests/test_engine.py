@@ -1281,3 +1281,13 @@ class RefreshOnlyTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EntertainmentFeedConfigTests(unittest.TestCase):
+    def test_english_and_hindi_have_dedicated_entertainment_search_feeds(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        feeds = [f for f in cfg["feeds"] if f.get("category") == "entertainment"]
+        self.assertGreaterEqual(len(feeds), 6)  # topic feeds plus targeted discovery feeds
+        self.assertTrue(any(f.get("lang") == "en" and "Bollywood" in f.get("name", "") for f in feeds))
+        self.assertTrue(any(f.get("lang") == "hi" and "Bollywood" in f.get("name", "") for f in feeds))
+        self.assertTrue(all(f.get("weight", 0) > 0 for f in feeds if "Google News " in f.get("name", "") and ("Bollywood" in f["name"] or "OTT" in f["name"])))
