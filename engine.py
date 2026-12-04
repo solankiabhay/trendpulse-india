@@ -641,7 +641,8 @@ def _parse_item(it, feed):
             "summary": text if len(text) >= 40 and not boilerplate_summary else "",
             "boilerplate_summary": boilerplate_summary, "image_url": image_url,
             "sources": sources[:6], "lang": feed["lang"], "category": feed["category"],
-            "weight": feed.get("weight", 0), "feed": feed.get("name", feed["url"])}
+            "weight": feed.get("weight", 0), "feed": feed.get("name", feed["url"]),
+            "market": feed.get("market", "IN")}
 
 
 
@@ -1354,6 +1355,7 @@ def build_post(c, now) -> dict:
         "summary": short_summary(c), "source_summary": c["summary"][:2400], "article_body": c.get("article_body", ""), "category": c["category"],
         "published_at": c["published"].isoformat(), "generated_at": now.isoformat(), "kind": "digest",
         "keyword": c["keyword"], "score": c.get("score", 0),
+        "market": c.get("market", "IN"),
         "sources": [{"title": s["title"], "url": s["url"], "publisher": s["publisher"]} for s in c["sources"]],
         "image_url": safe_url(c.get("image_url", "")) or "",
         "image_search_title": c.get("image_search_title", ""),
@@ -1368,6 +1370,7 @@ def load_review(path):
 def review_item(c, now, reasons) -> dict:
     return {"id": make_id(c["lang"], c["title"]), "lang": c["lang"], "title": c["title"], "category": c["category"],
             "published_at": c["published"].isoformat(), "summary": c["summary"], "sources": c["sources"],
+            "market": c.get("market", "IN"),
             "queued_at": now.isoformat(), "reasons": reasons}
 
 
