@@ -68,6 +68,16 @@ def fetcher_for(mapping):
 
 
 
+class NativeHindiFeedConfigTests(unittest.TestCase):
+    def test_official_pib_hindi_feed_is_configured_as_native_hindi(self):
+        cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        feeds = [feed for feed in cfg["feeds"] if feed.get("url") == "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3"]
+        self.assertEqual(len(feeds), 1)
+        self.assertEqual(feeds[0]["lang"], "hi")
+        self.assertEqual(feeds[0]["category"], "india")
+        self.assertNotIn("market", feeds[0])
+
+
 class PremiumHomepageTests(unittest.TestCase):
     def test_homepage_has_editorial_hero_and_edition_links(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
