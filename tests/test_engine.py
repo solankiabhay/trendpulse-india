@@ -1,3 +1,4 @@
+import atexit
 import json, os, shutil, sys, tempfile, unittest, urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
@@ -46,6 +47,7 @@ GOOD_HI = item("संसद का बजट सत्र अगले सप�
 
 def make_root(feeds=None):
     d = Path(tempfile.mkdtemp())
+    atexit.register(shutil.rmtree, d, True)  # tests copy assets/ into every temp root; do not leak them
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     # Most pipeline tests validate native feed behaviour; the dedicated Hindi
     # translation tests cover the optional local model without changing fixtures.
@@ -283,7 +285,9 @@ class QualityTests(unittest.TestCase):
 
 
 class JsonSafetyTests(unittest.TestCase):
-    def setUp(self): self.d = Path(tempfile.mkdtemp())
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, self.d, True)
 
     def test_missing_returns_default(self):
         self.assertEqual(engine.load_posts(self.d / "nope.json"), {"version": 1, "posts": []})
@@ -724,7 +728,8 @@ class TeaserAndIndexingTests(unittest.TestCase):
                                "भारत के ट्रेंडिंग विषय और स्रोत।", "<h1>भारत</h1>")
         self.assertIn("<title>TrendPulse India — भारत के ट्रेंडिंग विषय, स्रोतों के साथ</title>", rendered)
         self.assertNotIn("साथ | TrendPulse India</title>", rendered)
-        self.assertIn('<meta name="twitter:card" content="summary">', rendered)
+        self.assertIn('<meta name="twitter:card" content="summary_large_image">', rendered)
+        self.assertIn('assets/og-default.png', rendered)  # pages without their own image fall back to the branded default
         self.assertIn('<meta name="twitter:description" content="भारत के ट्रेंडिंग विषय और स्रोत।">', rendered)
         self.assertIn('content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"', rendered)
 

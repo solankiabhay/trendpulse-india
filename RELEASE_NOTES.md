@@ -1,3 +1,14 @@
+# Release notes
+
+## SEO overhaul (December 2026)
+- Fixed: `INFO["en"]["about"]` held the Hindi About text and `INFO["hi"]["about"]` the old short text (swapped by the "Refresh Hindi About page" commit). The next scheduled run would have published Hindi on the English About page. Both pages now regenerate to exactly the previously committed content.
+- Fixed: 35 English-labelled digests written in Spanish, French, Italian, German, Dutch, Portuguese or Turkish and 5 betting-promotion digests were unpublished (copies kept in `unpublished.json`); new intake and render gates prevent them from returning.
+- New: unique home/language metadata, original article descriptions, `summary_large_image` with a branded fallback image, author and RSS discovery metadata.
+- New: `Organization`/`WebSite` schema, `Article` (instead of `NewsArticle`) with author, publisher logo, url, second-precision dates and a real two-level breadcrumb.
+- New: `en/feed.xml`, `hi/feed.xml`; sitemap `lastmod` on listing pages.
+- New: static market reference-rate pages and `market.json` (free provider, fetched during the normal run).
+- Tests: 28 new SEO tests; the test helper no longer leaks a full copy of `assets/` per test into `/tmp`.
+
 # Release 1.2.0
 - Thin digests (fewer than 3 publishers and under 160 chars of summary) are now `noindex` and left out of the sitemap.
 - Feed teaser debris ("Read more at: ...", URLs, mid-word cuts) is cleaned, including in already-stored posts.

@@ -259,7 +259,7 @@ class HtmlSeo(unittest.TestCase):
         match = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
         self.assertIsNotNone(match)
         graph = json.loads(match.group(1))["@graph"]
-        article = next(item for item in graph if item.get("@type") == "NewsArticle")
+        article = next(item for item in graph if item.get("@type") == "Article")
         self.assertIn(image_url, article["image"])
 
     def test_card_images_reserve_space_and_prioritize_only_featured_image(self):

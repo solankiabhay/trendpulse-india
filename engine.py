@@ -27,7 +27,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -55,6 +55,9 @@ DEFAULTS = {
     "max_list_items": 60, "index_min_publishers": 3,
     "max_enrich_candidates_per_run": 10, "max_refresh_attempts_per_run": 10,
     "max_review_items_per_run": 20, "max_review_items": 100, "feeds": [],
+    "market_enabled": True,
+    "market_endpoint": "https://snapdata.dev/api/v1/all/in/latest.json",
+    "market_meta_endpoint": "https://snapdata.dev/api/v1/meta.json",
 }
 POST_URL_RE = re.compile(r"^(en|hi)/posts/[A-Za-z0-9-]+\.html$")
 CLICKBAIT_RE = re.compile(
@@ -265,9 +268,70 @@ def render_paragraph(text: str, default_lang: str) -> str:
     return f"<p{lang_attr}>{esc(text)}</p>"
 
 
-def language_ok(lang: str, title: str) -> bool:
-    """English titles must be mostly Latin script, Hindi titles mostly Devanagari (rejects Telugu, Gujarati, etc.)."""
-    return latin_ratio(title) >= 0.7 if lang == "en" else deva_ratio(title) >= 0.4
+def language_ok(lang: str, title: str, summary: str = "") -> bool:
+    """English titles must be mostly Latin script, Hindi titles mostly Devanagari (rejects Telugu, Gujarati, etc.).
+
+    English items must also not be written in another Latin-script language (Spanish, French, Italian, ...).
+    """
+    if lang != "en":
+        return deva_ratio(title) >= 0.4
+    return latin_ratio(title) >= 0.7 and not foreign_latin_language(title) and not foreign_latin_language((summary or "")[:300])
+
+
+# Function words that are common in other Latin-script languages but rare in English text.
+_FOREIGN_WORDS = {
+    "es": {"el", "los", "las", "del", "una", "por", "con", "para", "que", "más", "su", "sus", "en", "hoy", "vivo", "sobre", "entre", "tras", "pero", "como", "fue", "será", "qué", "cómo", "cuál", "ante", "ya", "están", "está", "también", "muy"},
+    "fr": {"le", "les", "des", "du", "une", "est", "pour", "dans", "avec", "sur", "par", "qui", "vers", "contre", "face", "aux", "au", "chez", "après", "être", "ses", "leur"},
+    "it": {"il", "gli", "della", "dello", "delle", "dei", "degli", "con", "per", "che", "una", "nel", "nella", "sono", "finisce", "contro", "tutto", "dopo", "più", "torna", "secondo"},
+    "de": {"der", "die", "das", "und", "mit", "für", "ist", "nicht", "dem", "den", "ein", "eine", "auf", "zum", "zur", "vom", "bei", "über", "nach", "wird", "sich"},
+    "nl": {"het", "een", "van", "voor", "met", "niet", "zijn", "wordt", "naar", "bij", "maar", "ook", "zullen", "hun"},
+    "pt": {"os", "as", "uma", "não", "para", "com", "dos", "das", "pelo", "pela", "aos", "seu", "sua", "são", "está", "põe", "à", "no", "na"},
+    "tr": {"bir", "bu", "ve", "için", "ile", "olacak", "maç", "çok", "daha", "gibi", "ancak", "kadar", "sebepten", "ötürü"},
+}
+_ENGLISH_WORDS = {
+    "the", "of", "and", "to", "in", "for", "on", "with", "at", "is", "are", "as", "by", "from", "after", "over", "says",
+    "will", "his", "her", "their", "has", "have", "be", "this", "that", "it", "an", "a", "new", "more", "not", "about",
+    "amid", "how", "why", "what", "who", "vs", "india", "indian",
+}
+_FOREIGN_ACCENTS = re.compile(r"[ñçßşğıãõœ¿¡äöü]")
+
+
+def foreign_latin_language(text: str) -> str:
+    """Return a language code when Latin-script text is clearly not English, else an empty string."""
+    words = re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", (text or "").lower())
+    if len(words) < 3:
+        return ""
+    english = sum(w in _ENGLISH_WORDS for w in words)
+    best, best_hits = "", 0
+    for code, vocab in _FOREIGN_WORDS.items():
+        hits = sum(w in vocab for w in words)
+        if hits > best_hits:
+            best, best_hits = code, hits
+    if best_hits >= 2 and best_hits > english:
+        return best
+    if best_hits >= 1 and english == 0 and _FOREIGN_ACCENTS.search((text or "").lower()):
+        return best
+    return ""
+
+
+# Affiliate / betting-promotion pages add no reporting value and weaken trust signals (and AdSense eligibility).
+PROMO_RE = re.compile(
+    r"\b(?:referral|promo|bonus|invite|sign[- ]?up)\s+(?:code|offer|bonus)s?\b|\bsportsbooks?\b|\bbest\s+bets?\b"
+    r"|\bbetting\s+(?:offers?|promos?|bonus(?:es)?|sites?|apps?)\b|\bbookmakers?\b|\bfree\s+bets?\b", re.I)
+
+
+def promotional_content(*texts) -> bool:
+    return any(PROMO_RE.search(t or "") for t in texts)
+
+
+def blocked_content(p) -> bool:
+    """True for posts that must not be published: wrong-language English posts and betting/affiliate promotion."""
+    summary = p.get("source_summary") or p.get("summary") or ""
+    if promotional_content(p.get("title", ""), summary):
+        return True
+    if p.get("lang") == "en":
+        return bool(foreign_latin_language(p.get("title", "")) or foreign_latin_language(summary[:300]))
+    return False
 
 
 
@@ -1059,8 +1123,10 @@ def check_quality(c, cfg, now) -> list:
             r.append("too_old")
         if age < timedelta(hours=-1):
             r.append("date_in_future")
-    if not language_ok(c["lang"], t):
+    if not language_ok(c["lang"], t, c.get("summary", "")):
         r.append("language_mismatch")
+    if promotional_content(t, c.get("summary", "")):
+        r.append("promotional")
     if (c.get("boilerplate_summary")
             or len(tidy(c.get("summary", ""))) < cfg["min_summary_chars"]
             or (headline_rollup_needs_refresh(c.get("summary", ""), t, c.get("sources", []))
@@ -1124,19 +1190,19 @@ T = {
 
 INFO = {
     "en": {
-        "about": ("TrendPulse India के बारे में", "जानें TrendPulse India सार्वजनिक न्यूज़ फ़ीड से ट्रेंडिंग विषयों के स्रोत-लिंक वाले हिंदी और अंग्रेज़ी सार कैसे तैयार करता है।", [
-            "<p><strong>क्या चर्चा में है, यह जानें। स्रोत देखें। अपनी राय खुद बनाएँ।</strong> TrendPulse India एक स्वतंत्र द्विभाषी न्यूज़-डिस्कवरी प्रोजेक्ट है। यह सार्वजनिक न्यूज़ फ़ीड से महत्वपूर्ण विषयों को एक जगह लाकर उनके संक्षिप्त सार अंग्रेज़ी और हिंदी में प्रस्तुत करता है।</p>",
-            "<h2>TrendPulse India क्यों बनाया गया?</h2>",
-            "<p>किसी बड़ी खबर की जानकारी कई समाचार प्रकाशकों, वेबसाइटों और भाषाओं में बिखरी हो सकती है। मूल रिपोर्ट ढूँढना और यह समझना कि अलग-अलग प्रकाशक किसी विषय को कैसे कवर कर रहे हैं, समय ले सकता है। TrendPulse India इस शुरुआती प्रक्रिया को आसान बनाता है: विषय खोजें, छोटा सार पढ़ें, दिए गए स्रोत देखें और पूरी जानकारी के लिए मूल प्रकाशक की रिपोर्ट खोलें।</p>",
-            "<h2>यह कैसे काम करता है?</h2>",
-            "<ol><li><strong>जानकारी जुटाना:</strong> Python पर आधारित स्वचालित प्रक्रिया समाचार प्रकाशकों और अन्य स्रोतों की सार्वजनिक RSS फ़ीड जाँचती है।</li><li><strong>गुणवत्ता जाँच:</strong> विषयों को ताज़गी, सही स्रोत लिंक, भाषा, डुप्लिकेट कवरेज और उपलब्ध सारांश की उपयोगिता जैसी शर्तों पर जाँचा जाता है। कमज़ोर या अधूरी जानकारी वाले विषय रोके जा सकते हैं।</li><li><strong>सार तैयार करना:</strong> योग्य सुर्खियों और फ़ीड में उपलब्ध सारांश को छोटे डाइजेस्ट में व्यवस्थित किया जाता है। साथ में संबंधित प्रकाशकों के लिंक दिए जाते हैं।</li><li><strong>प्रकाशन:</strong> वेबसाइट अंग्रेज़ी और हिंदी में हल्के, स्थिर वेब पेज तैयार करती है। हिंदी अनुवाद के लिए वैकल्पिक ओपन-सोर्स स्थानीय अनुवाद मॉडल का उपयोग हो सकता है; इसकी उपलब्धता और गुणवत्ता अलग-अलग हो सकती है।</li></ol>",
-            "<h2>हमारी संपादकीय सोच</h2>",
-            "<ul><li><strong>स्रोत सबसे पहले:</strong> हर लेख में उपलब्ध स्रोतों की पहचान और मूल प्रकाशक की रिपोर्ट के लिंक दिए जाते हैं।</li><li><strong>संख्या से ज़्यादा गुणवत्ता:</strong> स्वचालित जाँच भ्रामक या सनसनीखेज़ सुर्खियों, अफ़वाहों, पुरानी या बिना तारीख वाली खबरों, डुप्लिकेट और बहुत कम जानकारी वाले सारांशों को छाँटने का प्रयास करती है।</li><li><strong>दो भाषाएँ:</strong> पाठक अपनी पसंद के अनुसार अंग्रेज़ी या हिंदी में विषय देख सकते हैं। अनुवाद मूल रिपोर्ट का विकल्प नहीं है।</li><li><strong>सीमाओं में पारदर्शिता:</strong> यहाँ के डाइजेस्ट सार्वजनिक सुर्खियों और फ़ीड के अंशों के स्वचालित सार हैं। ये मौलिक पत्रकारिता, स्वतंत्र तथ्य-जाँच या किसी घटना की पूरी जानकारी नहीं हैं।</li></ul>",
-            "<h2>पाठकों के लिए ज़रूरी जानकारी</h2>",
-            "<p>TrendPulse India प्रकाशकों के हर दावे की स्वतंत्र पुष्टि नहीं करता। इसलिए किसी विषय का यहाँ दिखना उसे पुष्ट तथ्य नहीं बनाता। फ़ीड के सारांश छोटे या अधूरे हो सकते हैं और प्रकाशक उन्हें बदल भी सकते हैं। पूरी पृष्ठभूमि, सटीक शब्दों और नए अपडेट के लिए हर पेज पर दिए गए मूल समाचार लिंक खोलें। जहाँ कवरेज सीमित हो या जानकारी स्पष्ट न हो, वहाँ अनुमान लगाने के बजाय इस सीमा को बताना हमारा उद्देश्य है।</p>",
-            "<h2>सरल और हल्का प्लेटफ़ॉर्म</h2>",
-            "<p>TrendPulse India Python आधारित पब्लिशिंग प्रक्रिया और GitHub Pages पर होस्ट किए गए स्थिर वेब पेजों से बना है। स्वचालित अपडेट से सूचियाँ ताज़ा रखने में मदद मिलती है, जबकि गुणवत्ता जाँच कमज़ोर सामग्री को रोक सकती है। यह प्रोजेक्ट सर्च वॉल्यूम मापने, वायरल होने की भविष्यवाणी करने या खबरों के हर दृष्टिकोण को कवर करने का दावा नहीं करता।</p>",
-            "<p>कोई सुधार, सुझाव या सवाल है? हमारे <a href=\"contact.html\">संपर्क पृष्ठ</a> पर जाएँ। विषयों के चयन की अधिक जानकारी के लिए <a href=\"editorial.html\">संपादकीय नीति</a> भी पढ़ें।</p>"]),
+        "about": ("About TrendPulse India", "How TrendPulse India compiles bilingual, source-linked news digests from public feeds, with transparent editorial rules and automated monitoring.", [
+            "<p><strong>See what is gaining attention. Check the sources. Make up your own mind.</strong> TrendPulse India is an independent, bilingual news-discovery project that brings together noteworthy topics from publicly available news feeds and presents them as concise digests in English and Hindi.</p>",
+            "<h2>Why TrendPulse India exists</h2>",
+            "<p>Important stories are often spread across many publishers, websites and languages. Finding original reports and understanding which outlets are covering a topic can take time. TrendPulse India makes that first step easier: discover a topic, scan a short overview, compare the listed coverage and continue to the publisher for the full report.</p>",
+            "<h2>How it works</h2>",
+            "<ol><li><strong>Collect:</strong> an automated Python pipeline checks publicly available RSS feeds from news publishers and other sources.</li><li><strong>Screen:</strong> topics pass quality checks for recency, valid source links, language, duplicate coverage and the substance of available summaries. Weak or incomplete items may be held back.</li><li><strong>Compile:</strong> qualifying headlines and feed-provided summaries are grouped into short digests, with links to the publishers that reported the topic.</li><li><strong>Publish:</strong> the site generates lightweight static pages in English and Hindi. Hindi translation may use an optional open-source, locally run translation model; availability and quality can vary.</li></ol>",
+            "<h2>Our editorial approach</h2>",
+            "<ul><li><strong>Source-first:</strong> article pages identify their sources and link readers to the original publisher pages.</li><li><strong>Clarity over volume:</strong> misleading or sensational headlines, rumours, undated or old items, near-duplicates and thin summaries are filtered out where automated checks can identify them.</li><li><strong>Two languages:</strong> English and Hindi sections help readers explore coverage in their preferred language. Translation is not a substitute for the original report.</li><li><strong>Transparent limits:</strong> digests are automated summaries of public headlines and feed excerpts, not original journalism, independent fact-checks or a complete account of an event.</li></ul>",
+            "<h2>What readers should know</h2>",
+            "<p>TrendPulse India does not independently verify every claim made by a publisher, and a topic appearing here should not be treated as confirmed fact. Feed summaries can be brief, incomplete or changed by publishers. For context, exact wording, updates and important decisions, read the original reports linked on each page. When coverage is limited or details are unclear, the digest is intended to say so rather than fill gaps with speculation.</p>",
+            "<h2>Built to stay simple</h2>",
+            "<p>TrendPulse India is built around a Python publishing pipeline and static web pages hosted on GitHub Pages. Automated refreshes help keep listings current, while a quality gate can choose not to publish a weak item. The project does not claim to measure search volume, predict what will go viral or represent every viewpoint in the news.</p>",
+            "<p>Have a correction, suggestion or question? Please visit our <a href=\"contact.html\">Contact page</a>. You can also read our <a href=\"editorial.html\">Editorial Policy</a> for more detail on how topics are selected.</p>"]),
         "contact": ("Contact", "How to report an error or contact TrendPulse India.", [
             "<p>To report an error, request a correction or removal, or ask a question, email <a href=\"mailto:{email}\">{email}</a>.</p>",
             "<p>Please include the page address and a short description of the issue.</p>"]),
@@ -1155,10 +1221,19 @@ INFO = {
             "<p>If you spot an error, tell us through the <a href=\"contact.html\">Contact page</a>.</p>"]),
     },
     "hi": {
-        "about": ("TrendPulse India के बारे में", "TrendPulse India क्या है और कैसे काम करता है।", [
-            "<p>TrendPulse India एक स्वचालित वेबसाइट है, जो भारत से जुड़ी सार्वजनिक सुर्खियों और ट्रेंड संकेतों को इकट्ठा करती है और उन्हें अंग्रेज़ी और हिंदी में स्रोत-लिंक वाले छोटे सारों के रूप में पेश करती है।</p>",
-            "<p>यह मौलिक रिपोर्टिंग नहीं करती। हर सार उन प्रकाशकों से जुड़ा है जिनकी सुर्खियों पर वह आधारित है, ताकि आप पूरी खबर मूल स्रोत पर पढ़ सकें।</p>",
-            "<p>यह साइट इसके मालिक द्वारा एक छोटे प्रोजेक्ट के रूप में चलाई जाती है। संपर्क के लिए <a href=\"contact.html\">संपर्क पृष्ठ</a> देखें।</p>"]),
+        "about": ("TrendPulse India के बारे में", "जानें TrendPulse India सार्वजनिक न्यूज़ फ़ीड से ट्रेंडिंग विषयों के स्रोत-लिंक वाले हिंदी और अंग्रेज़ी सार कैसे तैयार करता है।", [
+            "<p><strong>क्या चर्चा में है, यह जानें। स्रोत देखें। अपनी राय खुद बनाएँ।</strong> TrendPulse India एक स्वतंत्र द्विभाषी न्यूज़-डिस्कवरी प्रोजेक्ट है। यह सार्वजनिक न्यूज़ फ़ीड से महत्वपूर्ण विषयों को एक जगह लाकर उनके संक्षिप्त सार अंग्रेज़ी और हिंदी में प्रस्तुत करता है।</p>",
+            "<h2>TrendPulse India क्यों बनाया गया?</h2>",
+            "<p>किसी बड़ी खबर की जानकारी कई समाचार प्रकाशकों, वेबसाइटों और भाषाओं में बिखरी हो सकती है। मूल रिपोर्ट ढूँढना और यह समझना कि अलग-अलग प्रकाशक किसी विषय को कैसे कवर कर रहे हैं, समय ले सकता है। TrendPulse India इस शुरुआती प्रक्रिया को आसान बनाता है: विषय खोजें, छोटा सार पढ़ें, दिए गए स्रोत देखें और पूरी जानकारी के लिए मूल प्रकाशक की रिपोर्ट खोलें।</p>",
+            "<h2>यह कैसे काम करता है?</h2>",
+            "<ol><li><strong>जानकारी जुटाना:</strong> Python पर आधारित स्वचालित प्रक्रिया समाचार प्रकाशकों और अन्य स्रोतों की सार्वजनिक RSS फ़ीड जाँचती है।</li><li><strong>गुणवत्ता जाँच:</strong> विषयों को ताज़गी, सही स्रोत लिंक, भाषा, डुप्लिकेट कवरेज और उपलब्ध सारांश की उपयोगिता जैसी शर्तों पर जाँचा जाता है। कमज़ोर या अधूरी जानकारी वाले विषय रोके जा सकते हैं।</li><li><strong>सार तैयार करना:</strong> योग्य सुर्खियों और फ़ीड में उपलब्ध सारांश को छोटे डाइजेस्ट में व्यवस्थित किया जाता है। साथ में संबंधित प्रकाशकों के लिंक दिए जाते हैं।</li><li><strong>प्रकाशन:</strong> वेबसाइट अंग्रेज़ी और हिंदी में हल्के, स्थिर वेब पेज तैयार करती है। हिंदी अनुवाद के लिए वैकल्पिक ओपन-सोर्स स्थानीय अनुवाद मॉडल का उपयोग हो सकता है; इसकी उपलब्धता और गुणवत्ता अलग-अलग हो सकती है।</li></ol>",
+            "<h2>हमारी संपादकीय सोच</h2>",
+            "<ul><li><strong>स्रोत सबसे पहले:</strong> हर लेख में उपलब्ध स्रोतों की पहचान और मूल प्रकाशक की रिपोर्ट के लिंक दिए जाते हैं।</li><li><strong>संख्या से ज़्यादा गुणवत्ता:</strong> स्वचालित जाँच भ्रामक या सनसनीखेज़ सुर्खियों, अफ़वाहों, पुरानी या बिना तारीख वाली खबरों, डुप्लिकेट और बहुत कम जानकारी वाले सारांशों को छाँटने का प्रयास करती है।</li><li><strong>दो भाषाएँ:</strong> पाठक अपनी पसंद के अनुसार अंग्रेज़ी या हिंदी में विषय देख सकते हैं। अनुवाद मूल रिपोर्ट का विकल्प नहीं है।</li><li><strong>सीमाओं में पारदर्शिता:</strong> यहाँ के डाइजेस्ट सार्वजनिक सुर्खियों और फ़ीड के अंशों के स्वचालित सार हैं। ये मौलिक पत्रकारिता, स्वतंत्र तथ्य-जाँच या किसी घटना की पूरी जानकारी नहीं हैं।</li></ul>",
+            "<h2>पाठकों के लिए ज़रूरी जानकारी</h2>",
+            "<p>TrendPulse India प्रकाशकों के हर दावे की स्वतंत्र पुष्टि नहीं करता। इसलिए किसी विषय का यहाँ दिखना उसे पुष्ट तथ्य नहीं बनाता। फ़ीड के सारांश छोटे या अधूरे हो सकते हैं और प्रकाशक उन्हें बदल भी सकते हैं। पूरी पृष्ठभूमि, सटीक शब्दों और नए अपडेट के लिए हर पेज पर दिए गए मूल समाचार लिंक खोलें। जहाँ कवरेज सीमित हो या जानकारी स्पष्ट न हो, वहाँ अनुमान लगाने के बजाय इस सीमा को बताना हमारा उद्देश्य है।</p>",
+            "<h2>सरल और हल्का प्लेटफ़ॉर्म</h2>",
+            "<p>TrendPulse India Python आधारित पब्लिशिंग प्रक्रिया और GitHub Pages पर होस्ट किए गए स्थिर वेब पेजों से बना है। स्वचालित अपडेट से सूचियाँ ताज़ा रखने में मदद मिलती है, जबकि गुणवत्ता जाँच कमज़ोर सामग्री को रोक सकती है। यह प्रोजेक्ट सर्च वॉल्यूम मापने, वायरल होने की भविष्यवाणी करने या खबरों के हर दृष्टिकोण को कवर करने का दावा नहीं करता।</p>",
+            "<p>कोई सुधार, सुझाव या सवाल है? हमारे <a href=\"contact.html\">संपर्क पृष्ठ</a> पर जाएँ। विषयों के चयन की अधिक जानकारी के लिए <a href=\"editorial.html\">संपादकीय नीति</a> भी पढ़ें।</p>"]),
         "contact": ("संपर्क", "गलती की सूचना देने या TrendPulse India से संपर्क करने का तरीका।", [
             "<p>किसी गलती की सूचना देने, सुधार या हटाने का अनुरोध करने, या कोई सवाल पूछने के लिए <a href=\"mailto:{email}\">{email}</a> पर ईमेल करें।</p>",
             "<p>कृपया पृष्ठ का पता और समस्या का संक्षिप्त विवरण साथ भेजें।</p>"]),
@@ -1177,6 +1252,26 @@ INFO = {
             "<p>कोई गलती दिखे तो <a href=\"contact.html\">संपर्क पृष्ठ</a> के ज़रिए बताएँ।</p>"]),
     },
 }
+T["en"].update({
+    "markets": "Markets",
+    "home_all_title": "TrendPulse India — Trending News Digests from India, with Sources",
+    "home_all_desc": "English and Hindi digests of what is trending in India, each linked to the original reports. Includes daily gold, silver, Sensex and Nifty reference rates.",
+    "home_lang_title": "TrendPulse India — English News Digests: Trending Topics from India",
+    "home_lang_desc": "Latest English digests of trending news from India across business, sports, technology and entertainment, with links to every original source.",
+    "digest_desc": "{title} — reported by {pubs}. Source-linked digest, {date}.",
+    "feed_desc": "Source-linked digests of trending topics from India.",
+})
+T["hi"].update({
+    "markets": "बाज़ार",
+    "home_all_title": "TrendPulse India — भारत के ट्रेंडिंग समाचार डाइजेस्ट, स्रोतों के साथ",
+    "home_all_desc": "भारत में क्या ट्रेंड कर रहा है, उसके हिंदी और अंग्रेज़ी डाइजेस्ट, हर मूल रिपोर्ट के लिंक के साथ। सोना, चाँदी, सेंसेक्स और निफ्टी की दैनिक संदर्भ दरें भी।",
+    "home_lang_title": "TrendPulse India — भारत के ट्रेंडिंग समाचार: हिंदी डाइजेस्ट",
+    "home_lang_desc": "व्यापार, खेल, तकनीक और मनोरंजन से भारत की ताज़ा ट्रेंडिंग ख़बरों के हिंदी डाइजेस्ट, हर मूल स्रोत के लिंक के साथ।",
+    "digest_desc": "{title} — {pubs} की रिपोर्टें। स्रोत-लिंक वाला डाइजेस्ट, {date}।",
+    "feed_desc": "भारत के ट्रेंडिंग विषयों के स्रोत-लिंक वाले डाइजेस्ट।",
+})
+
+
 INFO_PAGES = ("about", "contact", "privacy", "editorial")
 
 
@@ -1273,7 +1368,8 @@ def valid_post(p) -> bool:
                 and p["url"] == f"{p['lang']}/posts/{p['slug']}.html" and bool(p["title"])
                 and p["category"] in CATEGORIES and parse_date(p["published_at"]) is not None
                 and isinstance(p["sources"], list) and len(p["sources"]) > 0
-                and all(safe_url(s.get("url")) for s in p["sources"]))
+                and all(safe_url(s.get("url")) for s in p["sources"])
+                and not blocked_content(p))
     except (KeyError, TypeError, AttributeError):
         return False
 
@@ -1294,24 +1390,73 @@ def canon_path(path: str) -> str:
     return "" if path == "index.html" else (path[:-10] if path.endswith("/index.html") else path)
 
 
-def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex=False, active="", app=False, og_type="website", og_image=None, og_image_alt=""):
+DEFAULT_SOCIAL_IMAGE = "assets/og-default.png"   # 1200x630, used when a page has no article image
+LOGO_IMAGE = "assets/logo.png"                   # 512x512, referenced by Organization schema
+
+
+def iso_seconds(iso: str) -> str:
+    """Normalise a stored timestamp to second precision (e.g. 2026-11-01T20:50:00+00:00)."""
+    dt = parse_date(iso)
+    return dt.replace(microsecond=0).isoformat() if dt else iso
+
+
+def trim_text(text: str, max_chars: int) -> str:
+    text = normalize_text(text)
+    if len(text) <= max_chars:
+        return text
+    return text[:max_chars + 1].rsplit(" ", 1)[0].rstrip(" ,;:-.।") + "…"
+
+
+def digest_description(cfg, p) -> str:
+    """Unique, honest meta description built from our own wording (not a copied publisher teaser)."""
+    lang = p["lang"]
+    pubs = list(dict.fromkeys(normalize_text(s["publisher"]) for s in p["sources"] if s.get("publisher"))) or [cfg["site_name"]]
+    template, day = T[lang]["digest_desc"], ist_date(p["published_at"])
+    title = normalize_text(p["title"])
+    for shown in (3, 2, 1):          # keep the whole headline; drop publisher names first
+        pubs_text = ", ".join(pubs[:shown]) + (f" +{len(pubs) - shown}" if len(pubs) > shown else "")
+        budget = 160 - len(template.format(title="", pubs=pubs_text, date=day))
+        if budget >= len(title):
+            break
+    return template.format(title=trim_text(title, max(20, budget)), pubs=pubs_text, date=day)
+
+
+def org_node(cfg) -> dict:
+    base = cfg["site_url"]
+    return {"@type": "Organization", "@id": f"{base}/#organization", "name": cfg["site_name"], "url": f"{base}/",
+            "logo": {"@type": "ImageObject", "url": f"{base}/{LOGO_IMAGE}", "width": 512, "height": 512},
+            "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "email": cfg["contact_email"]}}
+
+
+def website_node(cfg) -> dict:
+    base = cfg["site_url"]
+    return {"@type": "WebSite", "@id": f"{base}/#website", "url": f"{base}/", "name": cfg["site_name"],
+            "inLanguage": ["en-IN", "hi-IN"], "publisher": {"@id": f"{base}/#organization"}}
+
+
+def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex=False, active="", app=False, og_type="website", og_image=None, og_image_alt="", extra_head=""):
     up = "../" * path.count("/")
-    L, name = T[lang], cfg["site_name"]
-    canonical = f"{cfg['site_url']}/{canon_path(path)}"
+    L, name, base = T[lang], cfg["site_name"], cfg["site_url"]
+    canonical = f"{base}/{canon_path(path)}"
     # Listing titles already include the brand; avoid repeating it in SERP titles.
     full_title = title if title == name or title.startswith(name + " — ") or title.startswith(name + " | ") else f"{title} | {name}"
-    alt = "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(cfg["site_url"] + "/" + canon_path(p))}">\n' for h, p in alternates)
+    alt = "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(base + "/" + canon_path(p))}">\n' for h, p in alternates)
+    feeds = "".join(f'<link rel="alternate" type="application/rss+xml" title="{esc(name)} — {esc(T[l]["english"] if l == "en" else "हिंदी")} RSS" href="{esc(base)}/{l}/feed.xml">\n' for l in LANGS)
     social_image = safe_url(og_image or "")
-    social = (f'<meta property="og:image" content="{esc(social_image)}">\n'
+    default_image = False
+    if not social_image:
+        social_image, default_image = f"{base}/{DEFAULT_SOCIAL_IMAGE}", True
+    size = ('<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' if default_image else "")
+    social = (f'<meta property="og:image" content="{esc(social_image)}">\n{size}'
               f'<meta property="og:image:alt" content="{esc(og_image_alt or full_title)}">\n'
-              f'<meta name="twitter:image" content="{esc(social_image)}">\n'
-              if social_image else "")
+              f'<meta name="twitter:image" content="{esc(social_image)}">\n')
     ld = ""
     if jsonld:
         safe = json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
         ld = '<script type="application/ld+json">' + safe + "</script>\n"
     cl = "en" if lang not in LANGS else lang
-    nav = [("home", up + "index.html", ""), ("english", up + "en/index.html", ""), ("hindi", up + "hi/index.html", "hi"), ("about", f"{up}{cl}/about.html", "")]
+    nav = [("home", up + "index.html", ""), ("english", up + "en/index.html", ""), ("hindi", up + "hi/index.html", "hi"),
+           ("markets", f"{up}{cl}/markets.html", ""), ("about", f"{up}{cl}/about.html", "")]
     navh = "".join(
         f'<li><a href="{esc(h)}"{(" hreflang=hi lang=hi" if lg else "")}{(" aria-current=page" if k == active else "")}>{esc(L[k])}</a></li>'
         for k, h, lg in nav)
@@ -1325,15 +1470,16 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 <meta name="theme-color" content="#0b1f3a">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
+<meta name="author" content="{esc(name)}">
 <meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1'}">
 <link rel="canonical" href="{esc(canonical)}">
-{alt}<meta property="og:site_name" content="{esc(name)}">
+{alt}{feeds}<meta property="og:site_name" content="{esc(name)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{esc(full_title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(canonical)}">
 <meta property="og:locale" content="{L['locale']}">
-<meta name="twitter:card" content="{'summary_large_image' if social_image else 'summary'}">
+{extra_head}<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(full_title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:url" content="{esc(canonical)}">
@@ -1355,6 +1501,249 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 </body>
 </html>
 """
+
+
+# ---------------------------------------------------------------- RSS
+def rss_xml(cfg, posts, lang) -> str:
+    """RSS 2.0 feed of indexable digests. Deterministic: no wall-clock values, so --check stays stable."""
+    base, L = cfg["site_url"], T[lang]
+    items = sorted((p for p in posts if p["lang"] == lang and indexable(p, cfg)), key=lambda p: p["published_at"], reverse=True)[:30]
+    parts = ['<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n',
+             f'<title>{esc(cfg["site_name"])} — {esc(L["tagline"])}</title>\n',
+             f'<link>{esc(base)}/{lang}/</link>\n<description>{esc(L["feed_desc"])}</description>\n',
+             f'<language>{"hi-in" if lang == "hi" else "en-in"}</language>\n',
+             f'<atom:link href="{esc(base)}/{lang}/feed.xml" rel="self" type="application/rss+xml"/>\n']
+    if items:
+        parts.append(f'<lastBuildDate>{format_datetime(parse_date(items[0]["published_at"]))}</lastBuildDate>\n')
+    for p in items:
+        url = f"{base}/{p['url']}"
+        parts.append(f'<item><title>{esc(p["title"])}</title><link>{esc(url)}</link><guid isPermaLink="true">{esc(url)}</guid>'
+                     f'<pubDate>{format_datetime(parse_date(p["published_at"]))}</pubDate>'
+                     f'<category>{esc(cat_label(p["category"], lang))}</category>'
+                     f'<description>{esc(digest_description(cfg, p))}</description></item>\n')
+    parts.append("</channel>\n</rss>\n")
+    return "".join(parts)
+
+
+# ---------------------------------------------------------------- market reference-rate pages
+MARKET_IDS = {
+    "XAU.24K.INR.G": ("Gold 24K (₹ per gram)", "सोना 24K (₹ प्रति ग्राम)", "₹", "gold-price-today"),
+    "XAU.22K.INR.G": ("Gold 22K (₹ per gram)", "सोना 22K (₹ प्रति ग्राम)", "₹", "gold-price-today"),
+    "XAG.INR.KG": ("Silver (₹ per kg)", "चाँदी (₹ प्रति किलो)", "₹", "silver-price-today"),
+    "SENSEX.INR.IDX": ("Sensex (points)", "सेंसेक्स (अंक)", "", "sensex-today"),
+    "NIFTY50.INR.IDX": ("Nifty 50 (points)", "निफ्टी 50 (अंक)", "", "nifty-today"),
+    "NIFTYBANK.INR.IDX": ("Bank Nifty (points)", "बैंक निफ्टी (अंक)", "", "nifty-today"),
+}
+MARKET_PAGES = {
+    "gold-price-today": {
+        "ids": ["XAU.24K.INR.G", "XAU.22K.INR.G"], "kw": r"\bgold\b|सोना|सोने",
+        "en": ("Gold Price Today in India: 24K and 22K Daily Reference Rate", "Gold price today in India (24K and 22K)", "Daily reference rates for gold in India:"),
+        "hi": ("आज का सोने का भाव: 24K और 22K दैनिक संदर्भ दर", "भारत में आज का सोने का भाव (24K और 22K)", "भारत में सोने के दैनिक संदर्भ मान:")},
+    "silver-price-today": {
+        "ids": ["XAG.INR.KG"], "kw": r"\bsilver\b|चाँदी|चांदी",
+        "en": ("Silver Price Today in India: Daily Reference Rate per kg", "Silver price today in India", "Daily reference rate for silver in India:"),
+        "hi": ("आज का चाँदी का भाव: प्रति किलो दैनिक संदर्भ दर", "भारत में आज का चाँदी का भाव", "भारत में चाँदी का दैनिक संदर्भ मान:")},
+    "sensex-today": {
+        "ids": ["SENSEX.INR.IDX"], "kw": r"\bsensex\b|सेंसेक्स",
+        "en": ("Sensex Today: Daily Reference Value and Recent History", "Sensex today", "Daily reference value of the Sensex:"),
+        "hi": ("आज का सेंसेक्स: दैनिक संदर्भ मान और हालिया इतिहास", "आज का सेंसेक्स", "सेंसेक्स का दैनिक संदर्भ मान:")},
+    "nifty-today": {
+        "ids": ["NIFTY50.INR.IDX", "NIFTYBANK.INR.IDX"], "kw": r"\bnifty\b|निफ्टी",
+        "en": ("Nifty 50 and Bank Nifty Today: Daily Reference Values", "Nifty 50 and Bank Nifty today", "Daily reference values of the Nifty indices:"),
+        "hi": ("आज का निफ्टी 50 और बैंक निफ्टी: दैनिक संदर्भ मान", "आज का निफ्टी 50 और बैंक निफ्टी", "निफ्टी सूचकांकों के दैनिक संदर्भ मान:")},
+}
+MARKET_TEXT = {
+    "en": {"hub_title": "Gold, Silver, Sensex and Nifty: Daily Reference Rates for India",
+           "hub_h1": "Daily market reference rates", "hub_lead": "Gold, silver, Sensex and Nifty values as last collected from the data provider.",
+           "recent": "Recent daily values", "date": "Date", "change": "Change", "latest": "Latest", "as_of": "as of",
+           "related": "Related digests", "none": "No related digests in the last few days.",
+           "about": "About this data", "all_markets": "All market rates",
+           "disclaimer": "Daily reference prices, not live trading quotes. Gold and silver are IBJA benchmarks; Nifty indices are from NSE, as described by the data provider. General information only, not investment advice.",
+           "source": "Data source", "empty": "Market reference rates have not been collected yet. They appear here after the next scheduled data update.",
+           "desc_tail": "Reference values, not live quotes.", "instrument": "Instrument"},
+    "hi": {"hub_title": "सोना, चाँदी, सेंसेक्स और निफ्टी: भारत के लिए दैनिक संदर्भ दरें",
+           "hub_h1": "दैनिक बाज़ार संदर्भ दरें", "hub_lead": "डेटा प्रदाता से अंतिम बार एकत्र किए गए सोना, चाँदी, सेंसेक्स और निफ्टी के मान।",
+           "recent": "हाल के दैनिक मान", "date": "तारीख़", "change": "बदलाव", "latest": "ताज़ा", "as_of": "तारीख़",
+           "related": "संबंधित डाइजेस्ट", "none": "पिछले कुछ दिनों में कोई संबंधित डाइजेस्ट नहीं।",
+           "about": "इस डेटा के बारे में", "all_markets": "सभी बाज़ार दरें",
+           "disclaimer": "ये दैनिक संदर्भ कीमतें हैं, लाइव ट्रेडिंग भाव नहीं। सोना और चाँदी IBJA बेंचमार्क पर आधारित हैं; Nifty सूचकांक NSE से हैं। यह सामान्य जानकारी है, निवेश सलाह नहीं।",
+           "source": "डेटा स्रोत", "empty": "बाज़ार की संदर्भ दरें अभी एकत्र नहीं हुई हैं। अगले निर्धारित अपडेट के बाद वे यहाँ दिखेंगी।",
+           "desc_tail": "संदर्भ मान, लाइव भाव नहीं।", "instrument": "साधन"},
+}
+MARKET_MAX_HISTORY = 90
+
+
+def fmt_in(value: float) -> str:
+    """Format a number with Indian digit grouping and two decimals (e.g. 1,23,456.70)."""
+    sign = "-" if value < 0 else ""
+    whole, frac = f"{abs(value):.2f}".split(".")
+    if len(whole) > 3:
+        head, tail, groups = whole[:-3], whole[-3:], []
+        while len(head) > 2:
+            groups.insert(0, head[-2:])
+            head = head[:-2]
+        if head:
+            groups.insert(0, head)
+        whole = ",".join(groups + [tail])
+    return f"{sign}{whole}.{frac}"
+
+
+def load_market(path) -> dict:
+    return load_json(path, {"version": 1, "provider_status": "unknown", "series": {}},
+                     lambda d: isinstance(d, dict) and isinstance(d.get("series"), dict))
+
+
+def market_observations(payload) -> dict:
+    """Return {instrument_id: {date, value, change_pct}} for observations we are willing to publish."""
+    out = {}
+    rows = payload.get("observations") if isinstance(payload, dict) else None
+    for row in rows or []:
+        if not isinstance(row, dict) or row.get("instrument_id") not in MARKET_IDS:
+            continue
+        value, day = row.get("value"), row.get("date")
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or value != value or abs(value) == float("inf"):
+            continue
+        if row.get("filled_from") is not None or row.get("status") not in ("final", "provisional", "estimated"):
+            continue
+        if not isinstance(day, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+            continue
+        change = row.get("change_pct")
+        change = float(change) if isinstance(change, (int, float)) and not isinstance(change, bool) and change == change else None
+        out[row["instrument_id"]] = {"date": day, "value": float(value), "change_pct": change}
+    return out
+
+
+def update_market(root, cfg, fetcher, now=None) -> int:
+    """Fetch the daily reference rates (free, no key) and merge them into market.json. Never raises."""
+    if not cfg.get("market_enabled", True):
+        return 0
+    root = Path(root)
+    try:
+        payload = json.loads(fetcher(cfg["market_endpoint"]))
+        observed = market_observations(payload)
+    except Exception as exc:                          # network, JSON or schema problems must not break the pipeline
+        log.warning("market data update skipped: %s", exc)
+        return 0
+    status = "unknown"
+    try:
+        meta = json.loads(fetcher(cfg["market_meta_endpoint"]))
+        if isinstance(meta, dict) and isinstance(meta.get("status"), str):
+            status = meta["status"]
+    except Exception as exc:
+        log.info("market metadata unavailable: %s", exc)
+    if not observed:
+        log.warning("market data update: no publishable observations")
+        return 0
+    doc = load_market(root / "market.json")
+    for inst, obs in observed.items():
+        series = [r for r in doc["series"].get(inst, []) if isinstance(r, dict) and r.get("date") != obs["date"]]
+        series.append(obs)
+        series.sort(key=lambda r: r["date"])
+        doc["series"][inst] = series[-MARKET_MAX_HISTORY:]
+    doc["provider_status"] = status
+    doc["updated"] = (now or datetime.now(timezone.utc)).replace(microsecond=0).isoformat()
+    write_json(root / "market.json", doc)
+    return len(observed)
+
+
+def _market_latest(market, inst):
+    series = (market.get("series") or {}).get(inst) or []
+    return series[-1] if series else None
+
+
+def _market_rows(market, ids, limit=30):
+    dates = sorted({r["date"] for i in ids for r in market["series"].get(i, [])}, reverse=True)[:limit]
+    by = {i: {r["date"]: r for r in market["series"].get(i, [])} for i in ids}
+    return dates, by
+
+
+def _fmt_value(inst, row, lang) -> str:
+    unit = MARKET_IDS[inst][2]
+    return f"{unit}{fmt_in(row['value'])}"
+
+
+def _fmt_change(row) -> str:
+    c = row.get("change_pct") if row else None
+    return "—" if c is None else f"{'+' if c > 0 else ''}{c:.2f}%"
+
+
+def market_pages(cfg, market, posts, now=None) -> dict:
+    """Static, crawlable reference-rate pages (hub + one per asset) for both languages.
+
+    Asset pages exist only when real data has been collected; with no data only a noindex hub is produced.
+    """
+    base, files = cfg["site_url"], {}
+    has_data = any(market["series"].get(i) for i in MARKET_IDS)
+    for lang in LANGS:
+        L, M = T[lang], MARKET_TEXT[lang]
+        li = 1 if lang == "hi" else 0
+        crumbs_home = {"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"}
+        hub_path = f"{lang}/markets.html"
+        alternates_hub = [("en", "en/markets.html"), ("hi", "hi/markets.html")]
+        source_html = f'{esc(M["source"])}: <a href="https://snapdata.dev/docs/" rel="noopener noreferrer">snapdata.dev</a>'
+        if not has_data:
+            body = f'<article class="post"><h1>{esc(M["hub_h1"])}</h1><p>{esc(M["empty"])}</p><p class="notice">{esc(M["disclaimer"])}</p></article>'
+            files[hub_path] = page(cfg, lang, hub_path, M["hub_title"], M["hub_lead"], body, alternates_hub, noindex=True, active="markets")
+            continue
+        newest = max(r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[-1:])
+        rows = ""
+        for inst, (en_l, hi_l, _u, slug) in MARKET_IDS.items():
+            last = _market_latest(market, inst)
+            if last:
+                rows += (f'<tr><th scope="row"><a href="{slug}.html">{esc((en_l, hi_l)[li])}</a></th><td>{esc(_fmt_value(inst, last, lang))}</td>'
+                         f'<td>{esc(_fmt_change(last))}</td><td><time datetime="{esc(last["date"])}">{esc(last["date"])}</time></td></tr>')
+        body = (f'<article class="post"><h1>{esc(M["hub_h1"])}</h1><p>{esc(M["hub_lead"])}</p>'
+                f'<div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(M["instrument"])}</th><th scope="col">{esc(M["latest"])}</th>'
+                f'<th scope="col">{esc(M["change"])}</th><th scope="col">{esc(M["date"])}</th></tr></thead><tbody>{rows}</tbody></table></div>'
+                f'<h2>{esc(M["about"])}</h2><p class="notice">{esc(M["disclaimer"])}</p><p>{source_html}</p></article>')
+        series_names = [(en_l, hi_l)[li] for _i, (en_l, hi_l, _u, _s) in MARKET_IDS.items() if market["series"].get(_i)]
+        first_day = min(r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[:1])
+        graph = [org_node(cfg), website_node(cfg),
+                 {"@type": "Dataset", "name": M["hub_title"], "description": M["hub_lead"] + " " + M["disclaimer"], "url": f"{base}/{canon_path(hub_path)}",
+                  "inLanguage": "hi-IN" if lang == "hi" else "en-IN", "isBasedOn": "https://snapdata.dev/docs/",
+                  "temporalCoverage": f"{first_day}/{newest}", "variableMeasured": series_names,
+                  "publisher": {"@id": f"{base}/#organization"}},
+                 {"@type": "BreadcrumbList", "itemListElement": [crumbs_home, {"@type": "ListItem", "position": 2, "name": M["hub_h1"], "item": f"{base}/{canon_path(hub_path)}"}]}]
+        desc = trim_text(f'{M["hub_lead"]} {M["desc_tail"]}', 158)
+        files[hub_path] = page(cfg, lang, hub_path, M["hub_title"], desc, body, alternates_hub,
+                               jsonld={"@context": "https://schema.org", "@graph": graph}, active="markets")
+        for slug, spec in MARKET_PAGES.items():
+            ids = [i for i in spec["ids"] if market["series"].get(i)]
+            if not ids:
+                continue
+            title, h1, lead = spec[lang]
+            path = f"{lang}/{slug}.html"
+            latest = {i: _market_latest(market, i) for i in ids}
+            page_day = max(v["date"] for v in latest.values())
+            parts = [f'{(MARKET_IDS[i][0], MARKET_IDS[i][1])[li].split(" (")[0]} {_fmt_value(i, latest[i], lang)}' for i in ids]
+            desc = trim_text(f'{lead} {"; ".join(parts)} ({M["as_of"]} {page_day}). {M["desc_tail"]}', 158)
+            dates, by = _market_rows(market, ids)
+            head = "".join(f'<th scope="col">{esc((MARKET_IDS[i][0], MARKET_IDS[i][1])[li])}</th><th scope="col">{esc(M["change"])}</th>' for i in ids)
+            trs = ""
+            for d in dates:
+                cells = "".join(
+                    (f'<td>{esc(_fmt_value(i, by[i][d], lang))}</td><td>{esc(_fmt_change(by[i][d]))}</td>' if d in by[i] else "<td>—</td><td>—</td>") for i in ids)
+                trs += f'<tr><th scope="row"><time datetime="{esc(d)}">{esc(d)}</time></th>{cells}</tr>'
+            latest_html = "".join(f'<li><strong>{esc((MARKET_IDS[i][0], MARKET_IDS[i][1])[li])}</strong>: {esc(_fmt_value(i, latest[i], lang))} <small>({esc(_fmt_change(latest[i]))})</small></li>' for i in ids)
+            kw = re.compile(spec["kw"], re.I)
+            rel = [p for p in sorted(posts, key=lambda p: p["published_at"], reverse=True)
+                   if p["lang"] == lang and indexable(p, cfg) and kw.search(p["title"] + " " + (p.get("source_summary") or ""))][:5]
+            rel_html = ("<ul>" + "".join(f'<li><a href="{esc(p["url"].split("/", 1)[1])}">{esc(p["title"])}</a></li>' for p in rel) + "</ul>") if rel else f'<p>{esc(M["none"])}</p>'
+            body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="markets.html">{esc(M["all_markets"])}</a></nav><h1>{esc(h1)}</h1>'
+                    f'<p>{esc(M["latest"])} ({esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time>):</p><ul>{latest_html}</ul>'
+                    f'<p class="notice">{esc(M["disclaimer"])}</p><h2>{esc(M["recent"])}</h2>'
+                    f'<div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(M["date"])}</th>{head}</tr></thead><tbody>{trs}</tbody></table></div>'
+                    f'<h2>{esc(M["related"])}</h2>{rel_html}<h2>{esc(M["about"])}</h2><p>{source_html}</p></article>')
+            graph = [org_node(cfg), website_node(cfg),
+                     {"@type": "WebPage", "name": h1, "url": f"{base}/{canon_path(path)}", "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
+                      "dateModified": page_day, "isPartOf": {"@id": f"{base}/#website"}, "publisher": {"@id": f"{base}/#organization"}},
+                     {"@type": "BreadcrumbList", "itemListElement": [
+                         crumbs_home,
+                         {"@type": "ListItem", "position": 2, "name": M["hub_h1"], "item": f"{base}/{canon_path(hub_path)}"},
+                         {"@type": "ListItem", "position": 3, "name": h1, "item": f"{base}/{canon_path(path)}"}]}]
+            files[path] = page(cfg, lang, path, title, desc, body, [("en", f"en/{slug}.html"), ("hi", f"hi/{slug}.html")],
+                               jsonld={"@context": "https://schema.org", "@graph": graph}, active="markets")
+    return files
 
 
 def card(p, up, compact=False, priority=False):
@@ -1574,14 +1963,16 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
 {trending}
 <section aria-labelledby="latest"><h2 id="latest">{esc(L['latest'])}</h2>{grid}</section>
 {archive}"""
-    title = cfg["site_name"] if scope == "all" else f"{cfg['site_name']} — {L['tagline']}"
-    list_jsonld = None
+    title = L["home_all_title"] if scope == "all" else L["home_lang_title"]
+    desc = L["home_all_desc"] if scope == "all" else L["home_lang_desc"]
+    graph = [org_node(cfg), website_node(cfg)]
     if len(visible_items) >= 2:
-        list_jsonld = {
-            "@context": "https://schema.org",
+        graph.append({
             "@type": "CollectionPage",
             "name": title,
+            "url": f'{cfg["site_url"]}/{canon_path(path)}',
             "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
+            "isPartOf": {"@id": f'{cfg["site_url"]}/#website'},
             "mainEntity": {
                 "@type": "ItemList",
                 "itemListOrder": "https://schema.org/ItemListOrderDescending",
@@ -1591,8 +1982,9 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
                     for i, post in enumerate(visible_items, 1)
                 ]
             }
-        }
-    return page(cfg, lang, path, title, L["tagline"], body, alternates, jsonld=list_jsonld,
+        })
+    list_jsonld = {"@context": "https://schema.org", "@graph": graph}
+    return page(cfg, lang, path, title, desc, body, alternates, jsonld=list_jsonld,
                 active={"all": "home"}.get(scope, scope), app=True)
 
 
@@ -1661,38 +2053,48 @@ def article_page(cfg, p, posts):
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
             f'<p class="notice">{esc(L["disclaimer"])}</p>{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
-    description = seo_description(article_body or p.get("source_summary") or p.get("summary", ""))
-    modified = p.get("generated_at") or p["published_at"]
+    description = digest_description(cfg, p)
+    base = cfg["site_url"]
+    published_iso = iso_seconds(p["published_at"])
+    modified = iso_seconds(p.get("generated_at") or p["published_at"])
+    if parse_date(modified) < parse_date(published_iso):
+        modified = published_iso
+    has_hero = bool(re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path))
+    section = cat_label(p["category"], lang)
     ld = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "NewsArticle", "headline": p["title"][:110], "description": description,
-             "datePublished": p["published_at"], "dateModified": modified,
+            org_node(cfg),
+            {"@type": "Article", "headline": p["title"][:110], "description": description, "url": canonical,
+             "datePublished": published_iso, "dateModified": modified,
              "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
-             "articleSection": cat_label(p["category"], lang),
-             "mainEntityOfPage": canonical,
-             "publisher": {"@type": "Organization", "name": cfg["site_name"]},
+             "articleSection": section,
+             "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
+             "author": {"@type": "Organization", "name": cfg["site_name"], "url": f"{base}/"},
+             "publisher": {"@id": f"{base}/#organization"},
              "isBasedOn": [source["url"] for source in sources],
              "isAccessibleForFree": True,
-             **({"image": [f"{cfg['site_url']}/{hero_path}"]} if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path) else {})},
+             **({"image": [f"{base}/{hero_path}"]} if has_hero else {})},
             {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": L["home"],
-                 "item": f"{cfg['site_url']}/{lang}/"},
-                {"@type": "ListItem", "position": 2, "name": cat_label(p["category"], lang),
-                 "item": f"{cfg['site_url']}/{lang}/index.html#categories"},
-                {"@type": "ListItem", "position": 3, "name": p["title"], "item": canonical}
+                {"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"},
+                {"@type": "ListItem", "position": 2, "name": p["title"], "item": canonical}
             ]}
         ]
     }
+    extra = (f'<meta property="article:published_time" content="{esc(published_iso)}">\n'
+             f'<meta property="article:modified_time" content="{esc(modified)}">\n'
+             f'<meta property="article:section" content="{esc(section)}">\n')
     return page(cfg, lang, path, p["title"], description, body, jsonld=ld, og_type="article",
                 noindex=not indexable(p, cfg),
-                og_image=(f"{cfg['site_url']}/{hero_path}" if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path) else None),
-                og_image_alt=p["title"])
+                og_image=(f"{base}/{hero_path}" if has_hero else None),
+                og_image_alt=p["title"], extra_head=extra)
 
 
-def sitemap_xml(cfg, posts) -> str:
+def sitemap_xml(cfg, posts, market_paths=(), market_day=None) -> str:
     base = cfg["site_url"]
-    urls = [("", None), ("en/", None), ("hi/", None)] + [(f"{l}/{pg}.html", None) for l in LANGS for pg in INFO_PAGES]
+    latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
+    urls = [("", latest_day), ("en/", latest_day), ("hi/", latest_day)] + [(f"{l}/{pg}.html", None) for l in LANGS for pg in INFO_PAGES]
+    urls += [(path, market_day) for path in market_paths]
     urls += [(p["url"], ist_date(p.get("generated_at") or p["published_at"])) for p in sorted(posts, key=lambda p: p["url"]) if indexable(p, cfg)]
     rows = []
     image_by_url = {p["url"]: p for p in posts if indexable(p, cfg)}
@@ -1728,7 +2130,14 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
                                [("en", f"en/{pg}.html"), ("hi", f"hi/{pg}.html")], active="about" if pg == "about" else "")
     for p in posts:
         files[p["url"]] = article_page(cfg, p, posts)
-    files["sitemap.xml"] = sitemap_xml(cfg, posts)
+    market = load_market(Path(root) / "market.json")
+    market_files = market_pages(cfg, market, posts, now)
+    files.update(market_files)
+    has_market = any(market["series"].get(i) for i in MARKET_IDS)
+    market_day = max((r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[-1:]), default=None)
+    for lang in LANGS:
+        files[f"{lang}/feed.xml"] = rss_xml(cfg, posts, lang)
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\n"
     if write:
         for rel, content in files.items():
@@ -2208,6 +2617,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             updated_existing = True
         if image_updates:
             log.info("cached %s news thumbnails", image_updates)
+    if not render_only and not dry_run and not refresh_only:
+        update_market(root, cfg, fetcher, now)
     # Order matters: pages -> posts.json -> published.json (history is marked last)
     render_site(root, cfg, all_posts, now=now)
     if new_posts or updated_existing:
