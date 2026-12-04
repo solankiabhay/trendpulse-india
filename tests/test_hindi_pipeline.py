@@ -95,6 +95,34 @@ class HindiPipelineTests(unittest.TestCase):
                                                                        "min_title_chars": 12})
         self.assertIsNone(result)
 
+    def test_google_news_hindi_aggregator_requires_editorial_review(self):
+        candidate = {"lang": "hi", "feed": "Google News NATION (hi)"}
+        self.assertTrue(engine.requires_hindi_editorial_review(candidate, {
+            "review_hindi_aggregator_candidates": True
+        }))
+        self.assertFalse(engine.requires_hindi_editorial_review(candidate, {
+            "review_hindi_aggregator_candidates": False
+        }))
+
+    def test_direct_native_hindi_feed_remains_eligible_for_quality_gate(self):
+        candidate = {"lang": "hi", "feed": "Press Information Bureau Hindi (official releases)"}
+        self.assertFalse(engine.requires_hindi_editorial_review(candidate, {
+            "review_hindi_aggregator_candidates": True
+        }))
+
+    def test_review_item_preserves_feed_provenance(self):
+        candidate = {
+            "lang": "hi", "title": "सरकार ने नई नीति की घोषणा की", "category": "india",
+            "published": engine.datetime(2026, 12, 4, 5, 0, tzinfo=engine.timezone.utc),
+            "summary": "सरकार ने आज नई नीति की घोषणा की। " * 8,
+            "sources": [{"title": "Source", "url": "https://example.com/news", "publisher": "Example"}],
+            "feed": "Google News NATION (hi)", "market": "IN"
+        }
+        item = engine.review_item(candidate, engine.datetime(2026, 12, 4, 6, 0, tzinfo=engine.timezone.utc),
+                                  ["hindi_aggregator_editorial_review"])
+        self.assertEqual(item["feed"], "Google News NATION (hi)")
+        self.assertIn("hindi_aggregator_editorial_review", item["reasons"])
+
     def test_candidate_order_alternates_languages(self):
         candidates = [
             {"lang": "en", "score": 100}, {"lang": "en", "score": 90},
