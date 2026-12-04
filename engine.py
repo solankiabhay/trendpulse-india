@@ -1408,6 +1408,8 @@ def build_post(c, now) -> dict:
         "sources": [{"title": s["title"], "url": s["url"], "publisher": s["publisher"]} for s in c["sources"]],
         "image_url": safe_url(c.get("image_url", "")) or "",
         "image_search_title": c.get("image_search_title", ""),
+        "source_title": c.get("source_title", ""),
+        "translated_from": c.get("translated_from", ""),
         "machine_translated": bool(c.get("machine_translated") or c.get("translated_from") == "en"),
     }
 
@@ -2389,6 +2391,7 @@ def article_page(cfg, p, posts):
             if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path) else "")
     translation_notice = (
         '<p class="translation-note">यह संस्करण अंग्रेज़ी स्रोतों से मशीन-अनुवादित है। मूल विवरण के लिए नीचे दिए गए स्रोत देखें।</p>'
+        + (f'<p class="translation-note">मूल अंग्रेज़ी शीर्षक: {esc(p.get("source_title"))}</p>' if p.get("source_title") else "")
         if is_machine_translated(p) else ""
     )
     translation_badge = (
