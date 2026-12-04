@@ -2373,7 +2373,7 @@
           "publisher": "The Daily Star"
         }
       ],
-      "summary_refresh_attempted_at": "2026-11-03T16:04:47.204455+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
       "summary_refresh_version": 21,
       "image_url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-10/Mehazabien%20Chowdhury%20%281%29.png",
       "image_lookup_attempted_at": "2026-11-03T16:07:12.103775+00:00",
@@ -4449,7 +4449,7 @@
           "publisher": "Investing.com India"
         }
       ],
-      "summary_refresh_attempted_at": "2026-11-03T23:08:51.604219+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
       "summary_refresh_version": 21,
       "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-209435,resizemode-75,msid-135216246/tech/startups/ather-energy-swings-to-first-quarterly-profit-as-revenue-rises-63.jpg",
       "image_lookup_attempted_at": "2026-11-02T13:24:46.740060+00:00",
@@ -5013,7 +5013,7 @@
           "publisher": "Punchbowl News"
         }
       ],
-      "summary_refresh_attempted_at": "2026-11-03T23:08:51.604219+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
       "summary_refresh_version": 21,
       "image_url": "https://futurumgroup.com/wp-content/uploads/2026/10/Amazon-Ads-unBoxed-2026-Amazon-Positions-Its-Ad-Business-Around-Agents.png",
       "image_lookup_attempted_at": "2026-11-02T13:08:49.038071+00:00",
@@ -5661,7 +5661,7 @@
         }
       ],
       "image_url": "https://img.etimg.com/thumb/msid-135278629,width-1200,height-900,imgsize-50494,overlay-economictimes/articleshow.jpg",
-      "summary_refresh_attempted_at": "2026-11-03T23:08:51.604219+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
       "summary_refresh_version": 21,
       "image_source": "https://economictimes.indiatimes.com/news/company/corporate-trends/vedanta-cuts-debt-by-rs-4624-crore-in-september-quarter-as-net-profit-jumps-151/articleshow/135278530.cms?from=mdr",
       "image_credit": "The Economic Times",
@@ -6394,7 +6394,7 @@
         }
       ],
       "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/cybersecurity-cyber-defense-center.jpg",
-      "summary_refresh_attempted_at": "2026-11-03T23:08:51.604219+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
       "summary_refresh_version": 21,
       "image_lookup_attempted_at": "2026-11-02T11:14:32.259213+00:00",
       "image_lookup_version": 2,
@@ -13537,7 +13537,9 @@
       "image_search_title": "",
       "image_lookup_attempted_at": "2026-11-26T10:46:52.640522+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/7bc4bea1a23277758ad2.jpg"
+      "image_path": "assets/news-images/7bc4bea1a23277758ad2.jpg",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-b3655ce0b5",
@@ -13853,7 +13855,9 @@
       "image_search_title": "",
       "image_lookup_attempted_at": "2026-11-28T01:23:29.384756+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/8c6aa8bf99aeaceb036b.jpg"
+      "image_path": "assets/news-images/8c6aa8bf99aeaceb036b.jpg",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-cb08667b01",
@@ -13971,7 +13975,7 @@
       "image_lookup_attempted_at": "2026-11-28T19:54:47.866876+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/1a5b4401f3d9fe6706e8.jpg",
-      "summary_refresh_attempted_at": "2026-11-29T01:11:11.510279+00:00",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
       "summary_refresh_version": 21
     },
     {
@@ -14880,7 +14884,9 @@
       "image_search_title": "",
       "image_lookup_attempted_at": "2026-12-04T08:38:29.350668+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/6e5c2b5123e221e0902c.png"
+      "image_path": "assets/news-images/6e5c2b5123e221e0902c.png",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-b7c534cbf8",
@@ -14918,7 +14924,126 @@
       "image_search_title": "",
       "image_lookup_attempted_at": "2026-12-04T08:38:29.350668+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/6e45ae4b2bf700a998e4.png"
+      "image_path": "assets/news-images/6e45ae4b2bf700a998e4.png",
+      "summary_refresh_attempted_at": "2026-12-04T08:55:02.196516+00:00",
+      "summary_refresh_version": 21
+    },
+    {
+      "id": "en-cc9f07fc2c",
+      "lang": "en",
+      "slug": "why-gta-6-s-unofficial-pc-ports-only-run-well-on-high-end-ma-cc9f07fc2c",
+      "url": "en/posts/why-gta-6-s-unofficial-pc-ports-only-run-well-on-high-end-ma-cc9f07fc2c.html",
+      "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+      "summary": "Decrypt: Unofficial PC ports of Grand Theft Auto 6 are now hitting 30 frames per second across several builds, according to an unnamed moderator of one porting community. However, this is only the…",
+      "source_summary": "Decrypt: Unofficial PC ports of Grand Theft Auto 6 are now hitting 30 frames per second across several builds, according to an unnamed moderator of one porting community. However, this is only the case on high-end machines. Anyone hoping to get the game running on a…\n\nNotebookcheck: The console version released commercially on November 19th, 2026. The logical conclusion is that the commercial release mentioned in this statement is the yet to be announced PC version of GTAVI . The only future commercial release that a PC port can beat to market…\n\nPCMag: The pirating community is celebrating after a site known for bootlegging games began circulating a download that can run the leaked Grand Theft Auto 6 files on PCs. On Wednesday, FitGirl Repacks—which is run by a Russian pirate, according to TorrentFreak —published a torrent and…",
+      "article_body": "Decrypt: “Unofficial PC ports of Grand Theft Auto 6 are now hitting…”\n\nDecrypt (additional detail): “Much of this scene exists because GTA 6 developer Rockstar Games…”\n\nNotebookcheck: “The console version released commercially on November 19th, 2026. The logical…”\n\nNotebookcheck (additional detail): “On December 1, Take-Two Interactive filed eleven DMCA notices with GitHub.…”\n\nPCMag: “The pirating community is celebrating after a site known for bootlegging…”\n\nPCMag (additional detail): “A site known for digital piracy is circulating files and a…”",
+      "category": "trending",
+      "published_at": "2026-12-04T08:40:00+00:00",
+      "generated_at": "2026-12-04T08:55:02.196516+00:00",
+      "kind": "digest",
+      "keyword": "rockstar games gta vi pc",
+      "score": 89.86,
+      "market": "IN",
+      "sources": [
+        {
+          "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+          "url": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+          "publisher": "Decrypt"
+        },
+        {
+          "title": "Take-Two's own takedown notices all but confirm GTA VI is coming to PC",
+          "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html",
+          "publisher": "Notebookcheck"
+        },
+        {
+          "title": "GTA 6 Faces Threat of Widespread Piracy After Torrent of PC Port Gains Steam",
+          "url": "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains",
+          "publisher": "PCMag"
+        }
+      ],
+      "image_url": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/11/grand-theft-auto-6-gta-vi-decrypt-style-gID_7.jpg",
+      "image_search_title": "",
+      "image_lookup_attempted_at": "2026-12-04T08:58:43.945544+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/4526cdbbd98e71a58254.jpg"
+    },
+    {
+      "id": "en-042609cfd2",
+      "lang": "en",
+      "slug": "three-policemen-suspended-for-allegedly-stealing-parts-from-042609cfd2",
+      "url": "en/posts/three-policemen-suspended-for-allegedly-stealing-parts-from-042609cfd2.html",
+      "title": "Three Policemen Suspended For Allegedly Stealing Parts From Seized Bikes",
+      "summary": "Rediff.com: Three policemen in Shahjahanpur, Uttar Pradesh, faced immediate suspension on Thursday after being accused of stealing parts from motorcycles held in police custody to fit them onto their…",
+      "source_summary": "Rediff.com: Three policemen in Shahjahanpur, Uttar Pradesh, faced immediate suspension on Thursday after being accused of stealing parts from motorcycles held in police custody to fit them onto their personal vehicles.IMAGE: This is an AI-generated image and has been used only for representational purposes.Key PointsThree policemen…\n\nWhispers in the Corridors: Several IPS officers of the 2009 batch in Uttar Pradesh are expected to come up for IG-level promotion consideration in 2027 after completing 18 years of service. The officers include Ajay Kumar Sahni, Dinesh Kumar P., Akhilesh Kumar Chaurasia, Anees Ahmad Ansari, Muniraj G. and…",
+      "article_body": "Rediff.com: “Three policemen in Shahjahanpur, Uttar Pradesh, faced immediate suspension on Thursday…”\n\nRediff.com (additional detail): “Three policemen in Shahjahanpur, Uttar Pradesh, have been suspended for allegedly…”\n\nWhispers in the Corridors: “Several IPS officers of the 2009 batch in Uttar Pradesh are expected to come up for IG-level promotion consideration in 2027 after…”",
+      "category": "trending",
+      "published_at": "2026-12-04T08:40:00+00:00",
+      "generated_at": "2026-12-04T08:55:02.196516+00:00",
+      "kind": "digest",
+      "keyword": "up police",
+      "score": 89.86,
+      "market": "IN",
+      "sources": [
+        {
+          "title": "Three Policemen Suspended For Allegedly Stealing Parts From Seized Bikes",
+          "url": "https://www.rediff.com/news/report/three-up-cops-suspended-for-stealing-motorcycle-parts/20261203.htm",
+          "publisher": "Rediff.com"
+        },
+        {
+          "title": "Three UP cops found stealing parts from seized motorcycles at police station; suspended",
+          "url": "https://www.thesamaja.com/en/news/three-up-cops-found-stealing-parts-from-seized-motorcycles-at-police-station-suspended",
+          "publisher": "www.thesamaja.com"
+        },
+        {
+          "title": "2009 batch IPS officers eye Promotion as IG in Uttar Pradesh",
+          "url": "https://whispersinthecorridors.com/news/2009-batch-ips-officers-eye-promotion-as-ig-in-uttar-pradesh",
+          "publisher": "Whispers in the Corridors"
+        }
+      ],
+      "image_url": "https://im.rediff.com/1200-630/news/2026/oct/police-action-handcuffs-06.png",
+      "image_search_title": "",
+      "image_lookup_attempted_at": "2026-12-04T08:58:43.945544+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/424dfb7e2e26eaba0e7a.jpg"
+    },
+    {
+      "id": "en-f0c43ce95b",
+      "lang": "en",
+      "slug": "timings-revised-for-smat-super-league-matches-f0c43ce95b",
+      "url": "en/posts/timings-revised-for-smat-super-league-matches-f0c43ce95b.html",
+      "title": "Timings revised for SMAT Super League matches",
+      "summary": "Cricbuzz: The timings for the Super League matches of the Syed Mushtaq Ali Trophy 2026, being held in Nagpur have been revised. The matches are being held at two venues: at the Vidarbha Cricket…",
+      "source_summary": "Cricbuzz: The timings for the Super League matches of the Syed Mushtaq Ali Trophy 2026, being held in Nagpur have been revised. The matches are being held at two venues: at the Vidarbha Cricket Association stadiums in Jamtha and Civil Lines. Earlier, matches at Jamtha were…\n\nSportstar: Jitesh Sharma continued his rich vein of form, smashing a 17-ball 51 as Baroda defeated Vidarbha by seven wickets to storm into the Syed Mushtaq Ali Trophy final on Friday. The knock marked Jitesh’s third consecutive half-century and extended an impressive run of scores. His…",
+      "article_body": "Cricbuzz: “The timings for the Super League matches of the Syed Mushtaq…”\n\nCricbuzz (additional detail): “The timings for the Super League matches of the Syed Mushtaq…”\n\nSportstar: “Jitesh Sharma continued his rich vein of form, smashing a 17-ball…”\n\nSportstar (additional detail): “Dropped from India's T20I setup earlier this year, Jitesh Sharma is…”",
+      "category": "trending",
+      "published_at": "2026-12-04T08:30:00+00:00",
+      "generated_at": "2026-12-04T08:55:02.196516+00:00",
+      "kind": "digest",
+      "keyword": "jitesh sharma",
+      "score": 89.77,
+      "market": "IN",
+      "sources": [
+        {
+          "title": "Timings revised for SMAT Super League matches",
+          "url": "https://www.cricbuzz.com/cricket-news/141130/timings-revised-for-smat-super-league-matches-cricbuzzcom",
+          "publisher": "Cricbuzz"
+        },
+        {
+          "title": "SMAT: BCCI scraps 9am starts in Nagpur because of dew and dampness",
+          "url": "https://www.cricinfo.com/story/syed-mushtaq-ali-trophy-bcci-scraps-9am-starts-in-nagpur-because-of-dew-and-dampness-1564876",
+          "publisher": "Cricinfo"
+        },
+        {
+          "title": "RCB star Jitesh Sharma smashes 17-ball 51 to power Baroda into SMAT final",
+          "url": "https://sportstar.thehindu.com/cricket/jitesh-sharma-17-ball-51-baroda-vs-vidarbha-smat-final-rcb-ipl/article71776371.ece",
+          "publisher": "Sportstar"
+        }
+      ],
+      "image_url": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1138894/file-photo.jpg",
+      "image_search_title": "",
+      "image_lookup_attempted_at": "2026-12-04T08:58:43.945544+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/445ecc12f8d1db1e2339.jpg"
     }
   ]
 }
