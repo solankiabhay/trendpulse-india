@@ -172,6 +172,32 @@ class ImageLookupTests(unittest.TestCase):
             result = engine.translate_candidate_to_hindi(candidate, {"translate_english_to_hindi": True, "min_title_chars": 12})
         self.assertIsNotNone(result)
         self.assertEqual(result["image_search_title"], candidate["title"])
+        self.assertEqual(result["source_title"], candidate["title"])
+
+    def test_hindi_translation_uses_original_english_title_for_source_matching(self):
+        source_title = "Parliament budget session to begin next week"
+        candidate = {
+            "lang": "hi",
+            "title": "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा",
+            "source_title": source_title,
+            "summary": "",
+            "sources": [{
+                "title": source_title,
+                "url": "https://publisher.example/story",
+                "publisher": "Publisher",
+            }],
+        }
+        page = b"""<html><body>
+        <p>Officials confirmed the Parliament budget session will begin next week and
+        the committee will publish its agenda before the opening day.</p>
+        </body></html>"""
+        hindi = "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा और समिति एजेंडा प्रकाशित करेगी।"
+        with mock.patch.object(engine, "fetch_source_page",
+                               return_value=("https://publisher.example/story", page)), \\
+             mock.patch.object(engine, "translate_to_hindi", return_value=hindi):
+            engine.enrich_candidate_summary(candidate, {**engine.DEFAULTS, "timeout_seconds": 5})
+        self.assertIn("भारतीय संसद", candidate["summary"])
+        self.assertIn("Publisher:", candidate["summary"])
 
 
 class ParsingTests(unittest.TestCase):
