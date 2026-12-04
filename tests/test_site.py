@@ -282,8 +282,8 @@ class HtmlSeo(unittest.TestCase):
             title = "India electric vehicle policy update" if lang == "en" else "भारत इलेक्ट्रिक वाहन नीति अपडेट"
             current = dict(current, id="current-test", title=title, category="business",
                            published_at="2026-12-04T10:00:00+00:00",
-                           sources=[{"publisher": "Publisher A", "title": title + " electric vehicle policy"},
-                                    {"publisher": "Publisher B", "title": title + " electric vehicle policy details"}])
+                           sources=[{"publisher": "Publisher A", "title": title + " electric vehicle policy", "url": "https://publisher-a.example/story"},
+                                    {"publisher": "Publisher B", "title": title + " electric vehicle policy details", "url": "https://publisher-b.example/story"}])
             earlier_title = "India electric vehicle policy announced" if lang == "en" else "भारत इलेक्ट्रिक वाहन नीति की घोषणा"
             earlier = dict(current, id="earlier-test", title=earlier_title,
                            url=f"{lang}/posts/earlier-test.html", published_at="2026-12-03T10:00:00+00:00")
