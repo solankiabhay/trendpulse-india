@@ -682,7 +682,7 @@ main > section[aria-labelledby="archive"] {
 .coverage-panel > h2 { margin-top: 0; }
 .coverage-stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
   gap: .65rem;
   margin: .85rem 0 1.2rem;
 }

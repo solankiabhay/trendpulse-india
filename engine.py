@@ -881,24 +881,37 @@ def source_titles_conflict(left: str, right: str) -> bool:
     return bool(da and db and da != db)
 
 
-def build_evidence_digest(source_evidence, max_sources=5, max_words=45, lang="en"):
-    """Build a clearly attributed extractive digest when no language model is configured.
-
-    Keep each publisher's copied excerpt short; do not pad with invented context.
-    """
+def build_evidence_digest(source_evidence, max_sources=5, max_words=22, lang="en"):
+    """Build a concise, attributed digest with a strict total excerpt budget per publisher."""
     paragraphs = []
+    selected_global = []
     for item in source_evidence[:max_sources]:
         available = [tidy(x) for x in item.get("paragraphs", []) if tidy(x)]
         if not available:
             continue
         publisher = normalize_text(item.get("publisher", "Publisher")) or "Publisher"
-        excerpt = _short_attributed_text(available[0], max_words=max_words)
-        if lang == "hi":
-            excerpt = clean_hindi_excerpt(translate_to_hindi(excerpt))
-        if excerpt:
-            paragraphs.append(f'{publisher}: “{excerpt}”')
+        selected = []
+        for candidate in available:
+            if any(jaccard(tokens(candidate), tokens(previous)) >= 0.58
+                   for previous in selected + selected_global):
+                continue
+            selected.append(candidate)
+            if len(selected) == 2:
+                break
+        if not selected:
+            continue
+        # The total source excerpt remains within max_words, even when two
+        # distinct details are shown. Publisher labels are not source quotations.
+        per_excerpt = max(1, max_words // len(selected))
+        for index, candidate in enumerate(selected):
+            excerpt = _short_attributed_text(candidate, max_words=per_excerpt)
+            if lang == "hi":
+                excerpt = clean_hindi_excerpt(translate_to_hindi(excerpt))
+            if excerpt:
+                label = publisher if index == 0 else f"{publisher} (additional detail)"
+                paragraphs.append(f'{label}: “{excerpt}”')
+                selected_global.append(candidate)
     return "\n\n".join(paragraphs)
-
 
 def generate_ai_article(title, lang, source_evidence):
     """Paid hosted text-generation is intentionally disabled.
@@ -1158,7 +1171,7 @@ T = {
         "coverage": "Coverage from {n} sources: {names}.", "reported_by": "Reported by",
         "feed_summary": "Summary from the source feed", "published": "Published",
         "what_happened": "What happened", "each_source": "What each source reports", "unconfirmed": "What is not confirmed",
-        "coverage_snapshot": "Coverage snapshot", "publisher_count": "Independent publishers", "source_link_count": "Original source links",
+        "coverage_snapshot": "Coverage snapshot", "publisher_count": "Publisher labels", "source_link_count": "Original source links",
         "headline_wording": "Headline wording comparison", "similar_wording": "closely matches the topic wording",
         "different_wording": "uses a different headline angle", "coverage_method": "This comparison checks wording overlap only. It does not establish that publishers independently verified the same facts or agree on every detail.",
         "reader_checklist": "Before you share or act on this story", "check_date": "Open the original reports and check their publication and update times.",
@@ -1204,7 +1217,7 @@ T = {
         "coverage": "{n} स्रोतों की रिपोर्ट: {names}।", "reported_by": "रिपोर्ट करने वाले स्रोत",
         "feed_summary": "स्रोत फ़ीड का सारांश", "published": "प्रकाशित",
         "what_happened": "क्या हुआ", "each_source": "हर स्रोत क्या रिपोर्ट करता है", "unconfirmed": "क्या पुष्टि नहीं हुई है",
-        "coverage_snapshot": "कवरेज की झलक", "publisher_count": "अलग-अलग प्रकाशक", "source_link_count": "मूल स्रोतों के लिंक",
+        "coverage_snapshot": "कवरेज की झलक", "publisher_count": "प्रकाशक लेबल", "source_link_count": "मूल स्रोतों के लिंक",
         "headline_wording": "सुर्खियों की भाषा की तुलना", "similar_wording": "विषय की भाषा से काफ़ी मेल खाती है",
         "different_wording": "सुर्खी में अलग पहलू सामने रखता है", "coverage_method": "यह तुलना केवल शब्दों के मेल पर आधारित है। इससे यह साबित नहीं होता कि प्रकाशकों ने तथ्यों की स्वतंत्र पुष्टि की है या हर विवरण पर सहमत हैं।",
         "reader_checklist": "इस खबर को साझा करने या उस पर कदम उठाने से पहले", "check_date": "मूल रिपोर्ट खोलें और उसके प्रकाशित होने तथा अपडेट होने का समय देखें।",
@@ -2041,32 +2054,90 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
                 active={"all": "home"}.get(scope, scope), app=True)
 
 
+def source_domain_kind(url):
+    """Classify a source URL by its host only; this is a discovery signal, not content verification."""
+    host = host_of(safe_url(url) or "").casefold().split(":")[0].rstrip(".")
+    if not host:
+        return ("", "")
+    if (host.endswith((".gov.in", ".gov", ".nic.in"))
+            or host in {"pib.gov.in", "rbi.org.in", "sebi.gov.in"}):
+        return (host, "public")
+    if host == "nseindia.com" or host.endswith(".nseindia.com") or host == "bseindia.com" or host.endswith(".bseindia.com"):
+        return (host, "exchange")
+    return (host, "publisher")
+
+
 def coverage_snapshot(sources, title, lang):
-    """Summarise source breadth and compare headline wording without claiming fact verification."""
+    """Show source breadth, official-domain links and headline wording without claiming fact verification."""
     L = T[lang]
+    labels = {
+        "en": {
+            "websites": "Distinct source websites",
+            "official": "Public authority / regulator domains",
+            "exchange": "Exchange / market-operator domains",
+            "official_title": "Official-domain links",
+            "exchange_title": "Exchange and market-operator links",
+            "none": "No government, regulator or exchange-domain link was found in this digest. This does not mean an official record does not exist.",
+            "domain_note": "A domain label is a URL-based clue, not proof that the linked page is authentic, current or supports every claim. Publisher count also does not prove independent reporting; syndication may overlap.",
+            "authority": "Public authority / regulator",
+            "market": "Exchange / market operator",
+        },
+        "hi": {
+            "websites": "अलग-अलग स्रोत वेबसाइट",
+            "official": "सरकारी / नियामक डोमेन",
+            "exchange": "एक्सचेंज / बाजार संचालक डोमेन",
+            "official_title": "आधिकारिक डोमेन के लिंक",
+            "exchange_title": "एक्सचेंज और बाजार संचालक के लिंक",
+            "none": "इस डाइजेस्ट में सरकारी, नियामक या एक्सचेंज डोमेन का लिंक नहीं मिला। इसका अर्थ यह नहीं कि आधिकारिक रिकॉर्ड मौजूद नहीं है।",
+            "domain_note": "डोमेन का वर्गीकरण केवल URL पर आधारित संकेत है; यह लिंक किए गए पेज की प्रामाणिकता, नवीनता या हर दावे की पुष्टि नहीं करता। प्रकाशकों की संख्या स्वतंत्र रिपोर्टिंग का प्रमाण नहीं है; सिंडिकेशन में सामग्री साझा हो सकती है।",
+            "authority": "सरकारी / नियामक स्रोत",
+            "market": "एक्सचेंज / बाजार संचालक",
+        },
+    }[lang]
     publishers = {normalize_text(s.get("publisher", "")).casefold()
                   for s in sources if normalize_text(s.get("publisher", ""))}
-    close_count = 0
+    domains = {source_domain_kind(s.get("url", ""))[0] for s in sources}
+    domains.discard("")
+    official = [(s, source_domain_kind(s.get("url", ""))[1]) for s in sources]
+    public_links = [(s, kind) for s, kind in official if kind == "public"]
+    exchange_links = [(s, kind) for s, kind in official if kind == "exchange"]
     different_count = 0
     rows = []
     for source in sources:
         source_title = normalize_text(source.get("title", "")) or normalize_text(source.get("publisher", ""))
         overlap = jaccard(tokens(source_title), tokens(title))
         is_close = overlap >= 0.4
-        close_count += int(is_close)
         different_count += int(not is_close)
         label = L["similar_wording"] if is_close else L["different_wording"]
+        domain, kind = source_domain_kind(source.get("url", ""))
+        origin = labels["authority"] if kind == "public" else labels["market"] if kind == "exchange" else ""
         rows.append(
             f'<li><strong>{esc(normalize_text(source.get("publisher", "Publisher")))}</strong>'
             f'<span class="coverage-wording">{esc(label)}</span>'
-            f'<span class="coverage-headline">{esc(source_title)}</span></li>'
+            f'<span class="coverage-headline">{esc(source_title)}</span>'
+            f'<span class="coverage-domain">{esc(domain)}{(" · " + esc(origin)) if origin else ""}</span></li>'
         )
     stats = (
         f'<div class="coverage-stat"><strong>{len(publishers)}</strong><span>{esc(L["publisher_count"])}</span></div>'
         f'<div class="coverage-stat"><strong>{len(sources)}</strong><span>{esc(L["source_link_count"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{len(domains)}</strong><span>{esc(labels["websites"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{len(public_links) + len(exchange_links)}</strong><span>{esc(labels["official"])}</span></div>'
         f'<div class="coverage-stat"><strong>{different_count}</strong><span>{esc(L["different_wording"])}</span></div>'
     )
     rows_html = "".join(rows)
+    official_html = ""
+    if public_links:
+        official_html += f'<h3>{esc(labels["official_title"])}</h3><ul class="coverage-source-list">' + "".join(
+            f'<li><strong>{esc(normalize_text(s.get("publisher", "Source")))}</strong>: '
+            f'<a href="{esc(safe_url(s.get("url", "")) or "")}" rel="noopener noreferrer">{esc(normalize_text(s.get("title", "")) or esc(source_domain_kind(s.get("url", ""))[0]))}</a></li>'
+            for s, _ in public_links) + "</ul>"
+    if exchange_links:
+        official_html += f'<h3>{esc(labels["exchange_title"])}</h3><ul class="coverage-source-list">' + "".join(
+            f'<li><strong>{esc(normalize_text(s.get("publisher", "Source")))}</strong>: '
+            f'<a href="{esc(safe_url(s.get("url", "")) or "")}" rel="noopener noreferrer">{esc(normalize_text(s.get("title", "")) or esc(source_domain_kind(s.get("url", ""))[0]))}</a></li>'
+            for s, _ in exchange_links) + "</ul>"
+    if not official_html:
+        official_html = f'<p class="coverage-method">{esc(labels["none"])}</p>'
     checklist = (
         f'<aside class="reader-checklist"><h3>{esc(L["reader_checklist"])}</h3><ul>'
         f'<li>{esc(L["check_date"])}</li><li>{esc(L["check_primary"])}</li>'
@@ -2077,7 +2148,9 @@ def coverage_snapshot(sources, title, lang):
         f'<h2 id="coverage-title">{esc(L["coverage_snapshot"])}</h2>'
         f'<div class="coverage-stats">{stats}</div>'
         f'<h3>{esc(L["headline_wording"])}</h3><ul class="coverage-source-list">{rows_html}</ul>'
-        f'<p class="coverage-method">{esc(L["coverage_method"])}</p></section>{checklist}'
+        f'<p class="coverage-method">{esc(L["coverage_method"])}</p>'
+        f'<h3>{esc(labels["official_title"])}</h3>{official_html}'
+        f'<p class="coverage-method">{esc(labels["domain_note"])}</p></section>{checklist}'
     )
 
 
