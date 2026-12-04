@@ -223,13 +223,13 @@ class MarketPages(unittest.TestCase):
             row["date"] = "2026-12-03"
         engine.update_market(d, CFG, market_fetcher(later))
         engine.update_market(d, CFG, market_fetcher(later))  # same day twice must not duplicate
-        doc = json.loads((d / "market.json").read_text())
+        doc = json.loads((d / engine.MARKET_FILE).read_text())
         self.assertEqual([r["date"] for r in doc["series"]["XAU.24K.INR.G"]], ["2026-12-02", "2026-12-03"])
         self.assertEqual(doc["provider_status"], "ok")
         def boom(url): raise OSError("network down")
         self.assertEqual(engine.update_market(d, CFG, boom), 0)
         self.assertEqual(engine.update_market(d, CFG, lambda u: b"not json"), 0)
-        self.assertEqual(len(json.loads((d / "market.json").read_text())["series"]["XAU.24K.INR.G"]), 2)
+        self.assertEqual(len(json.loads((d / engine.MARKET_FILE).read_text())["series"]["XAU.24K.INR.G"]), 2)
 
     def test_pages_without_data_are_noindex_hub_only(self):
         files = engine.market_pages(CFG, {"series": {}}, POSTS)

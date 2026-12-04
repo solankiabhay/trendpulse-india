@@ -6,7 +6,7 @@
 - New: unique home/language metadata, original article descriptions, `summary_large_image` with a branded fallback image, author and RSS discovery metadata.
 - New: `Organization`/`WebSite` schema, `Article` (instead of `NewsArticle`) with author, publisher logo, url, second-precision dates and a real two-level breadcrumb.
 - New: `en/feed.xml`, `hi/feed.xml`; sitemap `lastmod` on listing pages.
-- New: static market reference-rate pages and `market.json` (free provider, fetched during the normal run).
+- New: static market reference-rate pages and `en/market-data.json` (free provider, fetched during the normal run; stored under `en/` so the existing workflow commits it).
 - Tests: 28 new SEO tests; the test helper no longer leaks a full copy of `assets/` per test into `/tmp`.
 
 # Release 1.2.0

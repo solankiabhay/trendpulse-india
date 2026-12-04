@@ -1390,6 +1390,8 @@ def canon_path(path: str) -> str:
     return "" if path == "index.html" else (path[:-10] if path.endswith("/index.html") else path)
 
 
+# Stored under en/ because the Auto Blog workflow already commits that folder, so history survives between runs.
+MARKET_FILE = "en/market-data.json"
 DEFAULT_SOCIAL_IMAGE = "assets/og-default.png"   # 1200x630, used when a page has no article image
 LOGO_IMAGE = "assets/logo.png"                   # 512x512, referenced by Organization schema
 
@@ -1614,7 +1616,7 @@ def market_observations(payload) -> dict:
 
 
 def update_market(root, cfg, fetcher, now=None) -> int:
-    """Fetch the daily reference rates (free, no key) and merge them into market.json. Never raises."""
+    """Fetch the daily reference rates (free, no key) and merge them into en/market-data.json. Never raises."""
     if not cfg.get("market_enabled", True):
         return 0
     root = Path(root)
@@ -1634,7 +1636,8 @@ def update_market(root, cfg, fetcher, now=None) -> int:
     if not observed:
         log.warning("market data update: no publishable observations")
         return 0
-    doc = load_market(root / "market.json")
+    (root / MARKET_FILE).parent.mkdir(parents=True, exist_ok=True)
+    doc = load_market(root / MARKET_FILE)
     for inst, obs in observed.items():
         series = [r for r in doc["series"].get(inst, []) if isinstance(r, dict) and r.get("date") != obs["date"]]
         series.append(obs)
@@ -1642,7 +1645,7 @@ def update_market(root, cfg, fetcher, now=None) -> int:
         doc["series"][inst] = series[-MARKET_MAX_HISTORY:]
     doc["provider_status"] = status
     doc["updated"] = (now or datetime.now(timezone.utc)).replace(microsecond=0).isoformat()
-    write_json(root / "market.json", doc)
+    write_json(root / MARKET_FILE, doc)
     return len(observed)
 
 
@@ -2130,7 +2133,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
                                [("en", f"en/{pg}.html"), ("hi", f"hi/{pg}.html")], active="about" if pg == "about" else "")
     for p in posts:
         files[p["url"]] = article_page(cfg, p, posts)
-    market = load_market(Path(root) / "market.json")
+    market = load_market(Path(root) / MARKET_FILE)
     market_files = market_pages(cfg, market, posts, now)
     files.update(market_files)
     has_market = any(market["series"].get(i) for i in MARKET_IDS)
