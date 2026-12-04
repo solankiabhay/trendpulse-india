@@ -68,6 +68,25 @@ def fetcher_for(mapping):
 
 
 
+class PremiumHomepageTests(unittest.TestCase):
+    def test_homepage_has_editorial_hero_and_edition_links(self):
+        cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        rendered = engine.list_page(cfg, "all", [], "", now=NOW)
+        self.assertIn('class="hero hero-home"', rendered)
+        self.assertIn("INDIA FIRST", rendered)
+        self.assertIn("GLOBAL PERSPECTIVE", rendered)
+        self.assertIn('class="hero-cta hero-cta-primary"', rendered)
+        self.assertIn('href="hi/index.html"', rendered)
+        self.assertIn("Original source links", rendered)
+
+    def test_hindi_homepage_uses_hindi_hero_copy(self):
+        cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        rendered = engine.list_page(cfg, "hi", [], "hi/index.html", now=NOW)
+        self.assertIn("भारत में क्या चर्चा में है", rendered)
+        self.assertIn("हिंदी संस्करण", rendered)
+        self.assertIn("मूल स्रोतों के लिंक", rendered)
+
+
 class ImageLookupTests(unittest.TestCase):
     def test_hindi_missing_image_gets_unique_branded_svg_fallback(self):
         root = make_root()
