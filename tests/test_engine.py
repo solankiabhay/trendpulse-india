@@ -196,6 +196,18 @@ class ImageLookupTests(unittest.TestCase):
         native.pop("image_search_title", None)
         self.assertNotIn("मशीन अनुवाद", engine.card(native, "../"))
 
+    def test_hindi_script_headline_from_english_feed_is_not_retranslated(self):
+        candidate = {
+            "lang": "en",
+            "title": "गंगासागर तक पहुंचेगी ट्रेन, काकद्वीप से बनेगी नई रेल लाइन",
+            "summary": "यह खबर पहले से हिंदी में है और इसे दोबारा अनुवाद नहीं करना चाहिए।",
+        }
+        with mock.patch.object(engine, "translate_to_hindi") as translate:
+            result = engine.translate_candidate_to_hindi(
+                candidate, {"translate_english_to_hindi": True, "min_title_chars": 12})
+        self.assertIsNone(result)
+        translate.assert_not_called()
+
     def test_translated_hindi_candidate_accepts_mixed_teaser_for_enrichment(self):
         candidate = {
             "lang": "en",
