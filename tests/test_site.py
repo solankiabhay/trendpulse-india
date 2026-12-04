@@ -40,11 +40,15 @@ class ProjectFiles(unittest.TestCase):
         self.assertTrue(engine.source_titles_conflict("Oman vs Nepal on 13 October 2026", "Oman v Nepal on October 19, 2026"))
         self.assertFalse(engine.source_titles_conflict("Oman vs Nepal", "Nepal vs Oman"))
 
-    def test_evidence_digest_keeps_more_verified_source_context(self):
-        text = " ".join(["Nepal defeated Oman by 113 runs after scoring 263 runs in fifty overs."] * 8)
-        digest = engine.build_evidence_digest([{"publisher": "Scorecard", "paragraphs": [text]}])
-        self.assertGreater(len(digest.split()), 25)
-        self.assertLessEqual(len(digest.split()), 50)
+    def test_evidence_digest_respects_total_excerpt_word_budget_per_publisher(self):
+        evidence = [{"publisher": "Scorecard", "paragraphs": [
+            "Nepal defeated Oman by 113 runs after scoring 263 runs in fifty overs.",
+            "Oman were bowled out during the chase after losing early wickets."
+        ]}]
+        digest = engine.build_evidence_digest(evidence, max_words=22)
+        excerpts = [part.split(": ", 1)[1].strip("“”") for part in digest.split("\\n\\n")]
+        self.assertEqual(len(excerpts), 2)
+        self.assertLessEqual(sum(len(part.split()) for part in excerpts), 22)
 
     def test_hindi_content_language_detector_flags_english_digest(self):
         self.assertTrue(engine.content_language_needs_refresh("The court announced its decision in London today.", "hi"))
@@ -276,6 +280,24 @@ class HtmlSeo(unittest.TestCase):
         graph = json.loads(match.group(1))["@graph"]
         article = next(item for item in graph if item.get("@type") == "Article")
         self.assertIn(image_url, article["image"])
+
+    def test_coverage_snapshot_identifies_official_domains_without_overclaiming(self):
+        sources = [
+            {"publisher": "PIB", "title": "Ministry announces policy", "url": "https://pib.gov.in/PressReleasePage.aspx"},
+            {"publisher": "Reuters", "title": "Policy announcement explained", "url": "https://www.reuters.com/world/india/example/"},
+            {"publisher": "NSE", "title": "Exchange circular", "url": "https://www.nseindia.com/circulars"},
+        ]
+        page = engine.coverage_snapshot(sources, "Ministry announces policy", "en")
+        self.assertIn("Public authority / regulator", page)
+        self.assertIn("Exchange / market operator", page)
+        self.assertIn("Distinct source websites", page)
+        self.assertIn("not proof that the linked page is authentic", page)
+        self.assertIn("pib.gov.in", page)
+
+    def test_coverage_snapshot_discloses_when_no_official_domain_is_linked(self):
+        sources = [{"publisher": "News Desk", "title": "City update", "url": "https://example.com/news"}]
+        page = engine.coverage_snapshot(sources, "City update", "en")
+        self.assertIn("No government, regulator or exchange-domain link was found", page)
 
     def test_article_has_source_coverage_analysis_and_reader_checklist_in_both_languages(self):
         posts = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
