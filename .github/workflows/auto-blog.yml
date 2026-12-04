@@ -31,6 +31,10 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Sync queued run to latest branch state
+        run: |
+          git fetch origin "$GITHUB_REF_NAME"
+          git reset --hard "origin/$GITHUB_REF_NAME"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -105,15 +109,25 @@ jobs:
           # A source-code/config push should also run collection once so the fix
           # is visible immediately; scheduled runs continue to refresh every 2 hours.
           python engine.py
-      - name: Commit changes
+      - name: Commit changes with race-safe retry
         run: |
           git config user.name "trendpulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml robots.txt assets/news-images/
-          if git diff --cached --quiet; then
-            echo "No content changes."
-          else
+          for attempt in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+            python engine.py
+            git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml robots.txt assets/news-images/
+            if git diff --cached --quiet; then
+              echo "No content changes to publish."
+              exit 0
+            fi
             git commit -m "chore: update content [skip ci]"
-            git pull --rebase origin "$GITHUB_REF_NAME"
-            git push origin "HEAD:$GITHUB_REF_NAME"
-          fi
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              echo "Content published successfully on attempt $attempt."
+              exit 0
+            fi
+            echo "Push race on attempt $attempt; refreshing and regenerating from latest branch."
+          done
+          echo "Unable to publish after 3 fresh-generation attempts."
+          exit 1
