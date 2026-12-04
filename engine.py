@@ -1991,7 +1991,22 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
     if archive_items:
         archive = (f'<section aria-labelledby="archive"><h2 id="archive">{esc(L["archive"])}</h2>'
                    f'<div class="grid">' + "".join(card(p, up) for p in archive_items) + "</div></section>")
-    hero = f'<h1 class="sr">{esc(cfg["site_name"])}</h1>' if scope in ("all", "en", "hi") else f'<section class="hero"><h1>{esc(L["hero_title"])}</h1><p>{esc(L["hero_text"])}</p></section>'
+    hero = (
+        f'<section class="hero hero-home" aria-labelledby="home-hero-title">'
+        f'<div class="hero-copy"><p class="hero-eyebrow">INDIA FIRST <span aria-hidden="true">·</span> GLOBAL PERSPECTIVE</p>'
+        f'<h1 id="home-hero-title">{esc(L["hero_title"])}</h1>'
+        f'<p class="hero-lead">{esc(L["hero_text"])}</p>'
+        f'<div class="hero-actions"><a class="hero-cta hero-cta-primary" href="{up}{("hi" if lang == "hi" else "en")}/index.html">{esc("ताज़ा खबरें पढ़ें" if lang == "hi" else "Explore the latest")}</a>'
+        f'<a class="hero-cta hero-cta-secondary" href="{up}{("en" if lang == "hi" else "hi")}/index.html">{esc("English edition" if lang == "hi" else "हिंदी संस्करण")}</a></div>'
+        f'<p class="hero-proof"><span>✓</span> {esc("मूल स्रोतों के लिंक" if lang == "hi" else "Original source links")} <span aria-hidden="true">·</span> {esc("अंग्रेज़ी और हिंदी" if lang == "hi" else "English and Hindi")} <span aria-hidden="true">·</span> {esc("नियमित अपडेट" if lang == "hi" else "Scheduled updates")}</p></div>'
+        f'<div class="hero-aside" aria-label="{esc("TrendPulse की विशेषताएँ" if lang == "hi" else "What TrendPulse offers")}">'
+        f'<div class="hero-feature"><span class="hero-feature-index">01</span><div><strong>{esc("भारत पर फोकस" if lang == "hi" else "India at the core")}</strong><small>{esc("स्थानीय खबरें और संदर्भ" if lang == "hi" else "Local stories and context")}</small></div></div>'
+        f'<div class="hero-feature"><span class="hero-feature-index">02</span><div><strong>{esc("दुनिया की नज़र" if lang == "hi" else "A wider world view")}</strong><small>{esc("चुनिंदा वैश्विक कवरेज" if lang == "hi" else "Selected global coverage")}</small></div></div>'
+        f'<div class="hero-feature"><span class="hero-feature-index">03</span><div><strong>{esc("स्रोतों के साथ" if lang == "hi" else "Sources attached")}</strong><small>{esc("मूल रिपोर्ट तक पहुँच" if lang == "hi" else "Read the original reporting")}</small></div></div>'
+        f'</div></section>'
+        if scope in ("all", "en", "hi") else
+        f'<section class="hero"><h1>{esc(L["hero_title"])}</h1><p>{esc(L["hero_text"])}</p></section>'
+    )
     market_snapshot = ""
     if scope in ("all", "en", "hi"):
         # One shared ticker is rendered on the root, English and Hindi homepages.
