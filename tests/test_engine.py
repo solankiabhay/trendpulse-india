@@ -441,7 +441,13 @@ class PipelineTests(unittest.TestCase):
         self.assertTrue(any(i["lang"] == "hi" and i["machine_translated"] for i in review))
         hindi_item = next(i for i in review if i["lang"] == "hi")
         self.assertIn("machine_translation_review", hindi_item["reasons"])
-        self.assertEqual(hindi_item["source_title"], GOOD_EN and engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]["title"])
+        original_title = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]["title"]
+        self.assertEqual(hindi_item["source_title"], original_title)
+
+        approved = engine.approve(self.root, hindi_item["id"], now=NOW)
+        self.assertTrue(approved["machine_translated"])
+        self.assertEqual(approved["market"], "IN")
+        self.assertEqual(approved["source_title"], original_title)
 
     def test_end_to_end_pipeline(self):
         s = self.run_()
