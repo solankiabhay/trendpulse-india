@@ -262,6 +262,19 @@ class HtmlSeo(unittest.TestCase):
         article = next(item for item in graph if item.get("@type") == "Article")
         self.assertIn(image_url, article["image"])
 
+    def test_article_has_source_coverage_analysis_and_reader_checklist_in_both_languages(self):
+        posts = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
+        for lang in ("en", "hi"):
+            post = next(p for p in posts if p.get("lang") == lang and len(p.get("sources", [])) >= 2)
+            html = engine.article_page(self.cfg, post, posts)
+            self.assertIn('class="coverage-panel"', html)
+            self.assertIn('class="coverage-stats"', html)
+            self.assertIn(engine.T[lang]["publisher_count"], html)
+            self.assertIn(engine.T[lang]["headline_wording"], html)
+            self.assertIn(engine.T[lang]["coverage_method"], html)
+            self.assertIn('class="reader-checklist"', html)
+            self.assertIn(engine.T[lang]["check_independent"], html)
+
     def test_card_images_reserve_space_and_prioritize_only_featured_image(self):
         post = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
         post = next(p for p in post if p.get("image_path"))
