@@ -2,11 +2,11 @@
 
 Bilingual (English / हिंदी) trending-topics site. A Python pipeline reads public RSS feeds, applies a
 content-quality gate, and writes **source-linked digests** as static HTML. Hosted on GitHub Pages;
-GitHub Actions runs the pipeline every two hours. The workflow installs a free offline Argos English→Hindi
-model and can create clearly labelled machine-translated Hindi editions of qualifying English stories,
-including stories discovered in the US, UK, Canada, Australia and UAE trend feeds. Hindi editions retain
-the original publisher links and must pass the same date, source, relevance and language checks; translation
-does not bypass the quality gate. The site labels these editions so readers can distinguish them from native Hindi coverage.
+GitHub Actions runs the pipeline every two hours. The workflow can use a free offline Argos English→Hindi
+model to prepare Hindi editions of stories discovered in India and international feeds. Because machine
+translation can distort names, context or meaning, translated editions are now held in the manual review
+queue and are never auto-published. Native Hindi feed stories continue through the normal publication
+quality gate. Reviewers see the original English headline and source links alongside the translated draft.
 No paid translation API or database is required. For local runs, install requirements-translation.txt
 to enable the same offline translation.
 
@@ -68,7 +68,12 @@ available, flags single-publisher topics, and flags sources whose wording differ
 or an optional LLM/human step, which this release does not include.
 
 Topics rejected *only* for being too thin (fewer than 2 publishers and little summary text) are saved in `review.json`
-instead of being dropped. Entries expire after 7 days; the pipeline adds at most 20 new review items per run and caps the saved queue at 100 items, so noisy feeds cannot grow it without bound. To publish one after checking its sources yourself:
+instead of being dropped. Machine-translated Hindi drafts are also saved there with the reason
+`machine_translation_review`; they are not published until a person checks the Hindi wording against the
+original headline and source reports. The review record retains the original English headline, market and
+translation disclosure when approved. Entries expire after 7 days; the pipeline adds at most 20 new review
+items per run and caps the saved queue at 100 items, so noisy feeds cannot grow it without bound. To publish
+one after checking its sources yourself:
 ```
 python engine.py --list-review
 python engine.py --approve en-1234567890
@@ -95,11 +100,11 @@ git add -A && git commit -m "Approve reviewed topic" && git push
 - Rejected: misleading/clickbait titles, rumours/unconfirmed wording, no valid source URL, missing or old (>72 h) date, wrong language, fewer than 2 publishers *and* thin summary, near-duplicates (title similarity ≥ 0.6, or same id).
 - At most 8 new posts per run (`max_new_posts_per_run` in the current `config.json`). The pipeline checks up to 10 candidates against their original sources (`max_enrich_candidates_per_run`) to find enough substantive stories without relaxing the quality gate. Existing summaries are refreshed for at most 10 posts per run (`max_refresh_attempts_per_run`) so source checks cannot monopolize a scheduled run. Skipping beats publishing weak content.
 - Write order: pages → `posts.json` → `published.json`. A crash never marks content published that isn't saved; rerunning is idempotent.
-- Hindi pages prefer Hindi feeds (`hl=hi`). When source excerpts are English, the workflow attempts local English→Hindi translation with the open-source Argos model; the model is cached between runs. If model download/translation fails, English-only excerpts are omitted rather than mislabelled as Hindi. English and Hindi news articles remain separate (no hreflang between them); only section/info pages are paired.
+- Hindi pages prefer native Hindi feeds (`hl=hi`). The optional Argos model may prepare English-to-Hindi drafts, but those drafts are held for human review because language-script checks alone cannot verify translation accuracy. Reviewers must compare names, numbers, claims and context with the original sources before approval. English and Hindi news articles remain separate (no hreflang between them); only section/info pages are paired.
 
 ## Status: what is verified where
 - **A. Automated tests:** CI checks Python compilation, JavaScript syntax, unit/integration tests, static HTML/link checks, and generated-file consistency. Test counts change as coverage grows; use the latest GitHub Actions run to confirm the current revision.
-- **B. Hindi translation:** optional local Argos English→Hindi translation is attempted when the model is available. It requires no paid translation API key; if unavailable, English-only excerpts should be omitted rather than presented as Hindi. Check the latest Auto Blog logs to confirm model installation and translation for that run.
+- **B. Hindi translation:** optional local Argos English→Hindi drafts are held for human review, not auto-published. This is intentional: a Devanagari-script check cannot guarantee that a translation preserves the original meaning. Native Hindi RSS stories remain eligible for publication under the normal quality checks.
 - **C. Deployment:** check the latest [GitHub Pages deployment run](https://github.com/solankiabhay/trendpulse-india/actions/workflows/pages-build-deployment) after content-refresh commits to confirm the live site has the newest generated files.
 - **D. Needs domain/DNS:** only if you use a custom domain.
 - **E. Needs external credentials:** none. (AdSense later needs your own account; update the Privacy Policy before enabling ads or analytics.)
