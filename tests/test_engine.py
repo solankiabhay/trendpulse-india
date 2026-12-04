@@ -1314,6 +1314,23 @@ class EntertainmentFeedConfigTests(unittest.TestCase):
 
 
 class GlobalTrendDiscoveryTests(unittest.TestCase):
+    def test_candidates_are_interleaved_by_market_before_enrichment(self):
+        candidates = [
+            {"market": "IN", "lang": "en", "score": 100, "title": "India 1"},
+            {"market": "IN", "lang": "en", "score": 90, "title": "India 2"},
+            {"market": "US", "lang": "en", "score": 60, "title": "US 1"},
+            {"market": "GB", "lang": "en", "score": 50, "title": "GB 1"},
+            {"market": "IN", "lang": "hi", "score": 95, "title": "India Hindi"},
+            {"market": "CA", "lang": "en", "score": 40, "title": "Canada 1"},
+        ]
+        ordered = engine.balanced_candidates(candidates)
+        self.assertEqual(
+            [item["title"] for item in ordered[:5]],
+            ["India Hindi", "India 1", "US 1", "GB 1", "Canada 1"],
+        )
+        self.assertEqual(len(ordered), len(candidates))
+
+
     def test_global_google_trends_feeds_cover_target_markets(self):
         cfg = engine.load_config(ROOT / "config.json")
         feeds = {feed.get("market"): feed for feed in cfg["feeds"] if feed.get("name", "").startswith("Google Trends ")}
