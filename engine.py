@@ -1054,9 +1054,21 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
     parts.extend(additions)
     combined = []
     for part in parts:
-        if part and not any(part.casefold() in old.casefold() or old.casefold() in part.casefold()
-                            for old in combined):
+        if not part:
+            continue
+        # Compare the excerpt body separately from its publisher prefix. If a
+        # source-attributed excerpt repeats the feed teaser, keep the attributed
+        # version rather than silently discarding the publisher label.
+        part_body = re.sub(r"^[^:]{2,100}:\\s*", "", part).casefold()
+        duplicate_index = next((
+            index for index, old in enumerate(combined)
+            if re.sub(r"^[^:]{2,100}:\\s*", "", old).casefold() == part_body
+        ), None)
+        if duplicate_index is None:
             combined.append(part)
+        elif re.match(r"^[^:]{2,100}:\\s*", part) and not re.match(
+                r"^[^:]{2,100}:\\s*", combined[duplicate_index]):
+            combined[duplicate_index] = part
     if not combined and c.get("lang") == "hi":
         # If source pages block extraction, translate source headlines with attribution.
         for source in sources[:5]:
