@@ -193,7 +193,7 @@ class ImageLookupTests(unittest.TestCase):
         </body></html>"""
         hindi = "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा और समिति एजेंडा प्रकाशित करेगी।"
         with mock.patch.object(engine, "fetch_source_page",
-                               return_value=("https://publisher.example/story", page)), \\
+                               return_value=("https://publisher.example/story", page)), \
              mock.patch.object(engine, "translate_to_hindi", return_value=hindi):
             engine.enrich_candidate_summary(candidate, {**engine.DEFAULTS, "timeout_seconds": 5})
         self.assertIn("भारतीय संसद", candidate["summary"])
