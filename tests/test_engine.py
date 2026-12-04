@@ -413,6 +413,36 @@ class PipelineTests(unittest.TestCase):
 
     def run_(self, fx=None, **kw): return engine.run(self.root, fetcher=fx or self.fx, now=NOW, **kw)
 
+    def test_machine_translated_hindi_candidate_requires_human_review(self):
+        cfg = json.loads((self.root / "config.json").read_text(encoding="utf-8"))
+        cfg["translate_english_to_hindi"] = True
+        cfg["feeds"] = [FEED_EN]
+        (self.root / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        hindi_title = "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा"
+        hindi_summary = "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा और अधिकारियों ने कार्यक्रम की घोषणा की है। " * 4
+
+        def translated(candidate, config):
+            result = dict(candidate)
+            result.update({
+                "lang": "hi", "title": hindi_title, "summary": hindi_summary,
+                "machine_translated": True, "translated_from": "en",
+                "source_title": candidate["title"], "image_search_title": candidate["title"],
+            })
+            return result
+
+        fx = fetcher_for({FEED_EN["url"]: rss([GOOD_EN])})
+        with mock.patch.object(engine, "translate_candidate_to_hindi", side_effect=translated):
+            stats = self.run_(fx)
+
+        posts = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
+        review = json.loads((self.root / "review.json").read_text(encoding="utf-8"))["items"]
+        self.assertEqual([p["lang"] for p in posts], ["en"])
+        self.assertEqual(len(stats["published"]), 1)
+        self.assertTrue(any(i["lang"] == "hi" and i["machine_translated"] for i in review))
+        hindi_item = next(i for i in review if i["lang"] == "hi")
+        self.assertIn("machine_translation_review", hindi_item["reasons"])
+        self.assertEqual(hindi_item["source_title"], GOOD_EN and engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]["title"])
+
     def test_end_to_end_pipeline(self):
         s = self.run_()
         self.assertEqual(len(s["published"]), 2)
