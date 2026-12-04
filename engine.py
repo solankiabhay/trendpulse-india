@@ -395,17 +395,26 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
 
 
 def balanced_candidates(candidates):
-    """Interleave Hindi and English candidates so one language cannot starve the other."""
-    groups = {
-        lang: sorted((c for c in candidates if c.get("lang") == lang),
-                     key=lambda c: c.get("score", 0), reverse=True)
-        for lang in ("hi", "en")
-    }
+    """Interleave candidates by market, then language, while ranking within each market."""
+    markets = ("IN", "US", "GB", "CA", "AU", "AE")
+    grouped = {}
+    for candidate in candidates:
+        market = candidate.get("market", "IN")
+        lang = candidate.get("lang", "en")
+        grouped.setdefault(market, {}).setdefault(lang, []).append(candidate)
+    for language_groups in grouped.values():
+        for language in language_groups:
+            language_groups[language].sort(
+                key=lambda candidate: candidate.get("score", 0), reverse=True
+            )
+    market_order = list(markets) + sorted(m for m in grouped if m not in markets)
     ordered = []
-    while groups["hi"] or groups["en"]:
-        for lang in ("hi", "en"):
-            if groups[lang]:
-                ordered.append(groups[lang].pop(0))
+    while any(items for languages in grouped.values() for items in languages.values()):
+        for market in market_order:
+            languages = grouped.get(market, {})
+            for language in ("hi", "en"):
+                if languages.get(language):
+                    ordered.append(languages[language].pop(0))
     return ordered
 
 
@@ -2727,7 +2736,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
-             "errors": 0, "all_feeds_failed": False}
+             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}}
     new_posts, queue = [], []
     if not render_only and not refresh_only:
         cands = collect(cfg, fetcher, stats)
@@ -2745,6 +2754,9 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         cands.extend(translated)
         stats["translated_hindi_candidates"] = len(translated)
         stats["candidates"] = len(cands)
+        for candidate in cands:
+            market = candidate.get("market", "IN")
+            stats["candidate_markets"][market] = stats["candidate_markets"].get(market, 0) + 1
         if not stats["all_feeds_failed"]:
             for c in cands:
                 c["score"] = score(c, cfg, now)
@@ -2771,6 +2783,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                     if not valid_post(post):
                         stats["rejected"].append({"title": c["title"], "reasons": ["invalid_generated_post"]}); continue
                     new_posts.append(post)
+                    market = post.get("market", "IN")
+                    stats["published_markets"][market] = stats["published_markets"].get(market, 0) + 1
                     known.append({"id": post["id"], "lang": post["lang"], "title": post["title"]})
                 except Exception as e:  # isolate failures to this one topic
                     stats["errors"] += 1
