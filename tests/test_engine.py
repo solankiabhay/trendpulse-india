@@ -1144,6 +1144,38 @@ class LanguageAndUnpublishTests(unittest.TestCase):
         self.assertTrue(engine.language_ok("en", "IND vs WI 2026/27, 5th T20I Match Preview")); self.assertTrue(engine.language_ok("hi", "BCCI नहीं, खुद खर्च उठाएंगे शुभमन गिल"))
         self.assertFalse(engine.language_ok("en", "संसद का बजट सत्र")); self.assertFalse(engine.language_ok("hi", "Budget session next week"))
 
+    def test_purge_unreviewed_machine_translations_backs_up_and_removes_pages(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        good = {
+            "id": "hi-1111111111", "lang": "hi", "slug": "1111111111",
+            "url": "hi/posts/1111111111.html", "title": "खेल में भारत की जीत",
+            "summary": "परीक्षण", "source_summary": "परीक्षण", "article_body": "",
+            "category": "india", "published_at": NOW.isoformat(), "generated_at": NOW.isoformat(),
+            "kind": "digest", "keyword": "भारत", "score": 80, "market": "IN",
+            "sources": [{"title": "भारत की जीत", "url": "https://news.example/story", "publisher": "Example"}],
+            "machine_translated": True, "translated_from": "en", "translation_reviewed": False,
+        }
+        reviewed = {**good, "id": "hi-2222222222", "slug": "2222222222",
+                    "url": "hi/posts/2222222222.html", "translation_reviewed": True}
+        native = {**good, "id": "hi-3333333333", "slug": "3333333333",
+                  "url": "hi/posts/3333333333.html", "machine_translated": False,
+                  "translated_from": "", "translation_reviewed": False}
+        for post in (good, reviewed, native):
+            (root / post["url"]).parent.mkdir(parents=True, exist_ok=True)
+            (root / post["url"]).write_text("generated", encoding="utf-8")
+        engine.write_json(root / "posts.json", {"version": 1, "posts": [good, reviewed, native]})
+        removed = engine.purge_unreviewed_translations(root)
+        self.assertEqual([p["id"] for p in removed], ["hi-1111111111"])
+        left = engine.load_posts(root / "posts.json")["posts"]
+        self.assertEqual({p["id"] for p in left}, {"hi-2222222222", "hi-3333333333"})
+        backup = engine.load_json(root / "unpublished.json", {"version": 1, "items": []})["items"]
+        self.assertEqual(backup[0]["unpublish_reason"], "unreviewed_machine_translation")
+        self.assertFalse((root / good["url"]).exists())
+        self.assertTrue((root / reviewed["url"]).exists())
+        self.assertTrue((root / native["url"]).exists())
+        self.assertEqual(engine.purge_unreviewed_translations(root), [])
+
     def test_unpublish_backs_up_removes_and_prevents_regeneration(self):
         root = make_root(); fx = fetcher_for({FEED_EN["url"]: rss([GOOD_EN]), FEED_HI["url"]: rss([GOOD_HI])})
         engine.run(root, fetcher=fx, now=NOW)
