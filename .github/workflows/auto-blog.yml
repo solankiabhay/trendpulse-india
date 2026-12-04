@@ -94,6 +94,8 @@ jobs:
           IDS: ${{ github.event.inputs.unpublish_ids }}
         run: |
           for id in $IDS; do python engine.py --unpublish "$id"; done
+      - name: Remove unreviewed machine-translated editions
+        run: python engine.py --purge-unreviewed-translations
       - name: Regenerate pages from stored posts
         run: python engine.py --render-only
       - name: Run tests
