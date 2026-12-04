@@ -2,7 +2,12 @@
 
 Bilingual (English / हिंदी) trending-topics site. A Python pipeline reads public RSS feeds, applies a
 content-quality gate, and writes **source-linked digests** as static HTML. Hosted on GitHub Pages;
-GitHub Actions runs the pipeline every two hours. Hindi summaries can use the optional local Argos English→Hindi model; no paid translation API or database is required.
+GitHub Actions runs the pipeline every two hours. The workflow installs a free offline Argos English→Hindi
+model and can create Hindi editions of qualifying English stories, including stories discovered in the
+US, UK, Canada, Australia and UAE trend feeds. Hindi editions retain the original publisher links and
+must pass the same date, source, relevance and language checks; translation does not bypass the quality gate.
+No paid translation API or database is required. For local runs, install requirements-translation.txt
+to enable the same offline translation.
 
 **What the articles are:** automatic digests of headlines and feed summaries, each linking to the original
 publishers. They are not original reporting and are labelled as unverified on every page. The pipeline never
