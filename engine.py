@@ -380,8 +380,7 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
     # Headline translation must be clearly Hindi; a mixed feed teaser can be
     # improved by source enrichment, which translates matched publisher evidence too.
     if (not title or deva_ratio(title) < 0.40 or len(title) < cfg["min_title_chars"]
-            or len(title) > 160 or not candidate.get("sources")
-            or (summary and deva_ratio(summary) < 0.20)):
+            or len(title) > 160 or (summary and deva_ratio(summary) < 0.20)):
         return None
     translated = dict(candidate)
     translated["lang"] = "hi"
