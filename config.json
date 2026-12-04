@@ -159,6 +159,34 @@
       "lang": "hi",
       "category": "gaming",
       "weight": 0
+    },
+    {
+      "name": "Google News Bollywood & Indian cinema (en)",
+      "url": "https://news.google.com/rss/search?q=Bollywood%20OR%20%22Indian%20cinema%22%20OR%20%22Hindi%20film%22&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "entertainment",
+      "weight": 4
+    },
+    {
+      "name": "Google News OTT, movies & streaming (en)",
+      "url": "https://news.google.com/rss/search?q=OTT%20OR%20movie%20OR%20film%20OR%20streaming%20OR%20music%20India&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "entertainment",
+      "weight": 3
+    },
+    {
+      "name": "Google News Bollywood & Indian cinema (hi)",
+      "url": "https://news.google.com/rss/search?q=बॉलीवुड%20OR%20फिल्म%20OR%20भारतीय%20सिनेमा&hl=hi&gl=IN&ceid=IN:hi",
+      "lang": "hi",
+      "category": "entertainment",
+      "weight": 4
+    },
+    {
+      "name": "Google News OTT, कलाकार & संगीत (hi)",
+      "url": "https://news.google.com/rss/search?q=ओटीटी%20OR%20अभिनेता%20OR%20अभिनेत्री%20OR%20संगीत%20OR%20वेब%20सीरीज&hl=hi&gl=IN&ceid=IN:hi",
+      "lang": "hi",
+      "category": "entertainment",
+      "weight": 3
     }
   ],
   "max_review_items_per_run": 20,
