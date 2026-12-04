@@ -73,12 +73,13 @@ instead of being dropped. Machine-translated Hindi drafts are also saved there w
 original headline and source reports. The review record retains the original English headline, market and
 translation disclosure when approved. Entries expire after 7 days; the pipeline adds at most 20 new review
 items per run and caps the saved queue at 100 items, so noisy feeds cannot grow it without bound. To publish
-one after checking its sources yourself:
+one after checking its sources yourself. Locally:
 ```
 python engine.py --list-review
 python engine.py --approve en-1234567890
 git add -A && git commit -m "Approve reviewed topic" && git push
 ```
+Or use GitHub Actions without a local checkout: open **Actions → Auto Blog → Run workflow**, paste the reviewed IDs (space-separated) into `approve_ids`, and run it. The workflow approves only those IDs, regenerates the site, runs tests, and commits the result. Check the original English headline and linked sources in `review.json` before approving a machine-translated Hindi draft.
 
 ## Search-engine hygiene
 - **Discovery and indexing rule:** a digest appears in public home/language listings and is offered to search engines only if its source summary is substantive (160+ characters and not generic boilerplate). Thin digests are hidden from public listings, marked `noindex,follow`, and excluded from `sitemap.xml`; their direct URLs remain accessible and may reappear after enrichment. Machine-translated Hindi editions also remain `noindex` and out of listings/sitemaps until a person approves the translation. Publisher count alone does not qualify a thin digest.
