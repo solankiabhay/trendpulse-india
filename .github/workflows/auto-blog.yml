@@ -104,11 +104,6 @@ jobs:
         run: python engine.py --render-only
       - name: Run tests
         run: python -m unittest discover -s tests
-      - name: Run pipeline
-        run: |
-          # A source-code/config push should also run collection once so the fix
-          # is visible immediately; scheduled runs continue to refresh every 2 hours.
-          python engine.py
       - name: Commit changes with race-safe retry
         run: |
           git config user.name "trendpulse-bot"
