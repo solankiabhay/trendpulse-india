@@ -470,6 +470,11 @@ class Workflows(unittest.TestCase):
         for u in re.findall(r"uses: ([\w./-]+@[\w.]+)", self.ab + self.ci): self.assertRegex(u, r"@v\d+$")
         self.assertEqual(re.findall(r"secrets\.([A-Z0-9_]+)", self.ab + self.ci), [])
 
+    def test_manual_review_approval_workflow_input(self):
+        self.assertIn("approve_ids:", self.ab)
+        self.assertIn("github.event.inputs.approve_ids", self.ab)
+        self.assertIn('python engine.py --approve "$id"', self.ab)
+
     def test_no_interpolated_untrusted_input_in_run_blocks(self):
         for block in re.findall(r"run: \|?\n?(.*?)(?=\n\s+- |\n\s+\w+:|\Z)", self.ab, re.S):
             self.assertNotRegex(block, r"\$\{\{\s*github\.(event|head_ref)")

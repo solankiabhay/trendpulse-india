@@ -6,6 +6,10 @@ on:
     - cron: "0 */2 * * *"
   workflow_dispatch:
     inputs:
+      approve_ids:
+        description: "Optional: space-separated review IDs to publish after checking their sources"
+        required: false
+        default: ""
       unpublish_ids:
         description: "Optional: space-separated post IDs to remove, e.g. en-0123456789"
         required: false
@@ -79,6 +83,12 @@ jobs:
               raise SystemExit("Offline Hindi translation smoke test failed")
           print("Offline English-to-Hindi translation is ready.")
           PY
+      - name: Approve reviewed items
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.approve_ids != ''
+        env:
+          IDS: ${{ github.event.inputs.approve_ids }}
+        run: |
+          for id in $IDS; do python engine.py --approve "$id"; done
       - name: Unpublish requested posts
         env:
           IDS: ${{ github.event.inputs.unpublish_ids }}
