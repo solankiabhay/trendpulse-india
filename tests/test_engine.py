@@ -1387,6 +1387,11 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
             self.assertEqual(feeds[market]["lang"], "en")
             self.assertEqual(feeds[market]["category"], "trending")
 
+    def test_feed_urls_are_ascii_encoded_for_urllib(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        for feed in cfg["feeds"]:
+            self.assertTrue(all(ord(char) < 128 for char in feed["url"]), feed["name"])
+
     def test_market_code_is_preserved_from_feed_to_post(self):
         candidate = engine.parse_feed(rss([GOOD_EN]), {**FEED_EN, "market": "US"})[0]
         self.assertEqual(candidate["market"], "US")
