@@ -1052,16 +1052,22 @@ def source_titles_conflict(left: str, right: str) -> bool:
     return bool(da and db and da != db)
 
 
-def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en"):
-    """Build a readable, attributed digest from distinct complete source sentences.
+_FIRST_PERSON_RE = re.compile(r"^[\"“‘']?\s*(?:I|I['’](?:m|ve|ll|d)|We|We['’](?:re|ve|ll)|My|Our|Me)\b")
 
-    Incomplete RSS/page fragments are deliberately omitted: a shorter honest digest
-    is better than presenting a clipped sentence as an explanation.
+
+def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en"):
+    """Build a readable, attributed digest from distinct source sentences.
+
+    * Clipped RSS/page fragments (no sentence terminator, trailing ellipsis), headline echoes, boilerplate and
+      near-duplicates across publishers are never used.
+    * First-person statements ("I am pleased to announce...") are skipped: shown under a publisher's name they
+      would credit the publisher with the speaker's words.
+    * Up to two details per publisher share one word budget. A sentence longer than its share is shortened with a
+      visible ellipsis, so an excerpt is never presented as a complete sentence. Short evidence stays short.
     """
     paragraphs = []
     selected_global = []
     for item in source_evidence[:max_sources]:
-        used_words = 0
         available = [tidy(x) for x in item.get("paragraphs", []) if tidy(x)]
         if not available:
             continue
@@ -1069,19 +1075,15 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
         title = normalize_text(item.get("title", ""))
         selected = []
         for candidate in available:
-            # Split into complete sentence units; discard trailing ellipses and
-            # fragments without a real sentence terminator.
-            sentences = re.split(r"(?<=[.!?।])\s+", candidate)
-            for sentence in sentences:
+            for sentence in re.split(r"(?<=[.!?।])\s+", candidate):
                 sentence = tidy(sentence).strip('“”"')
-                words = sentence.split()
-                if (len(words) < 8 or not re.search(r"[.!?।][”’\"']?$", sentence)
+                if (len(sentence.split()) < 8 or not re.search(r"[.!?।][”’\"']?$", sentence)
                         or re.search(r"(?:…|\.\.\.)$", sentence)
+                        or _FIRST_PERSON_RE.match(sentence)
                         or (title and jaccard(tokens(sentence), tokens(title)) >= 0.78)
                         or is_boilerplate_summary(sentence)):
                     continue
-                if any(jaccard(tokens(sentence), tokens(old)) >= 0.72
-                       for old in selected + selected_global):
+                if any(jaccard(tokens(sentence), tokens(old)) >= 0.72 for old in selected + selected_global):
                     continue
                 selected.append(sentence)
                 if len(selected) == 2:
@@ -1090,26 +1092,17 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
                 break
         if not selected:
             continue
-        label_used = False
-        for sentence in selected:
-            remaining = max_words - used_words
-            words = sentence.split()
-            if len(words) > remaining:
-                # Never clip a sentence to satisfy the budget.
-                continue
-            excerpt = sentence
+        per_excerpt = max(1, max_words // len(selected))
+        for index, sentence in enumerate(selected):
+            excerpt = sentence if len(sentence.split()) <= per_excerpt else _short_attributed_text(sentence, max_words=per_excerpt)
             if lang == "hi":
                 excerpt = clean_hindi_excerpt(translate_to_hindi(excerpt))
-            if not excerpt:
-                continue
-            label = publisher if not label_used else f"{publisher} (additional detail)"
-            paragraphs.append(f'{label}: “{excerpt}”')
-            label_used = True
-            used_words += len(words)
-            selected_global.append(sentence)
-            if used_words >= max_words:
-                break
+            if excerpt:
+                label = publisher if index == 0 else f"{publisher} (additional detail)"
+                paragraphs.append(f'{label}: “{excerpt}”')
+                selected_global.append(sentence)
     return "\n\n".join(paragraphs)
+
 
 def generate_ai_article(title, lang, source_evidence):
     """Paid hosted text-generation is intentionally disabled.
