@@ -273,6 +273,20 @@ class ParsingTests(unittest.TestCase):
         self.assertEqual({s["publisher"] for s in c["sources"]}, {"The Hindu", "Mint"})
         self.assertEqual(c["published"], datetime(2026, 10, 17, 4, 0, tzinfo=timezone.utc))
 
+    def test_unrelated_description_links_are_not_counted_as_sources(self):
+        related = [
+            ("Mike Waltz named White House press secretary by Trump", "https://cnn.example/waltz", "CNN"),
+            ("Nvidia CEO Jensen Huang grilled by lawmakers", "https://guardian.example/nvidia", "The Guardian"),
+        ]
+        parsed = engine.parse_feed(rss([item(
+            "Trump picks UN Ambassador Mike Waltz as press secretary",
+            publisher="The Hindu",
+            related=related,
+            link="https://hindu.example/waltz",
+        )]), FEED_EN)[0]
+        self.assertEqual({source["publisher"] for source in parsed["sources"]}, {"The Hindu", "CNN"})
+        self.assertNotIn("https://guardian.example/nvidia", {source["url"] for source in parsed["sources"]})
+
     def test_domain_aliases_are_canonicalized_and_tracking_links_are_excluded(self):
         extra = (
             '<ht:news_item><ht:news_item_title>Policy update announced today</ht:news_item_title>'
