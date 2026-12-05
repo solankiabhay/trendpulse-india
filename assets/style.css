@@ -1027,3 +1027,150 @@ main > section[aria-labelledby] > h2::before {
 @media(prefers-reduced-motion:reduce) {
   #trend .card:hover, #multi-trend .card:hover, #grid .card:hover { transform:none; }
 }
+
+/* Country pages: align the country hub and country editions with the editorial homepage */
+.country-page {
+  max-width: 100%;
+  margin: clamp(1.25rem, 2.5vw, 2.25rem) auto;
+}
+.country-page > nav[aria-label="breadcrumb"] {
+  margin: 0 0 1rem;
+  color: #62748d;
+  font-size: .82rem;
+  font-weight: 700;
+}
+.country-page > nav[aria-label="breadcrumb"] a {
+  color: #1769ed;
+  text-decoration: none;
+}
+.country-page > nav[aria-label="breadcrumb"] a:hover { text-decoration: underline; }
+.country-page > h1 {
+  margin: 0 0 .65rem;
+  color: #102b4d;
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+}
+.country-page > h1 + p {
+  max-width: 70ch;
+  margin: 0 0 1.5rem;
+  color: #536982;
+  font-size: clamp(.98rem, 1.35vw, 1.1rem);
+  line-height: 1.75;
+}
+.country-page > section[aria-labelledby] {
+  margin-block: clamp(1.7rem, 3vw, 2.6rem);
+}
+.country-page > section[aria-labelledby] > h2 {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  margin: 0 0 1rem;
+  color: #102b4d;
+  font-size: clamp(1.25rem, 1.8vw, 1.65rem);
+  font-weight: 850;
+  letter-spacing: -.03em;
+}
+.country-page > section[aria-labelledby] > h2::before {
+  content: "";
+  flex: 0 0 4px;
+  height: 1.3em;
+  border-radius: 99px;
+  background: linear-gradient(180deg, #ff9a25, #ff6b21);
+}
+.country-page .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+  align-items: stretch;
+}
+.country-page .grid > .card,
+.country-page .grid > .country-card {
+  min-width: 0;
+  border: 1px solid #e1e9f3;
+  border-radius: 1rem;
+  background: linear-gradient(180deg, #fff 0%, #fbfdff 100%);
+  box-shadow: 0 7px 24px rgba(12,35,64,.055);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.country-page .grid > .card:hover,
+.country-page .grid > .country-card:hover {
+  transform: translateY(-3px);
+  border-color: #c8d9ef;
+  box-shadow: 0 15px 30px rgba(12,35,64,.09);
+}
+.country-page .country-card h3 { font-size: 1.12rem; letter-spacing: -.02em; }
+.country-page .country-card h3 a { color: #145fc9; text-decoration: none; }
+.country-page .country-card h3 a:hover { text-decoration: underline; }
+.country-page .notice {
+  margin: 1.25rem 0;
+  padding: .9rem 1rem;
+  border: 1px solid #f1d8a9;
+  border-left: 4px solid #e69a2e;
+  border-radius: .8rem;
+  background: #fff9ed;
+  color: #704b17;
+  line-height: 1.6;
+}
+.country-page .empty {
+  padding: 1rem;
+  border: 1px dashed #cbd7e5;
+  border-radius: .8rem;
+  background: #f8fafd;
+  color: #62748d;
+}
+.country-page .geo-defs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem 1rem;
+  margin: 1.4rem 0 1.8rem;
+  padding: 1.1rem;
+  border: 1px solid #e1e9f3;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 7px 24px rgba(12,35,64,.04);
+}
+.country-page .geo-defs dt {
+  margin: 0;
+  color: #145fc9;
+  font-size: .9rem;
+  font-weight: 850;
+}
+.country-page .geo-defs dd {
+  margin: .3rem 0 0;
+  color: #536982;
+  font-size: .84rem;
+  line-height: 1.55;
+}
+.country-page .archive-list {
+  display: grid;
+  gap: .6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.country-page .archive-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .35rem .8rem;
+  padding: .8rem .95rem;
+  border: 1px solid #e4ebf4;
+  border-radius: .75rem;
+  background: #fff;
+}
+.country-page .archive-list a { color: #145fc9; font-weight: 700; text-decoration: none; }
+.country-page .archive-list a:hover { text-decoration: underline; }
+.country-page .archive-list time { flex: 0 0 auto; }
+@media (max-width: 700px) {
+  .country-page .geo-defs { grid-template-columns: 1fr; }
+  .country-page .archive-list li { display: block; }
+  .country-page .archive-list time { display: block; margin: .3rem 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .country-page .grid > .card,
+  .country-page .grid > .country-card { transition: none; }
+  .country-page .grid > .card:hover,
+  .country-page .grid > .country-card:hover { transform: none; }
+}
