@@ -2489,7 +2489,8 @@ def card(p, up, compact=False, priority=False):
     category = p.get("category", "trending")
     cat = cat_label(category, p["lang"])
     names = ", ".join(dict.fromkeys(s["publisher"] for s in p["sources"]))
-    text = f"{p['title']} {tidy(p['summary'])} {cat}".casefold()
+    # Search across the reporting publishers too, not only the digest text.
+    text = f"{p['title']} {tidy(p['summary'])} {cat} {names}".casefold()
     image_path = p.get("image_path", "")
     if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", image_path):
         visual = f'<img class="card-image" src="{esc(up + image_path)}" alt="{esc(p["title"])}" width="640" height="360" loading="{"eager" if priority else "lazy"}" decoding="async"{" fetchpriority=\"high\"" if priority else ""} data-fallback-category="{esc(category)}" data-fallback-label="{esc(cat)}">'
