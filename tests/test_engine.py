@@ -557,7 +557,7 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("feed empty [t-hi] market=IN lang=hi category=india", output)
 
     def test_feed_health_summary_appends_markdown_and_counts_empty_feeds(self):
-        path = Path(self.root.name) / "step-summary.md"
+        path = self.root / "step-summary.md"
         path.write_text("Existing workflow summary\\n", encoding="utf-8")
         stats = {
             "feed_health": [
@@ -575,7 +575,8 @@ class PipelineTests(unittest.TestCase):
         self.assertIn("1 with items · 1 empty · 1 failed", report)
         self.assertIn("Canada News", report)
         self.assertIn("FAILED (FetchError)", report)
-        self.assertFalse(engine.write_feed_health_summary(stats, ""))
+        with mock.patch.dict(os.environ, {"GITHUB_STEP_SUMMARY": ""}):
+            self.assertFalse(engine.write_feed_health_summary(stats))
 
     def test_failed_feed_does_not_stop_others(self):
         fx = fetcher_for({FEED_EN["url"]: engine.FetchError("boom"), FEED_HI["url"]: rss([GOOD_HI])})
