@@ -7206,12 +7206,11 @@
       ],
       "summary_refresh_attempted_at": "2026-10-31T21:12:28.145768+00:00",
       "summary_refresh_version": 21,
-      "image_url": "https://static.cricbuzz.com/a/img/v1/i1/c860589/willow.jpg?d=high&p=det",
+      "image_url": "",
       "image_source": "https://m.cricbuzz.com/live-cricket-scores/170751/eng-vs-sl-6th-match-pakistan-odi-tri-series-2026",
       "image_credit": "Cricbuzz",
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-04T16:51:46.598506+00:00",
-      "image_path": "assets/news-images/d6717c604f6c4dcad3a8.png"
+      "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00"
     },
     {
       "id": "en-8ccd5bfc38",
@@ -10437,15 +10436,14 @@
           "publisher": "CricTracker"
         }
       ],
-      "image_url": "https://static.cricbuzz.com/a/img/v1/i1/c860589/willow.jpg?d=high&p=det",
+      "image_url": "",
       "image_search_title": "",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-13T09:24:03.666180+00:00",
       "summary_refresh_version": 21,
       "image_source": "https://www.cricbuzz.com/live-cricket-scores/177401/nedw-vs-thaiw-4th-match-group-b-icc-womens-emerging-nations-trophy-2026",
       "image_credit": "Cricbuzz",
-      "image_lookup_attempted_at": "2026-12-04T16:51:46.598506+00:00",
-      "image_path": "assets/news-images/d6717c604f6c4dcad3a8.png"
+      "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00"
     },
     {
       "id": "en-f613a09d4b",
@@ -15340,13 +15338,12 @@
           "publisher": "ICC"
         }
       ],
-      "image_url": "https://static.cricbuzz.com/a/img/v1/i1/c860589/willow.jpg?d=high&p=det",
+      "image_url": "",
       "image_search_title": "",
-      "image_lookup_attempted_at": "2026-12-04T11:06:21.607554+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/d6717c604f6c4dcad3a8.png",
       "summary_refresh_attempted_at": "2026-12-04T11:15:09.809199+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00"
     },
     {
       "id": "en-594006c90d",
@@ -16382,7 +16379,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-04T16:51:46.598506+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/1f4b2ec414b63730d535.jpg"
+      "image_path": "assets/news-images/1f4b2ec414b63730d535.jpg",
+      "summary_refresh_attempted_at": "2026-12-05T00:50:49.275659+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-4b725af1f0",
@@ -16425,7 +16424,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-04T16:51:46.598506+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/173ff649c754cf680e61.webp"
+      "image_path": "assets/news-images/173ff649c754cf680e61.webp",
+      "summary_refresh_attempted_at": "2026-12-05T00:50:49.275659+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-748e845318",
@@ -16468,7 +16469,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-04T16:51:46.598506+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/5bb6b0ad87f8b6781c1a.webp"
+      "image_path": "assets/news-images/5bb6b0ad87f8b6781c1a.webp",
+      "summary_refresh_attempted_at": "2026-12-05T00:50:49.275659+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-da9f725847",
@@ -16511,7 +16514,181 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-04T16:51:46.598506+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/5a8e8e735019cad03da7.jpg"
+      "image_path": "assets/news-images/5a8e8e735019cad03da7.jpg",
+      "summary_refresh_attempted_at": "2026-12-05T00:50:49.275659+00:00",
+      "summary_refresh_version": 21
+    },
+    {
+      "id": "en-12bffff955",
+      "lang": "en",
+      "slug": "nba-cup-live-updates-latest-from-76ers-vs-hawks-and-spurs-vs-12bffff955",
+      "url": "en/posts/nba-cup-live-updates-latest-from-76ers-vs-hawks-and-spurs-vs-12bffff955.html",
+      "title": "NBA Cup live updates: Latest from 76ers vs. Hawks and Spurs vs. Mavericks quarterfinals today - The Athletic",
+      "summary": "Yahoo Sports: However, all complaints aside, tonight should still be a fun one, as we get two matchups featuring two title contenders in the 76ers and Spurs, and two young exciting underdogs in the…",
+      "source_summary": "Yahoo Sports: However, all complaints aside, tonight should still be a fun one, as we get two matchups featuring two title contenders in the 76ers and Spurs, and two young exciting underdogs in the Hawks and Mavericks.",
+      "article_body": "Yahoo Sports: “However, all complaints aside, tonight should still be a fun one…”\n\nYahoo Sports (additional detail): “Dec 2, 2026; San Antonio, Texas, USA; San Antonio Spurs guard…”",
+      "category": "trending",
+      "published_at": "2026-12-05T00:30:00+00:00",
+      "generated_at": "2026-12-05T00:50:49.275659+00:00",
+      "kind": "digest",
+      "keyword": "hawks vs 76ers",
+      "score": 89.81,
+      "market": "IN",
+      "sources": [
+        {
+          "title": "NBA Cup live updates: Latest from 76ers vs. Hawks and Spurs vs. Mavericks quarterfinals today - The Athletic",
+          "url": "https://www.nytimes.com/athletic/live-blogs/nba-cup-live-updates-scores-results-76ers-hawks-spurs-mavericks/HsLr5p0ZswGe/",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "TST Best Bets: December 4, 2026",
+          "url": "https://sports.yahoo.com/betting/articles/tst-best-bets-december-4-202058649.html",
+          "publisher": "Yahoo Sports"
+        },
+        {
+          "title": "Apps like Kalshi: Use Plus500 to trade on the NBA Cup tournament",
+          "url": "https://www.nj.com/betting/2026/12/apps-like-kalshi-use-plus500-to-trade-on-the-nba-cup-tournament.html",
+          "publisher": "NJ.com"
+        }
+      ],
+      "image_url": "https://s.yimg.com/lo/mysterio/api/3a766c0dcd094ae42673c7ae30b7e66ff07bd74632d8c91bee19797748767456/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_tribune_articles_423%2Fe9a1946136389d11db1320d382cf58b4.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/57c96016394c442a04cd.jpg"
+    },
+    {
+      "id": "en-673927823c",
+      "lang": "en",
+      "slug": "newcastle-united-message-on-lewis-hall-is-already-abundantly-673927823c",
+      "url": "en/posts/newcastle-united-message-on-lewis-hall-is-already-abundantly-673927823c.html",
+      "title": "Newcastle United message on Lewis Hall is already abundantly clear after Liverpool link",
+      "summary": "Chronicle Live: Newcastle United sources have already laughed off transfer stories linking Lewis Hall with Liverpool in an early warning to the Reds ahead of the January window. The England…",
+      "source_summary": "Chronicle Live: Newcastle United sources have already laughed off transfer stories linking Lewis Hall with Liverpool in an early warning to the Reds ahead of the January window. The England international signed a long-term deal until 2031 last summer after Newcastle successfully shut down talk of a…\n\nGoal.com: Lewis Hall has moved to the front of England’s left-back queue, ex-Three Lions star Nigel Winterburn has told GOAL, but the talented Newcastle defender still faces some big decisions at club level. Manchester United have been informed that the 22-year-old is unlikely to consider an…",
+      "article_body": "Chronicle Live: “Newcastle United sources have already laughed off transfer stories linking Lewis…”\n\nChronicle Live (additional detail): “After a summer of speculation linking Lewis Hall with Manchester United…”\n\nGoal.com: “Lewis Hall has moved to the front of England’s left-back queue…”\n\nGoal.com (additional detail): ““So if you ask me, would it be surprising if he…”",
+      "category": "trending",
+      "published_at": "2026-12-05T00:30:00+00:00",
+      "generated_at": "2026-12-05T00:50:49.275659+00:00",
+      "kind": "digest",
+      "keyword": "lewis hall",
+      "score": 85.81,
+      "market": "GB",
+      "sources": [
+        {
+          "title": "Newcastle United message on Lewis Hall is already abundantly clear after Liverpool link",
+          "url": "https://www.chroniclelive.co.uk/sport/football/transfer-news/newcastle-united-message-liverpool-lewis-34997556",
+          "publisher": "Chronicle Live"
+        },
+        {
+          "title": "Lewis Hall: Manchester United’s one that got away, Newcastle United’s one that stayed",
+          "url": "https://www.nytimes.com/athletic/7827984/2026/12/02/lewis-hall-manchester-united-newcastle-united/",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "‘Would you want to go there?’ - Man Utd question for Lewis Hall as ex-England left-back mulls over transfer options for Newcastle defender",
+          "url": "https://www.goal.com/en/news/man-utd-question-lewis-hall-england-left-back-transfer-newcastle-defender/blt4e95da375eb869c0",
+          "publisher": "Goal.com"
+        }
+      ],
+      "image_url": "https://i2-prod.chroniclelive.co.uk/article34998748.ece/ALTERNATES/s1200d/0_Fulham-v-Newcastle-United-Premier-League-Craven-Cottage.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/79afec1648ebdf640696.jpg"
+    },
+    {
+      "id": "en-57fa7f0335",
+      "lang": "en",
+      "slug": "the-new-moon-in-sagittarius-is-comingheres-what-it-means-for-57fa7f0335",
+      "url": "en/posts/the-new-moon-in-sagittarius-is-comingheres-what-it-means-for-57fa7f0335.html",
+      "title": "The New Moon in Sagittarius Is Coming—Here’s What It Means for Every Star Sign",
+      "summary": "Vogue: The New Moon in Sagittarius arrives on December 8 at 7:52 p.m. Eastern Time, launching a fresh monthly lunar cycle and a new window for setting intentions. The final New Moon of autumn is also…",
+      "source_summary": "Vogue: The New Moon in Sagittarius arrives on December 8 at 7:52 p.m. Eastern Time, launching a fresh monthly lunar cycle and a new window for setting intentions. The final New Moon of autumn is also a micromoon, occurring when the Moon reaches apogee—its farthest point…\n\nCosmopolitan: The New Moon in Sagittarius is happening on December 8 at 7:52 p.m. ET. Here's what it means for your zodiac sign.\n\nYahoo Lifestyle Singapore: On December 12, Jupiter turns retrograde for 121 days, encouraging us to reconsider what happiness, fulfillment, and personal growth mean to us. So this month, I'd like to share a ritual that helps you reconnect with the things that already make life meaningful. Where do…",
+      "article_body": "Vogue: “The New Moon in Sagittarius arrives on December 8 at 7:52…”\n\nVogue (additional detail): “The New Moon in Sagittarius arrives on December 8 at 7:52…”\n\nCosmopolitan: “The New Moon in Sagittarius is happening on December 8 at…”\n\nCosmopolitan (additional detail): “New Moons are a time for rejuvenation and manifestation. If you…”\n\nYahoo Lifestyle Singapore: “On December 12, Jupiter turns retrograde for 121 days, encouraging us…”\n\nYahoo Lifestyle Singapore (additional detail): “Welcome to your monthly new moon ritual with intuitive astrologer Meghan…”",
+      "category": "trending",
+      "published_at": "2026-12-05T00:40:00+00:00",
+      "generated_at": "2026-12-05T00:50:49.275659+00:00",
+      "kind": "digest",
+      "keyword": "new moon",
+      "score": 84.9,
+      "market": "CA",
+      "sources": [
+        {
+          "title": "The New Moon in Sagittarius Is Coming—Here’s What It Means for Every Star Sign",
+          "url": "https://www.vogue.com/article/new-moon-in-sagittarius-december-2026-horoscope-astrology-every-star-sign",
+          "publisher": "Vogue"
+        },
+        {
+          "title": "Your Horoscope for the New Moon in Sagittarius",
+          "url": "https://www.cosmopolitan.com/lifestyle/a74502460/new-moon-in-sagittarius-horoscope-2026/",
+          "publisher": "Cosmopolitan"
+        },
+        {
+          "title": "Your Sagittarius New Moon Ritual: What Already Makes You Feel Free?",
+          "url": "https://sg.style.yahoo.com/sagittarius-moon-ritual-already-makes-194436869.html",
+          "publisher": "Yahoo Lifestyle Singapore"
+        }
+      ],
+      "image_url": "https://assets.vogue.com/photos/6a0734eeb65016f359c16ebf/16:9/w_1280,c_limit/GettyImages-2158225056.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/539d7170e2850586c5b7.jpg"
+    },
+    {
+      "id": "en-8a0709488f",
+      "lang": "en",
+      "slug": "waughs-firm-response-after-teammates-shock-accusation-8a0709488f",
+      "url": "en/posts/waughs-firm-response-after-teammates-shock-accusation-8a0709488f.html",
+      "title": "Waugh’s firm response after teammate’s shock accusation",
+      "summary": "Nine.com.au: Retired Australian cricketer Mark Waugh has responded to accusations from former teammate Stuart Law, who said comments made by the all-rounder led to him announcing his retirement.…",
+      "source_summary": "Nine.com.au: Retired Australian cricketer Mark Waugh has responded to accusations from former teammate Stuart Law, who said comments made by the all-rounder led to him announcing his retirement. Speaking to News Corp, Law admitted he never felt part of the Australian dressing room, and always saw…",
+      "article_body": "Nine.com.au: “Retired Australian cricketer Mark Waugh has responded to accusations from former…”\n\nNine.com.au (additional detail): ““Just to clear the air in regard to Stuart Law’s recent…”",
+      "category": "trending",
+      "published_at": "2026-12-05T00:20:00+00:00",
+      "generated_at": "2026-12-05T00:50:49.275659+00:00",
+      "kind": "digest",
+      "keyword": "mark waugh",
+      "score": 84.71,
+      "market": "AU",
+      "sources": [
+        {
+          "title": "Waugh’s firm response after teammate’s shock accusation",
+          "url": "https://www.nine.com.au/sport/cricket/news-australia-mark-waugh-stuart-law-dressing-room-feud-1999-20261205-p61k1i.html",
+          "publisher": "Nine.com.au"
+        },
+        {
+          "title": "Aussie star’s 27-year secret: A Mark Waugh comment ended my career",
+          "url": "https://www.codesports.com.au/nocookies?a=A.flavipes",
+          "publisher": "CODE Sports"
+        },
+        {
+          "title": "SACKED CRICKET: What really happens when the axe falls?",
+          "url": "https://www.cairnspost.com.au/nocookies?a=A.flavipes",
+          "publisher": "The Cairns Post"
+        }
+      ],
+      "image_url": "https://static.ffx.io/images/$zoom_0.9809%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/f8983641bc2f2e5b8ad26719e6e1642f706f71a3578d109b67fc016290a6f99a",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/3b53c4d0aa9d60913ccf.png"
     }
   ]
 }
