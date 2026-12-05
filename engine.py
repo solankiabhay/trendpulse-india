@@ -2628,6 +2628,14 @@ def infer_trending_category(post):
     return post.get("category", "trending")
 
 
+def editorial_category_post(post):
+    """Return a copy with the same conservative inferred category used across all page types."""
+    classified = dict(post)
+    if classified.get("category", "trending") == "trending":
+        classified["category"] = infer_trending_category(classified)
+    return classified
+
+
 def list_page(cfg, scope, posts, path, alternates=(), now=None):
     """Render a fresh 72-hour news list plus a clearly labelled older archive."""
     lang = scope if scope in LANGS else "en"
@@ -2638,9 +2646,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
     for original in posts:
         if scope != "all" and original["lang"] != scope:
             continue
-        post = dict(original)
-        if post.get("category") == "trending":
-            post["category"] = infer_trending_category(post)
+        post = editorial_category_post(original)
         all_items.append(post)
     all_items.sort(key=lambda p: p["published_at"], reverse=True)
     dated = [(p, parse_date(p["published_at"])) for p in all_items]
@@ -2937,6 +2943,8 @@ def story_timeline_panel(post, posts, lang):
 
 
 def article_page(cfg, p, posts):
+    p = editorial_category_post(p)
+    posts = [editorial_category_post(q) for q in posts]
     lang, L, path = p["lang"], T[p["lang"]], p["url"]
     rel = [q for q in posts if q["lang"] == lang and q["category"] == p["category"] and q["id"] != p["id"]]
     rel = sorted(rel, key=lambda q: q["published_at"], reverse=True)[:3]
