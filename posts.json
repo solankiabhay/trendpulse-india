@@ -4530,7 +4530,7 @@
         }
       ],
       "image_url": "https://bl-i.thgim.com/public/news/s1ftc7/article71627232.ece/alternates/LANDSCAPE_1200/apollo%20microsystems.jpg",
-      "summary_refresh_attempted_at": "2026-12-04T11:15:09.809199+00:00",
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
       "summary_refresh_version": 21,
       "image_lookup_attempted_at": "2026-11-02T13:24:46.740060+00:00",
       "image_lookup_version": 2,
@@ -9313,7 +9313,7 @@
       "image_lookup_attempted_at": "2026-11-06T19:25:11.028379+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/97795ada68dd6735fd97.jpg",
-      "summary_refresh_attempted_at": "2026-12-04T11:15:09.809199+00:00",
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
       "summary_refresh_version": 21
     },
     {
@@ -10680,14 +10680,15 @@
           "publisher": "Hyderabad Mail"
         }
       ],
-      "image_url": "",
+      "image_url": "https://www.thehindu.com/theme/images/og-image.png",
       "image_search_title": "",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-14T05:56:49.643786+00:00",
       "summary_refresh_version": 21,
       "image_source": "https://www.thehindu.com/news/national/telangana/police-bust-interstate-vape-supply-network-in-hyderabad-man-arrested/article71694589.ece",
       "image_credit": "The Hindu",
-      "image_lookup_attempted_at": "2026-11-28T19:54:47.866876+00:00"
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_path": "assets/news-images/b7f16baf839d75de0481.png"
     },
     {
       "id": "en-97e65a25d8",
@@ -14094,7 +14095,7 @@
       "image_search_title": "",
       "image_source": "https://www.deccanchronicle.com/entertainment/television/huge-twist-in-bigg-boss-20-2008776",
       "image_credit": "Deccan Chronicle",
-      "image_lookup_attempted_at": "2026-11-28T19:54:47.866876+00:00",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-29T01:11:11.510279+00:00",
       "summary_refresh_version": 21
@@ -25331,7 +25332,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/79b92efe1215191bae40.jpg"
+      "image_path": "assets/news-images/79b92efe1215191bae40.jpg",
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-51c0dbabb5",
@@ -25339,12 +25342,12 @@
       "slug": "texas-democrat-elected-to-state-house-declared-ineligible-to-51c0dbabb5",
       "url": "en/posts/texas-democrat-elected-to-state-house-declared-ineligible-to-51c0dbabb5.html",
       "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
-      "summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibilityA Democrat elected to the state’s house of representatives has been declared ineligible to…",
-      "source_summary": "Secretary of state issued decision day after a ruling affirmed he could determine Ericka Lomick’s eligibilityA Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past felony convictions. ’s secretary of state, Robert S Howden, issued the decision one day after the state supreme court that he had the authority to determine whether Ericka Lomick was eligible to serve after winning during the 3 November midterm elections.",
+      "summary": "The Guardian: A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past felony convictions.",
+      "source_summary": "The Guardian: A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past felony convictions.",
       "article_body": "The Guardian: “A Texas Democrat elected to the state’s house of representatives has been declared ineligible to serve by the top state elections official due to past…”\n\nThe Guardian (additional detail): “Howden on Friday sent a letter to Lomick declaring her ineligible for the elected office she had won representing Texas house district 93, which is…”",
       "category": "world",
       "published_at": "2026-12-05T16:22:27+00:00",
-      "generated_at": "2026-12-05T18:26:05.926431+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 92.86,
@@ -25396,7 +25399,9 @@
       "image_source": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-cf9b2a0cb7",
@@ -25404,12 +25409,12 @@
       "slug": "luigi-mangione-asks-u-s-judge-for-no-more-than-25-year-sente-cf9b2a0cb7",
       "url": "en/posts/luigi-mangione-asks-u-s-judge-for-no-more-than-25-year-sente-cf9b2a0cb7.html",
       "title": "Luigi Mangione asks U.S. judge for no more than 25-year sentence for UnitedHealthcare CEO killing",
-      "summary": "Prosecutors are asking for life sentence for man who confessed to killing healthcare CEO Brian ThompsonLuigi Mangione, the man who admitted to stalking and UnitedHealthcare CEO Brian Thompson on a…",
-      "source_summary": "Prosecutors are asking for life sentence for man who confessed to killing healthcare CEO Brian ThompsonLuigi Mangione, the man who admitted to stalking and UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, urged a US judge to sentence him to no ⁠more than 25 years in ⁠prison in a court filing ​on Saturday.In a letter to the US district judge Margaret Garnett attached to his lawyers’ sentencing memorandum, the 28-year-old apologized to Thompson’s family and said his supporters were wrong to celebrate his actions.",
+      "summary": "CityNews Vancouver: NEW YORK (AP) — Luigi Mangione said he’s “not a hero” in a court filing Saturday, as his lawyers fleshed out his path from Ivy League student to depressed, embittered back pain…",
+      "source_summary": "CityNews Vancouver: NEW YORK (AP) — Luigi Mangione said he’s “not a hero” in a court filing Saturday, as his lawyers fleshed out his path from Ivy League student to depressed, embittered back pain patient to killer of UnitedHealthcare CEO Brian Thompson .\n\nThe Guardian: Luigi Mangione, the man who admitted to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, urged a US judge to sentence him to no ⁠more than 25 years in ⁠prison in a court filing ​on Saturday.",
       "article_body": "CityNews Vancouver: “NEW YORK (AP) — Luigi Mangione said he’s “not a hero” in a court filing Saturday, as his lawyers fleshed out his path from Ivy…”\n\nCityNews Vancouver (additional detail): “But as he became determined to send a message about the insurance system, he fixated on the company because it’s among the nation’s largest health…”\n\nThe Guardian: “Luigi Mangione, the man who admitted to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, urged a US judge…”\n\nThe Guardian (additional detail): “During his guilty plea on 14 August, Mangione read a brief statement saying he used a 3D printer to make part of a gun and…”",
       "category": "world",
       "published_at": "2026-12-05T17:30:00+00:00",
-      "generated_at": "2026-12-05T18:26:05.926431+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
       "kind": "digest",
       "keyword": "luigi mangione",
       "score": 94.48,
@@ -25472,7 +25477,9 @@
       "image_credit": "CityNews Vancouver",
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/5ad6d29c52967ec995cd.jpg"
+      "image_path": "assets/news-images/5ad6d29c52967ec995cd.jpg",
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-8c24244f16",
@@ -25480,12 +25487,12 @@
       "slug": "unified-across-the-political-spectrum-protesters-march-in-lo-8c24244f16",
       "url": "en/posts/unified-across-the-political-spectrum-protesters-march-in-lo-8c24244f16.html",
       "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentresA rave in London or a packed-out working men’s club in Manchester may seem like an unusual…",
-      "source_summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentresA rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, but for thousands of people across the country, unassuming local gatherings are where disparate groups are coming together to pressure the government to act on AI.Rather than darts or raffles, pubs and community centres are hosting heated debates on job-stealing chatbots and the loud hum of datacentres. While sharing different politics, jobs and economic backgrounds, concerned Britons are joining forces against the unregulated technology.",
-      "article_body": "",
+      "summary": "The Guardian: Lianne Marie Mease, the founder of campaign group No Leeds Datacentre, was in attendance and said AI has spurred anger across a broad demographic. “It’s completely unified across the…",
+      "source_summary": "The Guardian: Lianne Marie Mease, the founder of campaign group No Leeds Datacentre, was in attendance and said AI has spurred anger across a broad demographic. “It’s completely unified across the political spectrum,” she said. “We’ve got Reform voters, Conservative, Labour, Green party, Lib Dems. No matter…",
+      "article_body": "The Guardian: “Lianne Marie Mease, the founder of campaign group No Leeds Datacentre, was in attendance and said AI has spurred anger across a broad demographic.”\n\nThe Guardian (additional detail): “It’s completely unified across the political spectrum,” she said.”",
       "category": "world",
       "published_at": "2026-12-05T15:58:00+00:00",
-      "generated_at": "2026-12-05T18:26:05.926431+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 92.63,
@@ -25532,7 +25539,9 @@
       "image_source": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-66ba098092",
@@ -25540,12 +25549,12 @@
       "slug": "palantir-security-guard-charged-with-assaulting-journalist-a-66ba098092",
       "url": "en/posts/palantir-security-guard-charged-with-assaulting-journalist-a-66ba098092.html",
       "title": "Palantir security guard charged with assaulting journalist at company holiday party in Brooklyn",
-      "summary": "Security guard allegedly hit reporter who was covering protest against controversial companyA security guard was recently charged with assaulting a journalist outside the tech company’s holiday party…",
-      "source_summary": "Security guard allegedly hit reporter who was covering protest against controversial companyA security guard was recently charged with assaulting a journalist outside the tech company’s holiday party in , according to authorities and local media reporting.John Oliver – who lists himself online as having served on the police force of the white-minority government that lost the civil war resulting in Zimbabwe’s independence – faces two charges of third-degree assault with intent to cause physical injury as well as one count of second-degree harassment with physical contact after the police department arrested him on Thursday night. He pleaded not guilty to all charges at an arraignment on Friday, court records showed.",
-      "article_body": "",
+      "summary": "The Guardian: A Palantir security guard was recently charged with assaulting a journalist outside the tech company’s holiday party in Brooklyn , according to authorities and local media reporting.",
+      "source_summary": "The Guardian: A Palantir security guard was recently charged with assaulting a journalist outside the tech company’s holiday party in Brooklyn , according to authorities and local media reporting.",
+      "article_body": "The Guardian: “A Palantir security guard was recently charged with assaulting a journalist outside the tech company’s holiday party in Brooklyn , according to authorities and local…”\n\nThe Guardian (additional detail): “The New York outlet Hell Gate reported that Oliver, 67, was charged with allegedly hitting independent journalist Wali Khan in the face outside Palantir’s company…”",
       "category": "world",
       "published_at": "2026-12-05T15:45:24+00:00",
-      "generated_at": "2026-12-05T18:26:05.926431+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 62.51,
@@ -25567,7 +25576,9 @@
       "image_source": "https://www.theguardian.com/us-news/2026/dec/05/palantir-security-guard-brooklyn-party-assault",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-27ce97fdd9",
@@ -25575,12 +25586,12 @@
       "slug": "careful-what-you-say-about-ice-theyre-monitoring-mean-tweets-27ce97fdd9",
       "url": "en/posts/careful-what-you-say-about-ice-theyre-monitoring-mean-tweets-27ce97fdd9.html",
       "title": "Careful what you say about ICE – they’re monitoring mean tweets | Arwa Mahdawi",
-      "summary": "A new report reveals the agency’s surveillance plans, threatening the free speech Republicans love to defendHave you ever wondered why Immigration and Customs Enforcement ( ) officers are always…",
-      "source_summary": "A new report reveals the agency’s surveillance plans, threatening the free speech Republicans love to defendHave you ever wondered why Immigration and Customs Enforcement ( ) officers are always dressed like they’re about to go into battle in one of the world’s most dangerous combat zones?Granted, they have a perilous job: off the street and pregnant women isn’t for the faint-hearted. Still, the tactical vests and hi-tech military gear feel just a tad unnecessary. I mean, what’s the point of camouflage when you’re storming a ? To help you blend in with the cabbage?Dismantling patriarchy: An evening of conversation, art and resistance. On Monday 1 March 2027, join Arwa Mahdawi and One Billion Rising in London as we bring together activists and artists to question patriarchy and power, and celebrate resistance. What would a world beyond patriarchy look like? And what will it take to get t ? Book tickets or at",
-      "article_body": "",
+      "summary": "The Guardian: As we keep learning, ICE agents don’t seem to take criticism well. Indeed, they are so terribly sensitive that, according to a new report by the Christian Science Monitor and UC…",
+      "source_summary": "The Guardian: As we keep learning, ICE agents don’t seem to take criticism well. Indeed, they are so terribly sensitive that, according to a new report by the Christian Science Monitor and UC Berkeley’s Investigations lab, ICE has given itself “sweeping authority to read and monitor Americans’…",
+      "article_body": "The Guardian: “As we keep learning, ICE agents don’t seem to take criticism well.”\n\nThe Guardian (additional detail): “Indeed, they are so terribly sensitive that, according to a new report by the Christian Science Monitor and UC Berkeley’s Investigations lab, ICE has given…”",
       "category": "world",
       "published_at": "2026-12-05T13:00:27+00:00",
-      "generated_at": "2026-12-05T18:26:05.926431+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 60.98,
@@ -25602,7 +25613,9 @@
       "image_source": "https://www.theguardian.com/commentisfree/2026/dec/05/ice-monitoring-social-media",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-98671f8910",
@@ -25610,12 +25623,12 @@
       "slug": "new-york-city-chef-dies-after-being-beaten-by-youths-in-subw-98671f8910",
       "url": "en/posts/new-york-city-chef-dies-after-being-beaten-by-youths-in-subw-98671f8910.html",
       "title": "New York City chef dies after being beaten by youths in subway station",
-      "summary": "Three children aged 12 to 17 charged with attempted murder over attack on Jacky Jie Cai Liang in BrooklynA 42-year-old Brooklyn chef has died after authorities say he was beaten by teenagers inside a…",
-      "source_summary": "Three children aged 12 to 17 charged with attempted murder over attack on Jacky Jie Cai Liang in BrooklynA 42-year-old Brooklyn chef has died after authorities say he was beaten by teenagers inside a subway station in the Sunset Park neighborhood.Jacky Jie Cai Liang, a Chinese immigrant, died on Friday, according to a from the Brooklyn district attorney, Eric Gonzalez.",
-      "article_body": "",
+      "summary": "The Guardian: Footage obtained by the New York Post and New York City’s WPIX television station appears to capture the moment one of the alleged assailants stomped on Liang’s head while he was…",
+      "source_summary": "The Guardian: Footage obtained by the New York Post and New York City’s WPIX television station appears to capture the moment one of the alleged assailants stomped on Liang’s head while he was unconscious on the Fort Hamilton Parkway subway platform. Other images show the chef becoming…\n\nbrooklynda.org: FOR IMMEDIATE RELEASE Friday, December 4, 2026 Statement by Brooklyn DA Eric Gonzalez Following Today’s Death of Jacky Jie Cai Liang Brooklyn District Attorney Eric Gonzalez announced that a Brooklyn grand jury returned an indictment today charging a 17-year-old identified as N.G. with the top…",
+      "article_body": "The Guardian: “Footage obtained by the New York Post and New York City’s WPIX television station appears to capture the moment one of the alleged assailants stomped…”\n\nThe Guardian (additional detail): “Other images show the chef becoming embroiled in a physical struggle after being surrounded by multiple teenagers during a confrontation that also played out in…”\n\nbrooklynda.org: “FOR IMMEDIATE RELEASE Friday, December 4, 2026 Statement by Brooklyn DA Eric Gonzalez Following Today’s Death of Jacky Jie Cai Liang Brooklyn District Attorney Eric Gonzalez announced that a Brooklyn grand jury returned an indictment today charging a 17-year-old identified as N.G.”",
       "category": "world",
       "published_at": "2026-12-05T17:09:04+00:00",
-      "generated_at": "2026-12-05T18:26:05.926431+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 73.29,
@@ -25642,7 +25655,9 @@
       "image_source": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-3ebcfd89ee",
@@ -25650,12 +25665,12 @@
       "slug": "fears-of-rural-revolt-as-farmers-paid-to-protect-nature-in-e-3ebcfd89ee",
       "url": "en/posts/fears-of-rural-revolt-as-farmers-paid-to-protect-nature-in-e-3ebcfd89ee.html",
       "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-      "summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get paymentsPayments to farmers in England for restoring nature could be cut under plans to…",
-      "source_summary": "Exclusive: Under proposed changes to SFI initiative, only farmers with ‘ambitious, joined-up plans’ would get paymentsPayments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the Guardian has learned.Sources within the Department for Environment, Food & Rural Affairs (Defra) and Natural England said the Treasury had asked for a demonstration of value for money of the sustainable farming incentive (SFI) budget, which ran to £738m in 2025-26.",
-      "article_body": "",
+      "summary": "The Guardian: Andy Burnham is likely to face a rural revolt if plans go ahead to only pay farmers for demonstrating a clear, joined-up plan to protect nature, rather than paying them not to pollute…",
+      "source_summary": "The Guardian: Andy Burnham is likely to face a rural revolt if plans go ahead to only pay farmers for demonstrating a clear, joined-up plan to protect nature, rather than paying them not to pollute rivers or to scatter bird seed.",
+      "article_body": "The Guardian: “Andy Burnham is likely to face a rural revolt if plans go ahead to only pay farmers for demonstrating a clear, joined-up plan to protect…”\n\nThe Guardian (additional detail): “Payments to farmers in England for restoring nature could be cut under plans to clamp down on pollution and destruction of habitat using regulation, the…”",
       "category": "world",
       "published_at": "2026-12-05T17:00:31+00:00",
-      "generated_at": "2026-12-05T18:26:05.926431+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 63.21,
@@ -25677,6 +25692,395 @@
       "image_source": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T18:27:33.521227+00:00",
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T20:19:16.306378+00:00",
+      "summary_refresh_version": 21
+    },
+    {
+      "id": "en-565ef5fd80",
+      "lang": "en",
+      "slug": "breaking-fort-hood-shooter-nidal-hasan-executed-by-firing-sq-565ef5fd80",
+      "url": "en/posts/breaking-fort-hood-shooter-nidal-hasan-executed-by-firing-sq-565ef5fd80.html",
+      "title": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
+      "summary": "US Army spokesperson says a firing squad has executed Fort Hood gunman Nidal Hasan for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65…",
+      "source_summary": "US Army spokesperson says a firing squad has executed Fort Hood gunman Nidal Hasan for a deadly 2009 shooting rampage, marking the first time the US military has put a soldier to death in 65 years.\n\nABC News Australia: A firing squad has executed Fort Hood gunman Nidal Hasan for a deadly 2009 shooting rampage, a US Army spokesperson has said, marking the first time the US military has put a soldier to death in 65 years.",
+      "article_body": "ABC News Australia: “A firing squad has executed Fort Hood gunman Nidal Hasan for a deadly 2009 shooting rampage, a US Army spokesperson has said, marking the first…”\n\nABC News Australia (additional detail): “Fort Hood shooter Nidal Hasanhas been executed in the US.”",
+      "category": "world",
+      "published_at": "2026-12-05T19:38:53+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.63,
+      "market": "AU",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
+          "url": "https://www.abc.net.au/news/2026-12-06/foot-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
+          "publisher": "ABC News Australia"
+        },
+        {
+          "title": "Breaking: Fort Hood shooter Nidal Hasan executed by firing squad",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkN4aFNxejBpUzhGZ0owdVdqcU5HT09LcXYwOE1PWVVUSXBORWF1RjU0WnBIX2p6ZFFqRG9Ed2VwbVJVb2tpeWRHZ2NYdTlKV1d4ZXRSUGEyakRYN1ZOdDlNcDJnaU1WeTQ0eEs4OGhPUTBvX0dKVVllVmxhWmVZNWlxRXNVTDdiRTNKbmVhcC1welh1bmRfblBoWHAzNndHZnBqNkl5NkVDelVV?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "U.S. military executes Fort Hood shooter by firing squad",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmRGa05pNHloZTM5YVRLSGhody0wMmhUblhQTkw2UnV6OWpYalJRYUcxQy0xSl9rN1R0M0dmUk01bHI0UkJYYmFtR1RfdUo2c3lUQXBMdDk4STFMcDAwa3RTOE54YUlEeTlqazdpaFJzRVNKNkl5cmRMR1VheHYzdVJmWQ?oc=5",
+          "publisher": "Axios"
+        },
+        {
+          "title": "Fort Hood shooter Nidal Hasan’s execution set for Saturday after last-ditch legal pleas are denied",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ19kNnY5MFVwRWtsc0drN0FCY1dYc01veEc2ZVFMOHczNWRUZGhBazZvRTVSZk9kempZYzBtM0I1VFVLcVVaZFRUWnozTTB4a2s1MnhOTWpRY3VQTmhJU3g5VjNYd01ONzctZHRBdXdZOTMtMXZSYTJwVkcxVnhkZF9QbFN3RVE?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY0UzQU02ZHpvNW52VnpvbUpnTWlyOXV6S3NKYTFEc01jVGtCZ3NzQU1oSlp5eHdsRVRuclVTRVJranQ2NXN1Yy1VejA4Y3JObTRFazRNR2tuYlJ5a3A2WHFibFZfeFI3QjdxamVhTzhiTy1oaHFKdk1uQnJGUkJBc1BYZm00US00OHd0SV96U0JmTF80TFlQamE4Z24tZ9IBowFBVV95cUxNVWlzU0xJV3hIT2JRX1AzNkhLa0wyR0VSOWhxeEVOLWl0OWxTOXpCdVhndXhlcGhLUEhud3BQWUNvM005OXR6RmpmTWdkZ1dZVnhlRWpYbm5FbnlhT1pQbHh0dEVad2szazlRM2FQLWhyZ0xXci1HQllubTJBWE84bDJVWEtid0l5R0U0WFo1NDl0X1hrUnJRTFpZWUdOdzhmaEFn?oc=5",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "US firing squad executes Fort Hood shooter Nidal Hasan",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYTk2Ym55SkdiSWpyTjdMRHZEVGJydG9Xb2NNeTZXb3RENDd4UkJIOEZMbThVQV96SnRBLW5oQWFoNHN5RHI5d3QzNklpTlZkWU5IWm94bXNXY0V1MHNuTG1MczhPcFhBc1Y4QW9yRnZMUng0N2dXeFF6M055dGdHMnU5QmU3eUkzYWxaajd6WE13dFdWVFFSMXBNZ3FMR0VjYjlKaw?oc=5",
+          "publisher": "The Canberra Times"
+        }
+      ],
+      "image_url": "https://live-production.wcms.abc-cdn.net.au/436d32028cdcd5c9b25a89286c886757?impolicy=wcms_watermark_news&cropH=1125&cropW=2000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/e99a743a18a40eba5332.jpg"
+    },
+    {
+      "id": "en-5454ebdf80",
+      "lang": "en",
+      "slug": "us-military-executes-fort-hood-attacker-by-firing-squad-5454ebdf80",
+      "url": "en/posts/us-military-executes-fort-hood-attacker-by-firing-squad-5454ebdf80.html",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courtsNidal Hasan, the shooter who was convicted of killing 13 people and wounding 32…",
+      "source_summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courtsNidal Hasan, the shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years.Hasan went to his death – hotly pursued by the US defense secretary, Pete Hegseth – inside the same military base where he carried out his attack.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T19:29:48+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": "nidal hasan",
+      "score": 93.54,
+      "market": "AE",
+      "trend_markets": [
+        {
+          "country": "AE",
+          "feed": "Google Trends United Arab Emirates"
+        }
+      ],
+      "sources": [
+        {
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://www.bbc.com/news/articles/cv8e0507432jo",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Army prepares for firing squad execution of Nidal Hasan as he makes a final Supreme Court appeal",
+          "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-2c648854425bc0e9068c92f7b7f77ddc",
+          "publisher": "AP News"
+        },
+        {
+          "title": "Fort Hood shooter Nidal Hasan’s execution set for Saturday after last-ditch legal pleas are denied",
+          "url": "https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling",
+          "publisher": "CNN"
+        },
+        {
+          "title": "US executes Fort Hood shooter by military firing squad",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWndMc0F4WW9oN0s2ZUZkam1QUmRId2JXM2RtSHJBVkg5dVpMeUo5NVd0NzE3alBRbzVBUDVfaW5iZE05MVNoMHJTSk5vbDdxTWlzUjRlTVVsOXc?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "US to execute Fort Hood shooter by military firing squad",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONE8tWmRSMC1FdmVLWElRTGw4UHFVNmNMTkhlbGI2N0wwU05VaEJOSnNfV1NmV2R6eTUtRWhDcllkYW81dUhVS0lCdkJqRXUyRWRwMWJqS0YxR1h3MUNrR1EyRHZkVDZQa3JNeld3Z3NCV0RIVTJNV0hFTXl0Vi1IeXh5TUQ?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Fort Hood killer executed by US military firing squad",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmxOOHN4R3NtLWVibXo2U1gtR0lGNDJndlJYNzBOTDQwU1hvVGRqU2JMeUhQeGNkdjZSdVNlWnlKdVJxMWFkZkJfYVRrb0x4ajlzVHJPb3BGNmFUWDZrRFhyb01pNnRCanJTRzdsNGpYbHVwSDdSUzc3SEk4MFVFcmNRbkwwbkVFbFFlaXVlNEFDaEREUE1XMTNBWG0?oc=5",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUmFPc05NZUVHenkySjk1SVpMRjZ4Z2xkQktjZlZHTVk0WTgyc3VlWXhHQVRaQ054THhrYko2RTl4WjI5X3l4WU43MkNzN1JCbzRzZTdIMlM3enZ6Sk5tWFZBLTdRTjI1Ukt2NEZKQy1vVEpGQlA0NFpra002eWlRMFN1TE14V2xpMjhUSVRnYzZ6M2t5YVNZY0pB?oc=5",
+          "publisher": "AP News"
+        }
+      ],
+      "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.bbc.com/news/articles/cv8e0507432jo",
+      "image_credit": "BBC",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/b58cde50132eeebe1ade.jpg"
+    },
+    {
+      "id": "en-bcb982a1d8",
+      "lang": "en",
+      "slug": "russian-drones-target-people-gathering-round-christmas-tree-bcb982a1d8",
+      "url": "en/posts/russian-drones-target-people-gathering-round-christmas-tree-bcb982a1d8.html",
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+      "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photoRussian drones have targeted people taking photographs of the Christmas tree in the Ukrainian…",
+      "source_summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photoRussian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children.Video footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-metre tall tree as the drone struck and then exploded, in the latest Russian strike on a civilian target.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T15:56:01+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.56,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+          "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbHpfMmczcEtUdHMzMEdQWXUybGJWZXBHUy1NN091V0lwVl9hbU9nVlpwQi1KU01vM2JncUotcEFZdnc1ZEx4TGFGS2VteWxjSnhnY1VWUWw3VVpHbDYzY2JBYnhtVHJ4UGlha2EzZXVhXy1mVmRrcXgwWlJRNHF5T1dLTnNyOF84RWhyNEYtaHJnNF9OV0lEYjZHX1dibFVuRlNPWklSdjEyQXVELVJ4Vl9PaThwdjhTcjg1VS13?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Russian drone crashes on to Ukrainian children at Christmas gathering",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnloN0J4RmZWY0ZvTmEwTmJLY2p3N2pDUXFBZXlGZGZqNXBrNVZoRHhBV0lnUzFsWHo5cEZydmRsallYX3VoMHNKNkF0ek5nZllXZzZMQU0zVDFNUlZaWHhYYmF5cGoxeXZ4TTZrT1dpcGI3MzNRME9Gdnk4OXplUVEtZ2xiMTQzUDFZbmN2ZGtjRWZjbmZ4NzY0UkZYRHZOYU5YZWljdU1BYllO?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "Ukraine war live: Zelensky slams Putin for ‘vile’ attack injuring baby and child",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWFPVmp5YkdnN29WOTdwc0JHQ2liTFJxczl4RHpfM01iV3prRk92ZU5jR0dneHRSZXItanlyU21TSEZLUDFPSDVRWVNyQXlwYUVQclBFZ2dBM3RwaXVOV196TXhVdzhDVDNpNGNiLTRpOFZtZHp6Y2l1TExRM1F3c1FnT0ZxdmVVYmd5RHBVdUd5N3hBVTBULW9jQ1BueTlCeEZDX3JCZ0w4U29zWjdhT2lVWjlSU2lKc19HbGppdjhxOFR0UDZQVkR5dVc?oc=5",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "Russia Targets Christmas Tree Gathering in Ukraine, Injuring Two-Year-Old Girl and Her Baby Brother",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbzUzNWdnRFd5NUlFeDYzUlk3al83MTI2dDBnQjM3a24wWWI1REZhcUk5MjFMM2pERm1jaGl1THg5dDk2TTFkaU96VU9BMUhkM2JwQm4xbWI0M0ZuNGJXbVY5LW9HZTRXelJQMTJVTnRNTzF0UndmMjFkdWJmeG9DWk0teC0tc0NLTmZWbGhudXQ2cWp6N2VGS3NhRHdVejFGRnUxWTRKRE1Cb1FHMFRMUlJJUDV0VnJKaXlFdHYxMjN6cHZiWGxoVWdPV2p3WlhjMTZpdlpyci1VRjhaSGc?oc=5",
+          "publisher": "UNITED24 Media"
+        },
+        {
+          "title": "RF dropped GABs on an underground school in Balabyne: two people killed • ANTIKOR portal",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaTBSMXYxeEJqZUZ0QW1DSEZadUg1Y01fUVdDMm1rYllRNXl3aW9PMVZNZWw1TW93N0x1X3ZwemVvOUQwazFEVHA0VnNDV195X0I4NXVHRWgxWkFlck9tX0dXRXFqVExzRE5ocEFKaURsRG9NQ21OVWpnaDlSajNIN2tQV1dhLUczU1VLZnBrOENnWDl0UnNzejFaWHJnanNVVTd0X0VVTjBmWk9n?oc=5",
+          "publisher": "АНТИКОР"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/3e826a1e2d28f01c599e344ee96bbfca1c9970d6/0_0_5624_4500/master/5624.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f2795c9112617c6dc75ea225f91169de",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-7e29e7f067",
+      "lang": "en",
+      "slug": "australians-were-swindled-into-letting-the-housing-market-be-7e29e7f067",
+      "url": "en/posts/australians-were-swindled-into-letting-the-housing-market-be-7e29e7f067.html",
+      "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess? | Julianne Schultz",
+      "summary": "Nations that experimented with a housing-dominated economy hit the wall during the GFC. But Australia cruised on with a version of local exceptionalismWhen property prices fall, we all feel poorer.…",
+      "source_summary": "Nations that experimented with a housing-dominated economy hit the wall during the GFC. But Australia cruised on with a version of local exceptionalismWhen property prices fall, we all feel poorer. But we can’t say we weren’t warned.Ever since the turn of the century, and have been warning that Australia’s love affair with housing was on shaky ground. Even as it made homeowners feel rich, it made home ownership impossible for many and crowded out more productive investment.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T19:00:35+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 83.27,
+      "market": "AU",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Australians were swindled into letting the housing market become a proxy for the economy. How can Albanese fix the mess? | Julianne Schultz",
+          "url": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/06/how-can-albanese-fix-australias-broken-housing-market-property-economy",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "economists",
+          "url": "https://www.abc.net.au/news/2015-07-30/australian-housing-bubble-nobel-prize-winning-economist/6659014",
+          "publisher": "ABC News Australia"
+        },
+        {
+          "title": "analysts",
+          "url": "https://eliteagent.com/sqm-research-australia-faces-biggest-housing-downturn-this-century/",
+          "publisher": "eliteagent.com"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/631128e74e177c435afa6811bc426282be58e6c1/489_0_4141_3314/master/4141.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=24b7da203c79a19afdc7e92dd8fedc22",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/06/how-can-albanese-fix-australias-broken-housing-market-property-economy",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-d053f119c1",
+      "lang": "en",
+      "slug": "ohio-officials-approve-democrats-state-house-victory-after-d-d053f119c1",
+      "url": "en/posts/ohio-officials-approve-democrats-state-house-victory-after-d-d053f119c1.html",
+      "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+      "summary": "David Fournier was trailing Republican incumbent before 2,567 ballots were discovered and countedElection officials in ’s Lucas county unanimously approved revised election results on Friday after…",
+      "source_summary": "David Fournier was trailing Republican incumbent before 2,567 ballots were discovered and countedElection officials in ’s Lucas county unanimously approved revised election results on Friday after the discovery of thousands of previously uncounted ballots a closely contest state house race’s initial outcome – catapulting a Democrat to a dramatic victory against a Republican.Figures released on Friday evening placed Democratic attorney David Fournier ahead of Ed Schimmel, the Republican mayor of Northwood, in the contest for the state house’s 44th district seat.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T16:42:30+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 61.99,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+          "publisher": "The Guardian"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/8c06a287a3d5271bb371b3923a1c99b50b676169/4_0_5745_4597/master/5745.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2a162ba592961502ee3f72aad9afec11",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-59b33424d6",
+      "lang": "en",
+      "slug": "indiana-reports-states-first-measles-related-death-amid-ongo-59b33424d6",
+      "url": "en/posts/indiana-reports-states-first-measles-related-death-amid-ongo-59b33424d6.html",
+      "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+      "summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancyHealth officials in have reported the state’s first measles-related death connected…",
+      "source_summary": "State health department says resident died from ‘congenital measles’, passed from mother to infant during pregnancyHealth officials in have reported the state’s first measles-related death connected to an ongoing outbreak there.In a issued on Friday, the department of health said that a resident of DeKalb county had died from “congenital measles, a measles infection passed from mother to infant during pregnancy”.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T18:58:52+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 73.26,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "statement",
+          "url": "https://events.in.gov/event/idoh-news-release-indiana-health-officials-announce-first-measles-death",
+          "publisher": "events.in.gov"
+        }
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Annual_report_of_the_State_Board_of_Health_of_Indiana_%28IA_annualreportofst1896indi%29.pdf/page1-500px-Annual_report_of_the_State_Board_of_Health_of_Indiana_%28IA_annualreportofst1896indi%29.pdf.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://commons.wikimedia.org/wiki/File:Annual_report_of_the_State_Board_of_Health_of_Indiana_(IA_annualreportofst1896indi).pdf",
+      "image_credit": "Indiana State Board of Health Indiana. State board of health, State laboratory of hygiene",
+      "image_license": "Public domain",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/75f43b2c92749a45f8fd.jpg"
+    },
+    {
+      "id": "en-ec9f0be763",
+      "lang": "en",
+      "slug": "its-a-bit-like-a-social-experiment-the-women-turning-to-shar-ec9f0be763",
+      "url": "en/posts/its-a-bit-like-a-social-experiment-the-women-turning-to-shar-ec9f0be763.html",
+      "title": "‘It’s a bit like a social experiment’: the women turning to share-housing as a solution to the affordability crisis",
+      "summary": "With rents soaring in Australia, a number of services have sprung up to help women match with house mates and share the burdenAlicja Zalega was working part-time at Castlemaine hospital and living in…",
+      "source_summary": "With rents soaring in Australia, a number of services have sprung up to help women match with house mates and share the burdenAlicja Zalega was working part-time at Castlemaine hospital and living in a garage converted into a studio two years ago when the owner of the property wanted the studio back. Suddenly “there was a rise in the cost of everything,” she says. She looked for somewhere new to live .“I couldn’t find anything.”",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T19:00:35+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 63.27,
+      "market": "AU",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "‘It’s a bit like a social experiment’: the women turning to share-housing as a solution to the affordability crisis",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/its-a-bit-like-a-social-experiment-the-women-turning-to-share-housing-as-a-solution-to-the-affordability-crisis",
+          "publisher": "The Guardian"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/a0d43799d9507d678530785436d6e7bb5c1fb3a6/483_0_4472_3579/master/4472.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=96a01617c6f325d5dc75379e57aa8205",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/australia-news/2026/dec/06/its-a-bit-like-a-social-experiment-the-women-turning-to-share-housing-as-a-solution-to-the-affordability-crisis",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-a88ff1f1c1",
+      "lang": "en",
+      "slug": "filicide-rates-are-increasing-in-australia-but-why-does-a-pa-a88ff1f1c1",
+      "url": "en/posts/filicide-rates-are-increasing-in-australia-but-why-does-a-pa-a88ff1f1c1.html",
+      "title": "Filicide rates are increasing in Australia. But why does a parent kill their own child?",
+      "summary": "Covid-related social isolation and cost of living pressures are thought to have contributed to the uptick in the past three to four yearsGet our , or On the afternoon of 30 November, below the…",
+      "source_summary": "Covid-related social isolation and cost of living pressures are thought to have contributed to the uptick in the past three to four yearsGet our , or On the afternoon of 30 November, below the popular coastal landmark of Wedding Cake Rock in Sydney’s south-east, floating in nearby waters triggered an emergency response.The bodies of her two children – an eight-year-old girl and a four-year-old boy – were later found in the family’s Riverwood apartment. The suspected murder-suicide came a day after the death of the 45-year-old father, who drowned during a fishing misadventure at Port Hacking.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T19:00:35+00:00",
+      "generated_at": "2026-12-05T20:19:16.306378+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 63.27,
+      "market": "AU",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Filicide rates are increasing in Australia. But why does a parent kill their own child?",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/filicide-rates-are-increasing-in-australia-but-why-does-a-parent-kill-their-own-child",
+          "publisher": "The Guardian"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/5d111f5e2dc3076e77a02444dcc4a66c8dd5f7d8/485_0_4800_3840/master/4800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3314f537fc1cdde5e24755a195481be9",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/australia-news/2026/dec/06/filicide-rates-are-increasing-in-australia-but-why-does-a-parent-kill-their-own-child",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T20:20:42.477639+00:00",
       "image_lookup_version": 2
     }
   ]
