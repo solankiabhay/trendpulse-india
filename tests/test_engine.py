@@ -1913,3 +1913,38 @@ class SyndicationWordingSignalTests(unittest.TestCase):
         self.assertIn("does not prove syndication", rendered)
 
 
+
+
+class SourceDocumentRoleSignalTests(unittest.TestCase):
+    def test_official_pdf_route_is_likely_primary_record(self):
+        source = {"publisher": "Ministry", "url": "https://ministry.gov.in/files/notification-2026.pdf"}
+        self.assertEqual(engine.source_document_role(source), "likely_primary_record")
+
+    def test_official_order_path_is_likely_primary_record(self):
+        source = {"publisher": "Court", "url": "https://example.gov.in/orders/case-123"}
+        self.assertEqual(engine.source_document_role(source), "likely_primary_record")
+
+    def test_official_landing_page_is_not_assumed_to_be_a_primary_document(self):
+        source = {"publisher": "Department", "url": "https://department.gov.in/about"}
+        self.assertEqual(engine.source_document_role(source), "official_page_unclassified")
+
+    def test_known_news_publisher_is_secondary_reporting(self):
+        source = {"publisher": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/05/example"}
+        self.assertEqual(engine.source_document_role(source), "secondary_news_report")
+
+    def test_unknown_domain_stays_unclassified(self):
+        source = {"publisher": "Unknown", "url": "https://example.org/story"}
+        self.assertEqual(engine.source_document_role(source), "unknown")
+
+    def test_coverage_panel_discloses_primary_record_uncertainty_in_both_languages(self):
+        sources = [
+            {"publisher": "Ministry", "title": "Official notice", "url": "https://ministry.gov.in/files/notice.pdf"},
+            {"publisher": "The Guardian", "title": "News report", "url": "https://www.theguardian.com/world/2026/dec/05/example"},
+            {"publisher": "Unknown", "title": "Unclassified", "url": "https://example.org/story"},
+        ]
+        english = engine.coverage_snapshot(sources, "Official notice", "en")
+        hindi = engine.coverage_snapshot(sources, "Official notice", "hi")
+        self.assertIn("Likely primary-record route", english)
+        self.assertIn("not proof", english)
+        self.assertIn("संभावित मूल रिकॉर्ड", hindi)
+        self.assertIn("प्रामाणिकता", hindi)
