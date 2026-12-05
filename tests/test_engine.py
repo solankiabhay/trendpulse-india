@@ -1152,6 +1152,15 @@ class TeaserAndIndexingTests(unittest.TestCase):
             self.assertNotIn("Read more at", page_html); self.assertNotIn("utm_source", page_html)
 
 
+class StoryPublisherSearchTests(unittest.TestCase):
+    def test_story_card_search_text_includes_source_publishers(self):
+        post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        rendered = engine.card(post, "")
+        self.assertIn('data-text="', rendered)
+        self.assertIn("the hindu", rendered)
+        self.assertIn("mint", rendered)
+
+
 class TrendingCategoryInferenceTests(unittest.TestCase):
     def test_strong_topic_signals_get_editorial_categories(self):
         cases = [
