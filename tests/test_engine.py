@@ -504,6 +504,18 @@ class PipelineTests(unittest.TestCase):
         after = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
         self.assertEqual(after[: len(first)], first); self.assertEqual(len(after), len(first) + 1)
 
+    def test_feed_health_reports_parsed_items_and_failures(self):
+        fx = fetcher_for({FEED_EN["url"]: rss([GOOD_EN]), FEED_HI["url"]: engine.FetchError("offline")})
+        s = self.run_(fx)
+        health = {item["name"]: item for item in s["feed_health"]}
+        self.assertEqual(health["t-en"]["status"], "ok")
+        self.assertEqual(health["t-en"]["lang"], "en")
+        self.assertEqual(health["t-en"]["parsed_items"], 1)
+        self.assertEqual(health["t-en"]["candidate_items"], 1)
+        self.assertEqual(health["t-hi"]["status"], "failed")
+        self.assertEqual(health["t-hi"]["error_type"], "FetchError")
+        self.assertEqual(health["t-hi"]["parsed_items"], 0)
+
     def test_failed_feed_does_not_stop_others(self):
         fx = fetcher_for({FEED_EN["url"]: engine.FetchError("boom"), FEED_HI["url"]: rss([GOOD_HI])})
         s = self.run_(fx); self.assertEqual((s["feeds_ok"], s["feeds_failed"], len(s["published"])), (1, 1, 1))

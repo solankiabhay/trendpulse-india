@@ -2566,17 +2566,36 @@ def build_site(root, dest) -> None:
 def collect(cfg, fetcher, stats) -> list:
     feeds = [f for f in cfg["feeds"] if f.get("enabled", True)]
     out = []
+    stats.setdefault("feed_health", [])
     for f in feeds:
+        name = f.get("name", f["url"])
+        health = {
+            "name": name,
+            "lang": f.get("lang", ""),
+            "market": f.get("market", "IN"),
+            "category": f.get("category", ""),
+            "status": "ok",
+            "parsed_items": 0,
+            "candidate_items": 0,
+        }
         try:
             data = fetcher(f["url"])
-            out.extend(parse_feed(data, f))
+            items = parse_feed(data, f)
+            out.extend(items)
+            health["parsed_items"] = len(items)
+            health["candidate_items"] = len(items)
             stats["feeds_ok"] += 1
         except (FetchError, FeedError) as e:
             stats["feeds_failed"] += 1
-            log.warning("feed failed [%s]: %s", f.get("name", f["url"]), e)
+            health["status"] = "failed"
+            health["error_type"] = type(e).__name__
+            log.warning("feed failed [%s]: %s", name, e)
         except Exception as e:
             stats["feeds_failed"] += 1
-            log.exception("unexpected error in feed %s: %s", f.get("name", f["url"]), e)
+            health["status"] = "failed"
+            health["error_type"] = type(e).__name__
+            log.exception("unexpected error in feed %s: %s", name, e)
+        stats["feed_health"].append(health)
     stats["all_feeds_failed"] = bool(feeds) and stats["feeds_ok"] == 0
     return out
 
@@ -2850,7 +2869,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
-             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}}
+             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "feed_health": []}
     new_posts, queue = [], []
     if not render_only and not refresh_only:
         cands = collect(cfg, fetcher, stats)
