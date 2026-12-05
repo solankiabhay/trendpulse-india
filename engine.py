@@ -650,6 +650,44 @@ def fetch_url(url, timeout=15, retries=2, backoff=2, sleep=time.sleep) -> bytes:
     raise FetchError(f"{url}: {last}")
 
 
+def write_feed_health_summary(stats: dict, summary_path=None) -> bool:
+    """Append a concise RSS health table to GitHub Actions' job summary when available."""
+    path = summary_path or os.environ.get("GITHUB_STEP_SUMMARY")
+    if not path:
+        return False
+    health = stats.get("feed_health", [])
+    counts = {
+        status: sum(1 for item in health if item.get("status") == status)
+        for status in ("ok", "empty", "failed")
+    }
+    rows = [
+        "| Feed | Market | Language | Category | Status | Parsed items |",
+        "|---|---|---|---|---:|---:|",
+    ]
+    for item in health:
+        safe = lambda value: normalize_text(str(value or "")).replace("|", "\\|")
+        status = item.get("status", "unknown").upper()
+        if item.get("error_type"):
+            status += " (" + safe(item["error_type"]) + ")"
+        rows.append(
+            f"| {safe(item.get('name'))} | {safe(item.get('market'))} | "
+            f"{safe(item.get('lang'))} | {safe(item.get('category'))} | "
+            f"{status} | {int(item.get('parsed_items', 0) or 0)} |"
+        )
+    report = (
+        "## RSS feed health\\n\\n"
+        f"**{counts['ok']} with items · {counts['empty']} empty · {counts['failed']} failed**\\n\\n"
+        + "\\n".join(rows) + "\\n\\n"
+    )
+    try:
+        with open(path, "a", encoding="utf-8") as summary:
+            summary.write(report)
+        return True
+    except OSError as exc:
+        log.warning("could not write GitHub Actions feed-health summary: %s", exc)
+        return False
+
+
 # ---------------------------------------------------------------- parsing
 def _local(tag) -> str:
     return tag.rsplit("}", 1)[-1] if isinstance(tag, str) else ""
@@ -3183,10 +3221,18 @@ def collect(cfg, fetcher, stats) -> list:
             health["parsed_items"] = len(items)
             health["candidate_items"] = len(items)
             stats["feeds_ok"] += 1
-            log.info(
-                "feed ok [%s] market=%s lang=%s category=%s parsed_items=%d",
-                name, health["market"], health["lang"], health["category"], health["parsed_items"],
-            )
+            if items:
+                log.info(
+                    "feed ok [%s] market=%s lang=%s category=%s parsed_items=%d",
+                    name, health["market"], health["lang"], health["category"], health["parsed_items"],
+                )
+            else:
+                health["status"] = "empty"
+                stats["feeds_empty"] = stats.get("feeds_empty", 0) + 1
+                log.warning(
+                    "feed empty [%s] market=%s lang=%s category=%s",
+                    name, health["market"], health["lang"], health["category"],
+                )
         except (FetchError, FeedError) as e:
             stats["feeds_failed"] += 1
             health["status"] = "failed"
@@ -3471,7 +3517,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
-             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "feed_health": [],
+             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "feed_health": [], "feeds_empty": 0,
              "geo_signals_added": 0, "clustered_candidates": 0}
     new_posts, queue = [], []
     if not render_only and not refresh_only:
@@ -3727,6 +3773,7 @@ def main(argv=None) -> int:
         if a.check:
             return 0 if check_generated(a.root) else 1
         stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only)
+        write_feed_health_summary(stats)
     except ConfigError as e:
         log.error("configuration error: %s", e); return 3
     print(json.dumps({k: v for k, v in stats.items() if k != "rejected"} | {"rejected_count": len(stats["rejected"])}, ensure_ascii=False))
