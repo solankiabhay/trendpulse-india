@@ -273,6 +273,21 @@ class ParsingTests(unittest.TestCase):
         self.assertEqual({s["publisher"] for s in c["sources"]}, {"The Hindu", "Mint"})
         self.assertEqual(c["published"], datetime(2026, 10, 17, 4, 0, tzinfo=timezone.utc))
 
+    def test_domain_aliases_are_canonicalized_and_tracking_links_are_excluded(self):
+        extra = (
+            '<ht:news_item><ht:news_item_title>Policy update announced today</ht:news_item_title>'
+            '<ht:news_item_url>https://www.theguardian.com/politics/story</ht:news_item_url>'
+            '<ht:news_item_source>theguardian.com</ht:news_item_source></ht:news_item>'
+            '<ht:news_item><ht:news_item_title>Sponsored redirect copy</ht:news_item_title>'
+            '<ht:news_item_url>https://app.adjust.com/redirect</ht:news_item_url>'
+            '<ht:news_item_source>theguardian.com</ht:news_item_source></ht:news_item>'
+        )
+        data = rss([f'<item><title>policy update</title><pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate>{extra}</item>'])
+        parsed = engine.parse_feed(data, FEED_EN)[0]
+        self.assertEqual(len(parsed["sources"]), 1)
+        self.assertEqual(parsed["sources"][0]["publisher"], "The Guardian")
+        self.assertNotIn("adjust.com", parsed["sources"][0]["url"])
+
     def test_atom_feed(self):
         atom = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Atom headline here</title><link href="https://a.example/x"/><updated>2026-10-17T03:00:00Z</updated><summary>s</summary></entry></feed>'
         c = engine.parse_feed(atom, FEED_EN)
