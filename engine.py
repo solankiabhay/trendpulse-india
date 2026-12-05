@@ -675,9 +675,9 @@ def write_feed_health_summary(stats: dict, summary_path=None) -> bool:
             f"{status} | {int(item.get('parsed_items', 0) or 0)} |"
         )
     report = (
-        "## RSS feed health\\n\\n"
-        f"**{counts['ok']} with items · {counts['empty']} empty · {counts['failed']} failed**\\n\\n"
-        + "\\n".join(rows) + "\\n\\n"
+        "## RSS feed health\n\n"
+        f"**{counts['ok']} with items · {counts['empty']} empty · {counts['failed']} failed**\n\n"
+        + "\n".join(rows) + "\n\n"
     )
     try:
         with open(path, "a", encoding="utf-8") as summary:
