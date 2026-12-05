@@ -2608,6 +2608,9 @@ def trend_topic_card(p, up, lang, posts=()):
 
 def infer_trending_category(post):
     """Classify Google Trends-led stories only when the headline has a strong topic signal."""
+    existing = post.get("category", "trending")
+    if existing != "trending":
+        return existing
     text = normalize_text(" ".join((post.get("keyword", ""), post.get("title", ""), post.get("summary", ""))).casefold())
     rules = [
         ("gaming", r"\b(gta\s*6|playstation|ps5|ps4|xbox|nintendo|steam|video game|gaming|esports|fortnite|minecraft|valorant|pubg|free fire|pokemon unite)\b"),
