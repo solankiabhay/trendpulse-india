@@ -2901,7 +2901,7 @@ def coverage_snapshot(sources, title, lang):
             "official_title": "Official-domain links",
             "exchange_title": "Exchange and market-operator links",
             "none": "No government, regulator or exchange-domain link was found in this digest. This does not mean an official record does not exist.",
-            "domain_note": "Route labels identify publisher websites, aggregators and known public/exchange domains; they do not establish whether an individual page is a primary document or secondary reporting. A domain label is a URL-based clue, not proof that a page is authentic, current or supports every claim. Publisher count does not prove independent reporting; syndication may overlap.",
+            "domain_note": "Route labels identify publisher websites, aggregators and known public/exchange domains; they do not establish whether an individual page is a primary document or secondary reporting. A domain label is a URL-based clue, not proof that the linked page is authentic, current or supports every claim. Publisher count does not prove independent reporting; syndication may overlap.",
             "authority": "Public authority / regulator",
             "market": "Exchange / market operator",
             "aggregator": "Aggregator link", "publisher_site": "Publisher website",
