@@ -1,6 +1,6 @@
 import atexit
 import json, os, shutil, sys, tempfile, unittest, urllib.error
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -991,6 +991,43 @@ class TeaserAndIndexingTests(unittest.TestCase):
         post["generated_at"] = "2026-10-19T10:00:00+00:00"
         smap = engine.sitemap_xml(cfg, [post])
         self.assertIn("<lastmod>2026-10-19</lastmod>", smap)
+
+    def test_trend_card_uses_evidenced_market_instead_of_hardcoded_india(self):
+        post = {
+            "keyword": "global technology update",
+            "title": "Technology companies announce new global plans",
+            "url": "en/posts/example.html",
+            "market": "US",
+            "trend_markets": [{"country": "US", "feed": "Google Trends United States"}],
+        }
+        english = engine.trend_topic_card(post, "../", "en")
+        hindi = engine.trend_topic_card(post, "../", "hi")
+        self.assertIn("Google Trends · United States", english)
+        self.assertIn("Google Trends · अमेरिका", hindi)
+        self.assertNotIn("Google Trends · India", english)
+        self.assertNotIn("Google Trends · भारत", hindi)
+
+    def test_trend_page_warns_when_latest_qualifying_story_is_over_48_hours_old(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        base = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        base["source_summary"] = (
+            "Officials said the proposal was reviewed by regional agencies and local leaders. "
+            "The report outlines the planned changes, the timeline, the public response, and "
+            "the next steps described by the sources. Further details are expected after the "
+            "committee publishes its findings and the relevant departments complete their review. "
+        ) * 4
+        old_date = (NOW - timedelta(days=3)).isoformat()
+        posts = []
+        for number in range(10):
+            post = dict(base)
+            post["id"] = f"en-stale-story-{number}"
+            post["url"] = f"en/posts/stale-story-{number}.html"
+            post["title"] = f"Regional policy update number {number} published today"
+            post["published_at"] = old_date
+            posts.append(post)
+        rendered = engine.trend_pages(cfg, posts, now=NOW)["en/trends.html"]
+        self.assertIn("Coverage is stale", rendered)
+        self.assertIn("historical coverage, not a live trend snapshot", rendered)
 
     def test_unrelated_trend_cards_are_filtered(self):
         self.assertTrue(engine.trend_topic_relevant({
