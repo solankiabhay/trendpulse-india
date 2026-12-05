@@ -1948,3 +1948,42 @@ class SourceDocumentRoleSignalTests(unittest.TestCase):
         self.assertIn("not proof", english)
         self.assertIn("संभावित मूल रिकॉर्ड", hindi)
         self.assertIn("प्रामाणिकता", hindi)
+
+
+class DigestUpdatedTimestampTests(unittest.TestCase):
+    def test_article_shows_digest_update_time_separately_from_story_date(self):
+        post = {
+            "id": "en-test-update",
+            "lang": "en",
+            "slug": "test-update",
+            "url": "en/posts/test-update.html",
+            "title": "A sufficiently detailed test story title",
+            "summary": "A sufficiently detailed test summary with enough useful context for readers.",
+            "source_summary": "A sufficiently detailed source summary with useful context for readers.",
+            "category": "india",
+            "published_at": "2026-10-17T05:00:00+00:00",
+            "generated_at": "2026-10-19T11:11:07+00:00",
+            "sources": [{"title": "Test report", "url": "https://example.org/report", "publisher": "Example"}],
+            "article_body": "Example: A sufficiently detailed report with context and useful details.",
+        }
+        rendered = engine.article_page(engine.load_config(ROOT / "config.json"), post, [post])
+        self.assertIn("Digest last updated", rendered)
+        self.assertIn('datetime="2026-10-19T11:11:07+00:00"', rendered)
+        self.assertIn('datetime="2026-10-17T05:00:00+00:00"', rendered)
+
+    def test_missing_digest_update_time_does_not_render_empty_timestamp(self):
+        post = {
+            "id": "en-test-no-update",
+            "lang": "en",
+            "slug": "test-no-update",
+            "url": "en/posts/test-no-update.html",
+            "title": "A sufficiently detailed test story title",
+            "summary": "A sufficiently detailed test summary with enough useful context for readers.",
+            "source_summary": "A sufficiently detailed source summary with useful context for readers.",
+            "category": "india",
+            "published_at": "2026-10-17T05:00:00+00:00",
+            "sources": [{"title": "Test report", "url": "https://example.org/report", "publisher": "Example"}],
+            "article_body": "Example: A sufficiently detailed report with context and useful details.",
+        }
+        rendered = engine.article_page(engine.load_config(ROOT / "config.json"), post, [post])
+        self.assertNotIn("Digest last updated", rendered)
