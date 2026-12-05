@@ -1,0 +1,38 @@
+name: Source Link Health
+
+on:
+  schedule:
+    - cron: "30 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: trendpulse-source-link-health
+  cancel-in-progress: false
+
+jobs:
+  check-source-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check recent published source links
+        run: |
+          python link_health.py \
+            --limit-posts 200 \
+            --max-links 600 \
+            --workers 8 \
+            --timeout 8 \
+            --output link-health-report.json
+      - name: Upload link health report
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendpulse-source-link-health
+          path: link-health-report.json
+          if-no-files-found: error
+          retention-days: 30
