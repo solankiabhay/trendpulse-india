@@ -103,6 +103,15 @@ def tokens(text: str) -> set:
 def jaccard(a: set, b: set) -> float:
     return len(a & b) / len(a | b) if a and b else 0.0
 
+def related_source_title(source_title: str, article_title: str) -> bool:
+    """Reject unrelated recommendation links embedded in an RSS description."""
+    source_tokens = tokens(source_title)
+    article_tokens = tokens(article_title)
+    if len(source_tokens) < 2 or len(article_tokens) < 2:
+        return False
+    shared = len(source_tokens & article_tokens)
+    return shared >= 2 and jaccard(source_tokens, article_tokens) >= 0.12
+
 
 def safe_url(u):
     """Return a normalised http(s) URL or None (rejects javascript:, ftp:, data: ...)."""
@@ -743,7 +752,9 @@ def _parse_item(it, feed):
     else:
         add(title, _link(it), publisher)
     for a in d.anchors:
-        add(clean_title(a["title"], a["publisher"]), a["url"], a["publisher"])
+        anchor_title = clean_title(a["title"], a["publisher"])
+        if related_source_title(anchor_title, title):
+            add(anchor_title, a["url"], a["publisher"])
     text = normalize_text("".join(d.text))
     for s in sorted([raw_title, publisher] + [a["title"] for a in d.anchors] + [a["publisher"] for a in d.anchors],
                     key=len, reverse=True):
