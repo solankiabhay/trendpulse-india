@@ -3113,6 +3113,10 @@ def collect(cfg, fetcher, stats) -> list:
             health["parsed_items"] = len(items)
             health["candidate_items"] = len(items)
             stats["feeds_ok"] += 1
+            log.info(
+                "feed ok [%s] market=%s lang=%s category=%s parsed_items=%d",
+                name, health["market"], health["lang"], health["category"], health["parsed_items"],
+            )
         except (FetchError, FeedError) as e:
             stats["feeds_failed"] += 1
             health["status"] = "failed"
