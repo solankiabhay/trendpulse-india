@@ -520,6 +520,13 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(health["t-hi"]["error_type"], "FetchError")
         self.assertEqual(health["t-hi"]["parsed_items"], 0)
 
+    def test_feed_health_logs_per_feed_success_counts(self):
+        with self.assertLogs("trendpulse", level="INFO") as captured:
+            self.run_(fetcher_for({FEED_EN["url"]: rss([GOOD_EN]), FEED_HI["url"]: rss([])}))
+        output = "\\n".join(captured.output)
+        self.assertIn("feed ok [t-en] market=IN lang=en category=india parsed_items=1", output)
+        self.assertIn("feed ok [t-hi] market=IN lang=hi category=india parsed_items=0", output)
+
     def test_failed_feed_does_not_stop_others(self):
         fx = fetcher_for({FEED_EN["url"]: engine.FetchError("boom"), FEED_HI["url"]: rss([GOOD_HI])})
         s = self.run_(fx); self.assertEqual((s["feeds_ok"], s["feeds_failed"], len(s["published"])), (1, 1, 1))
