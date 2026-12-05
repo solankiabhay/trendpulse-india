@@ -1966,7 +1966,7 @@ class DigestUpdatedTimestampTests(unittest.TestCase):
             "sources": [{"title": "Test report", "url": "https://example.org/report", "publisher": "Example"}],
             "article_body": "Example: A sufficiently detailed report with context and useful details.",
         }
-        rendered = engine.render_post(post, [post], {"site_url": "https://example.com"})
+        rendered = engine.article_page(engine.load_config(ROOT / "config.json"), post, [post])
         self.assertIn("Digest last updated", rendered)
         self.assertIn('datetime="2026-10-19T11:11:07+00:00"', rendered)
         self.assertIn('datetime="2026-10-17T05:00:00+00:00"', rendered)
