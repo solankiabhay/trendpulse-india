@@ -463,7 +463,7 @@ class Workflows(unittest.TestCase):
         purge = self.ab.index("python engine.py --purge-unreviewed-translations", retry)
         render = self.ab.index("python engine.py --render-only", retry)
         tests = self.ab.index("python -m unittest discover -s tests", retry)
-        pipeline = self.ab.index("\\n            python engine.py\\n", tests)
+        pipeline = self.ab.index("\n            python engine.py\n", tests)
         self.assertLess(reset, approve)
         self.assertLess(approve, unpublish)
         self.assertLess(unpublish, purge)
