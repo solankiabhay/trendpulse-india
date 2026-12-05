@@ -44,7 +44,7 @@ CATEGORIES = {
     "business": ("Business", "कारोबार"), "technology": ("Technology", "तकनीक"),
     "entertainment": ("Entertainment", "मनोरंजन"), "sports": ("Sports", "खेल"),
     "science": ("Science", "विज्ञान"), "health": ("Health", "स्वास्थ्य"),
-    "trending": ("Trending", "ट्रेंडिंग"),
+    "trending": ("Other trending topics", "अन्य ट्रेंडिंग विषय"),
     "politics": ("Politics", "राजनीति"), "gaming": ("Gaming", "गेमिंग"),
 }
 DEFAULTS = {
@@ -2607,14 +2607,17 @@ def trend_topic_card(p, up, lang, posts=()):
 
 
 def infer_trending_category(post):
-    """Give a Google Trends story a useful section when its headline has a clear topic."""
+    """Classify Google Trends-led stories only when the headline has a strong topic signal."""
     text = normalize_text(" ".join((post.get("keyword", ""), post.get("title", ""), post.get("summary", ""))).casefold())
     rules = [
-        ("gaming", r"\b(gta\s*6|playstation|ps5|ps4|xbox|nintendo|steam|video game|gaming|esports|fortnite|minecraft|valorant|pubg|free fire)\b"),
-        ("sports", r"\b(cricket|ipl|icc|fifa|football|soccer|tennis|badminton|hockey|olympics|world cup|test match|t20|odi|vs\s+[a-z])\b"),
-        ("technology", r"\b(artificial intelligence|\bai\b|chatgpt|openai|google gemini|iphone|smartphone|android|software|cybersecurity|semiconductor|chip|laptop|robotics|technology|tech)\b"),
-        ("business", r"\b(stock market|sensex|nifty|share price|ipo|rbi|reserve bank|inflation|gdp|economy|earnings|revenue|banking|business|company|tariff|trade deal)\b"),
-        ("politics", r"\b(election|parliament|lok sabha|rajya sabha|political|politics|prime minister|chief minister|minister|government|bjp|congress|bill passed|cabinet)\b"),
+        ("gaming", r"\b(gta\s*6|playstation|ps5|ps4|xbox|nintendo|steam|video game|gaming|esports|fortnite|minecraft|valorant|pubg|free fire|pokemon unite)\b"),
+        ("sports", r"\b(cricket|ipl|icc|fifa|football|soccer|tennis|badminton|hockey|olympics|world cup|test match|t20|odi|vs\.?\s+[a-z]|premier league|la liga|serie a|bundesliga|champions league|grand slam|masters|nba|nfl|wpl|bcci|world no\.?\s*1|zverev|djokovic|messi|ronaldo)\b"),
+        ("entertainment", r"\b(movie|movies|film|films|cinema|bollywood|hollywood|actor|actress|singer|album|box office|netflix|prime video|ott|web series|streaming|music composer|celebrity|trailer|film review|फिल्म|फ़िल्म|अभिनेता|अभिनेत्री|सिनेमा|बॉलीवुड|गायक|गायिका|ओटीटी|वेब सीरीज|मनोरंजन)\b"),
+        ("technology", r"\b(artificial intelligence|\bai\b|chatgpt|openai|google gemini|iphone|smartphone|android|software|cybersecurity|semiconductor|chip|laptop|robotics|technology|tech|coloros|one ui|5g|whatsapp|app update)\b"),
+        ("business", r"\b(stock market|sensex|nifty|share price|shares|stocks|ipo|rbi|reserve bank|inflation|gdp|economy|earnings|revenue|banking|business|company|tariff|trade deal|quarterly profit|q[1-4] results|market close|investing|rupee|bond yields|bank|शेयर|बैंक|बाजार|कारोबार|कंपनी|तिमाही|निवेश|मुनाफा|आईपीओ)\b"),
+        ("politics", r"\b(election|parliament|lok sabha|rajya sabha|political|politics|prime minister|chief minister|minister|government|bjp|congress|bill passed|cabinet|lawmakers|senator|president|white house|marco rubio|donald trump|sanctions|governor|court order|राजनीति|चुनाव|संसद|प्रधानमंत्री|मुख्यमंत्री|सरकार|मंत्री|विधायक|सांसद)\b"),
+        ("science", r"\b(nasa|perseverance rover|mars rover|spacecraft|satellite|astronomy|astronomical|physics|scientists|scientific|species|marine life|research study|climate research|जैव विविधता|अंतरिक्ष|उपग्रह|वैज्ञानिक|अनुसंधान)\b"),
+        ("health", r"\b(health|healthcare|disease|illness|virus|hospital|doctor|cancer|diabetes|vaccine|medical|vitamin|deficiency|outbreak|mental health|स्वास्थ्य|बीमारी|रोग|अस्पताल|डॉक्टर|टीका|कैंसर|मधुमेह|विटामिन|कमी)\b"),
     ]
     for category, pattern in rules:
         if re.search(pattern, text, re.I):
