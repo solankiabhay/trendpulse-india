@@ -1877,3 +1877,39 @@ class EvidenceBackedNarrativeQualityTests(unittest.TestCase):
         self.assertEqual(digest.count("Publisher A:"), 1)
         self.assertIn("The committee approved the final timetable", digest)
         self.assertNotIn("…", digest)
+
+ 
+class SyndicationWordingSignalTests(unittest.TestCase):
+    def test_near_identical_headlines_from_different_publishers_are_flagged(self):
+        sources = [
+            {"publisher": "Publisher A", "title": "Government announces new national transport policy today"},
+            {"publisher": "Publisher B", "title": "Government announces new national transport policy today"},
+        ]
+        result = engine.source_headline_overlap(sources)
+        self.assertEqual(set(result), {0, 1})
+        self.assertEqual(result[0], ["Publisher B"])
+
+    def test_different_angles_are_not_flagged(self):
+        sources = [
+            {"publisher": "Publisher A", "title": "Government announces new national transport policy today"},
+            {"publisher": "Publisher B", "title": "Opposition questions funding timeline for major rail expansion"},
+        ]
+        self.assertEqual(engine.source_headline_overlap(sources), {})
+
+    def test_same_publisher_is_not_counted_as_cross_publisher_overlap(self):
+        sources = [
+            {"publisher": "Publisher A", "title": "Government announces new national transport policy today"},
+            {"publisher": "publisher a", "title": "Government announces new national transport policy today"},
+        ]
+        self.assertEqual(engine.source_headline_overlap(sources), {})
+
+    def test_coverage_panel_discloses_overlap_as_non_proof(self):
+        sources = [
+            {"publisher": "Publisher A", "title": "Government announces new national transport policy today", "url": "https://a.example/story"},
+            {"publisher": "Publisher B", "title": "Government announces new national transport policy today", "url": "https://b.example/story"},
+        ]
+        rendered = engine.coverage_snapshot(sources, "Government announces transport policy", "en")
+        self.assertIn("Possible repeated headline wording with", rendered)
+        self.assertIn("does not prove syndication", rendered)
+
+
