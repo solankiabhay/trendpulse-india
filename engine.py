@@ -1744,8 +1744,10 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 {ld}{script}</head>
 <body>
 <a class="skip" href="#main">{esc(L['skip'])}</a>
-<header class="site-header"><div class="wrap bar">
-<a class="brand" href="{up}index.html">{esc(name)}</a>
+<header class="site-header">
+<div class="utility-bar"><div class="wrap utility-inner"><span>INDIA FIRST <i aria-hidden="true">•</i> GLOBAL PERSPECTIVE</span><span>ENGLISH <i aria-hidden="true">/</i> हिंदी</span></div></div>
+<div class="wrap bar">
+<a class="brand" href="{up}index.html"><span>{esc(name)}</span><small>REAL NEWS · GLOBAL CONTEXT</small></a>
 <nav class="primary-nav" aria-label="{esc(L['nav'])}"><ul>{navh}</ul></nav>
 </div></header>
 <main id="main" class="wrap">
@@ -2295,7 +2297,7 @@ def home_country_strip(cfg, lang, posts, up, now):
     if multi:
         multi_html = (f'<section aria-labelledby="multi-trend"><h2 id="multi-trend">{esc(L["strip_multi"])}</h2><div class="grid">'
                       + "".join(card(p, up, True) for p in multi) + "</div></section>")
-    return strip + multi_html
+    return strip, multi_html
 
 
 # ---------------------------------------------------------------- trend intelligence (real data only)
@@ -2634,15 +2636,17 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
         f'<div class="hero-actions"><a class="hero-cta hero-cta-primary" href="{up}{("hi" if lang == "hi" else "en")}/index.html">{esc("ताज़ा खबरें पढ़ें" if lang == "hi" else "Explore the latest")}</a>'
         f'<a class="hero-cta hero-cta-secondary" href="{up}{("en" if lang == "hi" else "hi")}/index.html">{esc("English edition" if lang == "hi" else "हिंदी संस्करण")}</a></div>'
         f'<p class="hero-proof"><span>✓</span> {esc("मूल स्रोतों के लिंक" if lang == "hi" else "Original source links")} <span aria-hidden="true">·</span> {esc("अंग्रेज़ी और हिंदी" if lang == "hi" else "English and Hindi")} <span aria-hidden="true">·</span> {esc("नियमित अपडेट" if lang == "hi" else "Scheduled updates")}</p></div>'
-        f'<div class="hero-aside" aria-label="{esc("TrendPulse की विशेषताएँ" if lang == "hi" else "What TrendPulse offers")}">'
+        f'<div class="hero-aside" aria-label="{esc("देशों और TrendPulse की विशेषताओं को देखें" if lang == "hi" else "Explore countries and TrendPulse features")}">'
+        f'<div class="hero-country-panel"><p class="hero-panel-kicker">{esc("वैश्विक कवरेज" if lang == "hi" else "GLOBAL COVERAGE")}</p>{country_strip}</div>'
+        f'<div class="hero-feature-list">'
         f'<div class="hero-feature"><span class="hero-feature-index">01</span><div><strong>{esc("भारत की नब्ज़" if lang == "hi" else "India, in focus")}</strong><small>{esc("देश की अहम खबरें और उनका संदर्भ" if lang == "hi" else "The stories and context that matter at home")}</small></div></div>'
         f'<div class="hero-feature"><span class="hero-feature-index">02</span><div><strong>{esc("दुनिया से जुड़ाव" if lang == "hi" else "India in a connected world")}</strong><small>{esc("वे वैश्विक घटनाएँ जिनका भारत पर असर है" if lang == "hi" else "Global developments with an India connection")}</small></div></div>'
         f'<div class="hero-feature"><span class="hero-feature-index">03</span><div><strong>{esc("हर खबर का मूल स्रोत" if lang == "hi" else "Go beyond the headline")}</strong><small>{esc("रिपोर्ट पढ़ें, संदर्भ जाँचें, खुद राय बनाएँ" if lang == "hi" else "Open original reports. Check the context. Make up your own mind.")}</small></div></div>'
-        f'</div></section>'
+        f'</div></div></section>'
         if scope in ("all", "en", "hi") else
         f'<section class="hero"><h1>{esc(L["hero_title"])}</h1><p>{esc(L["hero_text"])}</p></section>'
     )
-    country_strip = home_country_strip(cfg, lang, posts, up, now) if scope in ("all", "en", "hi") else ""
+    country_strip, multi_country = home_country_strip(cfg, lang, posts, up, now) if scope in ("all", "en", "hi") else ("", "")
     market_snapshot = ""
     if scope in ("all", "en", "hi"):
         # One shared ticker is rendered on the root, English and Hindi homepages.
@@ -2673,7 +2677,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
             f'<script src="{market_script}" defer></script>'
         )
     body = f"""{market_snapshot}{hero}
-{country_strip}
+{multi_country}
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
   <div class="category-heading"><span class="category-kicker">TRENDPULSE</span><strong>{esc(L['categories'])}</strong><span class="category-hint">{esc(L['cats_label'])}</span></div>
   <label class="category-search" for="story-search"><span class="sr">{esc(L['search'])}</span><input id="story-search" type="search" placeholder="{esc(L['search_ph'])}" autocomplete="off" aria-label="{esc(L['search_ph'])}"></label>
