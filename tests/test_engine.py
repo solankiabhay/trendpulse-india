@@ -1168,6 +1168,18 @@ class TrendingCategoryInferenceTests(unittest.TestCase):
             with self.subTest(post=post):
                 self.assertEqual(engine.infer_trending_category(post), expected)
 
+    def test_hindi_topic_signals_get_editorial_categories(self):
+        cases = [
+            ({"category": "trending", "keyword": "प्लेस्टेशन प्लस", "title": "इस सप्ताह मुफ्त मल्टीप्लेयर गेमिंग"}, "gaming"),
+            ({"category": "trending", "keyword": "भारतीय क्रिकेट", "title": "महिला क्रिकेट टीम की नई जीत"}, "sports"),
+            ({"category": "trending", "keyword": "कृत्रिम बुद्धिमत्ता", "title": "नई एआई तकनीक का उपयोग"}, "technology"),
+            ({"category": "trending", "keyword": "शेयर बाजार", "title": "निवेशकों के लिए बाजार की खबर"}, "business"),
+            ({"category": "trending", "keyword": "लोकसभा चुनाव", "title": "संसद में नया विधेयक पेश"}, "politics"),
+        ]
+        for post, expected in cases:
+            with self.subTest(post=post):
+                self.assertEqual(engine.infer_trending_category(post), expected)
+
     def test_article_page_uses_the_inferred_editorial_category(self):
         cfg = engine.load_config(ROOT / "config.json")
         parsed = engine.parse_feed(rss([item("IPL final match preview", related=[
