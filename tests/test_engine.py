@@ -981,6 +981,21 @@ class TeaserAndIndexingTests(unittest.TestCase):
             "title": "Nagaland Dear Lottery Result Today; Lottery Sambad Live",
         }))
 
+    def test_trend_card_uses_evidenced_market_instead_of_hardcoded_india(self):
+        post = {
+            "keyword": "global technology update",
+            "title": "Technology companies announce new global plans",
+            "url": "en/posts/example.html",
+            "market": "US",
+            "trend_markets": [{"country": "US", "feed": "Google Trends United States"}],
+        }
+        english = engine.trend_topic_card(post, "../", "en")
+        hindi = engine.trend_topic_card(post, "../", "hi")
+        self.assertIn("Google Trends · United States", english)
+        self.assertIn("Google Trends · अमेरिका", hindi)
+        self.assertNotIn("Google Trends · India", english)
+        self.assertNotIn("Google Trends · भारत", hindi)
+
     def test_hindi_trend_card_uses_reviewed_natural_copy(self):
         post = {"keyword": "ban vs zim", "title": "Zimbabwe look to extend recent dominance over Bangladesh",
                 "url": "en/posts/example.html"}
