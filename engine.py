@@ -1052,8 +1052,19 @@ def source_titles_conflict(left: str, right: str) -> bool:
     return bool(da and db and da != db)
 
 
+_FIRST_PERSON_RE = re.compile(r"^[\"“‘']?\s*(?:I|I['’](?:m|ve|ll|d)|We|We['’](?:re|ve|ll)|My|Our|Me)\b")
+
+
 def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en"):
-    """Build a fuller attributed digest, capped at 50 excerpt words per publisher."""
+    """Build a readable, attributed digest from distinct source sentences.
+
+    * Clipped RSS/page fragments (no sentence terminator, trailing ellipsis), headline echoes, boilerplate and
+      near-duplicates across publishers are never used.
+    * First-person statements ("I am pleased to announce...") are skipped: shown under a publisher's name they
+      would credit the publisher with the speaker's words.
+    * Up to two details per publisher share one word budget. A sentence longer than its share is shortened with a
+      visible ellipsis, so an excerpt is never presented as a complete sentence. Short evidence stays short.
+    """
     paragraphs = []
     selected_global = []
     for item in source_evidence[:max_sources]:
@@ -1061,28 +1072,37 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
         if not available:
             continue
         publisher = normalize_text(item.get("publisher", "Publisher")) or "Publisher"
+        title = normalize_text(item.get("title", ""))
         selected = []
         for candidate in available:
-            if any(jaccard(tokens(candidate), tokens(previous)) >= 0.58
-                   for previous in selected + selected_global):
-                continue
-            selected.append(candidate)
+            for sentence in re.split(r"(?<=[.!?।])\s+", candidate):
+                sentence = tidy(sentence).strip('“”"')
+                if (len(sentence.split()) < 8 or not re.search(r"[.!?।][”’\"']?$", sentence)
+                        or re.search(r"(?:…|\.\.\.)$", sentence)
+                        or _FIRST_PERSON_RE.match(sentence)
+                        or (title and jaccard(tokens(sentence), tokens(title)) >= 0.78)
+                        or is_boilerplate_summary(sentence)):
+                    continue
+                if any(jaccard(tokens(sentence), tokens(old)) >= 0.72 for old in selected + selected_global):
+                    continue
+                selected.append(sentence)
+                if len(selected) == 2:
+                    break
             if len(selected) == 2:
                 break
         if not selected:
             continue
-        # Show up to two distinct details per publisher while enforcing one
-        # combined word budget. Publisher labels are not source quotations.
         per_excerpt = max(1, max_words // len(selected))
-        for index, candidate in enumerate(selected):
-            excerpt = _short_attributed_text(candidate, max_words=per_excerpt)
+        for index, sentence in enumerate(selected):
+            excerpt = sentence if len(sentence.split()) <= per_excerpt else _short_attributed_text(sentence, max_words=per_excerpt)
             if lang == "hi":
                 excerpt = clean_hindi_excerpt(translate_to_hindi(excerpt))
             if excerpt:
                 label = publisher if index == 0 else f"{publisher} (additional detail)"
                 paragraphs.append(f'{label}: “{excerpt}”')
-                selected_global.append(candidate)
+                selected_global.append(sentence)
     return "\n\n".join(paragraphs)
+
 
 def generate_ai_article(title, lang, source_evidence):
     """Paid hosted text-generation is intentionally disabled.

@@ -1812,3 +1812,39 @@ class LimitedDetailCardLabelTests(unittest.TestCase):
         rendered = engine.card(post, "../")
         self.assertNotIn("Limited detail", rendered)
 
+
+
+class EvidenceBackedNarrativeQualityTests(unittest.TestCase):
+    def test_repeated_and_truncated_publisher_excerpts_are_removed(self):
+        evidence = [
+            {"publisher": "The Guardian", "title": "Michael Waltz named US ambassador to UN",
+             "paragraphs": [
+                 "Michael Waltz, the US ambassador to the United Nations, will be…",
+                 "I am pleased to announce that Michael Waltz, our distinguished United Nations ambassador, will represent the administration.",
+             ]},
+            {"publisher": "CNN", "title": "Trump names Michael Waltz US ambassador to UN",
+             "paragraphs": [
+                 "President Donald Trump late Friday night named US Ambassador to the United Nations Michael Waltz.",
+                 "President Donald Trump late Friday night named US Ambassador to the United Nations Michael Waltz.",
+             ]},
+            {"publisher": "The Canberra Times", "title": "Mike Waltz role at United Nations",
+             "paragraphs": [
+                 "United Nations Ambassador Mike Waltz, who left a top national security role, is taking on a new diplomatic assignment…",
+                 "The diplomatic post at the United Nations is typically considered a significant role in the administration.",
+             ]},
+        ]
+        digest = engine.build_evidence_digest(evidence, max_words=50)
+        self.assertNotIn("will be…", digest)
+        self.assertNotIn("additional detail): “President Donald Trump", digest)
+        self.assertEqual(digest.count("President Donald Trump"), 1)
+        self.assertIn("The Canberra Times", digest)
+        self.assertNotIn("distinguished United Nations ambassador, will represent", digest)
+
+    def test_only_complete_sentences_are_published_and_short_evidence_stays_short(self):
+        evidence = [{"publisher": "Publisher A", "title": "Breaking news headline",
+                     "paragraphs": ["Officials confirmed the meeting will begin tomorrow…",
+                                    "The committee approved the final timetable after a lengthy review."]}]
+        digest = engine.build_evidence_digest(evidence, max_words=50)
+        self.assertEqual(digest.count("Publisher A:"), 1)
+        self.assertIn("The committee approved the final timetable", digest)
+        self.assertNotIn("…", digest)
