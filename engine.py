@@ -2604,7 +2604,15 @@ def trend_topic_card(p, up, lang, posts=()):
     else:
         article_url = up + p["url"]
         read_label = T[lang]["trend_read"]
-    kicker = "Google Trends · भारत" if lang == "hi" else "Google Trends · India"
+    trend_codes = []
+    for signal in p.get("trend_markets") or []:
+        code = signal.get("country") if isinstance(signal, dict) else signal
+        if code and code not in trend_codes:
+            trend_codes.append(code)
+    if not trend_codes and p.get("market", "IN"):
+        trend_codes.append(p.get("market", "IN"))
+    market_label = ", ".join(geo.country_name(code, lang) for code in trend_codes)
+    kicker = f"Google Trends · {market_label}" if market_label else "Google Trends"
     return (f'<article class="trend-topic-card" lang="{card_lang}">'
             f'<p class="trend-kicker">{esc(kicker)}</p>'
             f'<h3><a href="{esc(article_url)}">{esc(display_keyword)}</a></h3>'
