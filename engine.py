@@ -2890,6 +2890,27 @@ def publisher_domain_alignment(source):
     return "unverified"
 
 
+
+def source_headline_overlap(sources, threshold=0.72, min_shared=4):
+    """Find close headline wording across different publishers; not proof of syndication."""
+    matches = {}
+    for i, left in enumerate(sources):
+        left_publisher = normalize_text(left.get("publisher", "")).casefold()
+        left_tokens = tokens(normalize_text(left.get("title", "")))
+        if len(left_tokens) < min_shared:
+            continue
+        for j in range(i + 1, len(sources)):
+            right = sources[j]
+            right_publisher = normalize_text(right.get("publisher", "")).casefold()
+            if not left_publisher or not right_publisher or left_publisher == right_publisher:
+                continue
+            right_tokens = tokens(normalize_text(right.get("title", "")))
+            if len(left_tokens & right_tokens) >= min_shared and jaccard(left_tokens, right_tokens) >= threshold:
+                matches.setdefault(i, set()).add(normalize_text(right.get("publisher", "")))
+                matches.setdefault(j, set()).add(normalize_text(left.get("publisher", "")))
+    return {index: sorted(names, key=str.casefold) for index, names in matches.items()}
+
+
 def coverage_snapshot(sources, title, lang):
     """Show source breadth, official-domain links and headline wording without claiming fact verification."""
     L = T[lang]
@@ -2909,6 +2930,9 @@ def coverage_snapshot(sources, title, lang):
             "identity_mismatch": "Publisher label/domain mismatch — review",
             "identity_unverified": "Publisher/domain pair not in curated checks",
             "link_not_checked": "URL format checked; live link status not checked.",
+            "wording_overlap": "Possible repeated headline wording with",
+            "wording_overlap_stat": "Sources with overlapping headline wording",
+            "wording_overlap_note": "Close headline wording can indicate syndicated or repeated copy, but this automated signal does not prove syndication, copying, common ownership or independent reporting.",
         },
         "hi": {
             "websites": "अलग-अलग स्रोत वेबसाइट",
@@ -2925,6 +2949,9 @@ def coverage_snapshot(sources, title, lang):
             "identity_mismatch": "प्रकाशक लेबल और डोमेन में अंतर — जाँचें",
             "identity_unverified": "प्रकाशक/डोमेन जोड़ी की curated जाँच नहीं हुई",
             "link_not_checked": "URL का प्रारूप जाँचा गया; लाइव लिंक की स्थिति नहीं।",
+            "wording_overlap": "इनके साथ सुर्खियों की भाषा मिलती-जुलती है",
+            "wording_overlap_stat": "मिलती-जुलती सुर्खियों वाले स्रोत",
+            "wording_overlap_note": "सुर्खियों की क़रीबी भाषा सिंडिकेशन या दोहराई गई सामग्री का संकेत हो सकती है, लेकिन यह स्वचालित संकेत सिंडिकेशन, कॉपी, साझा स्वामित्व या स्वतंत्र रिपोर्टिंग साबित नहीं करता।",
         },
     }[lang]
     publishers = {normalize_text(s.get("publisher", "")).casefold()
@@ -2938,8 +2965,9 @@ def coverage_snapshot(sources, title, lang):
                     for kind in ("aggregator", "publisher", "public", "exchange", "invalid")}
     identity_mismatches = sum(1 for source in sources if publisher_domain_alignment(source) == "mismatch")
     different_count = 0
+    wording_overlaps = source_headline_overlap(sources)
     rows = []
-    for source in sources:
+    for source_index, source in enumerate(sources):
         source_title = normalize_text(source.get("title", "")) or normalize_text(source.get("publisher", ""))
         overlap = jaccard(tokens(source_title), tokens(title))
         is_close = overlap >= 0.4
@@ -2956,7 +2984,9 @@ def coverage_snapshot(sources, title, lang):
             f'<span class="coverage-wording">{esc(label)}</span>'
             f'<span class="coverage-headline">{esc(source_title)}</span>'
             f'<span class="coverage-domain">{esc(domain)}{(" · " + esc(origin)) if origin else ""}</span>'
-            f'<span class="coverage-domain">{esc(route_label)} · {esc(identity_label)}</span></li>'
+            f'<span class="coverage-domain">{esc(route_label)} · {esc(identity_label)}</span>'
+            + (f'<span class="coverage-domain">{esc(labels["wording_overlap"])} {esc(", ".join(wording_overlaps[source_index]))}</span>' if source_index in wording_overlaps else "")
+            + '</li>'
         )
     stats = (
         f'<div class="coverage-stat"><strong>{len(publishers)}</strong><span>{esc(L["publisher_count"])}</span></div>'
@@ -2967,6 +2997,7 @@ def coverage_snapshot(sources, title, lang):
         f'<div class="coverage-stat"><strong>{route_counts["aggregator"]}</strong><span>{esc(labels["aggregator"])}</span></div>'
         f'<div class="coverage-stat"><strong>{route_counts["invalid"]}</strong><span>{esc(labels["invalid"])}</span></div>'
         f'<div class="coverage-stat"><strong>{identity_mismatches}</strong><span>{esc(labels["identity_mismatch"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{len(wording_overlaps)}</strong><span>{esc(labels["wording_overlap_stat"])}</span></div>'
     )
     rows_html = "".join(rows)
     official_html = ""
@@ -2993,6 +3024,7 @@ def coverage_snapshot(sources, title, lang):
         f'<div class="coverage-stats">{stats}</div>'
         f'<h3>{esc(L["headline_wording"])}</h3><ul class="coverage-source-list">{rows_html}</ul>'
         f'<p class="coverage-method">{esc(L["coverage_method"])}</p>'
+        f'<p class="coverage-method">{esc(labels["wording_overlap_note"])}</p>'
         f'<h3>{esc(labels["official_title"])}</h3>{official_html}'
         f'<p class="coverage-method">{esc(labels["domain_note"])}</p>'
         f'<p class="coverage-method">{esc(labels["link_not_checked"])}</p></section>{checklist}'
