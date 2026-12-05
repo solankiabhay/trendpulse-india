@@ -2628,6 +2628,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
     if archive_items:
         archive = (f'<section aria-labelledby="archive"><h2 id="archive">{esc(L["archive"])}</h2>'
                    f'<div class="grid">' + "".join(card(p, up) for p in archive_items) + "</div></section>")
+    country_strip, multi_country = home_country_strip(cfg, lang, posts, up, now) if scope in ("all", "en", "hi") else ("", "")
     hero = (
         f'<section class="hero hero-home" aria-labelledby="home-hero-title">'
         f'<div class="hero-copy"><p class="hero-eyebrow">INDIA FIRST <span aria-hidden="true">·</span> GLOBAL PERSPECTIVE</p>'
@@ -2646,7 +2647,6 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
         if scope in ("all", "en", "hi") else
         f'<section class="hero"><h1>{esc(L["hero_title"])}</h1><p>{esc(L["hero_text"])}</p></section>'
     )
-    country_strip, multi_country = home_country_strip(cfg, lang, posts, up, now) if scope in ("all", "en", "hi") else ("", "")
     market_snapshot = ""
     if scope in ("all", "en", "hi"):
         # One shared ticker is rendered on the root, English and Hindi homepages.
