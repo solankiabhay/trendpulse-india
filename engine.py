@@ -1330,9 +1330,12 @@ def check_quality(c, cfg, now) -> list:
         r.append("language_mismatch")
     if promotional_content(t, c.get("summary", "")):
         r.append("promotional")
+    raw_summary = c.get("summary", "")
+    summary = tidy(raw_summary)
     if (c.get("boilerplate_summary")
-            or len(tidy(c.get("summary", ""))) < cfg["min_summary_chars"]
-            or (headline_rollup_needs_refresh(c.get("summary", ""), t, c.get("sources", []))
+            or len(summary) < cfg["min_summary_chars"]
+            or summary_needs_refresh(summary)
+            or (headline_rollup_needs_refresh(raw_summary, t, c.get("sources", []))
                 and not c.get("article_body"))):
         r.append("insufficient_value")
     return r
