@@ -746,10 +746,12 @@
       ],
       "summary_refresh_attempted_at": "2026-12-05T08:06:43.906485+00:00",
       "summary_refresh_version": 21,
-      "image_url": "",
-      "image_lookup_version": 1,
-      "image_source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQm5UYVdfU1A1SkNsQ3V3d3VkREkzYXlVOVJVd0lEMF9GLVVjeEhKcndlNUNPNDdoUFJhRzVvTFNRSkN0NHp5UmRKbTJuNENqMGd2UTBJMnBRcExzTTVoaFNHd2dGREZ3Tnk1eENaSHdXY2p1OGQtcHJhWVB4SFRRenI3Um1iSi0tWFpWR3hRNlpUTjVvWDFyNTdpT1U?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "image_credit": "Mashable"
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_lookup_version": 2,
+      "image_source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iN1NmUVd4UWs4dHh4eG45RllvNXBaR1VBTi1pLUZDY1U2RmhVLXNlbVFwUGNQNGh3TTBWbm5wVGhTMWpEYnlxMUozOXNZWTNZcnRSaWtqNTNZbUJvbjZGSjVZSW5IVGVmZXQ4RThaSmducl9oRnc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
+      "image_credit": "https://tech-insider.org/",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_path": "assets/news-images/f3be8e361f793954368f.png"
     },
     {
       "id": "en-399a677b5e",
@@ -12934,7 +12936,7 @@
       "image_lookup_attempted_at": "2026-11-23T20:06:37.994344+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/6666ac88e3d12273c4b3.jpg",
-      "summary_refresh_attempted_at": "2026-12-04T08:09:22.903494+00:00",
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
       "summary_refresh_version": 21
     },
     {
@@ -14054,7 +14056,7 @@
       "image_lookup_attempted_at": "2026-11-28T19:54:47.866876+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/1a5c72cd0e77820a0ad2.jpg",
-      "summary_refresh_attempted_at": "2026-12-04T08:09:22.903494+00:00",
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
       "summary_refresh_version": 21
     },
     {
@@ -19953,7 +19955,12 @@
       "keyword": null,
       "score": 63.77,
       "market": "GB",
-      "trend_markets": [],
+      "trend_markets": [
+        {
+          "country": "CA",
+          "feed": "Google Trends Canada"
+        }
+      ],
       "sources": [
         {
           "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
@@ -20197,14 +20204,16 @@
           "publisher": "The Guardian"
         }
       ],
-      "image_url": "",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-05T07:05:21.102667+00:00"
+      "image_lookup_attempted_at": "2026-12-05T07:05:21.102667+00:00",
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-3da6b3775d",
@@ -20290,12 +20299,12 @@
       "slug": "trump-defends-jensen-huang-after-brutal-us-senate-hearing-vi-dd72b69edb",
       "url": "en/posts/trump-defends-jensen-huang-after-brutal-us-senate-hearing-vi-dd72b69edb.html",
       "title": "Trump defends Jensen Huang after brutal US Senate hearing – video",
-      "summary": "After Jensen Huang's grueling Senate hearing on Thursday, the US president continued to defend the Nvidia CEO by underscoring the importance of Huang in the AI industry, but said he had told…",
-      "source_summary": "After Jensen Huang's grueling Senate hearing on Thursday, the US president continued to defend the Nvidia CEO by underscoring the importance of Huang in the AI industry, but said he had told Republicans they 'have to do what you want to do'",
-      "article_body": "",
+      "summary": "The Guardian: After Jensen Huang's grueling Senate hearing on Thursday, the US president continued to defend the Nvidia CEO by underscoring the importance of Huang in the AI industry, but said he had…",
+      "source_summary": "The Guardian: After Jensen Huang's grueling Senate hearing on Thursday, the US president continued to defend the Nvidia CEO by underscoring the importance of Huang in the AI industry, but said he had told Republicans they 'have to do what you want to do'",
+      "article_body": "The Guardian: “After Jensen Huang's grueling Senate hearing on Thursday, the US president continued to defend the Nvidia CEO by underscoring the importance of…”",
       "category": "world",
       "published_at": "2026-12-04T19:08:08+00:00",
-      "generated_at": "2026-12-05T07:04:01.242805+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 57.37,
@@ -20317,7 +20326,9 @@
       "image_source": "https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T07:05:21.102667+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-63039b23a0",
@@ -20394,12 +20405,12 @@
       "slug": "nfl-to-investigate-eagles-handling-of-jalen-hurts-blood-clot-18bf54410e",
       "url": "en/posts/nfl-to-investigate-eagles-handling-of-jalen-hurts-blood-clot-18bf54410e.html",
       "title": "NFL to investigate Eagles’ handling of Jalen Hurts’ blood clot diagnosis",
-      "summary": "NFL Players Association also involved in processBlood clot in Hurts’ left calf traveled to his lungsThe NFL and NFL Players Association are officially launching an independent investigation into the…",
-      "source_summary": "NFL Players Association also involved in processBlood clot in Hurts’ left calf traveled to his lungsThe NFL and NFL Players Association are officially launching an independent investigation into the Philadelphia Eagles’ handling of Jalen Hurts’ blood clot diagnosis.The organizations began reviewing the situation in October after the NFLPA called for an investigation because the NFL announced it had already looked into and cleared the Eagles medical staff. Now, three independent medical experts jointly selected by the NFLPA and NFL will conduct the review with access to relevant medical records and personnel.",
-      "article_body": "",
+      "summary": "The Guardian: The NFL and NFL Players Association are officially launching an independent investigation into the Philadelphia Eagles’ handling of Jalen Hurts’ blood clot diagnosis",
+      "source_summary": "The Guardian: The NFL and NFL Players Association are officially launching an independent investigation into the Philadelphia Eagles’ handling of Jalen Hurts’ blood clot diagnosis",
+      "article_body": "The Guardian: “The NFL and NFL Players Association are officially launching an independent…”\n\nThe Guardian (additional detail): “Hurts was placed on injured reserve in October after a blood…”",
       "category": "world",
       "published_at": "2026-12-04T18:37:08+00:00",
-      "generated_at": "2026-12-05T07:04:01.242805+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 57.08,
@@ -20421,7 +20432,9 @@
       "image_source": "https://www.theguardian.com/sport/2026/dec/04/nfl-investigate-philadelphia-agles-handling-jalen-hurts-blood-clot-diagnosis",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T07:05:21.102667+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-6e5a79a3e0",
@@ -20501,12 +20514,12 @@
       "slug": "there-is-a-world-in-which-we-drown-in-ai-slop-and-one-where-6d022a7921",
       "url": "en/posts/there-is-a-world-in-which-we-drown-in-ai-slop-and-one-where-6d022a7921.html",
       "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-      "summary": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so“Slopaganda” is, according to the publishers of…",
-      "source_summary": "Extending the licence fee to streamers would only stoke public resentment – but the broadcaster is crucial to our national wellbeing, and we must say so“Slopaganda” is, according to the publishers of the Oxford English Dictionary, . If it doesn’t ring any bells, you’ll know it when you see it: crude, emotionally provocative AI-generated content that drives a political agenda. Think of those tacky memes of , or more seriously of what Radosław Sikorski, Poland’s foreign minister, calls “ ” – the Russian strategy of industrial disinformation and psychological manipulation that makes a modern battlefield of all our minds.That slopaganda beat “doomerism” and “post-literate” to the dictionary crown sums up what a truly rotten year it’s been for truth, optimism, reading, thinking and storytelling. If only we had a national institution promoting all five, eh?Gaby Hinsliff is a Guardian columnist",
+      "summary": "The Guardian: But there’s still a lot of love for it – and not just for CBeebies or David Attenborough. According to Ofcom , 80% of adults in the UK say they use its services weekly, and 77% consume…",
+      "source_summary": "The Guardian: But there’s still a lot of love for it – and not just for CBeebies or David Attenborough. According to Ofcom , 80% of adults in the UK say they use its services weekly, and 77% consume BBC news at least monthly (while a surprisingly…\n\nBBC News: Cambridge Dictionary has declared \"human\" its word of 2026 , which it defined as \"having the qualities, faults, and feelings that people have, as opposed to gods, animals, or machines\".\n\nnotesfrompoland.com: Russia is not only targeting the West with disinformation, but “waging a full-scale cognitive war against us”, Polish foreign minister Radosław Sikorski has warned. He also said that there is a “Russian fifth column” operating in his own country.",
       "article_body": "The Guardian: “But there’s still a lot of love for it – and…”\n\nThe Guardian (additional detail): “But a trusted independent broadcaster with both the journalistic resources to…”\n\nBBC News: “Cambridge Dictionary has declared \"human\" its word of 2026 , which…”\n\nBBC News (additional detail): “The word - as you might have worked out - is…”\n\nnotesfrompoland.com: “Russia is not only targeting the West with disinformation, but “waging…”\n\nnotesfrompoland.com (additional detail): “It has also accused Russia of seeking to stir resentment between…”",
       "category": "world",
       "published_at": "2026-12-05T07:00:19+00:00",
-      "generated_at": "2026-12-05T08:06:43.906485+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 93.39,
@@ -20543,7 +20556,9 @@
       "image_source": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T08:08:12.585507+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-c324127b22",
@@ -20551,12 +20566,12 @@
       "slug": "canadian-at-helm-of-small-plane-that-flew-over-havana-then-t-c324127b22",
       "url": "en/posts/canadian-at-helm-of-small-plane-that-flew-over-havana-then-t-c324127b22.html",
       "title": "Canadian at helm of small plane that flew over Havana, then to Florida",
-      "summary": "A Canadian pilot made an emergency landing in the Florida Keys on Friday — with his dog in tow — after he had already flown over Havana, reportedly dropping leaflets over the Cuban capital.\n\nThe…",
-      "source_summary": "A Canadian pilot made an emergency landing in the Florida Keys on Friday — with his dog in tow — after he had already flown over Havana, reportedly dropping leaflets over the Cuban capital.\n\nThe Guardian: The Canadian’s single-engine plane caused a sensation on the ground, turning low over Havana’s Capitolio building and releasing the leaflets into the sky. In one video posted online, people exclaimed: “It’s propaganda”, “Wow, it looks so beautiful”, “Maybe it’s money?”, “Let’s go and see” and…",
+      "summary": "The Guardian: The Canadian’s single-engine plane caused a sensation on the ground, turning low over Havana’s Capitolio building and releasing the leaflets into the sky. In one video posted online…",
+      "source_summary": "The Guardian: The Canadian’s single-engine plane caused a sensation on the ground, turning low over Havana’s Capitolio building and releasing the leaflets into the sky. In one video posted online, people exclaimed: “It’s propaganda”, “Wow, it looks so beautiful”, “Maybe it’s money?”, “Let’s go and see” and…",
       "article_body": "The Guardian: “The Canadian’s single-engine plane caused a sensation on the ground, turning…”\n\nThe Guardian (additional detail): “A Canadian man and his dog buzzed Havana in an ultralight…”",
       "category": "world",
       "published_at": "2026-12-05T07:00:00+00:00",
-      "generated_at": "2026-12-05T08:06:43.906485+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
       "kind": "digest",
       "keyword": "havana cuba",
       "score": 94.38,
@@ -20589,12 +20604,18 @@
           "publisher": "CBC News"
         }
       ],
-      "image_url": "https://i.cbc.ca/ais/19eff6f9-a4e2-4c9c-8006-d08ba9271b23,1796421238597/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C500%2C1178%2C662%29%3B",
+      "image_url": "https://i.guim.co.uk/img/media/ffc7008d27ff90b12c66076f041a6ae1dc7cb443/64_0_1920_1536/master/1920.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d5f2e1a96a85bed7ada50385c62568d6",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
-      "translation_reviewed": false
+      "translation_reviewed": false,
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21,
+      "image_source": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2
     },
     {
       "id": "en-ed0b337f04",
@@ -20638,12 +20659,12 @@
       "slug": "tory-selections-in-chaos-activists-say-with-only-18-of-635-c-5b16ea8a6a",
       "url": "en/posts/tory-selections-in-chaos-activists-say-with-only-18-of-635-c-5b16ea8a6a.html",
       "title": "Tory selections in chaos, activists say, with only 18 of 635 candidates in place",
-      "summary": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talentConservative activists say the party’s now-paused parliamentary selection system…",
-      "source_summary": "Exclusive: Kemi Badenoch looking into plan for CCHQ to impose shortlists after failed effort to bring in outside talentConservative activists say the party’s now-paused parliamentary selection system is in chaos, with only 18 candidates of 635 currently in place and no sign of how long it will take for Kemi Badenoch to revamp it.Badenoch is understood to be looking at whether Conservative HQ should impose shortlists on local parties following worries that her plan to bring in a new generation of outside candidates is being thwarted by activists.",
-      "article_body": "",
+      "summary": "The Guardian: Conservative activists say the party’s now-paused parliamentary selection system is in chaos, with only 18 candidates of 635 currently in place and no sign of how long it will take for…",
+      "source_summary": "The Guardian: Conservative activists say the party’s now-paused parliamentary selection system is in chaos, with only 18 candidates of 635 currently in place and no sign of how long it will take for Kemi Badenoch to revamp it.",
+      "article_body": "The Guardian: “Conservative activists say the party’s now-paused parliamentary selection system is in…”\n\nThe Guardian (additional detail): “Even if shortlists are imposed, outside candidates would still face a…”",
       "category": "world",
       "published_at": "2026-12-05T08:00:21+00:00",
-      "generated_at": "2026-12-05T08:06:43.906485+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 63.94,
@@ -20665,7 +20686,9 @@
       "image_source": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T08:08:12.585507+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-db96e046d7",
@@ -20707,12 +20730,12 @@
       "slug": "ft-journalists-escalate-row-over-order-to-return-to-office-f-dd5a3df7d3",
       "url": "en/posts/ft-journalists-escalate-row-over-order-to-return-to-office-f-dd5a3df7d3.html",
       "title": "FT journalists escalate row over order to return to office four days a week",
-      "summary": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for moveJournalists at the Financial Times have escalated a row over management…",
-      "source_summary": "Exclusive: Union members vote to take dispute to Acas with NUJ saying management have not ‘presented a business case’ for moveJournalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week.Members of the FT’s union have overwhelmingly voted to take the dispute to Acas, the government-backed workplace conciliation service, the final stage under the FT and National Union of Journalists house agreement.",
-      "article_body": "",
+      "summary": "The Guardian: Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week.",
+      "source_summary": "The Guardian: Journalists at the Financial Times have escalated a row over management plans to order staff back to the office four days a week.",
+      "article_body": "The Guardian: “Journalists at the Financial Times have escalated a row over management…”\n\nThe Guardian (additional detail): “Earlier this year, management told staff that they would have to…”",
       "category": "world",
       "published_at": "2026-12-05T07:00:20+00:00",
-      "generated_at": "2026-12-05T08:06:43.906485+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 63.39,
@@ -20734,7 +20757,9 @@
       "image_source": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T08:08:12.585507+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-a3d71c9db8",
@@ -20742,12 +20767,12 @@
       "slug": "where-truth-and-justice-matter-manchester-council-acknowledg-a3d71c9db8",
       "url": "en/posts/where-truth-and-justice-matter-manchester-council-acknowledg-a3d71c9db8.html",
       "title": "‘Where truth and justice matter’: Manchester council acknowledges how enslavement shaped city",
-      "summary": "Landmark motion passed to formally recognise impact of enslavement and colonialism and commit to supporting reparatory justiceManchester city council has formally acknowledged the role enslavement…",
-      "source_summary": "Landmark motion passed to formally recognise impact of enslavement and colonialism and commit to supporting reparatory justiceManchester city council has formally acknowledged the role enslavement and colonialism played in the city’s development and committed to supporting reparatory justice after passing a landmark motion proposed by a Moss Side councillor.The local authority has committed to back a (CITARJ), while recognising “Manchester’s historical economic connections to enslavement and colonialism and the importance of addressing their legacies”.",
-      "article_body": "",
+      "summary": "The Guardian: The Stop the Maangamizi campaign said: “Afrikan heritage communities have long been engaged in our own self-repair. Truth-seeking and truth-telling are necessary for justice, and the…",
+      "source_summary": "The Guardian: The Stop the Maangamizi campaign said: “Afrikan heritage communities have long been engaged in our own self-repair. Truth-seeking and truth-telling are necessary for justice, and the CITARJ is where the British state, nationally and locally, including councils such as Manchester city council, begins to meet…",
+      "article_body": "The Guardian: “The Stop the Maangamizi campaign said: “Afrikan heritage communities have long…”\n\nThe Guardian (additional detail): ““Together we built this city with others, not just as a…”",
       "category": "world",
       "published_at": "2026-12-05T07:00:19+00:00",
-      "generated_at": "2026-12-05T08:06:43.906485+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 63.39,
@@ -20769,7 +20794,9 @@
       "image_source": "https://www.theguardian.com/news/2026/dec/05/manchester-council-colonialism-slavery-reparation",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-05T08:08:12.585507+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-0e6cd98787",
@@ -20795,12 +20822,299 @@
           "publisher": "ABC News Australia"
         }
       ],
-      "image_url": "",
+      "image_url": "https://live-production.wcms.abc-cdn.net.au/230c87f4e994993d854ec811ed65fff7?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=176&width=862&height=485&imformat=generic",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
-      "translation_reviewed": false
+      "translation_reviewed": false,
+      "image_source": "https://www.abc.net.au/news/2026-12-05/longreach-distance-education-school-outback-musical-/107445838",
+      "image_credit": "ABC News Australia",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/21ff90c5cb9b880a7c91.jpg"
+    },
+    {
+      "id": "en-f86c019949",
+      "lang": "en",
+      "slug": "fbi-interviews-former-usaid-officials-about-documents-newly-f86c019949",
+      "url": "en/posts/fbi-interviews-former-usaid-officials-about-documents-newly-f86c019949.html",
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+      "source_summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-04T17:42:40+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 55.84,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+          "publisher": "NPR"
+        }
+      ],
+      "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "image_credit": "NPR",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/276bdfe75b5e25c49462.webp"
+    },
+    {
+      "id": "en-08f955ec2a",
+      "lang": "en",
+      "slug": "moscow-demands-the-release-of-a-russian-tv-journalist-in-ice-08f955ec2a",
+      "url": "en/posts/moscow-demands-the-release-of-a-russian-tv-journalist-in-ice-08f955ec2a.html",
+      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+      "source_summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-04T16:21:45+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 55.09,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+          "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+          "publisher": "NPR"
+        }
+      ],
+      "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x4644+0+430/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+      "image_credit": "NPR",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/711553619e7e485fec6d.webp"
+    },
+    {
+      "id": "en-6e96143383",
+      "lang": "en",
+      "slug": "the-lnp-fanned-fury-around-youth-crime-to-defeat-labor-the-a-6e96143383",
+      "url": "en/posts/the-lnp-fanned-fury-around-youth-crime-to-defeat-labor-the-a-6e96143383.html",
+      "title": "The LNP fanned fury around youth crime to defeat Labor. The alleged Schoolies bashing leaves them exposed to the same rage",
+      "summary": "If voters come to think the two major parties have bungled criminal justice issues, they will pivot to alternativesBefore the Liberal National party was elected to fix Queensland’s “youth crime…",
+      "source_summary": "If voters come to think the two major parties have bungled criminal justice issues, they will pivot to alternativesBefore the Liberal National party was elected to fix Queensland’s “youth crime crisis”, it devised a relentless bad news strategy to help create the idea of a crisis that needed fixing.For almost four years in opposition, LNP MPs and their staffers spent considerable time and effort finding and amplifying stories about victims of crime, and others whose hardships could be blamed on government failure.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-04T23:00:10+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 58.78,
+      "market": "AU",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "The LNP fanned fury around youth crime to defeat Labor. The alleged Schoolies bashing leaves them exposed to the same rage",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/lnp-fanned-youth-crime-fury-defeat-labor-alleged-schoolies-bashing-queensland-exposed-rage-politics-ntwnfb",
+          "publisher": "The Guardian"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/1366af6f98e40cc1044ac64d2333e60e39bc9ca7/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=3029cba1d336ebfc8ad010fc6e618c30",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/australia-news/2026/dec/05/lnp-fanned-youth-crime-fury-defeat-labor-alleged-schoolies-bashing-queensland-exposed-rage-politics-ntwnfb",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-de2eb8da37",
+      "lang": "en",
+      "slug": "remembering-oscar-winning-actor-michael-caine-de2eb8da37",
+      "url": "en/posts/remembering-oscar-winning-actor-michael-caine-de2eb8da37.html",
+      "title": "Remembering Oscar-winning actor Michael Caine",
+      "summary": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+      "source_summary": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-04T15:33:28+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 54.64,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Remembering Oscar-winning actor Michael Caine",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+          "publisher": "NPR"
+        }
+      ],
+      "image_url": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+      "image_credit": "NPR",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/fd469057e03db00e4597.jpg"
+    },
+    {
+      "id": "en-e71048ec4d",
+      "lang": "en",
+      "slug": "trump-strongly-defends-war-with-iran-even-after-midterms-dru-e71048ec4d",
+      "url": "en/posts/trump-strongly-defends-war-with-iran-even-after-midterms-dru-e71048ec4d.html",
+      "title": "Trump strongly defends war with Iran even after midterms drubbing",
+      "summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue waveDonald Trump vigorously defend the war with Iran during remarks at the Reagan National…",
+      "source_summary": "President doubles down on decision to go to war despite voter anger that cost Republicans and spurred blue waveDonald Trump vigorously defend the war with Iran during remarks at the Reagan National Defense Forum on Friday, even as his party’s midterm drubbing shone a light into voters’ deep frustration over the conflict.“While other presidents have ignored dangerous threats, I have confronted them,” Trump said while speaking at the Ronald Reagan presidential library in Simi Valley, California.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-05T02:37:29+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 60.79,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Trump strongly defends war with Iran even after midterms drubbing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+          "publisher": "The Guardian"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/af9a59095f96f667db87fb8fffa82819772b97ee/1311_0_6529_5224/master/6529.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5626e6b823daed7c0d542a3259e3eff",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-e3d8312e3e",
+      "lang": "en",
+      "slug": "why-russia-is-treating-a-crude-fake-burnham-macron-wiretap-a-e3d8312e3e",
+      "url": "en/posts/why-russia-is-treating-a-crude-fake-burnham-macron-wiretap-a-e3d8312e3e.html",
+      "title": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
+      "summary": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the…",
+      "source_summary": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the negotiating table, experts say.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-04T19:14:23+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 56.69,
+      "market": "CA",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
+          "url": "https://www.cbc.ca/news/world/fake-conversation-burnham-macron-russia-9.7448108?cmp=rss",
+          "publisher": "CBC News"
+        }
+      ],
+      "image_url": "https://i.cbc.ca/ais/7940b6f6-f70e-40c0-94ee-3222366a617e,1796406893355/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C284%2C5446%2C3063%29%3B",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-a4a07107e3",
+      "lang": "en",
+      "slug": "east-potomac-s-future-is-unclear-golfers-keep-showing-up-wit-a4a07107e3",
+      "url": "en/posts/east-potomac-s-future-is-unclear-golfers-keep-showing-up-wit-a4a07107e3.html",
+      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+      "summary": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+      "source_summary": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-04T14:25:02+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 54.01,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+          "publisher": "NPR"
+        }
+      ],
+      "image_url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5686x3198+0+302/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F38%2F99da8598464ea2efcd6a564a1542%2F20261202-cvh-30302.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+      "image_credit": "NPR",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/e7acb7b3531b8e956af1.webp"
+    },
+    {
+      "id": "en-f16122664a",
+      "lang": "en",
+      "slug": "theyre-all-trying-to-outsmart-each-other-how-ai-is-distortin-f16122664a",
+      "url": "en/posts/theyre-all-trying-to-outsmart-each-other-how-ai-is-distortin-f16122664a.html",
+      "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+      "summary": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking“Open different doors. You may find a ‘you’ there that you…",
+      "source_summary": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking“Open different doors. You may find a ‘you’ there that you never knew was yours,” reads my latest job application rejection letter from yet another recruiter. “Anything can happen,” promises the slightly mangled Mary Poppins quote.As a 36-year-old who once worked in communications, I’ve applied for jobs across three separate decades, which means I’ve seen some rejection letters in my time. They used to be short, sometimes brutally so. Sometimes I’d never get an answer at all. But over a year since budget cuts snuffed out my government career, the rejection emails have taken on a newly pitiful tone, providing unprompted links to mental health resources, networking tips and suspiciously phrased motivational messages filling my inbox.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-04T14:00:56+00:00",
+      "generated_at": "2026-12-05T08:24:20.654849+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 53.78,
+      "market": "AU",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+          "publisher": "The Guardian"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/5c7de513e1be451948472c903b15c05a692c855a/1250_0_5622_4500/master/5622.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1caf992352d8befb0a8f401c57ab1697",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-05T08:25:49.875275+00:00",
+      "image_lookup_version": 2
     }
   ]
 }
