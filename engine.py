@@ -2345,6 +2345,7 @@ T["en"].update({
     "trends_desc": "Week-over-week movement of the stories TrendPulse has published, by country, category and recurring topic, computed from real publication data.",
     "trends_method": "Computed from the {n} stories TrendPulse published between {start} and {end}. It measures coverage that passed our quality checks, not search volume or total news output. Windows compare the last 7 days with the 7 days before.",
     "trends_sparse": "Not enough data yet: fewer than {n} stories fall in these windows, so no trend states are shown.",
+    "trends_stale": "Coverage is stale: the latest qualifying story was published on {date}, more than 48 hours ago. Treat these movements as historical coverage, not a live trend snapshot.",
     "tr_country": "Country comparison", "tr_category": "Category momentum", "tr_topics": "Recurring and emerging topics",
     "tr_cols_country": "Country", "tr_cols_cat": "Category", "tr_cols_topic": "Topic", "tr_cur": "Last 7 days", "tr_prev": "Previous 7 days",
     "tr_state": "Trend", "tr_trending": "Trending in", "tr_event": "Events", "tr_source": "Local publishers",
@@ -2361,6 +2362,7 @@ T["hi"].update({
     "trends_desc": "TrendPulse द्वारा प्रकाशित ख़बरों का साप्ताहिक बदलाव, देश, श्रेणी और बार-बार आने वाले विषय के अनुसार, वास्तविक प्रकाशन-डेटा से।",
     "trends_method": "यह {start} से {end} के बीच TrendPulse द्वारा प्रकाशित {n} ख़बरों से निकाला गया है। यह हमारी गुणवत्ता-जाँच पास कर चुकी कवरेज को मापता है, खोज की मात्रा या कुल समाचार को नहीं। पिछले 7 दिनों की तुलना उससे पहले के 7 दिनों से की गई है।",
     "trends_sparse": "अभी पर्याप्त डेटा नहीं: इन अवधियों में {n} से कम ख़बरें हैं, इसलिए कोई ट्रेंड स्थिति नहीं दिखाई गई।",
+    "trends_stale": "कवरेज पुरानी है: आख़िरी योग्य ख़बर {date} को प्रकाशित हुई थी, यानी 48 घंटे से अधिक पहले। इन बदलावों को लाइव ट्रेंड नहीं, ऐतिहासिक कवरेज समझें।",
     "tr_country": "देशों की तुलना", "tr_category": "श्रेणी के अनुसार गति", "tr_topics": "बार-बार आने वाले और उभरते विषय",
     "tr_cols_country": "देश", "tr_cols_cat": "श्रेणी", "tr_cols_topic": "विषय", "tr_cur": "पिछले 7 दिन", "tr_prev": "उससे पहले के 7 दिन",
     "tr_state": "रुझान", "tr_trending": "ट्रेंडिंग", "tr_event": "घटनाएँ", "tr_source": "स्थानीय प्रकाशक",
@@ -2449,9 +2451,14 @@ def trend_pages(cfg, posts, now=None) -> dict:
         L, path = T[lang], f"{lang}/trends.html"
         data = trend_intel(cfg, posts, lang, now)
         sparse = data["stories"] < TREND_MIN_STORIES
+        stale = bool(data["end"] and now - data["end"] > timedelta(hours=48))
+        stale_notice = (
+            f'<p class="notice">{esc(L["trends_stale"].format(date=ist_date(data["end"].isoformat())))}</p>'
+            if stale else ""
+        )
         state = lambda key: f'<span class="trend-state trend-{key}">{esc(L["st_" + key])}</span>'
         if sparse:
-            inner = f'<p class="notice">{esc(L["trends_sparse"].format(n=TREND_MIN_STORIES))}</p>'
+            inner = stale_notice + f'<p class="notice">{esc(L["trends_sparse"].format(n=TREND_MIN_STORIES))}</p>'
         else:
             method = L["trends_method"].format(n=data["stories"], start=ist_date(data["start"].isoformat()), end=ist_date(data["end"].isoformat()))
             crows = "".join(
@@ -2469,7 +2476,7 @@ def trend_pages(cfg, posts, now=None) -> dict:
                                f'<th scope="col">{esc(L["tr_first"])}</th><th scope="col">{esc(L["tr_last"])}</th><th scope="col">{esc(L["tr_where"])}</th><th scope="col">{esc(L["tr_state"])}</th></tr></thead><tbody>{trows}</tbody></table></div>')
             else:
                 topics_html = f'<p class="editorial-muted">{esc(L["tr_topics_none"])}</p>'
-            inner = (f'<p>{esc(method)}</p><p class="editorial-muted">{esc(L["tr_rule"])}</p>'
+            inner = (stale_notice + f'<p>{esc(method)}</p><p class="editorial-muted">{esc(L["tr_rule"])}</p>'
                      f'<h2>{esc(L["tr_country"])}</h2><div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(L["tr_cols_country"])}</th>'
                      f'<th scope="col">{esc(L["tr_cur"])}</th><th scope="col">{esc(L["tr_prev"])}</th>'
                      f'<th scope="col">{esc(L["tr_trending"])} / {esc(L["tr_event"])} / {esc(L["tr_source"])}</th><th scope="col">{esc(L["tr_state"])}</th></tr></thead><tbody>{crows}</tbody></table></div>'
