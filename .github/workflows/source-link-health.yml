@@ -1,0 +1,25 @@
+name: Source link health audit
+on:
+  schedule:
+    - cron: "23 3 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit publisher source links
+        run: python source_link_audit.py --posts posts.json --output source-link-health.json --limit 500 --timeout 8 --workers 8
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-link-health-report
+          path: source-link-health.json
+          if-no-files-found: error
+          retention-days: 30
