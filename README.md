@@ -91,6 +91,26 @@ Or use GitHub Actions without a local checkout: open **Actions → Auto Blog →
 - **Structured data (JSON-LD):** `Organization` (with logo) and `WebSite` on listing pages, `Article` + `BreadcrumbList` on digests, `Dataset` on the market hub. Digests are labelled `Article`, not `NewsArticle`, because they are automated source-linked digests and not original reporting. `dateModified` is the last regeneration time, never earlier than `datePublished`.
 - **RSS:** `en/feed.xml` and `hi/feed.xml` list the 30 newest indexable digests (deterministic output, no wall-clock values).
 
+## Country intelligence (India, USA, UK, Canada, Australia, UAE)
+Every story carries three **separate** country labels (`geo.py`), derived from evidence and never merged:
+
+| Label | Question | How it is determined |
+|---|---|---|
+| **Source country** | Where is the publisher based? | Curated publisher registry (`geo.PUBLISHER_COUNTRY`) or a country-specific domain. Aggregator links never decide it; unknown publishers stay unknown (about 60% of current publisher mentions are classified). |
+| **Event country** | Where did it happen? | Place names (countries, cities, institutions) in the headline and summary, with extra weight for "in/at <place>". Inference, shown as such; may be empty. It never falls back to the source country. |
+| **Trending in** | Where is attention measurable? | Only with evidence: the story came from that country's Google Trends feed (`trend_markets`), or at least two publishers based there reported it. The evidence is listed on the article. |
+
+Pages: `en|hi/countries.html` (hub), `en|hi/country/<slug>.html` (trending / events / local publishers / earlier coverage) and a labelled `geo-line` on every card. Country pages with fewer than 2 fresh stories (or `country_page_min_items` stories in total) are `noindex` and left out of the sitemap.
+
+**Sources.** `config.json` now also lists direct publisher feeds (Guardian, Sky News, NPR, CBC, Global News, ABC Australia; BBC is disabled by default because its RSS terms are non-commercial) plus a Google News UAE edition. Feeds carry `publisher`, `country` and `market`; a test checks that each publisher resolves to its declared country. **These feed URLs were not verifiable from the build sandbox (no outbound access).** Check the first Auto Blog run's `feeds_failed`, review each publisher's RSS terms before monetising, and disable any feed with `"enabled": false`.
+
+**Corroboration.** `cluster_candidates` merges the same story arriving from different feeds (same language, Jaccard >= `cluster_similarity` and >= `cluster_min_shared_tokens` shared words), unions the sources and Trends markets, and keeps the longest summary. A duplicate of an already published story still records any new Trends market (`attach_geo_signals`). Note: `min_sources` in the config is declared but not enforced; single-source digests are still allowed when flagged (existing, tested behaviour).
+
+**Story intelligence panel** (article pages) is built only from the collected sources: cross-border reach, details shared by two or more publishers, figures reported by one publisher only, cautious wording, and next steps *only if a source states them*. It adds no facts or analysis of its own, and says so. Genuine "why it matters / global impact" analysis needs an editorial or grounded-LLM layer that does not exist yet.
+
+## Trend intelligence
+`en|hi/trends.html` compares the last 7 days with the 7 days before, by country, category and recurring keyword, from real publication timestamps in `posts.json`. States (Emerging / Rising / Declining / Steady / Not enough data) follow documented thresholds (`trend_state`); with fewer than 10 stories in the windows the page is `noindex` and shows no states. It measures TrendPulse's own published coverage, not search volume.
+
 ## Market reference-rate pages
 `en/market-data.json` stores up to 90 days (it lives under `en/` because the Auto Blog job already commits that folder, so history persists between runs) of daily reference values (gold 24K/22K, silver, Sensex, Nifty 50, Bank Nifty) fetched from the same free provider used by the homepage ticker. The fetch runs inside the normal pipeline run (`market_enabled`, `market_endpoint`, `market_meta_endpoint` in `config.json`), accepts only final/provisional/estimated observations that were not carried forward, and never fails the run: if the provider is down the previous data stays. From it the build renders static, crawlable pages (`en|hi/markets.html`, `gold-price-today`, `silver-price-today`, `sensex-today`, `nifty-today`) with a history table, related digests and a clear "reference values, not live quotes, not investment advice" notice. With no data, only a `noindex` hub exists and nothing market-related enters the sitemap. History accumulates daily, so these pages gain unique content over time.
 - **Remove a post on purpose:** Actions → Auto Blog → Run workflow → paste IDs (e.g. `en-0123456789`) into *unpublish_ids*. Or locally:

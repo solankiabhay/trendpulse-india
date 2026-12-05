@@ -235,6 +235,231 @@
       "lang": "hi",
       "category": "india",
       "weight": 2
+    },
+    {
+      "name": "BBC News World",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "BBC News",
+      "country": "GB",
+      "enabled": false,
+      "note": "Disabled by default: BBC RSS terms limit use to non-commercial purposes. Enable only after reviewing the terms for your use."
+    },
+    {
+      "name": "BBC News UK",
+      "url": "http://feeds.bbci.co.uk/news/uk/rss.xml",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "BBC News",
+      "country": "GB",
+      "enabled": false,
+      "note": "Disabled by default: BBC RSS terms limit use to non-commercial purposes. Enable only after reviewing the terms for your use."
+    },
+    {
+      "name": "BBC News Business",
+      "url": "http://feeds.bbci.co.uk/news/business/rss.xml",
+      "lang": "en",
+      "category": "business",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "BBC News",
+      "country": "GB",
+      "enabled": false,
+      "note": "Disabled by default: BBC RSS terms limit use to non-commercial purposes. Enable only after reviewing the terms for your use."
+    },
+    {
+      "name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/rss",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "The Guardian",
+      "country": "GB"
+    },
+    {
+      "name": "The Guardian UK",
+      "url": "https://www.theguardian.com/uk-news/rss",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "The Guardian",
+      "country": "GB"
+    },
+    {
+      "name": "The Guardian US",
+      "url": "https://www.theguardian.com/us-news/rss",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "US",
+      "publisher": "The Guardian",
+      "country": "GB"
+    },
+    {
+      "name": "The Guardian Australia",
+      "url": "https://www.theguardian.com/australia-news/rss",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "AU",
+      "publisher": "The Guardian",
+      "country": "GB"
+    },
+    {
+      "name": "The Guardian Business",
+      "url": "https://www.theguardian.com/uk/business/rss",
+      "lang": "en",
+      "category": "business",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "The Guardian",
+      "country": "GB"
+    },
+    {
+      "name": "The Guardian Technology",
+      "url": "https://www.theguardian.com/technology/rss",
+      "lang": "en",
+      "category": "technology",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "The Guardian",
+      "country": "GB"
+    },
+    {
+      "name": "Sky News UK",
+      "url": "https://feeds.skynews.com/feeds/rss/uk.xml",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "Sky News",
+      "country": "GB"
+    },
+    {
+      "name": "Sky News World",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "Sky News",
+      "country": "GB"
+    },
+    {
+      "name": "Sky News Business",
+      "url": "https://feeds.skynews.com/feeds/rss/business.xml",
+      "lang": "en",
+      "category": "business",
+      "weight": 4,
+      "market": "GB",
+      "publisher": "Sky News",
+      "country": "GB"
+    },
+    {
+      "name": "NPR News",
+      "url": "https://feeds.npr.org/1001/rss.xml",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "US",
+      "publisher": "NPR",
+      "country": "US"
+    },
+    {
+      "name": "NPR Business",
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "lang": "en",
+      "category": "business",
+      "weight": 4,
+      "market": "US",
+      "publisher": "NPR",
+      "country": "US"
+    },
+    {
+      "name": "NPR Technology",
+      "url": "https://feeds.npr.org/1019/rss.xml",
+      "lang": "en",
+      "category": "technology",
+      "weight": 4,
+      "market": "US",
+      "publisher": "NPR",
+      "country": "US"
+    },
+    {
+      "name": "CBC Top Stories",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "CA",
+      "publisher": "CBC News",
+      "country": "CA"
+    },
+    {
+      "name": "CBC World",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "CA",
+      "publisher": "CBC News",
+      "country": "CA"
+    },
+    {
+      "name": "CBC Business",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-business",
+      "lang": "en",
+      "category": "business",
+      "weight": 4,
+      "market": "CA",
+      "publisher": "CBC News",
+      "country": "CA"
+    },
+    {
+      "name": "CBC Technology",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-technology",
+      "lang": "en",
+      "category": "technology",
+      "weight": 4,
+      "market": "CA",
+      "publisher": "CBC News",
+      "country": "CA"
+    },
+    {
+      "name": "Global News Canada",
+      "url": "https://globalnews.ca/feed/",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "CA",
+      "publisher": "Global News",
+      "country": "CA"
+    },
+    {
+      "name": "ABC News Australia Top Stories",
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "AU",
+      "publisher": "ABC News Australia",
+      "country": "AU"
+    },
+    {
+      "name": "Google News United Arab Emirates (en)",
+      "url": "https://news.google.com/rss?hl=en-AE&gl=AE&ceid=AE:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "AE",
+      "note": "No direct UAE publisher feed is configured: UAE coverage uses the Google News UAE edition plus the Google Trends UAE feed."
     }
   ],
   "max_review_items_per_run": 20,
