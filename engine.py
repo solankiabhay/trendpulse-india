@@ -121,6 +121,29 @@ def host_of(u: str) -> str:
     return urllib.parse.urlsplit(u).netloc.removeprefix("www.")
 
 
+TRACKING_HOSTS = {"app.adjust.com", "adjust.com", "ad.doubleclick.net", "googleadservices.com"}
+PUBLISHER_HOST_LABELS = {
+    "theguardian.com": "The Guardian",
+    "npr.org": "NPR",
+    "cbc.ca": "CBC News",
+    "globalnews.ca": "Global News",
+    "bbc.co.uk": "BBC News",
+    "bbc.com": "BBC News",
+    "abc.net.au": "ABC News Australia",
+    "sky.com": "Sky News",
+}
+
+
+def canonical_publisher(label: str, url: str) -> str:
+    """Normalize obvious domain-as-name variants without merging unrelated publishers."""
+    host = host_of(url).casefold().split(":")[0].removeprefix("www.")
+    for domain, canonical in PUBLISHER_HOST_LABELS.items():
+        if host == domain or host.endswith("." + domain):
+            if not label or label.casefold().replace("www.", "") in {domain, host}:
+                return canonical
+    return normalize_text(label) or host
+
+
 URL_RE = re.compile(r"https?://\S+")
 
 
@@ -701,9 +724,13 @@ def _parse_item(it, feed):
 
     def add(t, u, p):
         nu = safe_url(u)
+        host = host_of(nu).casefold().split(":")[0].removeprefix("www.") if nu else ""
+        # Do not present ad/attribution redirectors as original reporting sources.
+        if host in TRACKING_HOSTS:
+            return
         if nu and nu not in seen:
             seen.add(nu)
-            sources.append({"title": normalize_text(t), "url": nu, "publisher": normalize_text(p) or host_of(nu)})
+            sources.append({"title": normalize_text(t), "url": nu, "publisher": canonical_publisher(p, nu)})
 
     news = [c for c in it if _local(c.tag) == "news_item"]
     keyword, title = None, clean_title(raw_title, publisher)
