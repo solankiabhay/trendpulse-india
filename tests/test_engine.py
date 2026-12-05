@@ -95,7 +95,11 @@ class PremiumHomepageTests(unittest.TestCase):
     def test_hindi_homepage_uses_hindi_hero_copy(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
         rendered = engine.list_page(cfg, "hi", [], "hi/index.html", now=NOW)
-        self.assertIn("भारत में क्या चर्चा में है", rendered)
+        self.assertIn("भारत की तस्वीर बदलती खबरें", rendered)
+        self.assertIn("और उनसे जुड़ती दुनिया", rendered)
+        self.assertIn("भारत की नब्ज़", rendered)
+        self.assertIn("दुनिया से जुड़ाव", rendered)
+        self.assertIn("हर खबर का मूल स्रोत", rendered)
         self.assertIn("ताज़ा खबरें पढ़ें", rendered)
         self.assertIn("English edition", rendered)
         self.assertIn("मूल स्रोतों के लिंक", rendered)

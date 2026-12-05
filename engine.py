@@ -1278,8 +1278,8 @@ T = {
         "search": "Search", "search_ph": "Search topics", "all": "All", "read_more": "Read the digest",
         "sources": "Sources", "latest": "Latest articles", "trending": "Trending now", "related": "Related topics",
         "trend_topics": "Google Trends in India", "trend_read": "Read related article", "trend_search": "Search Google",
-        "hero_title": "What India is talking about, with the sources attached",
-        "hero_text": "TrendPulse India collects headlines from public news and trends feeds, groups the coverage, and links every digest back to the original reports. Available in English and Hindi.",
+        "hero_title": "The stories shaping India — and the world around it.",
+        "hero_text": "Follow the conversations, decisions and developments shaping India. Explore the global stories connected to them, compare coverage across sources, and go straight to the original reporting — in English or Hindi.",
         "empty": "No fresh articles from the last 72 hours are available right now. Check back after the next feed update.",
         "archive": "Earlier coverage",
         "nomatch": "No articles match your search.", "results": "{n} articles shown",
@@ -1324,8 +1324,8 @@ T = {
         "search": "खोजें", "search_ph": "विषय खोजें", "all": "सभी", "read_more": "पूरा सार पढ़ें",
         "sources": "स्रोत", "latest": "ताज़ा लेख", "trending": "अभी चर्चा में", "related": "संबंधित विषय",
         "trend_topics": "Google पर ट्रेंड कर रहे विषय", "trend_read": "संबंधित लेख पढ़ें", "trend_search": "Google पर खोजें",
-        "hero_title": "भारत में क्या चर्चा में है, स्रोतों के साथ",
-        "hero_text": "TrendPulse India सार्वजनिक समाचार और ट्रेंड फ़ीड से सुर्खियाँ इकट्ठा करता है, कवरेज को एक जगह जोड़ता है और हर सार को मूल रिपोर्ट से जोड़ता है। अंग्रेज़ी और हिंदी दोनों में उपलब्ध।",
+        "hero_title": "भारत की तस्वीर बदलती खबरें — और उनसे जुड़ती दुनिया।",
+        "hero_text": "भारत को आकार देने वाली चर्चाओं, फैसलों और घटनाक्रमों को समझें। उनसे जुड़ी वैश्विक खबरें देखें, अलग-अलग स्रोतों की रिपोर्टिंग की तुलना करें और सीधे मूल खबर तक पहुँचें — हिंदी और अंग्रेज़ी में।",
         "empty": "पिछले 72 घंटों की कोई नई खबर अभी उपलब्ध नहीं है। अगली फ़ीड जाँच के बाद फिर देखें।",
         "archive": "पहले की खबरें",
         "nomatch": "आपकी खोज से कोई लेख मेल नहीं खाता।", "results": "{n} लेख दिखाए जा रहे हैं",
@@ -2635,9 +2635,9 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
         f'<a class="hero-cta hero-cta-secondary" href="{up}{("en" if lang == "hi" else "hi")}/index.html">{esc("English edition" if lang == "hi" else "हिंदी संस्करण")}</a></div>'
         f'<p class="hero-proof"><span>✓</span> {esc("मूल स्रोतों के लिंक" if lang == "hi" else "Original source links")} <span aria-hidden="true">·</span> {esc("अंग्रेज़ी और हिंदी" if lang == "hi" else "English and Hindi")} <span aria-hidden="true">·</span> {esc("नियमित अपडेट" if lang == "hi" else "Scheduled updates")}</p></div>'
         f'<div class="hero-aside" aria-label="{esc("TrendPulse की विशेषताएँ" if lang == "hi" else "What TrendPulse offers")}">'
-        f'<div class="hero-feature"><span class="hero-feature-index">01</span><div><strong>{esc("भारत पर फोकस" if lang == "hi" else "India at the core")}</strong><small>{esc("स्थानीय खबरें और संदर्भ" if lang == "hi" else "Local stories and context")}</small></div></div>'
-        f'<div class="hero-feature"><span class="hero-feature-index">02</span><div><strong>{esc("दुनिया की नज़र" if lang == "hi" else "A wider world view")}</strong><small>{esc("चुनिंदा वैश्विक कवरेज" if lang == "hi" else "Selected global coverage")}</small></div></div>'
-        f'<div class="hero-feature"><span class="hero-feature-index">03</span><div><strong>{esc("स्रोतों के साथ" if lang == "hi" else "Sources attached")}</strong><small>{esc("मूल रिपोर्ट तक पहुँच" if lang == "hi" else "Read the original reporting")}</small></div></div>'
+        f'<div class="hero-feature"><span class="hero-feature-index">01</span><div><strong>{esc("भारत की नब्ज़" if lang == "hi" else "India, in focus")}</strong><small>{esc("देश की अहम खबरें और उनका संदर्भ" if lang == "hi" else "The stories and context that matter at home")}</small></div></div>'
+        f'<div class="hero-feature"><span class="hero-feature-index">02</span><div><strong>{esc("दुनिया से जुड़ाव" if lang == "hi" else "India in a connected world")}</strong><small>{esc("वे वैश्विक घटनाएँ जिनका भारत पर असर है" if lang == "hi" else "Global developments with an India connection")}</small></div></div>'
+        f'<div class="hero-feature"><span class="hero-feature-index">03</span><div><strong>{esc("हर खबर का मूल स्रोत" if lang == "hi" else "Go beyond the headline")}</strong><small>{esc("रिपोर्ट पढ़ें, संदर्भ जाँचें, खुद राय बनाएँ" if lang == "hi" else "Open original reports. Check the context. Make up your own mind.")}</small></div></div>'
         f'</div></section>'
         if scope in ("all", "en", "hi") else
         f'<section class="hero"><h1>{esc(L["hero_title"])}</h1><p>{esc(L["hero_text"])}</p></section>'
