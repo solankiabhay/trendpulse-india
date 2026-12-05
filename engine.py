@@ -2891,6 +2891,29 @@ def publisher_domain_alignment(source):
 
 
 
+
+def source_document_role(source):
+    """Infer a cautious source-page role from URL patterns; never verify document authenticity."""
+    url = safe_url(source.get("url", ""))
+    if not url:
+        return "unknown"
+    parsed = urllib.parse.urlsplit(url)
+    host = (parsed.hostname or "").casefold().removeprefix("www.")
+    path = urllib.parse.unquote(parsed.path or "").casefold()
+    _, official_kind = source_domain_kind(url)
+    document_path = bool(
+        re.search(r"\.(?:pdf|docx?|xlsx?|csv|xml|zip)$", path)
+        or re.search(r"/(?:orders?|judg(?:e)?ments?|notifications?|gazette|circulars?|filings?|annual[-_]?reports?|press[-_]?releases?|press[-_]?information|tenders?)(?:/|$|[-_])", path)
+    )
+    if official_kind in {"public", "exchange"}:
+        return "likely_primary_record" if document_path else "official_page_unclassified"
+    known_news_hosts = set(PUBLISHER_HOST_LABELS)
+    if any(host == item or host.endswith("." + item) for item in known_news_hosts):
+        return "secondary_news_report"
+    return "unknown"
+
+
+
 def source_headline_overlap(sources, threshold=0.72, min_shared=4):
     """Find close headline wording across different publishers; not proof of syndication."""
     matches = {}
@@ -2933,6 +2956,12 @@ def coverage_snapshot(sources, title, lang):
             "wording_overlap": "Possible repeated headline wording with",
             "wording_overlap_stat": "Sources with overlapping headline wording",
             "wording_overlap_note": "Close headline wording can indicate syndicated or repeated copy, but this automated signal does not prove syndication, copying, common ownership or independent reporting.",
+            "role_likely_primary_record": "Likely primary-record route · page authenticity not verified",
+            "role_official_page_unclassified": "Official-domain page · document role unclassified",
+            "role_secondary_news_report": "Known news-publisher site · secondary reporting",
+            "role_unknown": "Source role unclassified",
+            "primary_role_stat": "Likely primary-record routes",
+            "role_note": "These roles are cautious URL-pattern clues. A likely primary-record route is not proof that the file is authentic, current or relevant; official domains can host ordinary pages, and unknown sources remain unclassified.",
         },
         "hi": {
             "websites": "अलग-अलग स्रोत वेबसाइट",
@@ -2952,6 +2981,12 @@ def coverage_snapshot(sources, title, lang):
             "wording_overlap": "इनके साथ सुर्खियों की भाषा मिलती-जुलती है",
             "wording_overlap_stat": "मिलती-जुलती सुर्खियों वाले स्रोत",
             "wording_overlap_note": "सुर्खियों की क़रीबी भाषा सिंडिकेशन या दोहराई गई सामग्री का संकेत हो सकती है, लेकिन यह स्वचालित संकेत सिंडिकेशन, कॉपी, साझा स्वामित्व या स्वतंत्र रिपोर्टिंग साबित नहीं करता।",
+            "role_likely_primary_record": "संभावित मूल रिकॉर्ड का URL · प्रामाणिकता की पुष्टि नहीं",
+            "role_official_page_unclassified": "आधिकारिक डोमेन का पेज · दस्तावेज़ की भूमिका अस्पष्ट",
+            "role_secondary_news_report": "ज्ञात समाचार प्रकाशक की साइट · द्वितीयक रिपोर्टिंग",
+            "role_unknown": "स्रोत की भूमिका वर्गीकृत नहीं",
+            "primary_role_stat": "संभावित मूल रिकॉर्ड वाले URL",
+            "role_note": "ये URL-पैटर्न पर आधारित सावधानीपूर्ण संकेत हैं। संभावित मूल रिकॉर्ड का URL फ़ाइल की प्रामाणिकता, नवीनता या प्रासंगिकता साबित नहीं करता; आधिकारिक डोमेन पर सामान्य पेज भी हो सकते हैं और अज्ञात स्रोतों को वर्गीकृत नहीं किया जाता।",
         },
     }[lang]
     publishers = {normalize_text(s.get("publisher", "")).casefold()
@@ -2985,6 +3020,7 @@ def coverage_snapshot(sources, title, lang):
             f'<span class="coverage-headline">{esc(source_title)}</span>'
             f'<span class="coverage-domain">{esc(domain)}{(" · " + esc(origin)) if origin else ""}</span>'
             f'<span class="coverage-domain">{esc(route_label)} · {esc(identity_label)}</span>'
+            + f'<span class="coverage-domain">{esc(labels["role_" + source_document_role(source)])}</span>'
             + (f'<span class="coverage-domain">{esc(labels["wording_overlap"])} {esc(", ".join(wording_overlaps[source_index]))}</span>' if source_index in wording_overlaps else "")
             + '</li>'
         )
@@ -2998,6 +3034,7 @@ def coverage_snapshot(sources, title, lang):
         f'<div class="coverage-stat"><strong>{route_counts["invalid"]}</strong><span>{esc(labels["invalid"])}</span></div>'
         f'<div class="coverage-stat"><strong>{identity_mismatches}</strong><span>{esc(labels["identity_mismatch"])}</span></div>'
         f'<div class="coverage-stat"><strong>{len(wording_overlaps)}</strong><span>{esc(labels["wording_overlap_stat"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{sum(1 for source in sources if source_document_role(source) == "likely_primary_record")}</strong><span>{esc(labels["primary_role_stat"])}</span></div>'
     )
     rows_html = "".join(rows)
     official_html = ""
@@ -3027,6 +3064,7 @@ def coverage_snapshot(sources, title, lang):
         f'<p class="coverage-method">{esc(labels["wording_overlap_note"])}</p>'
         f'<h3>{esc(labels["official_title"])}</h3>{official_html}'
         f'<p class="coverage-method">{esc(labels["domain_note"])}</p>'
+        f'<p class="coverage-method">{esc(labels["role_note"])}</p>'
         f'<p class="coverage-method">{esc(labels["link_not_checked"])}</p></section>{checklist}'
     )
 
