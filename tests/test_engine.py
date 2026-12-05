@@ -1168,6 +1168,19 @@ class TrendingCategoryInferenceTests(unittest.TestCase):
             with self.subTest(post=post):
                 self.assertEqual(engine.infer_trending_category(post), expected)
 
+    def test_article_page_uses_the_inferred_editorial_category(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        parsed = engine.parse_feed(rss([item("IPL final match preview", related=[
+            ("IPL final match preview", "https://news.example/ipl", "The Hindu"),
+            ("Cricket final preview and team update", "https://other.example/ipl", "Mint"),
+        ])]), FEED_EN)[0]
+        post = engine.build_post(parsed, NOW)
+        post["category"] = "trending"
+        post["keyword"] = "ipl final"
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertIn('<span class="badge">Sports</span>', rendered)
+        self.assertNotIn('<span class="badge">Other trending topics</span>', rendered)
+
     def test_weak_or_ambiguous_signal_keeps_trending_fallback(self):
         post = {"category": "trending", "keyword": "school", "title": "Local school updates"}
         self.assertEqual(engine.infer_trending_category(post), "trending")
