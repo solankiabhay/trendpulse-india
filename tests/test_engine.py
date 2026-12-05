@@ -1609,3 +1609,24 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
         candidate = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
         self.assertEqual(candidate["market"], "IN")
         self.assertEqual(engine.build_post(candidate, NOW)["market"], "IN")
+
+class MissingStoryDetailDisclosureTests(unittest.TestCase):
+    def test_article_page_discloses_when_only_source_links_are_available(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        parsed = engine.parse_feed(rss([item(
+            "Parliament budget session to begin next week",
+            related=[
+                ("Parliament budget session to begin next week", "https://news.example/a1", "The Hindu"),
+                ("Budget session dates announced by ministry", "https://other.example/b2", "Mint"),
+            ],
+        )]), FEED_EN)[0]
+        parsed["summary"] = ""
+        parsed["article_body"] = ""
+        post = engine.build_post(parsed, NOW)
+        post["source_summary"] = ""
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertIn("A detailed story summary is not available yet", rendered)
+        self.assertIn("The Hindu", rendered)
+        self.assertIn("Mint", rendered)
+
