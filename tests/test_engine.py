@@ -68,6 +68,52 @@ def fetcher_for(mapping):
 
 
 
+class FullerReadableDigestTests(unittest.TestCase):
+    def test_evidence_digest_includes_two_distinct_details_with_bounded_50_word_budget(self):
+        evidence = [{
+            "publisher": "Publisher A",
+            "title": "Parliament budget session timetable and committee agenda",
+            "url": "https://publisher.example/story",
+            "paragraphs": [
+                "Officials confirmed the Parliament budget session will begin next week after the committee completes its review of the proposed timetable and publishes the opening agenda for members.",
+                "The agenda is expected to cover public spending priorities, ministry allocations, questions submitted by lawmakers and the schedule for committee discussions during the opening days of the session.",
+            ],
+        }]
+        digest = engine.build_evidence_digest(evidence, lang="en")
+        self.assertIn("Publisher A:", digest)
+        self.assertIn("Publisher A (additional detail):", digest)
+        excerpts = [line.split(": ", 1)[1].strip("“”") for line in digest.splitlines() if line.strip()]
+        self.assertEqual(len(excerpts), 2)
+        self.assertGreater(sum(len(part.split()) for part in excerpts), 22)
+        self.assertLessEqual(sum(len(part.removesuffix("…").split()) for part in excerpts), 50)
+
+    def test_longer_evidence_digest_renders_in_what_happened_section(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        evidence = [{
+            "publisher": "Publisher A",
+            "title": "Parliament budget session timetable and committee agenda",
+            "url": "https://publisher.example/story",
+            "paragraphs": [
+                "Officials confirmed the Parliament budget session will begin next week after the committee completes its review of the proposed timetable and publishes the opening agenda for members.",
+                "The agenda is expected to cover public spending priorities, ministry allocations, questions submitted by lawmakers and the schedule for committee discussions during the opening days of the session.",
+            ],
+        }]
+        post = {
+            "id": "en-fuller-digest", "lang": "en", "url": "en/posts/full-digest.html",
+            "title": "Parliament budget session timetable and committee agenda",
+            "summary": "A fuller source-backed digest is available for readers.",
+            "source_summary": "Publisher A: Officials confirmed the Parliament budget session will begin next week.",
+            "article_body": engine.build_evidence_digest(evidence),
+            "category": "india", "published_at": NOW.isoformat(),
+            "sources": [{"publisher": "Publisher A", "title": "Parliament budget session timetable and committee agenda",
+                         "url": "https://publisher.example/story"}],
+        }
+        html = engine.article_page(cfg, post, [post])
+        what_happened = html.split("What happened", 1)[1].split("What each source reports", 1)[0]
+        self.assertIn("Publisher A (additional detail)", what_happened)
+        self.assertGreater(len(what_happened.split()), 35)
+
+
 class NativeHindiFeedConfigTests(unittest.TestCase):
     def test_official_pib_hindi_feed_is_configured_as_native_hindi(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
