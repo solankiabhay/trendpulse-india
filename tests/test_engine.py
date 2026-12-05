@@ -391,6 +391,17 @@ class QualityTests(unittest.TestCase):
         self.assertEqual(engine.check_quality(self.cand(), self.cfg, NOW), [])
         self.assertEqual(engine.check_quality(self.cand(GOOD_HI, FEED_HI), self.cfg, NOW), [])
 
+    def test_long_but_thin_summary_is_rejected_before_publication(self):
+        c = self.cand()
+        c["summary"] = ("The report says officials met today and discussed a plan for the region. "
+                        "The announcement followed several meetings with local leaders and agencies. "
+                        "Officials said more details would be shared after the review is completed. "
+                        "The next update is expected after the committee examines the proposal.")
+        self.assertGreater(len(c["summary"]), self.cfg["min_summary_chars"])
+        self.assertLess(len(c["summary"].split()), 60)
+        self.assertIn("insufficient_value", engine.check_quality(c, self.cfg, NOW))
+
+
     def test_headline_only_summary_is_rejected(self):
         c = self.cand(GOOD_HI, FEED_HI)
         title = c["title"]
