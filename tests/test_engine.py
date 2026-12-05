@@ -1606,6 +1606,21 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
         self.assertEqual(len(ordered), len(candidates))
 
 
+    def test_global_google_news_editions_cover_target_markets(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        feeds = {
+            feed.get("market"): feed
+            for feed in cfg["feeds"]
+            if feed.get("name", "").startswith("Google News ")
+            and "regional edition" in feed.get("name", "")
+        }
+        self.assertEqual(set(feeds), {"US", "GB", "CA", "AU"})
+        for market, feed in feeds.items():
+            self.assertIn("gl=" + market, feed["url"])
+            self.assertEqual(feed["lang"], "en")
+            self.assertEqual(feed["category"], "world")
+            self.assertNotIn("trends.google.com", feed["url"])
+
     def test_global_google_trends_feeds_cover_target_markets(self):
         cfg = engine.load_config(ROOT / "config.json")
         feeds = {feed.get("market"): feed for feed in cfg["feeds"] if feed.get("name", "").startswith("Google Trends ")}
