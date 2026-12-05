@@ -1052,8 +1052,8 @@ def source_titles_conflict(left: str, right: str) -> bool:
     return bool(da and db and da != db)
 
 
-def build_evidence_digest(source_evidence, max_sources=5, max_words=22, lang="en"):
-    """Build a concise, attributed digest with a strict total excerpt budget per publisher."""
+def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en"):
+    """Build a fuller attributed digest, capped at 50 excerpt words per publisher."""
     paragraphs = []
     selected_global = []
     for item in source_evidence[:max_sources]:
@@ -1071,8 +1071,8 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=22, lang="en
                 break
         if not selected:
             continue
-        # The total source excerpt remains within max_words, even when two
-        # distinct details are shown. Publisher labels are not source quotations.
+        # Show up to two distinct details per publisher while enforcing one
+        # combined word budget. Publisher labels are not source quotations.
         per_excerpt = max(1, max_words // len(selected))
         for index, candidate in enumerate(selected):
             excerpt = _short_attributed_text(candidate, max_words=per_excerpt)
