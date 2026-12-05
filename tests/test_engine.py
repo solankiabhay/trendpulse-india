@@ -554,7 +554,28 @@ class PipelineTests(unittest.TestCase):
             self.run_(fetcher_for({FEED_EN["url"]: rss([GOOD_EN]), FEED_HI["url"]: rss([])}))
         output = "\\n".join(captured.output)
         self.assertIn("feed ok [t-en] market=IN lang=en category=india parsed_items=1", output)
-        self.assertIn("feed ok [t-hi] market=IN lang=hi category=india parsed_items=0", output)
+        self.assertIn("feed empty [t-hi] market=IN lang=hi category=india", output)
+
+    def test_feed_health_summary_appends_markdown_and_counts_empty_feeds(self):
+        path = Path(self.root.name) / "step-summary.md"
+        path.write_text("Existing workflow summary\\n", encoding="utf-8")
+        stats = {
+            "feed_health": [
+                {"name": "India News", "market": "IN", "lang": "en", "category": "india",
+                 "status": "ok", "parsed_items": 12},
+                {"name": "Canada News", "market": "CA", "lang": "en", "category": "world",
+                 "status": "empty", "parsed_items": 0},
+                {"name": "UK News", "market": "GB", "lang": "en", "category": "world",
+                 "status": "failed", "error_type": "FetchError", "parsed_items": 0},
+            ]
+        }
+        self.assertTrue(engine.write_feed_health_summary(stats, path))
+        report = path.read_text(encoding="utf-8")
+        self.assertTrue(report.startswith("Existing workflow summary"))
+        self.assertIn("1 with items · 1 empty · 1 failed", report)
+        self.assertIn("Canada News", report)
+        self.assertIn("FAILED (FetchError)", report)
+        self.assertFalse(engine.write_feed_health_summary(stats, ""))
 
     def test_failed_feed_does_not_stop_others(self):
         fx = fetcher_for({FEED_EN["url"]: engine.FetchError("boom"), FEED_HI["url"]: rss([GOOD_HI])})
