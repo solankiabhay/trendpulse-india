@@ -1745,6 +1745,9 @@ def canon_path(path: str) -> str:
 
 # Stored under en/ because the Auto Blog workflow already commits that folder, so history survives between runs.
 MARKET_FILE = "en/market-data.json"
+# Records the clock the pages were rendered with. The "generated files are up to date" check replays that clock,
+# so a story crossing a 72h/48h/7-day window boundary between two CI steps can no longer fail a build.
+BUILD_INFO = "en/build-info.json"
 DEFAULT_SOCIAL_IMAGE = "assets/og-default.png"   # 1200x630, used when a page has no article image
 LOGO_IMAGE = "assets/logo.png"                   # 512x512, referenced by Organization schema
 
@@ -3301,7 +3304,7 @@ def sitemap_xml(cfg, posts, market_paths=(), market_day=None, extra_urls=()) -> 
 def render_site(root, cfg, posts, write=True, now=None) -> dict:
     """Return {relative_path: content}; write only changed files when write=True."""
     posts = sorted([p for p in posts if valid_post(p)], key=lambda p: p["published_at"])
-    now = now or datetime.now(timezone.utc)
+    now = (now or datetime.now(timezone.utc)).replace(microsecond=0)
     files = {"index.html": list_page(cfg, "all", posts, "index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now)}
     files["en/index.html"] = list_page(cfg, "en", posts, "en/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now)
     files["hi/index.html"] = list_page(cfg, "hi", posts, "hi/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now)
@@ -3328,19 +3331,39 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
     files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day, country_urls)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\n"
+    files[BUILD_INFO] = _build_info(now)
     if write:
+        root_path = Path(root)
+        stored = stored_build_time(root_path)
+        visible_change = any(not (root_path / rel).exists() or (root_path / rel).read_text(encoding="utf-8") != content
+                             for rel, content in files.items() if rel != BUILD_INFO)
+        if stored and not visible_change:
+            files[BUILD_INFO] = _build_info(stored)  # nothing visible changed: keep the stamp so idle runs make no commit
         for rel, content in files.items():
-            f = Path(root) / rel
+            f = root_path / rel
             if not f.exists() or f.read_text(encoding="utf-8") != content:
                 atomic_write(f, content)
     return files
+
+
+def _build_info(moment) -> str:
+    return json.dumps({"generated_at": moment.replace(microsecond=0).isoformat()}, indent=2) + "\n"
+
+
+def stored_build_time(root):
+    """The clock the committed pages were rendered with, or None when unknown."""
+    try:
+        data = json.loads((Path(root) / BUILD_INFO).read_text(encoding="utf-8"))
+        return parse_date(data.get("generated_at", ""))
+    except (OSError, ValueError, AttributeError):
+        return None
 
 
 def check_generated(root, now=None) -> bool:
     root = Path(root)
     cfg = load_config(root / "config.json")
     posts = load_posts(root / "posts.json")["posts"]
-    now = now or datetime.now(timezone.utc)
+    now = now or stored_build_time(root) or datetime.now(timezone.utc)
     ok = True
     for rel, content in render_site(root, cfg, posts, write=False, now=now).items():
         f = root / rel
