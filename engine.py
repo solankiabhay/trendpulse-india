@@ -1060,10 +1060,10 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
     """
     paragraphs = []
     selected_global = []
-    used_words = 0
     for item in source_evidence[:max_sources]:
+        used_words = 0
         available = [tidy(x) for x in item.get("paragraphs", []) if tidy(x)]
-        if not available or used_words >= max_words:
+        if not available:
             continue
         publisher = normalize_text(item.get("publisher", "Publisher")) or "Publisher"
         title = normalize_text(item.get("title", ""))
@@ -1071,12 +1071,12 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
         for candidate in available:
             # Split into complete sentence units; discard trailing ellipses and
             # fragments without a real sentence terminator.
-            sentences = re.split(r"(?<=[.!?।])\\s+", candidate)
+            sentences = re.split(r"(?<=[.!?।])\s+", candidate)
             for sentence in sentences:
                 sentence = tidy(sentence).strip('“”"')
                 words = sentence.split()
                 if (len(words) < 8 or not re.search(r"[.!?।][”’\"']?$", sentence)
-                        or re.search(r"(?:…|\\.\\.\\.)$", sentence)
+                        or re.search(r"(?:…|\.\.\.)$", sentence)
                         or (title and jaccard(tokens(sentence), tokens(title)) >= 0.78)
                         or is_boilerplate_summary(sentence)):
                     continue
@@ -1109,7 +1109,7 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
             selected_global.append(sentence)
             if used_words >= max_words:
                 break
-    return "\\n\\n".join(paragraphs)
+    return "\n\n".join(paragraphs)
 
 def generate_ai_article(title, lang, source_evidence):
     """Paid hosted text-generation is intentionally disabled.
