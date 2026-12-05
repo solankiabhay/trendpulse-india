@@ -1630,3 +1630,33 @@ class MissingStoryDetailDisclosureTests(unittest.TestCase):
         self.assertIn("The Hindu", rendered)
         self.assertIn("Mint", rendered)
 
+class LimitedDetailCardLabelTests(unittest.TestCase):
+    def make_post(self, raw_item, feed):
+        return engine.build_post(engine.parse_feed(rss([raw_item]), feed)[0], NOW)
+
+    def test_english_card_discloses_short_story_detail(self):
+        post = self.make_post(GOOD_EN, FEED_EN)
+        post["source_summary"] = "Officials announced the schedule."
+        post["article_body"] = ""
+        rendered = engine.card(post, "../")
+        self.assertIn("Limited detail", rendered)
+        self.assertIn('class="badge badge-detail"', rendered)
+
+    def test_hindi_card_uses_localized_limited_detail_label(self):
+        post = self.make_post(GOOD_HI, FEED_HI)
+        post["source_summary"] = "अधिकारियों ने कार्यक्रम की घोषणा की।"
+        post["article_body"] = ""
+        rendered = engine.card(post, "../")
+        self.assertIn("कम विवरण", rendered)
+        self.assertNotIn("Limited detail", rendered)
+
+    def test_long_article_body_prevents_limited_detail_label(self):
+        post = self.make_post(GOOD_EN, FEED_EN)
+        post["source_summary"] = "A short teaser."
+        post["article_body"] = " ".join(
+            "Officials confirmed the project timeline and explained the next steps for the public."
+            for _ in range(9)
+        )
+        rendered = engine.card(post, "../")
+        self.assertNotIn("Limited detail", rendered)
+

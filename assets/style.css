@@ -209,6 +209,7 @@ a:hover { color: var(--orange-dark); }
   border-radius: 6px; padding: 0.15rem 0.5rem;
   font-weight: 700; font-size: 0.75rem; text-transform: uppercase;
 }
+.badge-detail { background: #eef2f6; color: #475569; }
 .src { color: var(--muted); font-size: 0.85rem; margin-top: auto; padding-top: 0.5rem; }
 .more { margin-top: 0.8rem; font-weight: 700; color: var(--orange-dark); display: inline-block; }
 .more:hover { color: var(--orange-dark); text-decoration: underline; }
