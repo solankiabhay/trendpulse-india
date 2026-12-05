@@ -460,6 +460,38 @@
       "weight": 4,
       "market": "AE",
       "note": "No direct UAE publisher feed is configured: UAE coverage uses the Google News UAE edition plus the Google Trends UAE feed."
+    },
+    {
+      "name": "Google News United States (regional edition)",
+      "url": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+      "lang": "en",
+      "category": "world",
+      "market": "US",
+      "weight": 2
+    },
+    {
+      "name": "Google News United Kingdom (regional edition)",
+      "url": "https://news.google.com/rss?hl=en-GB&gl=GB&ceid=GB:en",
+      "lang": "en",
+      "category": "world",
+      "market": "GB",
+      "weight": 2
+    },
+    {
+      "name": "Google News Canada (regional edition)",
+      "url": "https://news.google.com/rss?hl=en-CA&gl=CA&ceid=CA:en",
+      "lang": "en",
+      "category": "world",
+      "market": "CA",
+      "weight": 2
+    },
+    {
+      "name": "Google News Australia (regional edition)",
+      "url": "https://news.google.com/rss?hl=en-AU&gl=AU&ceid=AU:en",
+      "lang": "en",
+      "category": "world",
+      "market": "AU",
+      "weight": 2
     }
   ],
   "max_review_items_per_run": 20,
