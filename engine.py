@@ -2858,6 +2858,38 @@ def source_domain_kind(url):
     return (host, "publisher")
 
 
+AGGREGATOR_HOSTS = {
+    "news.google.com", "news.yahoo.com", "msn.com", "bing.com",
+    "flipboard.com", "smartnews.com",
+}
+
+
+def source_link_kind(url):
+    """Classify the URL route, not the truth or editorial role of the linked content."""
+    domain, official_kind = source_domain_kind(url)
+    if not domain:
+        return "invalid"
+    host = domain.casefold()
+    if host in AGGREGATOR_HOSTS or any(host.endswith("." + item) for item in AGGREGATOR_HOSTS):
+        return "aggregator"
+    if official_kind in {"public", "exchange"}:
+        return official_kind
+    return "publisher"
+
+
+def publisher_domain_alignment(source):
+    """Check only curated publisher/domain pairs; unknown pairs remain explicitly unverified."""
+    url = safe_url(source.get("url", ""))
+    if not url:
+        return "invalid"
+    host = host_of(url).casefold().split(":")[0].removeprefix("www.")
+    publisher = normalize_text(source.get("publisher", "")).casefold()
+    for domain, canonical in PUBLISHER_HOST_LABELS.items():
+        if host == domain or host.endswith("." + domain):
+            return "aligned" if publisher == canonical.casefold() else "mismatch"
+    return "unverified"
+
+
 def coverage_snapshot(sources, title, lang):
     """Show source breadth, official-domain links and headline wording without claiming fact verification."""
     L = T[lang]
@@ -2872,6 +2904,11 @@ def coverage_snapshot(sources, title, lang):
             "domain_note": "A domain label is a URL-based clue, not proof that the linked page is authentic, current or supports every claim. Publisher count also does not prove independent reporting; syndication may overlap.",
             "authority": "Public authority / regulator",
             "market": "Exchange / market operator",
+            "aggregator": "Aggregator link", "publisher_site": "Publisher website",
+            "invalid": "Invalid URL", "identity_aligned": "Publisher label matches curated domain",
+            "identity_mismatch": "Publisher label/domain mismatch — review",
+            "identity_unverified": "Publisher/domain pair not in curated checks",
+            "link_not_checked": "URL format checked; live link status not checked.",
         },
         "hi": {
             "websites": "अलग-अलग स्रोत वेबसाइट",
@@ -2883,6 +2920,11 @@ def coverage_snapshot(sources, title, lang):
             "domain_note": "डोमेन का वर्गीकरण केवल URL पर आधारित संकेत है; यह लिंक किए गए पेज की प्रामाणिकता, नवीनता या हर दावे की पुष्टि नहीं करता। प्रकाशकों की संख्या स्वतंत्र रिपोर्टिंग का प्रमाण नहीं है; सिंडिकेशन में सामग्री साझा हो सकती है।",
             "authority": "सरकारी / नियामक स्रोत",
             "market": "एक्सचेंज / बाजार संचालक",
+            "aggregator": "न्यूज़ एग्रीगेटर लिंक", "publisher_site": "प्रकाशक की वेबसाइट",
+            "invalid": "अमान्य URL", "identity_aligned": "प्रकाशक लेबल curated डोमेन से मेल खाता है",
+            "identity_mismatch": "प्रकाशक लेबल और डोमेन में अंतर — जाँचें",
+            "identity_unverified": "प्रकाशक/डोमेन जोड़ी की curated जाँच नहीं हुई",
+            "link_not_checked": "URL का प्रारूप जाँचा गया; लाइव लिंक की स्थिति नहीं।",
         },
     }[lang]
     publishers = {normalize_text(s.get("publisher", "")).casefold()
@@ -2892,6 +2934,9 @@ def coverage_snapshot(sources, title, lang):
     official = [(s, source_domain_kind(s.get("url", ""))[1]) for s in sources]
     public_links = [(s, kind) for s, kind in official if kind == "public"]
     exchange_links = [(s, kind) for s, kind in official if kind == "exchange"]
+    route_counts = {kind: sum(1 for source in sources if source_link_kind(source.get("url", "")) == kind)
+                    for kind in ("aggregator", "publisher", "public", "exchange", "invalid")}
+    identity_mismatches = sum(1 for source in sources if publisher_domain_alignment(source) == "mismatch")
     different_count = 0
     rows = []
     for source in sources:
@@ -2901,12 +2946,17 @@ def coverage_snapshot(sources, title, lang):
         different_count += int(not is_close)
         label = L["similar_wording"] if is_close else L["different_wording"]
         domain, kind = source_domain_kind(source.get("url", ""))
+        route = source_link_kind(source.get("url", ""))
+        alignment = publisher_domain_alignment(source)
+        route_label = labels["aggregator"] if route == "aggregator" else labels["authority"] if route == "public" else labels["market"] if route == "exchange" else labels["publisher_site"] if route == "publisher" else labels["invalid"]
+        identity_label = labels["identity_aligned"] if alignment == "aligned" else labels["identity_mismatch"] if alignment == "mismatch" else labels["identity_unverified"]
         origin = labels["authority"] if kind == "public" else labels["market"] if kind == "exchange" else ""
         rows.append(
             f'<li><strong>{esc(normalize_text(source.get("publisher", "Publisher")))}</strong>'
             f'<span class="coverage-wording">{esc(label)}</span>'
             f'<span class="coverage-headline">{esc(source_title)}</span>'
-            f'<span class="coverage-domain">{esc(domain)}{(" · " + esc(origin)) if origin else ""}</span></li>'
+            f'<span class="coverage-domain">{esc(domain)}{(" · " + esc(origin)) if origin else ""}</span>'
+            f'<span class="coverage-domain">{esc(route_label)} · {esc(identity_label)}</span></li>'
         )
     stats = (
         f'<div class="coverage-stat"><strong>{len(publishers)}</strong><span>{esc(L["publisher_count"])}</span></div>'
@@ -2914,6 +2964,9 @@ def coverage_snapshot(sources, title, lang):
         f'<div class="coverage-stat"><strong>{len(domains)}</strong><span>{esc(labels["websites"])}</span></div>'
         f'<div class="coverage-stat"><strong>{len(public_links) + len(exchange_links)}</strong><span>{esc(labels["official"])}</span></div>'
         f'<div class="coverage-stat"><strong>{different_count}</strong><span>{esc(L["different_wording"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{route_counts["aggregator"]}</strong><span>{esc(labels["aggregator"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{route_counts["invalid"]}</strong><span>{esc(labels["invalid"])}</span></div>'
+        f'<div class="coverage-stat"><strong>{identity_mismatches}</strong><span>{esc(labels["identity_mismatch"])}</span></div>'
     )
     rows_html = "".join(rows)
     official_html = ""
@@ -2941,7 +2994,8 @@ def coverage_snapshot(sources, title, lang):
         f'<h3>{esc(L["headline_wording"])}</h3><ul class="coverage-source-list">{rows_html}</ul>'
         f'<p class="coverage-method">{esc(L["coverage_method"])}</p>'
         f'<h3>{esc(labels["official_title"])}</h3>{official_html}'
-        f'<p class="coverage-method">{esc(labels["domain_note"])}</p></section>{checklist}'
+        f'<p class="coverage-method">{esc(labels["domain_note"])}</p>'
+        f'<p class="coverage-method">{esc(labels["link_not_checked"])}</p></section>{checklist}'
     )
 
 
