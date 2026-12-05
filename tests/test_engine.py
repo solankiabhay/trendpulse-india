@@ -114,6 +114,35 @@ class FullerReadableDigestTests(unittest.TestCase):
         self.assertGreater(len(what_happened.split()), 35)
 
 
+class SourceTransparencySignalTests(unittest.TestCase):
+    def test_source_link_route_classification_is_conservative(self):
+        self.assertEqual(engine.source_link_kind("https://pib.gov.in/example"), "public")
+        self.assertEqual(engine.source_link_kind("https://www.nseindia.com/example"), "exchange")
+        self.assertEqual(engine.source_link_kind("https://news.google.com/rss/articles/abc"), "aggregator")
+        self.assertEqual(engine.source_link_kind("https://www.theguardian.com/world/example"), "publisher")
+        self.assertEqual(engine.source_link_kind("javascript:alert(1)"), "invalid")
+
+    def test_curated_publisher_domain_alignment_does_not_guess_unknown_sites(self):
+        self.assertEqual(engine.publisher_domain_alignment({
+            "publisher": "The Guardian", "url": "https://www.theguardian.com/world/example"
+        }), "aligned")
+        self.assertEqual(engine.publisher_domain_alignment({
+            "publisher": "NPR", "url": "https://www.theguardian.com/world/example"
+        }), "mismatch")
+        self.assertEqual(engine.publisher_domain_alignment({
+            "publisher": "Example News", "url": "https://example-news.test/story"
+        }), "unverified")
+
+    def test_coverage_panel_discloses_aggregators_and_unchecked_live_status(self):
+        rendered = engine.coverage_snapshot([
+            {"publisher": "Google News", "title": "Budget update", "url": "https://news.google.com/rss/articles/abc"},
+            {"publisher": "The Guardian", "title": "Budget update", "url": "https://www.theguardian.com/world/example"},
+        ], "Budget update", "en")
+        self.assertIn("Aggregator link", rendered)
+        self.assertIn("Publisher website", rendered)
+        self.assertIn("live link status not checked", rendered)
+
+
 class NativeHindiFeedConfigTests(unittest.TestCase):
     def test_official_pib_hindi_feed_is_configured_as_native_hindi(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
