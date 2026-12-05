@@ -1152,6 +1152,31 @@ class TeaserAndIndexingTests(unittest.TestCase):
             self.assertNotIn("Read more at", page_html); self.assertNotIn("utm_source", page_html)
 
 
+class TrendingCategoryInferenceTests(unittest.TestCase):
+    def test_strong_topic_signals_get_editorial_categories(self):
+        cases = [
+            ({"category": "trending", "keyword": "everton vs chelsea", "title": "Premier League match preview"}, "sports"),
+            ({"category": "trending", "keyword": "jailer 2 box office", "title": "Rajinikanth film crosses milestone"}, "entertainment"),
+            ({"category": "trending", "keyword": "hdfc bank q2 results", "title": "Quarterly profit rises"}, "business"),
+            ({"category": "trending", "keyword": "marco rubio", "title": "US lawmakers urge Marco Rubio"}, "politics"),
+            ({"category": "trending", "keyword": "perseverance rover", "title": "NASA rover breaks Mars record"}, "science"),
+            ({"category": "trending", "keyword": "vitamin d deficiency", "title": "Health report highlights deficiency"}, "health"),
+            ({"category": "trending", "keyword": "oneplus coloros 17", "title": "Android software rollout"}, "technology"),
+            ({"category": "trending", "keyword": "gta 6", "title": "Gaming release update"}, "gaming"),
+        ]
+        for post, expected in cases:
+            with self.subTest(post=post):
+                self.assertEqual(engine.infer_trending_category(post), expected)
+
+    def test_weak_or_ambiguous_signal_keeps_trending_fallback(self):
+        post = {"category": "trending", "keyword": "school", "title": "Local school updates"}
+        self.assertEqual(engine.infer_trending_category(post), "trending")
+
+    def test_existing_non_trending_category_is_not_reclassified(self):
+        post = {"category": "world", "keyword": "iphone", "title": "New phone launch"}
+        self.assertEqual(engine.infer_trending_category(post), "world")
+
+
 class HindiTrendLinkTests(unittest.TestCase):
     def test_hindi_trend_card_prefers_matching_hindi_article(self):
         en = {
