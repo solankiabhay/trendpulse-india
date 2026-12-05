@@ -12292,7 +12292,7 @@
       "image_search_title": "",
       "image_source": "https://www.theguardian.com/sport/blog/2026/nov/20/steve-smith-silence-sandpapergate-cricket-legacy-warner-cummins-khawaja-bancroft-ntwnfb",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-11-28T01:23:29.384756+00:00",
+      "image_lookup_attempted_at": "2026-12-05T05:39:57.561261+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-21T06:45:42.836573+00:00",
       "summary_refresh_version": 21
@@ -12413,7 +12413,7 @@
       "image_search_title": "",
       "image_source": "https://www.cricket.com.au/news/4611669/australia-v-england-t20-series-guide-preview-team-squad-news-broadcast-details-tickets-harper-debut-brook-rew-marsh-david",
       "image_credit": "cricket.com.au",
-      "image_lookup_attempted_at": "2026-11-28T01:23:29.384756+00:00",
+      "image_lookup_attempted_at": "2026-12-05T05:39:57.561261+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-21T06:45:42.836573+00:00",
       "summary_refresh_version": 21
@@ -16559,7 +16559,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/57c96016394c442a04cd.jpg"
+      "image_path": "assets/news-images/57c96016394c442a04cd.jpg",
+      "summary_refresh_attempted_at": "2026-12-05T05:38:51.215877+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-673927823c",
@@ -16602,7 +16604,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/79afec1648ebdf640696.jpg"
+      "image_path": "assets/news-images/79afec1648ebdf640696.jpg",
+      "summary_refresh_attempted_at": "2026-12-05T05:38:51.215877+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-57fa7f0335",
@@ -16645,7 +16649,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/539d7170e2850586c5b7.jpg"
+      "image_path": "assets/news-images/539d7170e2850586c5b7.jpg",
+      "summary_refresh_attempted_at": "2026-12-05T05:38:51.215877+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-8a0709488f",
@@ -16688,7 +16694,181 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-05T00:51:51.917305+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/3b53c4d0aa9d60913ccf.png"
+      "image_path": "assets/news-images/3b53c4d0aa9d60913ccf.png",
+      "summary_refresh_attempted_at": "2026-12-05T05:38:51.215877+00:00",
+      "summary_refresh_version": 21
+    },
+    {
+      "id": "en-df018d304b",
+      "lang": "en",
+      "slug": "quote-of-the-day-by-martha-stewart-most-of-my-closest-friend-df018d304b",
+      "url": "en/posts/quote-of-the-day-by-martha-stewart-most-of-my-closest-friend-df018d304b.html",
+      "title": "Quote Of The Day By Martha Stewart: 'Most Of My Closest Friends Are At Least...'",
+      "summary": "Women.com: \"I don't know if it's a conscious effort on my part, but most of my closest friends are at least 20 years younger than I am,\" Martha Stewart told AARP in a November 2023 interview. And…",
+      "source_summary": "Women.com: \"I don't know if it's a conscious effort on my part, but most of my closest friends are at least 20 years younger than I am,\" Martha Stewart told AARP in a November 2023 interview. And that is the secret behind how she keeps her…\n\nYahoo: There's a brief window between opening the door after a wet walk and finding paw prints in a room your dog had no reason to visit. That's the window I'd keep the Martha Stewart Multi-Functional Shammy Drying Towel by the door for. Kohl's lists it…\n\nThe Kitchn: is The meal kit service is from the same folks behind Marley Spoon , which teamed up with Martha Stewart in 20216 and features her delicious recipes. (We would know; we reviewed Marley Spoon for a month , too.) Dinnerly offers a wide range of…",
+      "article_body": "Women.com: “\"I don't know if it's a conscious effort on my part…”\n\nWomen.com (additional detail): “Martha Stewart's quote of the day about her closest friends sparks…”\n\nYahoo: “There's a brief window between opening the door after a wet…”\n\nYahoo (additional detail): “Kohl's lists microfiber and silicone among the materials and gives the…”\n\nThe Kitchn: “is The meal kit service is from the same folks behind…”\n\nThe Kitchn (additional detail): “Remember a time before meal kits? Yeah, we can’t either. Today…”",
+      "category": "trending",
+      "published_at": "2026-12-05T05:20:00+00:00",
+      "generated_at": "2026-12-05T05:38:51.215877+00:00",
+      "kind": "digest",
+      "keyword": "martha stewart",
+      "score": 86.83,
+      "market": "US",
+      "sources": [
+        {
+          "title": "Quote Of The Day By Martha Stewart: 'Most Of My Closest Friends Are At Least...'",
+          "url": "https://www.women.com/2332919/quote-of-the-day-martha-stewart-closest-friends-20-years-younger/",
+          "publisher": "Women.com"
+        },
+        {
+          "title": "Kohl's $10 Martha Stewart Dog Towel Has Pockets for Post-Walk Paw Duty",
+          "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/kohls-10-martha-stewart-dog-003300746.html",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "I Tried Dinnerly for 4 Weeks in a Row — And It’s Like Martha Stewart’s Meal Kit on a Budget",
+          "url": "https://www.thekitchn.com/dinnerly-meal-kit-review-23857329",
+          "publisher": "The Kitchn"
+        }
+      ],
+      "image_url": "https://www.women.com/img/gallery/quote-of-the-day-by-martha-stewart-most-of-my-closest-friends-are-at-least/l-intro-1796158770.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T05:39:57.561261+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/b993d2ce2e6b2e3c60f6.jpg"
+    },
+    {
+      "id": "en-07ea428b1c",
+      "lang": "en",
+      "slug": "euromillions-results-winning-lottery-and-thunderball-numbers-07ea428b1c",
+      "url": "en/posts/euromillions-results-winning-lottery-and-thunderball-numbers-07ea428b1c.html",
+      "title": "EuroMillions results: Winning lottery and Thunderball numbers for Friday 4 December",
+      "summary": "The Independent: Neil Trotter, who scooped Britain's fourth biggest lottery prize in Friday's Euromillions, revealed how he told staff he would not be back on Monday as he was going to win the top…",
+      "source_summary": "The Independent: Neil Trotter, who scooped Britain's fourth biggest lottery prize in Friday's Euromillions, revealed how he told staff he would not be back on Monday as he was going to win the top prize.\n\nWales Online: There was a staggering amount of cash to be won in tonight's Euromillions 'super jackpot' draw. The £109m jackpot could have been won by one lucky person if they managed to match all the correct numbers. Alongside the staggering main prize, one person in the…\n\nChronicle Live: Everything you need to know about the Set for Life draw on December 3 including how much was up for grabs and the winning numbers. The Set for Life jackpot is to win £10,000 a month for 30 years. A second prize is to win…",
+      "article_body": "The Independent: “Neil Trotter, who scooped Britain's fourth biggest lottery prize in Friday's Euromillions, revealed how he told staff he would not be back…”\n\nWales Online: “There was a staggering amount of cash to be won in…”\n\nWales Online (additional detail): “There was a staggering amount of cash to be won in…”\n\nChronicle Live: “Everything you need to know about the Set for Life draw…”\n\nChronicle Live (additional detail): “Everything you need to know about the Set for Life draw…”",
+      "category": "trending",
+      "published_at": "2026-12-05T04:10:00+00:00",
+      "generated_at": "2026-12-05T05:38:51.215877+00:00",
+      "kind": "digest",
+      "keyword": "euromillions results",
+      "score": 85.18,
+      "market": "GB",
+      "sources": [
+        {
+          "title": "EuroMillions results: Winning lottery and Thunderball numbers for Friday 4 December",
+          "url": "https://www.independent.co.uk/bulletin/news/euromillions-results-winning-lottery-friday-4-december-b3097120.html",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "Euromillions results: Winning numbers for tonight's £109m super jackpot - Friday, December 4",
+          "url": "https://www.walesonline.co.uk/news/uk-news/live-euromillions-results-winning-numbers-35013479",
+          "publisher": "Wales Online"
+        },
+        {
+          "title": "Winning Set for Life numbers for Thursday which could win you £10,000 a month",
+          "url": "https://www.chroniclelive.co.uk/news/uk-news/winning-set-life-numbers-thursday-35007563",
+          "publisher": "Chronicle Live"
+        }
+      ],
+      "image_url": "https://static.independent.co.uk/2025/10/03/23/2723f1f584b128716829150660728b6aY29udGVudHNlYXJjaGFwaSwxNzU5NjE3NDY1-2.45633413.jpg?width=1200&height=800&crop=1200%3A800",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T05:39:57.561261+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/12192db968ea4e30ef4a.jpg"
+    },
+    {
+      "id": "en-7b776ae571",
+      "lang": "en",
+      "slug": "first-ever-fully-ai-movie-hits-theaters-as-hollywood-grapple-7b776ae571",
+      "url": "en/posts/first-ever-fully-ai-movie-hits-theaters-as-hollywood-grapple-7b776ae571.html",
+      "title": "First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use",
+      "summary": "CBS News: While artificial intelligence has been making its way into movies for years, Friday marks a new milestone with the first-ever major theatrical release of a fully AI feature, \"Gods Don't…",
+      "source_summary": "CBS News: While artificial intelligence has been making its way into movies for years, Friday marks a new milestone with the first-ever major theatrical release of a fully AI feature, \"Gods Don't Give Gifts.\" Every image in \"Gods Don't Give Gifts,\" a dark, dystopian science fiction film…\n\nThe Hollywood Reporter: He’s never even had a movie in theaters, and already Gossip Goblin is one of the most interesting filmmakers of the current moment. Goblin — the screen name of the thirty-something L.A.-born techie-turned-auteur Zack London — has been making AI -assisted shorts with his own…\n\nYahoo: An AI-generated feature film, titled \"Gods Don't Give Gifts,\" premiered in a Los Angeles theater on Friday, raising questions about the future of the film industry. The film has been ruled ineligible for the animated Oscars category. Kelly O'Grady has the story.",
+      "article_body": "CBS News: “While artificial intelligence has been making its way into movies for…”\n\nCBS News (additional detail): “What is exciting about the technology to some is precisely what…”\n\nThe Hollywood Reporter: “He’s never even had a movie in theaters, and already Gossip…”\n\nThe Hollywood Reporter (additional detail): “ES: I’ll let Arthur Miller speak here. There are big artists…”\n\nYahoo: “An AI-generated feature film, titled \"Gods Don't Give Gifts,\" premiered in a Los Angeles theater on Friday, raising questions about the future…”",
+      "category": "trending",
+      "published_at": "2026-12-05T05:30:00+00:00",
+      "generated_at": "2026-12-05T05:38:51.215877+00:00",
+      "kind": "digest",
+      "keyword": "gods don't give gifts",
+      "score": 84.92,
+      "market": "CA",
+      "sources": [
+        {
+          "title": "First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use",
+          "url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+          "publisher": "CBS News"
+        },
+        {
+          "title": "Gossip Goblin Is About to Drop the First Fully AI Movie In Theaters. Is America Ready?",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/gossip-goblin-god-dont-give-gifts-plot-showtimes-1236767229/",
+          "publisher": "The Hollywood Reporter"
+        },
+        {
+          "title": "AI-generated feature film opens in Los Angeles theater",
+          "url": "https://www.yahoo.com/news/videos/ai-generated-feature-film-opens-014634614.html",
+          "publisher": "Yahoo"
+        }
+      ],
+      "image_url": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/05/dbcf95b6-ced7-4276-ac11-431a9658978f/thumbnail/1200x630/849c569e34624262e2fd5bfa7573659d/1796436018209.png",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T05:39:57.561261+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/40aed759adf41ec82dd0.png"
+    },
+    {
+      "id": "en-8597567616",
+      "lang": "en",
+      "slug": "home-and-away-cast-disrupted-by-earthquake-when-filming-2026-8597567616",
+      "url": "en/posts/home-and-away-cast-disrupted-by-earthquake-when-filming-2026-8597567616.html",
+      "title": "Home and Away cast disrupted by earthquake when filming 2026 season finale",
+      "summary": "Digital Spy: Filming for the season finale of Home and Away faced unexpected disruption. Sophea Pennington, who plays Lacey Miller, told The West Australian that production had to be paused after an…",
+      "source_summary": "Digital Spy: Filming for the season finale of Home and Away faced unexpected disruption. Sophea Pennington, who plays Lacey Miller, told The West Australian that production had to be paused after an earthquake struck the area. \"It was a massive week and we were shooting long, long…\n\nThe West Australian: Wentworth: Halfway Home, Only Murders In London, Who The Hell Is Hamish and the Home And Away finale: here’s what we’re watching on TV this week.",
+      "article_body": "Digital Spy: “Filming for the season finale of Home and Away faced unexpected…”\n\nDigital Spy (additional detail): “Filming for the season finale of Home and Away faced unexpected…”\n\nThe West Australian: “Wentworth: Halfway Home, Only Murders In London, Who The Hell Is…”\n\nThe West Australian (additional detail): “Wentworth: Halfway Home Monday, streaming on Foxtel and Binge Wentworth fans…”",
+      "category": "trending",
+      "published_at": "2026-12-05T05:20:00+00:00",
+      "generated_at": "2026-12-05T05:38:51.215877+00:00",
+      "kind": "digest",
+      "keyword": "home and away",
+      "score": 84.83,
+      "market": "AU",
+      "sources": [
+        {
+          "title": "Home and Away cast disrupted by earthquake when filming 2026 season finale",
+          "url": "https://www.digitalspy.com/soaps/home-and-away/a74616076/home-and-away-earthquake-finale/",
+          "publisher": "Digital Spy"
+        },
+        {
+          "title": "Home And Away Legend Lynne McGranger Takes On A Very Different Role After Leaving Summer Bay",
+          "url": "https://soaplandtv.co.uk/article/home-and-away-legend-lynne-mcgranger-takes-on-a-very-different-role-after-leaving-summer-bay",
+          "publisher": "SoaplandTV"
+        },
+        {
+          "title": "What to Watch TV reviews: Wentworth: Halfway Home, Only Murders In London & Home And Away finale",
+          "url": "https://thewest.com.au/entertainment/tv/what-to-watch-tv-reviews-wentworth-halfway-home-only-murders-in-london-home-and-away-finale-c-23235201",
+          "publisher": "The West Australian"
+        }
+      ],
+      "image_url": "https://hips.hearstapps.com/hmg-prod/images/3d66627d-1f47-4a4d-a4c5-d1dad68ebbb6.jpg?crop=1xw%3A0.7497337593184239xh%3Bcenter%2Ctop&resize=1200%3A%2A",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-05T05:39:57.561261+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/ab544ea45a3f9b39b4ec.jpg"
     }
   ]
 }
