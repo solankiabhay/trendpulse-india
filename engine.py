@@ -1432,13 +1432,26 @@ def load_review(path):
 def review_item(c, now, reasons) -> dict:
     return {"id": make_id(c["lang"], c["title"]), "lang": c["lang"], "title": c["title"], "category": c["category"],
             "published_at": c["published"].isoformat(), "summary": c["summary"], "sources": c["sources"],
-            "market": c.get("market", "IN"), "keyword": c.get("keyword"),
+            "market": c.get("market", "IN"), "keyword": c.get("keyword"), "feed": c.get("feed", ""),
             "machine_translated": bool(c.get("machine_translated")),
             "translated_from": c.get("translated_from", ""),
             "source_title": c.get("source_title", ""),
             "image_search_title": c.get("image_search_title", ""),
             "queued_at": now.isoformat(), "reasons": reasons}
 
+
+
+def requires_hindi_editorial_review(candidate: dict, cfg: dict) -> bool:
+    """Hold Google News Hindi aggregator results for a human language/context check.
+
+    Aggregator feeds can expose machine-translated or awkwardly localized headlines
+    as Hindi even when the local translation flag is false. Direct native Hindi feeds
+    (for example, an official publisher feed) remain eligible for the normal quality gate.
+    """
+    feed_name = str(candidate.get("feed", "")).strip().casefold()
+    return (cfg.get("review_hindi_aggregator_candidates", True)
+            and candidate.get("lang") == "hi"
+            and feed_name.startswith("google news"))
 
 def known_entries(posts_doc, pub_doc) -> list:
     k = [{"id": p.get("id"), "lang": p.get("lang"), "title": p.get("title", "")} for p in posts_doc["posts"]]
@@ -2916,6 +2929,14 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         # Local MT quality is not reliable enough for automatic publication.
                         # Keep a human-review copy instead of risking a misleading Hindi headline.
                         review_reasons = sorted(set(reasons + ["machine_translation_review"]))
+                        if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
+                            queue.append(review_item(c, now, review_reasons))
+                        stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
+                        continue
+                    if requires_hindi_editorial_review(c, cfg):
+                        # Google News can localize English headlines into Hindi without
+                        # marking the item as machine-translated. Require a human check.
+                        review_reasons = sorted(set(reasons + ["hindi_aggregator_editorial_review"]))
                         if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
                             queue.append(review_item(c, now, review_reasons))
                         stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
