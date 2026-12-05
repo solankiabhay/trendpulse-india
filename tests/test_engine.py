@@ -280,11 +280,11 @@ class ParsingTests(unittest.TestCase):
         ]
         parsed = engine.parse_feed(rss([item(
             "Trump picks UN Ambassador Mike Waltz as press secretary",
-            publisher="The Hindu",
+            publisher="The Guardian",
             related=related,
-            link="https://hindu.example/waltz",
+            link="https://www.theguardian.com/politics/waltz",
         )]), FEED_EN)[0]
-        self.assertEqual({source["publisher"] for source in parsed["sources"]}, {"The Hindu", "CNN"})
+        self.assertEqual({source["publisher"] for source in parsed["sources"]}, {"The Guardian", "CNN"})
         self.assertNotIn("https://guardian.example/nvidia", {source["url"] for source in parsed["sources"]})
 
     def test_domain_aliases_are_canonicalized_and_tracking_links_are_excluded(self):
