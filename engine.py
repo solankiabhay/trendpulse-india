@@ -36,6 +36,8 @@ log = logging.getLogger("trendpulse")
 MAX_FEED_BYTES = 5_000_000
 SUMMARY_REFRESH_VERSION = 21
 IST = timezone(timedelta(hours=5, minutes=30))
+import geo  # noqa: E402  (sibling module: country attribution)
+
 LANGS = ("en", "hi")
 CATEGORIES = {
     "india": ("India", "भारत"), "world": ("World", "दुनिया"),
@@ -56,6 +58,7 @@ DEFAULTS = {
     "max_enrich_candidates_per_run": 10, "max_refresh_attempts_per_run": 10,
     "max_hindi_translation_candidates_per_run": 24,
     "max_review_items_per_run": 20, "max_review_items": 100, "feeds": [],
+    "cluster_similarity": 0.5, "cluster_min_shared_tokens": 3, "country_page_min_items": 4,
     "market_enabled": True,
     "market_endpoint": "https://snapdata.dev/api/v1/all/in/latest.json",
     "market_meta_endpoint": "https://snapdata.dev/api/v1/meta.json",
@@ -411,6 +414,55 @@ def translate_candidate_to_hindi(candidate: dict, cfg: dict):
     return translated if language_ok("hi", title) else None
 
 
+def cluster_candidates(cands, cfg):
+    """Merge the same story arriving from different feeds (e.g. BBC + Guardian + a Google Trends market).
+
+    Same language, similar headline (Jaccard >= cluster_similarity and enough shared words). Sources are unioned
+    by URL, Trends markets are unioned, the longest summary and first image are kept. This is what lets a direct
+    single-publisher feed reach the min_sources gate and lets one story carry several 'trending in' signals.
+    """
+    threshold = cfg.get("cluster_similarity", 0.5)
+    min_shared = cfg.get("cluster_min_shared_tokens", 3)
+    clusters = []
+    for c in cands:
+        tk = tokens(c["title"])
+        target = None
+        for cl in clusters:
+            if cl["lang"] != c["lang"]:
+                continue
+            ct = cl["_tokens"]
+            if len(tk & ct) >= min_shared and jaccard(tk, ct) >= threshold:
+                target = cl
+                break
+        if target is None:
+            c = dict(c)
+            c["_tokens"] = tk
+            c["sources"] = list(c.get("sources", []))
+            c["trend_markets"] = list(c.get("trend_markets", []))
+            c["merged_feeds"] = [c.get("feed", "")]
+            clusters.append(c)
+            continue
+        seen = {s["url"] for s in target["sources"]}
+        target["sources"].extend(s for s in c.get("sources", []) if s["url"] not in seen)
+        target["sources"] = target["sources"][:8]
+        have = {t["country"] for t in target["trend_markets"]}
+        target["trend_markets"].extend(t for t in c.get("trend_markets", []) if t["country"] not in have)
+        if len(c.get("summary", "")) > len(target.get("summary", "")):
+            target["summary"] = c["summary"]
+            target["boilerplate_summary"] = c.get("boilerplate_summary", False)
+        if not target.get("image_url") and c.get("image_url"):
+            target["image_url"] = c["image_url"]
+        if target.get("category") == "trending" and c.get("category") != "trending":
+            target["category"] = c["category"]
+        target["weight"] = max(target.get("weight", 0), c.get("weight", 0))
+        if c.get("published") and (not target.get("published") or c["published"] > target["published"]):
+            target["published"] = c["published"]
+        target["merged_feeds"].append(c.get("feed", ""))
+    for cl in clusters:
+        cl.pop("_tokens", None)
+    return clusters
+
+
 def balanced_candidates(candidates):
     """Interleave candidates by market, then language, while ranking within each market."""
     markets = ("IN", "US", "GB", "CA", "AU", "AE")
@@ -640,6 +692,8 @@ def _parse_item(it, feed):
     for ch in it:
         if _local(ch.tag) == "source":
             publisher = normalize_text(ch.text or "")
+    if not publisher and feed.get("publisher"):
+        publisher = normalize_text(feed["publisher"])  # direct publisher feeds name themselves
     pub = parse_date(_text(it, "pubDate") or _text(it, "published") or _text(it, "updated") or _text(it, "date"))
     d = _Desc()
     d.feed(_text(it, "description") or _text(it, "summary") or _text(it, "content"))
@@ -681,7 +735,9 @@ def _parse_item(it, feed):
             "boilerplate_summary": boilerplate_summary, "image_url": image_url,
             "sources": sources[:6], "lang": feed["lang"], "category": feed["category"],
             "weight": feed.get("weight", 0), "feed": feed.get("name", feed["url"]),
-            "market": feed.get("market", "IN")}
+            "market": feed.get("market", "IN"), "feed_country": feed.get("country", ""),
+            "trend_markets": ([{"country": feed["market"], "feed": feed.get("name", feed["url"])}]
+                              if feed.get("market") and "trends.google.com" in feed["url"] else [])}
 
 
 
@@ -1414,6 +1470,7 @@ def build_post(c, now) -> dict:
         "published_at": c["published"].isoformat(), "generated_at": now.isoformat(), "kind": "digest",
         "keyword": c["keyword"], "score": c.get("score", 0),
         "market": c.get("market", "IN"),
+        "trend_markets": [dict(t) for t in c.get("trend_markets", [])],
         "sources": [{"title": s["title"], "url": s["url"], "publisher": s["publisher"]} for s in c["sources"]],
         "image_url": safe_url(c.get("image_url", "")) or "",
         "image_search_title": c.get("image_search_title", ""),
@@ -1452,6 +1509,25 @@ def requires_hindi_editorial_review(candidate: dict, cfg: dict) -> bool:
     return (cfg.get("review_hindi_aggregator_candidates", True)
             and candidate.get("lang") == "hi"
             and feed_name.startswith("google news"))
+
+def attach_geo_signals(posts_doc, c, threshold) -> bool:
+    """A duplicate of a published story may still prove attention in another country: record that signal."""
+    new = [t for t in c.get("trend_markets", []) if t.get("country")]
+    if not new:
+        return False
+    cid, tk = make_id(c["lang"], c["title"]), tokens(c["title"])
+    for post in posts_doc["posts"]:
+        if post.get("lang") != c["lang"]:
+            continue
+        if post.get("id") == cid or jaccard(tk, tokens(post.get("title", ""))) >= threshold:
+            have = {t.get("country") for t in post.get("trend_markets", [])}
+            added = [dict(t) for t in new if t["country"] not in have]
+            if added:
+                post["trend_markets"] = list(post.get("trend_markets", [])) + added
+                return True
+            return False
+    return False
+
 
 def known_entries(posts_doc, pub_doc) -> list:
     k = [{"id": p.get("id"), "lang": p.get("lang"), "title": p.get("title", "")} for p in posts_doc["posts"]]
@@ -1637,7 +1713,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         ld = '<script type="application/ld+json">' + safe + "</script>\n"
     cl = "en" if lang not in LANGS else lang
     nav = [("home", up + "index.html", ""), ("english", up + "en/index.html", ""), ("hindi", up + "hi/index.html", "hi"),
-           ("markets", f"{up}{cl}/markets.html", ""), ("about", f"{up}{cl}/about.html", "")]
+           ("countries", f"{up}{cl}/countries.html", ""), ("markets", f"{up}{cl}/markets.html", ""), ("about", f"{up}{cl}/about.html", "")]
     navh = "".join(
         f'<li><a href="{esc(h)}"{(" hreflang=hi lang=hi" if lg else "")}{(" aria-current=page" if k == active else "")}>{esc(L[k])}</a></li>'
         for k, h, lg in nav)
@@ -1938,6 +2014,437 @@ def is_machine_translated(p) -> bool:
     )
 
 
+# ---------------------------------------------------------------- country intelligence (attribution, sections, pages)
+T["en"].update({
+    "countries": "Countries",
+    "countries_title": "News and Trends by Country: India, USA, UK, Canada, Australia, UAE",
+    "countries_h1": "News and trends by country",
+    "countries_lead": "Every story is placed on three separate maps: where it is trending, where it happened, and where the reporting publishers are based. They are not the same thing.",
+    "geo_trending": "Trending in", "geo_event": "Event country", "geo_source": "Source country",
+    "geo_trending_help": "Where attention is measurable: the story appears in that country's Google Trends feed, or at least two publishers based there reported it.",
+    "geo_event_help": "Where the events appear to have happened, inferred from place names in the headline and summary. It can be wrong or unknown.",
+    "geo_source_help": "Where the reporting publishers are based. Publishers we cannot place are not counted.",
+    "geo_unknown": "Not determined", "geo_none": "No measurable signal yet", "geo_inferred": "inferred",
+    "geo_panel": "Where this story sits", "geo_method": "Country labels are derived from evidence in the collected sources and are never merged: a story can trend in one country, happen in another and be reported from a third.",
+    "ev_trends": "Appears in the Google Trends feed for {country}", "ev_coverage": "Reported by {n} publishers based in {country}: {names}",
+    "country_page_title": "{name} News and Trending Topics: Latest Source-Linked Digests",
+    "country_h1": "{name}: trends and news",
+    "country_desc": "Source-linked digests about {name}: what is trending there, what happened there and what {name}-based publishers report, with links to every original article.",
+    "country_lenses": "Three lenses, kept separate: trending (where attention is measurable), event (where it happened) and source (where the publisher is based).",
+    "sec_trending": "Trending in {name}", "sec_event": "Happening in {name}", "sec_source": "Reported by publishers based in {name}",
+    "sec_empty": "No stories in the current window.", "country_thin": "Few stories are available for {name} right now. This page fills as more coverage is collected.",
+    "hub_counts": "{t} trending · {e} events · {s} from local publishers", "hub_all": "All countries", "hub_none": "No fresh stories yet",
+    "strip_title": "Explore by country", "strip_multi": "Trending in several countries",
+    "intel": "Story intelligence", "intel_note": "Built only from the sources collected for this digest. It adds no facts, quotes or analysis of its own.",
+    "intel_reach": "Cross-border reach", "intel_reach_multi": "Publishers in {n} countries covered this story: {names}.",
+    "intel_reach_single": "Coverage collected so far comes from publishers in {names} only; there is no cross-border signal yet.",
+    "intel_reach_unknown": "The countries of the reporting publishers could not be determined.",
+    "intel_agree": "Details reported by more than one publisher", "intel_agree_none": "No specific figure or name is shared by two or more of the collected sources.",
+    "intel_single": "Figures reported by one publisher only", "intel_single_note": "Treat these as unconfirmed until another source reports them.",
+    "intel_hedged": "Cautious wording in the sources", "intel_hedged_text": "{names} used cautious wording (such as reportedly, allegedly or expected), so parts of this story may not be settled.",
+    "intel_next": "What the sources say happens next", "intel_next_none": "The collected sources do not state a next step.",
+    "intel_matter": "Why it may matter", "intel_matter_text": "The collected sources do not explain wider impact and this digest does not speculate. Follow the original reports for analysis.",
+})
+T["hi"].update({
+    "countries": "देश",
+    "countries_title": "देश के अनुसार समाचार और ट्रेंड: भारत, अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया, यूएई",
+    "countries_h1": "देश के अनुसार समाचार और ट्रेंड",
+    "countries_lead": "हर ख़बर तीन अलग नक्शों पर रखी जाती है: कहाँ ट्रेंड हो रही है, कहाँ घटी और रिपोर्ट करने वाले प्रकाशक कहाँ के हैं। ये तीनों एक चीज़ नहीं हैं।",
+    "geo_trending": "ट्रेंडिंग", "geo_event": "घटना का देश", "geo_source": "स्रोत का देश",
+    "geo_trending_help": "जहाँ ध्यान मापा जा सकता है: ख़बर उस देश के Google Trends फ़ीड में है, या वहाँ के कम से कम दो प्रकाशकों ने उसे रिपोर्ट किया।",
+    "geo_event_help": "घटना कहाँ हुई, यह शीर्षक और सार में आए स्थान-नामों से अनुमानित है। यह ग़लत या अज्ञात हो सकता है।",
+    "geo_source_help": "रिपोर्ट करने वाले प्रकाशक कहाँ के हैं। जिन प्रकाशकों का देश तय नहीं हो सका, उन्हें गिना नहीं जाता।",
+    "geo_unknown": "तय नहीं", "geo_none": "अभी कोई मापने योग्य संकेत नहीं", "geo_inferred": "अनुमानित",
+    "geo_panel": "यह ख़बर कहाँ की है", "geo_method": "देश के लेबल एकत्र स्रोतों के प्रमाण से बनते हैं और मिलाए नहीं जाते: ख़बर एक देश में ट्रेंड कर सकती है, दूसरे में घट सकती है और तीसरे से रिपोर्ट हो सकती है।",
+    "ev_trends": "{country} के Google Trends फ़ीड में दिखी", "ev_coverage": "{country} के {n} प्रकाशकों ने रिपोर्ट किया: {names}",
+    "country_page_title": "{name} के समाचार और ट्रेंडिंग विषय: स्रोत-लिंक वाले डाइजेस्ट",
+    "country_h1": "{name}: ट्रेंड और समाचार",
+    "country_desc": "{name} से जुड़े स्रोत-लिंक वाले डाइजेस्ट: वहाँ क्या ट्रेंड कर रहा है, क्या हुआ और {name} के प्रकाशक क्या रिपोर्ट कर रहे हैं, हर मूल लेख के लिंक के साथ।",
+    "country_lenses": "तीन अलग नज़रिए: ट्रेंडिंग (जहाँ ध्यान मापा जा सकता है), घटना (जहाँ हुई) और स्रोत (प्रकाशक कहाँ का है)।",
+    "sec_trending": "{name} में ट्रेंडिंग", "sec_event": "{name} में घटनाएँ", "sec_source": "{name} के प्रकाशकों की रिपोर्ट",
+    "sec_empty": "इस समय कोई ख़बर नहीं।", "country_thin": "{name} के लिए अभी कम ख़बरें उपलब्ध हैं। अधिक कवरेज जुड़ने पर यह पन्ना भरेगा।",
+    "hub_counts": "{t} ट्रेंडिंग · {e} घटनाएँ · {s} स्थानीय प्रकाशकों से", "hub_all": "सभी देश", "hub_none": "अभी कोई ताज़ा ख़बर नहीं",
+    "strip_title": "देश के अनुसार देखें", "strip_multi": "कई देशों में ट्रेंडिंग",
+    "intel": "ख़बर का विश्लेषण-सार", "intel_note": "यह केवल इस डाइजेस्ट के लिए एकत्र स्रोतों से बना है। इसमें अपने तथ्य, उद्धरण या विश्लेषण नहीं जोड़े गए।",
+    "intel_reach": "सीमा-पार पहुँच", "intel_reach_multi": "{n} देशों के प्रकाशकों ने यह ख़बर कवर की: {names}।",
+    "intel_reach_single": "अब तक एकत्र कवरेज केवल {names} के प्रकाशकों से है; अभी सीमा-पार संकेत नहीं है।",
+    "intel_reach_unknown": "रिपोर्ट करने वाले प्रकाशकों के देश तय नहीं हो सके।",
+    "intel_agree": "एक से अधिक प्रकाशकों द्वारा बताए गए विवरण", "intel_agree_none": "एकत्र स्रोतों में दो या अधिक में साझा कोई ख़ास आँकड़ा या नाम नहीं मिला।",
+    "intel_single": "केवल एक प्रकाशक द्वारा बताए गए आँकड़े", "intel_single_note": "दूसरे स्रोत से पुष्टि होने तक इन्हें अपुष्ट मानें।",
+    "intel_hedged": "स्रोतों में सतर्क भाषा", "intel_hedged_text": "{names} ने सतर्क भाषा (जैसे कथित, संभावना, बताया जा रहा) का इस्तेमाल किया, इसलिए ख़बर के कुछ हिस्से तय नहीं हो सकते।",
+    "intel_next": "स्रोत आगे क्या होने की बात कहते हैं", "intel_next_none": "एकत्र स्रोतों में अगला कदम नहीं बताया गया।",
+    "intel_matter": "यह क्यों मायने रख सकती है", "intel_matter_text": "एकत्र स्रोत व्यापक असर नहीं समझाते और यह डाइजेस्ट अटकल नहीं लगाता। विश्लेषण के लिए मूल रिपोर्टें पढ़ें।",
+})
+
+
+def _names(codes, lang):
+    return ", ".join(geo.country_name(c, lang) for c in codes)
+
+
+def geo_line(p, lang):
+    """Compact, always-separated country labels for cards."""
+    L, a = T[lang], geo.attribute(p)
+    parts = []
+    if a["trending_in"]:
+        parts.append(f'<span class="geo-k">{esc(L["geo_trending"])}</span> {esc(_names(a["trending_in"], lang))}')
+    event = _names(a["event_countries"], lang) if a["event_countries"] else L["geo_unknown"]
+    parts.append(f'<span class="geo-k">{esc(L["geo_event"])}</span> {esc(event)}')
+    if a["source_countries"]:
+        parts.append(f'<span class="geo-k">{esc(L["geo_source"])}</span> {esc(_names(a["source_countries"], lang))}')
+    return '<p class="geo-line">' + ' <span aria-hidden="true">·</span> '.join(parts) + "</p>"
+
+
+def attribution_panel(p, lang):
+    L, a = T[lang], geo.attribute(p)
+    ev_lines = []
+    for e in a["trending_evidence"]:
+        name = geo.country_name(e["country"], lang)
+        if e["signal"] == "google_trends":
+            ev_lines.append(esc(L["ev_trends"].format(country=name)))
+        else:
+            n = len([x for x in e["detail"].split(", ") if x])
+            ev_lines.append(esc(L["ev_coverage"].format(n=n, country=name, names=e["detail"])))
+    trending = (f'<dd><strong>{esc(_names(a["trending_in"], lang))}</strong><ul>' + "".join(f"<li>{x}</li>" for x in ev_lines) + "</ul></dd>"
+                if a["trending_in"] else f'<dd>{esc(L["geo_none"])}</dd>')
+    if a["event_countries"]:
+        tag = "" if a["event_confidence"] == "high" else f' <span class="editorial-muted">({esc(L["geo_inferred"])})</span>'
+        event = f'<dd><strong>{esc(_names(a["event_countries"], lang))}</strong>{tag}</dd>'
+    else:
+        event = f'<dd>{esc(L["geo_unknown"])}</dd>'
+    if a["source_countries"]:
+        items = "".join(f"<li>{esc(geo.country_name(c, lang))}: {esc(', '.join(n))}</li>" for c, n in a["source_countries"].items())
+        source = f"<dd><ul>{items}</ul></dd>"
+    else:
+        source = f'<dd>{esc(L["geo_unknown"])}</dd>'
+    return (f'<section class="geo-panel" aria-labelledby="geo-title"><h2 id="geo-title">{esc(L["geo_panel"])}</h2><dl>'
+            f'<dt>{esc(L["geo_trending"])}</dt>{trending}<dd class="editorial-muted">{esc(L["geo_trending_help"])}</dd>'
+            f'<dt>{esc(L["geo_event"])}</dt>{event}<dd class="editorial-muted">{esc(L["geo_event_help"])}</dd>'
+            f'<dt>{esc(L["geo_source"])}</dt>{source}<dd class="editorial-muted">{esc(L["geo_source_help"])}</dd></dl>'
+            f'<p class="editorial-muted">{esc(L["geo_method"])}</p></section>')
+
+
+_NUM_RE = re.compile(r"(?<![\w.,])\d[\d,]*(?:\.\d+)?%?(?![\w])")
+_ENT_RE = re.compile(r"\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+)+\b")
+_HEDGE_RE = re.compile(r"\b(reportedly|allegedly|alleged|unconfirmed|claims?|claimed|likely|could|may|might|expected to|sources said|is believed|appears to)\b|कथित|संभावना|बताया जा रहा|माना जा रहा|आरोप", re.I)
+_NEXT_RE = re.compile(r"\b(will|scheduled|expected to|set to|to be held|is due|due on|later this|next week|next month)\b|आगामी|अगले (?:सप्ताह|महीने)|होगा|होगी", re.I)
+
+
+def story_intel_panel(p, lang, attributed):
+    """Evidence-only story intelligence: cross-publisher agreement, single-source figures, hedging, stated next steps."""
+    L, a = T[lang], geo.attribute(p)
+    texts = {}
+    for s in p.get("sources", []):
+        pub = normalize_text(s.get("publisher", ""))
+        if pub:
+            texts[pub] = (texts.get(pub, "") + " " + s.get("title", "") + " " + attributed.get(pub.casefold(), "")).strip()
+    pub_lower = {k.casefold() for k in texts}
+    num_by_pub, ent_by_pub = {}, {}
+    for pub, text in texts.items():
+        nums = {n for n in _NUM_RE.findall(text) if not re.fullmatch(r"(?:19|20)\d\d", n) and len(n.replace(",", "").replace(".", "")) >= 2}
+        num_by_pub[pub] = nums
+        ents = {e for e in _ENT_RE.findall(text) if e.casefold() not in pub_lower and not e.startswith(("The ", "A ", "An "))} if lang == "en" else set()
+        ent_by_pub[pub] = ents
+
+    def shared(by_pub):
+        counts = {}
+        for pub, items in by_pub.items():
+            for item in items:
+                counts.setdefault(item, set()).add(pub)
+        return counts
+    nums, ents = shared(num_by_pub), shared(ent_by_pub)
+    agree = sorted([k for k, v in {**nums, **ents}.items() if len(v) >= 2], key=lambda k: (-len({**nums, **ents}[k]), k))[:6]
+    single_nums = sorted(((k, next(iter(v))) for k, v in nums.items() if len(v) == 1)) if len(texts) >= 2 else []
+    agree_html = ("<ul>" + "".join(f"<li>{esc(k)} <span class=\"editorial-muted\">({len({**nums, **ents}[k])})</span></li>" for k in agree) + "</ul>"
+                  if agree else f'<p class="editorial-muted">{esc(L["intel_agree_none"])}</p>')
+    single_html = ""
+    if single_nums:
+        single_html = (f'<h3>{esc(L["intel_single"])}</h3><ul>' + "".join(f"<li>{esc(k)} — {esc(pub)}</li>" for k, pub in single_nums[:4])
+                       + f'</ul><p class="editorial-muted">{esc(L["intel_single_note"])}</p>')
+    hedged = [pub for pub, text in texts.items() if _HEDGE_RE.search(text)]
+    hedged_html = (f'<h3>{esc(L["intel_hedged"])}</h3><p>{esc(L["intel_hedged_text"].format(names=", ".join(hedged[:4])))}</p>' if hedged else "")
+    nxt = []
+    for pub, snippet in attributed.items():
+        for sentence in re.split(r"(?<=[.!?।])\s+", snippet or ""):
+            if _NEXT_RE.search(sentence) and len(sentence) > 25:
+                nxt.append((pub, sentence)); break
+        if len(nxt) >= 2:
+            break
+    display = {normalize_text(s.get("publisher", "")).casefold(): normalize_text(s.get("publisher", "")) for s in p.get("sources", [])}
+    next_html = ("<ul>" + "".join(f'<li><strong>{esc(display.get(pub, pub))}</strong>: {esc(_short_attributed_text(sent, max_words=24))}</li>' for pub, sent in nxt) + "</ul>"
+                 if nxt else f'<p class="editorial-muted">{esc(L["intel_next_none"])}</p>')
+    countries = list(a["source_countries"])
+    if len(countries) >= 2:
+        reach = L["intel_reach_multi"].format(n=len(countries), names=_names(countries, lang))
+    elif countries:
+        reach = L["intel_reach_single"].format(names=_names(countries, lang))
+    else:
+        reach = L["intel_reach_unknown"]
+    return (f'<section class="story-intel" aria-labelledby="intel-title"><h2 id="intel-title">{esc(L["intel"])}</h2>'
+            f'<p class="editorial-muted">{esc(L["intel_note"])}</p>'
+            f'<h3>{esc(L["intel_reach"])}</h3><p>{esc(reach)}</p>'
+            f'<h3>{esc(L["intel_agree"])}</h3>{agree_html}{single_html}{hedged_html}'
+            f'<h3>{esc(L["intel_next"])}</h3>{next_html}'
+            f'<h3>{esc(L["intel_matter"])}</h3><p class="editorial-muted">{esc(L["intel_matter_text"])}</p></section>')
+
+
+def _country_membership(cfg, posts, lang, now):
+    """{code: {'trending': [...], 'event': [...], 'source': [...], 'archive': [...]}} for one language."""
+    cutoff = now - timedelta(hours=cfg.get("max_age_hours", 72))
+    out = {c: {"trending": [], "event": [], "source": [], "archive": []} for c in geo.FOCUS}
+    for p in sorted((q for q in posts if q["lang"] == lang), key=lambda q: q["published_at"], reverse=True):
+        dt = parse_date(p["published_at"])
+        if not dt:
+            continue
+        a = geo.attribute(p)
+        fresh = cutoff <= dt <= now + timedelta(hours=1)
+        if fresh and not indexable(p, cfg):
+            continue
+        touched = set()
+        for key, codes in (("trending", a["trending_in"]), ("event", a["event_countries"]), ("source", list(a["source_countries"]))):
+            for code in codes:
+                if code in out:
+                    touched.add(code)
+                    if fresh:
+                        out[code][key].append(p)
+        if not fresh:
+            for code in touched:
+                out[code]["archive"].append(p)
+    return out
+
+
+def country_pages(cfg, posts, now=None) -> dict:
+    """Hub plus one page per focus country and language. Thin pages are noindex and left out of the sitemap."""
+    now, base, files = now or datetime.now(timezone.utc), cfg["site_url"], {}
+    min_items = cfg.get("country_page_min_items", 4)
+    for lang in LANGS:
+        L = T[lang]
+        members = _country_membership(cfg, posts, lang, now)
+        hub_cards, indexable_pages = [], 0
+        for code in geo.FOCUS:
+            info, name, slug = members[code], geo.country_name(code, lang), geo.COUNTRIES[code]["slug"]
+            path = f"{lang}/country/{slug}.html"
+            distinct = {p["id"] for key in ("trending", "event", "source", "archive") for p in info[key]}
+            fresh_ids = {p["id"] for key in ("trending", "event", "source") for p in info[key]}
+            thin = len(distinct) < min_items or len(fresh_ids) < 2  # an archive-only page is not worth indexing
+            indexable_pages += 0 if thin else 1
+
+            def section(key, title_key):
+                items = info[key][:8]
+                inner = ('<div class="grid">' + "".join(card(p, "../../", True) for p in items) + "</div>") if items else f'<p class="empty">{esc(L["sec_empty"])}</p>'
+                return f'<section aria-labelledby="sec-{key}"><h2 id="sec-{key}">{esc(L[title_key].format(name=name))}</h2>{inner}</section>'
+            archive = ""
+            if info["archive"]:
+                archive = (f'<section aria-labelledby="sec-archive"><h2 id="sec-archive">{esc(L["archive"])}</h2><ul class="archive-list">'
+                           + "".join(f'<li><a href="../../{esc(p["url"])}">{esc(p["title"])}</a> <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></li>'
+                                     for p in info["archive"][:24]) + "</ul></section>")
+            notice = f'<p class="notice">{esc(L["country_thin"].format(name=name))}</p>' if thin else ""
+            body = (f'<article class="country-page"><nav aria-label="breadcrumb"><a href="../countries.html">{esc(L["hub_all"])}</a></nav>'
+                    f'<h1>{esc(L["country_h1"].format(name=name))}</h1><p>{esc(L["country_lenses"])}</p>{notice}'
+                    f'{section("trending", "sec_trending")}{section("event", "sec_event")}{section("source", "sec_source")}{archive}</article>')
+            title = L["country_page_title"].format(name=name)
+            desc = trim_text(L["country_desc"].format(name=name), 158)
+            listed = (info["trending"] + info["event"] + info["source"])[:10]
+            graph = [org_node(cfg), website_node(cfg),
+                     {"@type": "CollectionPage", "name": title, "url": f"{base}/{canon_path(path)}", "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
+                      "isPartOf": {"@id": f"{base}/#website"},
+                      "mainEntity": {"@type": "ItemList", "numberOfItems": len(listed),
+                                     "itemListElement": [{"@type": "ListItem", "position": i, "url": f"{base}/{p['url']}"} for i, p in enumerate(listed, 1)]}},
+                     {"@type": "BreadcrumbList", "itemListElement": [
+                         {"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"},
+                         {"@type": "ListItem", "position": 2, "name": L["countries_h1"], "item": f"{base}/{canon_path(lang + '/countries.html')}"},
+                         {"@type": "ListItem", "position": 3, "name": name, "item": f"{base}/{canon_path(path)}"}]}]
+            files[path] = page(cfg, lang, path, title, desc, body, [(l, f"{l}/country/{slug}.html") for l in LANGS],
+                               jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=thin, active="countries")
+            top = (info["trending"] or info["event"] or info["source"] or [None])[0]
+            counts = L["hub_counts"].format(t=len(info["trending"]), e=len(info["event"]), s=len(info["source"])) if top else L["hub_none"]
+            lead = f'<p><a href="../{esc(top["url"])}">{esc(top["title"])}</a></p>' if top else ""
+            hub_cards.append(f'<article class="card country-card"><h3><a href="country/{slug}.html">{esc(name)}</a></h3><p class="src">{esc(counts)}</p>{lead}</article>')
+        hub_path = f"{lang}/countries.html"
+        hub_body = (f'<article class="country-page"><h1>{esc(L["countries_h1"])}</h1><p>{esc(L["countries_lead"])}</p>'
+                    f'<dl class="geo-defs"><dt>{esc(L["geo_trending"])}</dt><dd>{esc(L["geo_trending_help"])}</dd>'
+                    f'<dt>{esc(L["geo_event"])}</dt><dd>{esc(L["geo_event_help"])}</dd><dt>{esc(L["geo_source"])}</dt><dd>{esc(L["geo_source_help"])}</dd></dl>'
+                    f'<div class="grid">{"".join(hub_cards)}</div></article>')
+        hub_desc = trim_text(L["countries_lead"], 158)
+        files[hub_path] = page(cfg, lang, hub_path, L["countries_title"], hub_desc, hub_body, [(l, f"{l}/countries.html") for l in LANGS],
+                               jsonld={"@context": "https://schema.org", "@graph": [org_node(cfg), website_node(cfg), {
+                                   "@type": "CollectionPage", "name": L["countries_title"], "url": f"{base}/{canon_path(hub_path)}",
+                                   "inLanguage": "hi-IN" if lang == "hi" else "en-IN", "isPartOf": {"@id": f"{base}/#website"}}]},
+                               noindex=indexable_pages == 0, active="countries")
+    return files
+
+
+def home_country_strip(cfg, lang, posts, up, now):
+    """'Explore by country' chips plus stories trending in several countries; added to the existing homepage."""
+    L, members = T[lang], _country_membership(cfg, posts, lang, now)
+    chips = ""
+    for code in geo.FOCUS:
+        info = members[code]
+        n = len({p["id"] for key in ("trending", "event", "source") for p in info[key]})
+        chips += (f'<a class="country-chip" href="{up}{lang}/country/{geo.COUNTRIES[code]["slug"]}.html">'
+                  f'<strong>{esc(geo.country_name(code, lang))}</strong><span>{n}</span></a>')
+    chips += f'<a class="country-chip country-chip-all" href="{up}{lang}/countries.html"><strong>{esc(L["hub_all"])}</strong></a>'
+    chips += f'<a class="country-chip country-chip-all" href="{up}{lang}/trends.html"><strong>{esc(L["tr_link"])}</strong></a>'
+    strip = f'<section class="country-strip" aria-labelledby="country-strip-title"><h2 id="country-strip-title">{esc(L["strip_title"])}</h2><div class="country-chips">{chips}</div></section>'
+    multi, seen = [], set()
+    for code in geo.FOCUS:
+        for p in members[code]["trending"]:
+            if p["id"] not in seen and len(geo.attribute(p)["trending_in"]) >= 2:
+                seen.add(p["id"]); multi.append(p)
+    multi = sorted(multi, key=lambda p: (-len(geo.attribute(p)["trending_in"]), p["published_at"]), reverse=False)[:3]
+    multi_html = ""
+    if multi:
+        multi_html = (f'<section aria-labelledby="multi-trend"><h2 id="multi-trend">{esc(L["strip_multi"])}</h2><div class="grid">'
+                      + "".join(card(p, up, True) for p in multi) + "</div></section>")
+    return strip + multi_html
+
+
+# ---------------------------------------------------------------- trend intelligence (real data only)
+T["en"].update({
+    "trends": "Trend intelligence",
+    "trends_title": "Trend Intelligence: What Is Rising, Steady or Fading Across India, USA, UK, Canada, Australia and UAE",
+    "trends_h1": "Trend intelligence",
+    "trends_desc": "Week-over-week movement of the stories TrendPulse has published, by country, category and recurring topic, computed from real publication data.",
+    "trends_method": "Computed from the {n} stories TrendPulse published between {start} and {end}. It measures coverage that passed our quality checks, not search volume or total news output. Windows compare the last 7 days with the 7 days before.",
+    "trends_sparse": "Not enough data yet: fewer than {n} stories fall in these windows, so no trend states are shown.",
+    "tr_country": "Country comparison", "tr_category": "Category momentum", "tr_topics": "Recurring and emerging topics",
+    "tr_cols_country": "Country", "tr_cols_cat": "Category", "tr_cols_topic": "Topic", "tr_cur": "Last 7 days", "tr_prev": "Previous 7 days",
+    "tr_state": "Trend", "tr_trending": "Trending in", "tr_event": "Events", "tr_source": "Local publishers",
+    "tr_first": "First seen", "tr_last": "Last seen", "tr_total": "Stories", "tr_where": "Trending in",
+    "st_emerging": "Emerging", "st_rising": "Rising", "st_declining": "Declining", "st_steady": "Steady", "st_insufficient": "Not enough data", "st_recurring": "Recurring",
+    "tr_topics_none": "No topic has appeared in more than one published story in the last 14 days, so none is shown as recurring.",
+    "tr_rule": "How states are decided: Emerging = none in the previous window and at least 3 now; otherwise fewer than 4 stories across both windows = not enough data; Rising = at least 1.5 times the previous window and 2 or more stories higher; Declining = the reverse.",
+    "tr_link": "Trend intelligence",
+})
+T["hi"].update({
+    "trends": "ट्रेंड विश्लेषण",
+    "trends_title": "ट्रेंड विश्लेषण: भारत, अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया और यूएई में क्या बढ़ रहा है, स्थिर है या घट रहा है",
+    "trends_h1": "ट्रेंड विश्लेषण",
+    "trends_desc": "TrendPulse द्वारा प्रकाशित ख़बरों का साप्ताहिक बदलाव, देश, श्रेणी और बार-बार आने वाले विषय के अनुसार, वास्तविक प्रकाशन-डेटा से।",
+    "trends_method": "यह {start} से {end} के बीच TrendPulse द्वारा प्रकाशित {n} ख़बरों से निकाला गया है। यह हमारी गुणवत्ता-जाँच पास कर चुकी कवरेज को मापता है, खोज की मात्रा या कुल समाचार को नहीं। पिछले 7 दिनों की तुलना उससे पहले के 7 दिनों से की गई है।",
+    "trends_sparse": "अभी पर्याप्त डेटा नहीं: इन अवधियों में {n} से कम ख़बरें हैं, इसलिए कोई ट्रेंड स्थिति नहीं दिखाई गई।",
+    "tr_country": "देशों की तुलना", "tr_category": "श्रेणी के अनुसार गति", "tr_topics": "बार-बार आने वाले और उभरते विषय",
+    "tr_cols_country": "देश", "tr_cols_cat": "श्रेणी", "tr_cols_topic": "विषय", "tr_cur": "पिछले 7 दिन", "tr_prev": "उससे पहले के 7 दिन",
+    "tr_state": "रुझान", "tr_trending": "ट्रेंडिंग", "tr_event": "घटनाएँ", "tr_source": "स्थानीय प्रकाशक",
+    "tr_first": "पहली बार", "tr_last": "आख़िरी बार", "tr_total": "ख़बरें", "tr_where": "ट्रेंडिंग देश",
+    "st_emerging": "उभरता", "st_rising": "बढ़ता", "st_declining": "घटता", "st_steady": "स्थिर", "st_insufficient": "पर्याप्त डेटा नहीं", "st_recurring": "बार-बार",
+    "tr_topics_none": "पिछले 14 दिनों में कोई विषय एक से अधिक प्रकाशित ख़बर में नहीं आया, इसलिए कोई बार-बार आने वाला विषय नहीं दिखाया गया।",
+    "tr_rule": "स्थिति कैसे तय होती है: उभरता = पिछली अवधि में शून्य और अब कम से कम 3; अन्यथा दोनों अवधियों में 4 से कम ख़बरें = पर्याप्त डेटा नहीं; बढ़ता = पिछली अवधि का कम से कम 1.5 गुना और 2 या अधिक ख़बरें ज़्यादा; घटता = इसका उलटा।",
+    "tr_link": "ट्रेंड विश्लेषण",
+})
+TREND_MIN_STORIES = 10
+
+
+def trend_state(cur: int, prev: int) -> str:
+    if prev == 0 and cur >= 3:
+        return "emerging"
+    if cur + prev < 4:
+        return "insufficient"
+    if cur >= 1.5 * prev and cur - prev >= 2:
+        return "rising"
+    if prev >= 1.5 * cur and prev - cur >= 2:
+        return "declining"
+    return "steady"
+
+
+def trend_intel(cfg, posts, lang, now) -> dict:
+    """Week-over-week coverage movement by country, category and keyword, from real publication timestamps."""
+    cur_start, prev_start = now - timedelta(days=7), now - timedelta(days=14)
+    rows = []
+    for p in posts:
+        if p["lang"] != lang or not indexable(p, cfg):
+            continue
+        dt = parse_date(p["published_at"])
+        if dt and prev_start < dt <= now + timedelta(hours=1):
+            rows.append((p, dt, dt > cur_start))
+    country = {c: {"cur": 0, "prev": 0, "trending": 0, "event": 0, "source": 0} for c in geo.FOCUS}
+    category, topics = {}, {}
+    for p, dt, is_cur in rows:
+        a = geo.attribute(p)
+        touched = {}
+        for dim, codes in (("trending", a["trending_in"]), ("event", a["event_countries"]), ("source", list(a["source_countries"]))):
+            for code in codes:
+                if code in country:
+                    touched[code] = True
+                    if is_cur:
+                        country[code][dim] += 1
+        for code in touched:
+            country[code]["cur" if is_cur else "prev"] += 1
+        cat = p.get("category", "trending")
+        if cat == "trending":
+            cat = infer_trending_category(p)
+        bucket = category.setdefault(cat, {"cur": 0, "prev": 0})
+        bucket["cur" if is_cur else "prev"] += 1
+        kw = normalize_text(p.get("keyword") or "").casefold()
+        if kw:
+            t = topics.setdefault(kw, {"label": normalize_text(p["keyword"]), "cur": 0, "prev": 0, "first": dt, "last": dt, "countries": [], "latest": p})
+            t["cur" if is_cur else "prev"] += 1
+            t["first"], t["last"] = min(t["first"], dt), max(t["last"], dt)
+            if dt >= t["last"]:
+                t["latest"] = p
+            for code in a["trending_in"]:
+                if code not in t["countries"]:
+                    t["countries"].append(code)
+    for c in country.values():
+        c["state"] = trend_state(c["cur"], c["prev"])
+    for c in category.values():
+        c["state"] = trend_state(c["cur"], c["prev"])
+    topic_rows = []
+    for t in topics.values():
+        total = t["cur"] + t["prev"]
+        if total < 2:
+            continue
+        state = trend_state(t["cur"], t["prev"])
+        if state in ("insufficient", "steady"):
+            state = "emerging" if t["prev"] == 0 and t["cur"] >= 2 else "recurring"
+        t["state"], t["total"] = state, total
+        topic_rows.append(t)
+    topic_rows.sort(key=lambda t: (-t["total"], -t["last"].timestamp()))
+    dates = [dt for _p, dt, _c in rows]
+    return {"stories": len(rows), "start": min(dates) if dates else None, "end": max(dates) if dates else None,
+            "country": country, "category": category, "topics": topic_rows[:15]}
+
+
+def trend_pages(cfg, posts, now=None) -> dict:
+    now, base, files = now or datetime.now(timezone.utc), cfg["site_url"], {}
+    for lang in LANGS:
+        L, path = T[lang], f"{lang}/trends.html"
+        data = trend_intel(cfg, posts, lang, now)
+        sparse = data["stories"] < TREND_MIN_STORIES
+        state = lambda key: f'<span class="trend-state trend-{key}">{esc(L["st_" + key])}</span>'
+        if sparse:
+            inner = f'<p class="notice">{esc(L["trends_sparse"].format(n=TREND_MIN_STORIES))}</p>'
+        else:
+            method = L["trends_method"].format(n=data["stories"], start=ist_date(data["start"].isoformat()), end=ist_date(data["end"].isoformat()))
+            crows = "".join(
+                f'<tr><th scope="row"><a href="country/{geo.COUNTRIES[c]["slug"]}.html">{esc(geo.country_name(c, lang))}</a></th><td>{v["cur"]}</td><td>{v["prev"]}</td>'
+                f'<td>{v["trending"]} / {v["event"]} / {v["source"]}</td><td>{state(v["state"])}</td></tr>' for c, v in data["country"].items())
+            catrows = "".join(
+                f'<tr><th scope="row">{esc(cat_label(c, lang))}</th><td>{v["cur"]}</td><td>{v["prev"]}</td><td>{state(v["state"])}</td></tr>'
+                for c, v in sorted(data["category"].items(), key=lambda kv: -(kv[1]["cur"] + kv[1]["prev"])))
+            if data["topics"]:
+                trows = "".join(
+                    f'<tr><th scope="row"><a href="{esc(t["latest"]["url"].split("/", 1)[1])}">{esc(t["label"])}</a></th><td>{t["total"]}</td>'
+                    f'<td>{ist_date(t["first"].isoformat())}</td><td>{ist_date(t["last"].isoformat())}</td>'
+                    f'<td>{esc(_names(t["countries"], lang)) or "—"}</td><td>{state(t["state"])}</td></tr>' for t in data["topics"])
+                topics_html = (f'<div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(L["tr_cols_topic"])}</th><th scope="col">{esc(L["tr_total"])}</th>'
+                               f'<th scope="col">{esc(L["tr_first"])}</th><th scope="col">{esc(L["tr_last"])}</th><th scope="col">{esc(L["tr_where"])}</th><th scope="col">{esc(L["tr_state"])}</th></tr></thead><tbody>{trows}</tbody></table></div>')
+            else:
+                topics_html = f'<p class="editorial-muted">{esc(L["tr_topics_none"])}</p>'
+            inner = (f'<p>{esc(method)}</p><p class="editorial-muted">{esc(L["tr_rule"])}</p>'
+                     f'<h2>{esc(L["tr_country"])}</h2><div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(L["tr_cols_country"])}</th>'
+                     f'<th scope="col">{esc(L["tr_cur"])}</th><th scope="col">{esc(L["tr_prev"])}</th>'
+                     f'<th scope="col">{esc(L["tr_trending"])} / {esc(L["tr_event"])} / {esc(L["tr_source"])}</th><th scope="col">{esc(L["tr_state"])}</th></tr></thead><tbody>{crows}</tbody></table></div>'
+                     f'<h2>{esc(L["tr_category"])}</h2><div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(L["tr_cols_cat"])}</th>'
+                     f'<th scope="col">{esc(L["tr_cur"])}</th><th scope="col">{esc(L["tr_prev"])}</th><th scope="col">{esc(L["tr_state"])}</th></tr></thead><tbody>{catrows}</tbody></table></div>'
+                     f'<h2>{esc(L["tr_topics"])}</h2>{topics_html}')
+        body = f'<article class="country-page"><h1>{esc(L["trends_h1"])}</h1>{inner}</article>'
+        graph = [org_node(cfg), website_node(cfg), {"@type": "WebPage", "name": L["trends_title"], "url": f"{base}/{canon_path(path)}",
+                 "inLanguage": "hi-IN" if lang == "hi" else "en-IN", "isPartOf": {"@id": f"{base}/#website"}}]
+        files[path] = page(cfg, lang, path, L["trends_title"], trim_text(L["trends_desc"], 158), body, [(l, f"{l}/trends.html") for l in LANGS],
+                           jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=sparse, active="countries")
+    return files
+
+
 def card(p, up, compact=False, priority=False):
     L = T[p["lang"]]
     category = p.get("category", "trending")
@@ -1955,7 +2462,7 @@ def card(p, up, compact=False, priority=False):
             f'<a class="card-visual" href="{esc(up + p["url"])}" tabindex="-1" aria-hidden="true">{visual}</a>'
             f'<p class="meta"><span class="badge badge-{esc(category)}">{esc(cat)}</span>{translation_badge} <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
             f'<h3><a href="{esc(up + p["url"])}">{esc(p["title"])}</a></h3>'
-            f'<p>{esc(tidy(p["summary"]))}</p><p class="src">{esc(L["sources"])}: {esc(names)}</p>'
+            f'<p>{esc(tidy(p["summary"]))}</p><p class="src">{esc(L["sources"])}: {esc(names)}</p>{geo_line(p, p["lang"])}'
             f'<a class="more" href="{esc(up + p["url"])}">{esc(L["read_more"])}<span class="sr"> — {esc(p["title"])}</span></a></article>')
 
 
@@ -2135,6 +2642,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
         if scope in ("all", "en", "hi") else
         f'<section class="hero"><h1>{esc(L["hero_title"])}</h1><p>{esc(L["hero_text"])}</p></section>'
     )
+    country_strip = home_country_strip(cfg, lang, posts, up, now) if scope in ("all", "en", "hi") else ""
     market_snapshot = ""
     if scope in ("all", "en", "hi"):
         # One shared ticker is rendered on the root, English and Hindi homepages.
@@ -2165,6 +2673,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
             f'<script src="{market_script}" defer></script>'
         )
     body = f"""{market_snapshot}{hero}
+{country_strip}
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
   <div class="category-heading"><span class="category-kicker">TRENDPULSE</span><strong>{esc(L['categories'])}</strong><span class="category-hint">{esc(L['cats_label'])}</span></div>
   <label class="category-search" for="story-search"><span class="sr">{esc(L['search'])}</span><input id="story-search" type="search" placeholder="{esc(L['search_ph'])}" autocomplete="off" aria-label="{esc(L['search_ph'])}"></label>
@@ -2455,7 +2964,7 @@ def article_page(cfg, p, posts):
     body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
-            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{fs}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
@@ -2494,11 +3003,12 @@ def article_page(cfg, p, posts):
                 og_image_alt=p["title"], extra_head=extra)
 
 
-def sitemap_xml(cfg, posts, market_paths=(), market_day=None) -> str:
+def sitemap_xml(cfg, posts, market_paths=(), market_day=None, extra_urls=()) -> str:
     base = cfg["site_url"]
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     urls = [("", latest_day), ("en/", latest_day), ("hi/", latest_day)] + [(f"{l}/{pg}.html", None) for l in LANGS for pg in INFO_PAGES]
     urls += [(path, market_day) for path in market_paths]
+    urls += list(extra_urls)
     urls += [(p["url"], ist_date(p.get("generated_at") or p["published_at"])) for p in sorted(posts, key=lambda p: p["url"]) if indexable(p, cfg)]
     rows = []
     image_by_url = {p["url"]: p for p in posts if indexable(p, cfg)}
@@ -2541,7 +3051,12 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     market_day = max((r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[-1:]), default=None)
     for lang in LANGS:
         files[f"{lang}/feed.xml"] = rss_xml(cfg, posts, lang)
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day)
+    country_files = country_pages(cfg, posts, now)
+    country_files.update(trend_pages(cfg, posts, now))
+    files.update(country_files)
+    latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
+    country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day, country_urls)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\n"
     if write:
         for rel, content in files.items():
@@ -2882,7 +3397,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
-             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "feed_health": []}
+             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "feed_health": [],
+             "geo_signals_added": 0, "clustered_candidates": 0}
     new_posts, queue = [], []
     if not render_only and not refresh_only:
         cands = collect(cfg, fetcher, stats)
@@ -2904,6 +3420,9 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             except Exception as exc:
                 log.warning("local Hindi translation skipped for %s: %s", source_candidate.get("title", "")[:90], exc)
         cands.extend(translated)
+        before_cluster = len(cands)
+        cands = cluster_candidates(cands, cfg)
+        stats["clustered_candidates"] = before_cluster - len(cands)
         stats["translated_hindi_candidates"] = len(translated)
         stats["translation_candidates_considered"] = len(translation_sources)
         stats["candidates"] = len(cands)
@@ -2948,6 +3467,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                             queue.append(review_item(c, now, reasons))  # bounded queue for human review
                         stats["rejected"].append({"title": c["title"], "reasons": reasons}); continue
                     if duplicate:
+                        if attach_geo_signals(posts_doc, c, cfg["duplicate_similarity"]):
+                            stats["geo_signals_added"] += 1
                         stats["duplicates"] += 1; continue
                     post = build_post(c, now)
                     if not valid_post(post):
@@ -2964,7 +3485,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         return stats
     # Refresh thin published posts fairly. Failed attempts are cooled down for 24 hours
     # so a blocked publisher does not prevent later posts from being tried on future runs.
-    updated_existing = False
+    updated_existing = stats.get("geo_signals_added", 0) > 0
     if live_fetcher and not render_only and not dry_run:
         retried = 0
         cooldown = timedelta(hours=24)

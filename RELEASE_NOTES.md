@@ -1,5 +1,13 @@
 # Release notes
 
+## Global news intelligence (December 2026)
+- New `geo.py`: separate Source country / Event country / Trending in attribution with evidence; publisher registry; place-name inference.
+- New country hub and six country pages (English and Hindi), card labels, homepage "Explore by country" strip, stories trending in several countries.
+- New story-intelligence panel on articles (evidence-only) and `trends.html` (week-over-week, real data, honest "not enough data").
+- Pipeline: cross-feed clustering, Trends-market signals kept on duplicates, direct publisher feeds with per-feed `publisher`/`country`/`market`.
+- 22 new feeds in `config.json` (BBC disabled by default; none verified from the build sandbox).
+- 39 new tests (237 total).
+
 ## SEO overhaul (December 2026)
 - Fixed: `INFO["en"]["about"]` held the Hindi About text and `INFO["hi"]["about"]` the old short text (swapped by the "Refresh Hindi About page" commit). The next scheduled run would have published Hindi on the English About page. Both pages now regenerate to exactly the previously committed content.
 - Fixed: 35 English-labelled digests written in Spanish, French, Italian, German, Dutch, Portuguese or Turkish and 5 betting-promotion digests were unpublished (copies kept in `unpublished.json`); new intake and render gates prevent them from returning.

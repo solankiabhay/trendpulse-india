@@ -889,3 +889,28 @@ main > section > h2 { margin-top: 2.35rem; }
   color: var(--muted);
   font-size: 0.9rem;
 }
+/* ---- country intelligence ---- */
+.geo-line{margin:.35rem 0 0;font-size:.78rem;line-height:1.5;color:var(--muted)}
+.geo-line .geo-k{font-weight:700;color:var(--navy);margin-right:.2rem}
+.country-strip{margin:1.5rem 0}
+.country-strip h2{margin-bottom:.6rem}
+.country-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.country-chip{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .85rem;border:1px solid var(--control-line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;min-height:44px}
+.country-chip span{display:inline-block;min-width:1.5rem;padding:.05rem .4rem;border-radius:999px;background:var(--badge-bg);color:var(--badge-ink);font-size:.78rem;text-align:center}
+.country-chip:hover,.country-chip:focus-visible{border-color:var(--orange-dark);background:var(--orange-soft)}
+.country-page h1{margin-bottom:.4rem}
+.country-card h3{margin:0 0 .3rem}
+.geo-panel,.story-intel{margin:1.5rem 0;padding:1rem 1.1rem;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.geo-panel dl,.geo-defs{margin:0}
+.geo-panel dt,.geo-defs dt{font-weight:700;margin-top:.8rem;color:var(--navy)}
+.geo-panel dd,.geo-defs dd{margin:.2rem 0 0}
+.geo-panel ul,.story-intel ul{margin:.3rem 0 0;padding-left:1.1rem}
+.story-intel h3{margin:1rem 0 .3rem;font-size:1rem}
+.archive-list{padding-left:1.1rem}
+.archive-list time{color:var(--muted);font-size:.85rem;margin-left:.4rem}
+.trend-state{display:inline-block;padding:.1rem .55rem;border-radius:999px;font-size:.78rem;font-weight:700;background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.trend-rising,.trend-emerging{background:#dcfce7;color:#14532d;border-color:#86efac}
+.trend-declining{background:#fee2e2;color:#7f1d1d;border-color:#fca5a5}
+.trend-insufficient{color:var(--muted)}
+.country-page table{width:100%;border-collapse:collapse;margin:.5rem 0 1rem}
+.country-page th,.country-page td{padding:.5rem .6rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
