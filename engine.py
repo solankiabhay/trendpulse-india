@@ -2952,6 +2952,7 @@ def article_page(cfg, p, posts):
     # These are excerpts from feeds/publisher metadata, not independently verified facts.
     attributed = {}
     article_body = tidy(p.get("article_body", ""))
+    has_story_detail = bool(tidy(p.get("source_summary", "")) or article_body)
     sources = p["sources"]
     fallback_digest = article_body.startswith((
         "Event-specific details could not be verified",
@@ -2987,9 +2988,15 @@ def article_page(cfg, p, posts):
         detail = f'<p class="source-detail">{esc(_short_attributed_text(snippet, max_words=22))}</p>' if snippet and not article_body else ""
         src_items.append(f'<li><strong>{esc(publisher)}</strong>: <a href="{esc(source["url"])}" rel="noopener noreferrer">{esc(source["title"] or publisher)}</a>{detail}</li>')
     srcs = "".join(src_items)
-    if not happened_parts:
+    if not happened_parts and has_story_detail:
         happened_parts = [tidy(p["summary"])]
     happened_html = "".join(render_paragraph(part, lang) for part in happened_parts)
+    detail_notice = ""
+    if not has_story_detail:
+        notice = ("इस खबर का विस्तृत सारांश अभी उपलब्ध नहीं है। उपलब्ध रिपोर्टों के लिए नीचे दिए गए मूल स्रोत खोलें।"
+                  if lang == "hi" else
+                  "A detailed story summary is not available yet. Open the original reports below for the available coverage.")
+        detail_notice = f'<p class="editorial-muted source-limitation">{esc(notice)}</p>'
     pubs = {s["publisher"].casefold() for s in sources}
     differ = [s["publisher"] for s in sources if s["title"] and jaccard(tokens(s["title"]), tokens(p["title"])) < 0.4]
     unc = f'<li>{esc(L["un_headline"])}</li>'
@@ -2997,7 +3004,7 @@ def article_page(cfg, p, posts):
         unc += f'<li>{esc(L["un_single"])}</li>'
     if differ:
         unc += f'<li>{esc(L["un_differ"].format(names=", ".join(dict.fromkeys(differ))))}</li>'
-    fs = f'<h2>{esc(L["what_happened"])}</h2>{happened_html}'
+    fs = f'<h2>{esc(L["what_happened"])}</h2>{happened_html}{detail_notice}'
     coverage_html = coverage_snapshot(sources, p["title"], lang)
     context_html = editorial_context_panel(p, lang)
     timeline_html = story_timeline_panel(p, posts, lang)
