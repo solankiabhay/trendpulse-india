@@ -104,6 +104,7 @@ def jaccard(a: set, b: set) -> float:
     return len(a & b) / len(a | b) if a and b else 0.0
 
 
+
 def safe_url(u):
     """Return a normalised http(s) URL or None (rejects javascript:, ftp:, data: ...)."""
     try:
@@ -742,8 +743,17 @@ def _parse_item(it, feed):
             add(_text(n, "news_item_title"), _text(n, "news_item_url"), _text(n, "news_item_source"))
     else:
         add(title, _link(it), publisher)
+    # RSS descriptions often append unrelated recommendation links from a publisher.
+    # A publisher already represented by the primary item/news-item URL is not an
+    # additional independent source, so keep only the first link per canonical label.
+    seen_publishers = {s["publisher"].casefold() for s in sources}
     for a in d.anchors:
+        anchor_publisher = canonical_publisher(a["publisher"], a["url"])
+        if anchor_publisher.casefold() in seen_publishers:
+            continue
         add(clean_title(a["title"], a["publisher"]), a["url"], a["publisher"])
+        if sources and sources[-1]["publisher"].casefold() == anchor_publisher.casefold():
+            seen_publishers.add(anchor_publisher.casefold())
     text = normalize_text("".join(d.text))
     for s in sorted([raw_title, publisher] + [a["title"] for a in d.anchors] + [a["publisher"] for a in d.anchors],
                     key=len, reverse=True):
