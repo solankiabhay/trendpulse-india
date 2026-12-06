@@ -1457,11 +1457,9 @@ main > section[aria-labelledby] > h2::before {
   font-size: .82rem;
   cursor: pointer;
 }
-.reader-interest-option:has(input:checked) {
-  border-color: #bdcfe7;
-  background: #edf4fc;
+.reader-interest-option input:checked + span {
   color: var(--navy);
-  font-weight: 700;
+  font-weight: 750;
 }
 .reader-interest-option input {
   width: 1rem;
