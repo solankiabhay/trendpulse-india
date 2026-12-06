@@ -7,7 +7,7 @@ sys.path.insert(0, str(ROOT))
 import engine, htmlcheck  # noqa: E402
 
 REQUIRED = ["index.html", "en/index.html", "hi/index.html", "assets/style.css", "assets/app.js", "engine.py", "config.json",
-            "requirements.txt", "posts.json", "published.json", "review.json", "sitemap.xml", "robots.txt", ".gitignore", "README.md",
+            "requirements.txt", "posts.json", "published.json", "review.json", "trend_snapshots.json", "sitemap.xml", "robots.txt", ".gitignore", "README.md",
             ".github/workflows/auto-blog.yml", ".github/workflows/ci.yml"] + [f"{l}/{p}.html" for l in ("en", "hi") for p in engine.INFO_PAGES]
 
 
@@ -445,6 +445,9 @@ class Workflows(unittest.TestCase):
     def test_schedule_checks_feeds_every_two_hours(self):
         self.assertIn('- cron: "0 */2 * * *"', self.ab)
         self.assertNotIn('- cron: "30 3 * * *"', self.ab)
+
+    def test_trend_snapshot_store_is_committed_by_publisher_workflow(self):
+        self.assertIn("trend_snapshots.json", self.ab)
 
     def test_readme_schedule_and_post_limit_match_config(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
