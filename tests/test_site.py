@@ -108,8 +108,15 @@ class ProjectFiles(unittest.TestCase):
                               published_at=f"2026-11-02T05:{i:02d}:00+00:00"))
         html = engine.list_page(cfg, "all", posts, "index.html",
                                 now=datetime(2026, 11, 2, 6, 0, tzinfo=timezone.utc))
+        pulse = html.split('<section class="pulse-section"', 1)[1].split("</section>", 1)[0]
         latest = html.split('<section aria-labelledby="latest"', 1)[1].split("</section>", 1)[0]
-        self.assertEqual(latest.count('<article class="card'), 24)
+        self.assertEqual(pulse.count('<article class="card'), 3)
+        self.assertIn("Today’s Pulse", html)
+        self.assertIn("not by page views or popularity", html)
+        self.assertEqual(latest.count('<article class="card'), 21)
+        featured_urls = re.findall(r'<h3><a href="([^"]+)"', pulse)
+        latest_urls = re.findall(r'<h3><a href="([^"]+)"', latest)
+        self.assertEqual(len(set(featured_urls + latest_urls)), 24)
 
     def test_category_filter_page_has_only_categories_with_visible_stories(self):
         from datetime import datetime, timezone
