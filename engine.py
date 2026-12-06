@@ -3289,7 +3289,7 @@ def article_page(cfg, p, posts):
         unc += f'<li>{esc(L["un_single"])}</li>'
     if differ:
         unc += f'<li>{esc(L["un_differ"].format(names=", ".join(dict.fromkeys(differ))))}</li>'
-    fs = f'<h2 id="what-happened">{esc(L["what_happened"])}</h2>{happened_html}{detail_notice}'
+    fs = f'<span id="what-happened" class="story-anchor"></span><h2>{esc(L["what_happened"])}</h2>{happened_html}{detail_notice}'
     coverage_html = coverage_snapshot(sources, p["title"], lang)
     context_html = editorial_context_panel(p, lang)
     timeline_html = story_timeline_panel(p, posts, lang)
@@ -3322,7 +3322,7 @@ def article_page(cfg, p, posts):
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
-            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{quick_read_html}{story_nav}{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<h2 id="source-reports">{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2 id="not-confirmed">{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{quick_read_html}{story_nav}{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<span id="source-reports" class="story-anchor"></span><h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><span id="not-confirmed" class="story-anchor"></span><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
