@@ -2876,13 +2876,13 @@ def trend_pages(cfg, posts, now=None, snapshots=None) -> dict:
                      f'<h2>{esc(L["tr_category"])}</h2><div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(L["tr_cols_cat"])}</th>'
                      f'<th scope="col">{esc(L["tr_cur"])}</th><th scope="col">{esc(L["tr_prev"])}</th><th scope="col">{esc(L["tr_state"])}</th></tr></thead><tbody>{catrows}</tbody></table></div>'
                      f'<h2>{esc(L["tr_topics"])}</h2>{topics_html}')
-         radar_html, radar_current = google_trends_radar(snapshots or {"version": 1, "markets": {}}, lang, now)
-         coverage_html = (
-             f'<section class="trend-coverage" aria-labelledby="coverage-movement-title">'
-             f'<h2 id="coverage-movement-title">{esc(L["coverage_movement_title"])}</h2>'
-             f'<p class="editorial-muted">{esc(L["coverage_movement_note"])}</p>{inner}</section>'
-         )
-         body = f'<article class="country-page"><h1>{esc(L["trends_h1"])}</h1>{radar_html}{coverage_html}</article>'
+        radar_html, radar_current = google_trends_radar(snapshots or {"version": 1, "markets": {}}, lang, now)
+        coverage_html = (
+            f'<section class="trend-coverage" aria-labelledby="coverage-movement-title">'
+            f'<h2 id="coverage-movement-title">{esc(L["coverage_movement_title"])}</h2>'
+            f'<p class="editorial-muted">{esc(L["coverage_movement_note"])}</p>{inner}</section>'
+        )
+        body = f'<article class="country-page"><h1>{esc(L["trends_h1"])}</h1>{radar_html}{coverage_html}</article>'
         graph = [org_node(cfg), website_node(cfg), {"@type": "WebPage", "name": L["trends_title"], "url": f"{base}/{canon_path(path)}",
                  "inLanguage": "hi-IN" if lang == "hi" else "en-IN", "isPartOf": {"@id": f"{base}/#website"}}]
         files[path] = page(cfg, lang, path, L["trends_title"], trim_text(L["trends_desc"], 158), body, [(l, f"{l}/trends.html") for l in LANGS],
