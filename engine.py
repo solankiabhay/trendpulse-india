@@ -56,6 +56,7 @@ DEFAULTS = {
     "min_title_chars": 12, "min_sources": 2, "min_summary_chars": 160,
     "max_list_items": 60, "index_min_publishers": 3,
     "max_enrich_candidates_per_run": 10, "max_refresh_attempts_per_run": 10,
+    "enrichment_priority_market": "IN", "enrichment_priority_candidates": 16,
     "max_hindi_translation_candidates_per_run": 24,
     "max_review_items_per_run": 20, "max_review_items": 100, "feeds": [],
     "cluster_similarity": 0.5, "cluster_min_shared_tokens": 3, "country_page_min_items": 4,
@@ -542,6 +543,37 @@ def hindi_translation_sources(candidates, limit=24):
     limit = max(0, int(limit))
     return [candidate for candidate in balanced_candidates(candidates)
             if candidate.get("lang") == "en"][:limit]
+
+
+def enrichment_shortlist(candidates, cfg):
+    """Select a bounded source-enrichment budget, prioritising the product's core market.
+
+    Candidates guaranteed to be held for human review (machine-translated copy
+    and Hindi Google News aggregator items) do not consume publisher-page fetches.
+    """
+    limit = max(0, int(cfg.get("max_enrich_candidates_per_run", 0)))
+    if not limit:
+        return set()
+    ordered = balanced_candidates(candidates)
+    eligible = [
+        candidate for candidate in ordered
+        if not candidate.get("machine_translated")
+        and not requires_hindi_editorial_review(candidate, cfg)
+    ]
+    priority_market = str(cfg.get("enrichment_priority_market", "IN")).upper()
+    priority_limit = min(limit, max(0, int(cfg.get("enrichment_priority_candidates", 0))))
+    priority = [c for c in eligible if str(c.get("market", "IN")).upper() == priority_market]
+    others = [c for c in eligible if str(c.get("market", "IN")).upper() != priority_market]
+    selected = priority[:priority_limit]
+    selected.extend(others[:limit - len(selected)])
+    if len(selected) < limit:
+        used = {id(candidate) for candidate in selected}
+        for candidate in eligible:
+            if id(candidate) not in used:
+                selected.append(candidate)
+                if len(selected) >= limit:
+                    break
+    return {id(candidate) for candidate in selected}
 
 
 def clean_hindi_excerpt(text: str) -> str:
@@ -3725,7 +3757,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
              "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "market_outcomes": {}, "feed_health": [], "feeds_empty": 0,
-             "geo_signals_added": 0, "clustered_candidates": 0}
+             "geo_signals_added": 0, "clustered_candidates": 0,
+             "enriched_candidates": 0, "enriched_candidates_by_market": {}}
     new_posts, queue = [], []
     if not render_only and not refresh_only:
         cands = collect(cfg, fetcher, stats)
@@ -3760,18 +3793,21 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             for c in cands:
                 c["score"] = score(c, cfg, now)
             known = known_entries(posts_doc, pub_doc)
-            enriched_count = 0
+            enrichment_ids = enrichment_shortlist(cands, cfg) if live_fetcher else set()
             for c in balanced_candidates(cands):
                 if len(new_posts) >= cfg["max_new_posts_per_run"]:
                     break
                 record_market_outcome(stats, c.get("market", "IN"), "considered")
                 try:
-                    if live_fetcher and enriched_count < cfg.get("max_enrich_candidates_per_run", 20):
-                        enriched_count += 1
+                    duplicate = is_duplicate(c, known, cfg["duplicate_similarity"])
+                    if live_fetcher and id(c) in enrichment_ids and not duplicate:
                         enrich_candidate_summary(c, cfg)
                         c["score"] = score(c, cfg, now)
+                        stats["enriched_candidates"] += 1
+                        market = c.get("market", "IN")
+                        by_market = stats["enriched_candidates_by_market"]
+                        by_market[market] = by_market.get(market, 0) + 1
                     reasons = check_quality(c, cfg, now)
-                    duplicate = is_duplicate(c, known, cfg["duplicate_similarity"])
                     if c.get("machine_translated"):
                         # Local MT quality is not reliable enough for automatic publication.
                         # Keep a human-review copy instead of risking a misleading Hindi headline.
