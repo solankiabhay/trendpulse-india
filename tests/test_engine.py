@@ -1733,6 +1733,25 @@ class EntertainmentFeedConfigTests(unittest.TestCase):
         self.assertTrue(all(f.get("weight", 0) > 0 for f in feeds if "Google News " in f.get("name", "") and ("Bollywood" in f["name"] or "OTT" in f["name"])))
 
 
+class MarketOutcomeDiagnosticsTests(unittest.TestCase):
+    def test_market_outcomes_count_publication_rejection_duplicates_and_review(self):
+        stats = {}
+        engine.record_market_outcome(stats, "IN", "considered")
+        engine.record_market_outcome(stats, "IN", "quality_rejected", ["insufficient_value", "too_old"])
+        engine.record_market_outcome(stats, "IN", "duplicates")
+        engine.record_market_outcome(stats, "US", "review_only", ["machine_translation_review"])
+        engine.record_market_outcome(stats, "US", "published")
+
+        self.assertEqual(stats["market_outcomes"]["IN"]["considered"], 1)
+        self.assertEqual(stats["market_outcomes"]["IN"]["quality_rejected"], 1)
+        self.assertEqual(stats["market_outcomes"]["IN"]["duplicates"], 1)
+        self.assertEqual(stats["market_outcomes"]["IN"]["rejection_reasons"], {
+            "insufficient_value": 1, "too_old": 1,
+        })
+        self.assertEqual(stats["market_outcomes"]["US"]["review_only"], 1)
+        self.assertEqual(stats["market_outcomes"]["US"]["published"], 1)
+
+
 class GlobalTrendDiscoveryTests(unittest.TestCase):
     def test_candidates_are_interleaved_by_market_before_enrichment(self):
         candidates = [
