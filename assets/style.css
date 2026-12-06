@@ -1373,3 +1373,13 @@ main > section[aria-labelledby] > h2::before {
   .country-page > h1 { font-size: 2rem; }
   .country-page .country-card { min-height: 0; }
 }
+
+/* ---- accessibility and mobile polish (audit, December 2026) ---- */
+.site-footer a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .4rem; }
+.site-footer ul { gap: .25rem 1rem; flex-wrap: wrap; }
+@media (max-width: 42rem) {
+  /* Show every primary link instead of a clipped, scrollable row (About was hidden off-screen). */
+  .primary-nav { overflow: visible; }
+  .primary-nav ul { flex-wrap: wrap; width: auto; min-width: 0; gap: .2rem .3rem; }
+  .site-header nav a { min-height: 40px; padding: .35rem .6rem; }
+}

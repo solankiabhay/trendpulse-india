@@ -3223,7 +3223,7 @@ def article_page(cfg, p, posts):
     if rel:
         rl = f'<h2>{esc(L["related"])}</h2><ul>' + "".join(f'<li><a href="{esc(q["url"].rsplit("/", 1)[-1])}">{esc(q["title"])}</a></li>' for q in rel) + "</ul>"
     hero_path = p.get("image_path", "")
-    hero = (f'<figure class="post-hero"><img src="../{esc(hero_path)}" alt="{esc(p["title"])}" loading="eager" fetchpriority="high" decoding="async"></figure>'
+    hero = (f'<figure class="post-hero"><img src="../../{esc(hero_path)}" alt="{esc(p["title"])}" loading="eager" fetchpriority="high" decoding="async"></figure>'
             if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path) else "")
     translation_notice = (
         '<p class="translation-note">यह संस्करण अंग्रेज़ी स्रोतों से मशीन-अनुवादित है। मूल विवरण के लिए नीचे दिए गए स्रोत देखें।</p>'
