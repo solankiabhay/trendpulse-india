@@ -10,3 +10,6 @@ _site/
 .DS_Store
 node_modules/
 *.log
+
+# Search Console exports and derived query data may contain sensitive search terms.
+data/search_opportunities.json

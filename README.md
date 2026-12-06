@@ -23,6 +23,8 @@ invents sources, dates, quotes, statistics or authors. Thin digests without a su
 | `index.html`, `en/`, `hi/` | **generated** pages (do not hand-edit; edit `engine.py`) |
 | `assets/style.css`, `assets/app.js` | hand-written styles; search + category filter (no network requests) |
 | `tests/` | Unit/integration tests plus shared static HTML checks (mocked network) |
+| `intelligence/` | India-first competitor metadata audit and Search Console CSV opportunity analysis |
+| `data/competitor_snapshots.json` | Daily public homepage metadata snapshots; not audience estimates |
 | `.github/workflows/ci.yml`, `auto-blog.yml` | CI; scheduled pipeline + Pages deploy |
 
 ## Before first deploy (required edits)
@@ -144,3 +146,16 @@ Pages: `en|hi/countries.html` (hub), `en|hi/country/<slug>.html` (trending / eve
 
 ## Known limitations
 The homepage ticker is still client-side JS (the new market pages are the crawlable version); no Google News eligibility (aggregated, not original reporting; no news sitemap); `assets/news-images` is large and not yet compressed; digests are headline-level, not full articles; relevance is heuristic; Hindi quality depends on source feeds; no browser-automation tests were run; no Lighthouse numbers exist yet.
+
+
+## India audience intelligence
+TrendPulse is being developed as an India-first, niche-first news product. The initial editorial pillars are:
+1. India decisions and public impact
+2. India economy and markets
+3. India technology and digital change
+
+The daily **Competitor Intelligence** workflow records public homepage metadata for six benchmark publishers. It does not scrape article bodies or claim to measure competitor visits, unique users, CTR, retention or revenue. These private audience metrics are unavailable from public homepage HTML.
+
+For TrendPulse's own search performance, export a Google Search Console Search results report with the **Country**, **Query**, and optionally **Page** dimensions, filter Country to India, and import the CSV with `intelligence/search_console.py`. The importer requires a country dimension so non-India data is never labelled as India performance. Its opportunity score prioritizes existing impressions and CTR/ranking improvement potential; it is not a search-volume estimate or ranking prediction.
+
+See [intelligence/README.md](intelligence/README.md) for scope, usage and data limitations. The Search Console importer currently uses a manual CSV export; API/OAuth integration is a separate phase and requires the site's verified Search Console property and approved credentials.

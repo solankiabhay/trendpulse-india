@@ -20,7 +20,7 @@ jobs:
         run: pip install -r requirements.txt
       - name: Static checks
         run: |
-          python -m compileall -q engine.py tests
+          python -m compileall -q engine.py intelligence tests
           node --check assets/app.js
       - name: Regenerate generated pages before validation
         run: python engine.py --render-only
