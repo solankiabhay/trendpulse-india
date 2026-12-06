@@ -629,6 +629,7 @@ TREND_SNAPSHOT_FILE = "trend_snapshots.json"
 TREND_SNAPSHOT_RETENTION_DAYS = 30
 TREND_OBSERVATION_RETENTION_DAYS = 14
 TREND_RADAR_FRESH_HOURS = 4
+TREND_RADAR_MIN_TOPICS = 5
 
 
 def load_trend_snapshots(path):
@@ -707,7 +708,7 @@ def update_trend_snapshots(root, cfg, candidates, feed_health, now=None):
             bucket = normalize_text(candidate.get("trend_traffic", ""))
             if not observations or observations[-1].get("captured_at") != now_iso:
                 observations.append({"captured_at": now_iso, "traffic_bucket": bucket})
-            observations = observations[-30:]
+            observations = observations[-180:]
 
             source_rows = []
             seen_urls = set()
@@ -773,7 +774,7 @@ def google_trends_radar(snapshots, lang, now=None):
     """Render the latest saved Google Trends RSS observations with explicit freshness and uncertainty."""
     now, L = now or datetime.now(timezone.utc), T[lang]
     markets = snapshots.get("markets", {}) if isinstance(snapshots, dict) else {}
-    sections, has_current_data = [], False
+    sections, current_topic_count = [], 0
     market_order = ("IN", "US", "GB", "CA", "AU", "AE")
 
     def date_label(value):
@@ -800,7 +801,7 @@ def google_trends_radar(snapshots, lang, now=None):
                 notices.append(L["radar_stale"].format(hours=TREND_RADAR_FRESH_HOURS))
         current = fresh and status in ("ok", "empty") and not record.get("failure_since")
         if current and items:
-            has_current_data = True
+            current_topic_count += len(items)
             notices.append(L["radar_items_label"].format(count=len(items)))
         elif current:
             notices.append(L["radar_empty"])
@@ -874,7 +875,7 @@ def google_trends_radar(snapshots, lang, now=None):
         f'<section class="google-trends-radar" aria-labelledby="google-trends-radar-title">'
         f'<h2 id="google-trends-radar-title">{esc(L["radar_title"])}</h2>'
         f'{intro}{"".join(sections)}{note}</section>',
-        has_current_data,
+        current_topic_count >= TREND_RADAR_MIN_TOPICS,
     )
 
 
