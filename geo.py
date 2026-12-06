@@ -53,7 +53,7 @@ def country_name(code: str, lang: str = "en") -> str:
 # Only names whose country is unambiguous. Ambiguous names (e.g. "The National", "ABC News") are left out
 # on purpose: an unknown source country is better than a wrong one.
 _PUBLISHERS = {
-    "IN": """the hindu|the times of india|times of india|hindustan times|ndtv|ndtv sports|ndtv profit|india today|the indian express|
+    "IN": """press information bureau|pib|the hindu|the times of india|times of india|hindustan times|ndtv|ndtv sports|ndtv profit|india today|the indian express|
         indian express|theprint|business standard|livemint|mint|the economic times|economic times|deccan herald|deccan chronicle|
         telegraph india|the telegraph india|firstpost|news18|cnbc tv18|cricbuzz|rediff.com|moneycontrol|scroll.in|the wire|
         outlook india|zee news|abp live|aaj tak|dainik bhaskar|amar ujala|dainik jagran|navbharat times|live hindustan|
