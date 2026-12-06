@@ -103,7 +103,7 @@ jobs:
             python engine.py --render-only
             python -m unittest discover -s tests
             python engine.py
-            git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml robots.txt assets/news-images/
+            git add posts.json published.json review.json unpublished.json trend_snapshots.json index.html en hi sitemap.xml robots.txt assets/news-images/
             if git diff --cached --quiet; then
               echo "No content changes to publish."
               exit 0
