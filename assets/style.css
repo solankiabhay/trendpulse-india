@@ -1412,7 +1412,7 @@ main > section[aria-labelledby] > h2::before {
   line-height: 1.45;
 }
 .reader-personalisation .reader-for-you {
-  min-height: 42px;
+  min-height: 44px;
   border-color: var(--orange-dark);
   color: var(--orange-dark);
   background: #fff;
@@ -1431,7 +1431,7 @@ main > section[aria-labelledby] > h2::before {
 .reader-interest-settings summary {
   display: inline-flex;
   align-items: center;
-  min-height: 38px;
+  min-height: 44px;
   color: var(--navy);
   font-size: .83rem;
   font-weight: 750;
@@ -1448,7 +1448,7 @@ main > section[aria-labelledby] > h2::before {
   align-items: center;
   gap: .5rem;
   min-width: 0;
-  min-height: 40px;
+  min-height: 44px;
   padding: .35rem .6rem;
   border: 1px solid #dce5f0;
   border-radius: 8px;
@@ -1473,7 +1473,7 @@ main > section[aria-labelledby] > h2::before {
   outline-offset: 2px;
 }
 .reader-clear {
-  min-height: 36px;
+  min-height: 44px;
   padding: .35rem .7rem;
   border: 1px solid #ccd7e5;
   border-radius: 8px;
@@ -1498,7 +1498,7 @@ main > section[aria-labelledby] > h2::before {
 @media (max-width: 42rem) {
   .reader-personalisation { padding: .75rem; }
   .reader-personalisation-top { align-items: flex-start; }
-  .reader-personalisation .reader-for-you { min-height: 40px; padding: .4rem .75rem; }
+  .reader-personalisation .reader-for-you { min-height: 44px; padding: .4rem .75rem; }
   .reader-interest-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 360px) {
