@@ -2798,7 +2798,9 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
         for c in cats
     )
     reader_personalisation = (
-        f'<section class="reader-personalisation" aria-labelledby="reader-personalise-title">'
+        f'<section class="reader-personalisation" aria-labelledby="reader-personalise-title" '
+        f'data-empty-text="{esc(L["reader_empty"])}" data-saved-template="{esc(L["reader_saved"].replace("{n}", "__N__"))}" '
+        f'data-storage-unavailable="{esc(L["reader_storage_unavailable"])}" data-no-matches="{esc(L["reader_no_matches"])}">'
         f'<div class="reader-personalisation-top"><div><h3 id="reader-personalise-title">{esc(L["reader_personalise"])}</h3>'
         f'<p>{esc(L["reader_personalise_note"])}</p></div>'
         f'<button type="button" id="for-you-filter" class="cat-btn" aria-pressed="false" disabled>{esc(L["reader_for_you"])}</button></div>'
