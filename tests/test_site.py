@@ -438,6 +438,24 @@ class JavaScript(unittest.TestCase):
         self.assertEqual(json.loads(out.stdout), [True, True, False, False, True, True], out.stderr)
 
 
+    def test_reader_save_helpers_normalize_and_toggle_paths(self):
+        code = ("const {normalizeStoryPath,isStorySaved,toggleSavedPath}=require(process.argv[1]);"
+                "let paths=toggleSavedPath([], 'en/posts/story.html?utm_source=test');"
+                "const first=isStorySaved(paths, '/en/posts/story.html');"
+                "paths=toggleSavedPath(paths, '/en/posts/story.html#section');"
+                "console.log(JSON.stringify([normalizeStoryPath('hi/posts/a.html?q=1'),first,paths.length]))")
+        out = subprocess.run(["node", "-e", code, str(ROOT / "assets/app.js")],
+                             capture_output=True, text=True)
+        self.assertEqual(out.returncode, 0, out.stderr)
+        self.assertEqual(json.loads(out.stdout), ["/hi/posts/a.html", True, 0])
+
+    def test_reader_actions_are_accessible_and_local_only(self):
+        script = (ROOT / "assets/app.js").read_text(encoding="utf-8")
+        self.assertIn("trendpulse:saved-stories:v1", script)
+        self.assertIn("aria-pressed", script)
+        self.assertIn("navigator.share", script)
+        self.assertIn("localStorage.setItem", script)
+
 class Workflows(unittest.TestCase):
     ab = (ROOT / ".github/workflows/auto-blog.yml").read_text()
     ci = (ROOT / ".github/workflows/ci.yml").read_text()
