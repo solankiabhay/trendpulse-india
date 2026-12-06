@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "market": "IN",
+  "scope": "Public homepage metadata only. No article-body scraping or private audience metrics.",
+  "competitors": [
+    {"id": "ndtv", "name": "NDTV", "url": "https://www.ndtv.com/"},
+    {"id": "bbc", "name": "BBC News", "url": "https://www.bbc.com/news"},
+    {"id": "india-today", "name": "India Today", "url": "https://www.indiatoday.in/"},
+    {"id": "times-of-india", "name": "The Times of India", "url": "https://timesofindia.indiatimes.com/"},
+    {"id": "inshorts", "name": "Inshorts", "url": "https://www.inshorts.com/"},
+    {"id": "indian-express", "name": "The Indian Express", "url": "https://indianexpress.com/"}
+  ]
+}
