@@ -442,7 +442,7 @@ class JavaScript(unittest.TestCase):
 
     def test_category_and_personalised_feed_filter_logic(self):
         code = ("const {matches,normalizeInterests}=require(process.argv[1]);"
-                "const india={cat:'india'}, technology={cat:'technology'}, sports={cat:'sports'};"
+                "const india={cat:'india'}, technology={cat:'technology',text:'new model launch'}, sports={cat:'sports'};"
                 "const followed=['technology','sports'];"
                 "const r=[matches(india,'all'),matches(technology,'technology'),"
                 "matches(technology,'sports'),matches(sports,'technology'),"
