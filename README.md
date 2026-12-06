@@ -64,7 +64,7 @@ Search Console: add the property, submit `<site_url>/sitemap.xml`. Indexing and 
 Each article page has: **What happened** (headline plus the feed's own summary, if it has one) → **What each source reports**
 (publisher name + link to the original report) → **What is not confirmed** (states that only headlines/short summaries were
 available, flags single-publisher topics, and flags sources whose wording differs). There is deliberately **no "Background" or
-"Key facts" section**: feeds do not supply them, and the pipeline will not invent them. Real background needs full-text sources
+"Key facts" section**: feeds do not supply them, and the pipeline will not invent them. Every article also has a bilingual correction-report link that opens a prefilled email to the configured editorial contact; the page itself does not collect submissions or track reader behaviour. Real background needs full-text sources
 or an optional LLM/human step, which this release does not include.
 
 Topics rejected *only* for being too thin (fewer than 2 publishers and little summary text) are saved in `review.json`
