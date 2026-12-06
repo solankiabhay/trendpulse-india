@@ -1399,7 +1399,7 @@ main > section[aria-labelledby] > h2::before {
   justify-content: space-between;
   gap: .8rem;
 }
-.reader-personalisation-top h3 {
+.reader-personalisation-top h2 {
   margin: 0;
   color: var(--navy);
   font-size: .96rem;
