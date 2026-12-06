@@ -1383,3 +1383,45 @@ main > section[aria-labelledby] > h2::before {
   .primary-nav ul { flex-wrap: wrap; width: auto; min-width: 0; gap: .2rem .3rem; }
   .site-header nav a { min-height: 40px; padding: .35rem .6rem; }
 }
+
+
+/* Google Trends Radar: country snapshots, transparent traffic bands and publisher links. */
+.google-trends-radar { margin: 1.6rem 0 2.2rem; }
+.google-trends-radar > h2 { margin-bottom: .55rem; }
+.radar-intro, .radar-footnote { color: var(--muted); line-height: 1.7; }
+.radar-market {
+  margin: 1.25rem 0;
+  padding: clamp(.9rem, 2vw, 1.25rem);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fff 0%, #f8fbff 100%);
+}
+.radar-market-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: .75rem; flex-wrap: wrap; }
+.radar-market-heading h3 { margin: 0; color: var(--navy); font-size: 1.2rem; }
+.radar-market-status { margin: .1rem 0 .75rem; max-width: 58rem; color: var(--muted); font-size: .82rem; line-height: 1.55; }
+.radar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: .85rem; }
+.radar-card { min-width: 0; padding: 1rem; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.radar-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; }
+.radar-card h4 { margin: 0; color: var(--navy); font-size: 1.02rem; line-height: 1.4; overflow-wrap: anywhere; }
+.radar-traffic { flex: 0 0 auto; padding: .24rem .55rem; border-radius: 999px; background: var(--soft); border: 1px solid var(--line); color: var(--navy); font-size: .78rem; font-weight: 800; }
+.radar-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin: .85rem 0; }
+.radar-meta div { min-width: 0; padding: .55rem .65rem; border-radius: 9px; background: #f7f9fc; }
+.radar-meta dt { color: var(--muted); font-size: .72rem; line-height: 1.35; }
+.radar-meta dd { margin: .2rem 0 0; color: var(--ink); font-size: .82rem; font-weight: 750; overflow-wrap: anywhere; }
+.radar-movement { margin: .65rem 0; padding: .55rem .7rem; border-left: 3px solid var(--orange); border-radius: 5px; background: #fff8ef; color: var(--ink); font-size: .82rem; line-height: 1.55; }
+.radar-card h5 { margin: .75rem 0 .35rem; color: var(--navy); font-size: .82rem; }
+.radar-sources { margin: .25rem 0 .5rem; padding-left: 1.1rem; color: var(--muted); font-size: .82rem; line-height: 1.55; }
+.radar-sources li { margin: .2rem 0; overflow-wrap: anywhere; }
+.radar-sources a, .radar-actions a { color: #145fce; font-weight: 700; text-decoration: none; }
+.radar-sources a:hover, .radar-actions a:hover { text-decoration: underline; }
+.radar-actions { margin: .65rem 0 0; font-size: .82rem; }
+.radar-muted { margin: .25rem 0; color: var(--muted); font-size: .83rem; line-height: 1.6; }
+.radar-footnote { margin-top: 1rem; font-size: .83rem; }
+.trend-coverage { margin-top: 2rem; padding-top: 1.3rem; border-top: 1px solid var(--line); }
+.trend-coverage > h2 { margin-bottom: .45rem; }
+@media (max-width: 480px) {
+  .radar-market { padding: .8rem; border-radius: 12px; }
+  .radar-grid { grid-template-columns: minmax(0, 1fr); }
+  .radar-card { padding: .85rem; }
+  .radar-meta { gap: .45rem; }
+}
