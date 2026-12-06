@@ -1404,7 +1404,7 @@ T = {
         "nomatch": "No articles match your search.", "results": "{n} articles shown",
         "coverage": "Coverage from {n} sources: {names}.", "reported_by": "Reported by",
         "feed_summary": "Summary from the source feed", "published": "Published",
-        "what_happened": "What happened", "each_source": "What each source reports", "unconfirmed": "What is not confirmed",
+        "what_happened": "What happened", "quick_read": "The quick read", "quick_read_note": "A short excerpt from a publisher feed summary — not independent TrendPulse reporting.", "quick_source": "Feed excerpt from", "quick_coverage": "{publishers} publisher labels · {links} source links in this digest.", "quick_read_unavailable": "No usable feed excerpt is available yet. Open the original source reports below.", "jump_label": "On this page", "jump_happened": "What happened", "jump_intelligence": "Story intelligence", "jump_coverage": "Coverage", "jump_sources": "Source reports", "jump_unknowns": "Not confirmed", "each_source": "What each source reports", "unconfirmed": "What is not confirmed",
         "coverage_snapshot": "Coverage snapshot", "publisher_count": "Publisher labels", "source_link_count": "Original source links",
         "headline_wording": "Headline wording comparison", "similar_wording": "closely matches the topic wording",
         "different_wording": "uses a different headline angle", "coverage_method": "This comparison checks wording overlap only. It does not establish that publishers independently verified the same facts or agree on every detail.",
@@ -1450,7 +1450,7 @@ T = {
         "nomatch": "आपकी खोज से कोई लेख मेल नहीं खाता।", "results": "{n} लेख दिखाए जा रहे हैं",
         "coverage": "{n} स्रोतों की रिपोर्ट: {names}।", "reported_by": "रिपोर्ट करने वाले स्रोत",
         "feed_summary": "स्रोत फ़ीड का सारांश", "published": "प्रकाशित",
-        "what_happened": "क्या हुआ", "each_source": "हर स्रोत क्या रिपोर्ट करता है", "unconfirmed": "क्या पुष्टि नहीं हुई है",
+        "what_happened": "क्या हुआ", "quick_read": "खबर एक नज़र में", "quick_read_note": "प्रकाशक की फ़ीड से लिया गया संक्षिप्त अंश — TrendPulse की स्वतंत्र रिपोर्टिंग नहीं।", "quick_source": "फ़ीड अंश का स्रोत", "quick_coverage": "प्रकाशक लेबल: {publishers} · इस डाइजेस्ट में स्रोत लिंक: {links}।", "quick_read_unavailable": "अभी उपयोगी फ़ीड अंश उपलब्ध नहीं है। नीचे मूल स्रोत रिपोर्ट खोलें।", "jump_label": "इस पेज पर", "jump_happened": "क्या हुआ", "jump_intelligence": "खबर की पड़ताल", "jump_coverage": "कवरेज", "jump_sources": "मूल स्रोत", "jump_unknowns": "क्या पुष्ट नहीं है", "each_source": "हर स्रोत क्या रिपोर्ट करता है", "unconfirmed": "क्या पुष्टि नहीं हुई है",
         "coverage_snapshot": "कवरेज की झलक", "publisher_count": "प्रकाशक लेबल", "source_link_count": "मूल स्रोतों के लिंक",
         "headline_wording": "सुर्खियों की भाषा की तुलना", "similar_wording": "विषय की भाषा से काफ़ी मेल खाती है",
         "different_wording": "सुर्खी में अलग पहलू सामने रखता है", "coverage_method": "यह तुलना केवल शब्दों के मेल पर आधारित है। इससे यह साबित नहीं होता कि प्रकाशकों ने तथ्यों की स्वतंत्र पुष्टि की है या हर विवरण पर सहमत हैं।",
@@ -3174,6 +3174,57 @@ def story_timeline_panel(post, posts, lang):
     )
 
 
+def quick_read_panel(post, lang, sources=None):
+    """Show a short source-feed excerpt with explicit attribution and coverage counts."""
+    L = T[lang]
+    sources = list(sources if sources is not None else post.get("sources", []))
+    raw = tidy(post.get("summary", "") or "")
+    if not raw:
+        source_summary = post.get("source_summary", "") or ""
+        raw_parts = [tidy(part) for part in re.split(r"\n\s*\n", source_summary) if tidy(part)]
+        raw = raw_parts[0] if raw_parts else ""
+
+    excerpt, source_markup = raw, ""
+    match = re.match(r"^([^:]{2,100}):\s+(.+)$", raw, re.S)
+    if match:
+        label = normalize_text(match.group(1))
+        source = next(
+            (item for item in sources
+             if normalize_text(item.get("publisher", "")).casefold() == label.casefold()),
+            None,
+        )
+        excerpt = normalize_text(match.group(2))
+        if source:
+            url = safe_url(source.get("url", ""))
+            publisher = normalize_text(source.get("publisher", ""))
+            if url and publisher:
+                source_markup = (
+                    f'<p class="quick-read-source">{esc(L["quick_source"])} '
+                    f'<a href="{esc(url)}" rel="noopener noreferrer">{esc(publisher)}</a></p>'
+                )
+
+    excerpt = _short_attributed_text(excerpt, max_words=48) if excerpt else ""
+    if excerpt:
+        excerpt_html = f'<p class="quick-read-excerpt">{esc(excerpt)}</p>'
+    else:
+        excerpt_html = f'<p class="quick-read-unavailable">{esc(L["quick_read_unavailable"])}</p>'
+
+    publishers = {
+        normalize_text(item.get("publisher", "")).casefold()
+        for item in sources if normalize_text(item.get("publisher", ""))
+    }
+    coverage = L["quick_coverage"].format(publishers=len(publishers), links=len(sources))
+    return (
+        f'<section class="quick-read" aria-labelledby="quick-read-title">'
+        f'<div class="quick-read-heading"><span class="quick-read-kicker">TRENDPULSE · {esc(L["quick_read"])}</span>'
+        f'<h2 id="quick-read-title">{esc(L["quick_read"])}</h2></div>'
+        f'{excerpt_html}{source_markup}'
+        f'<p class="quick-read-meta">{esc(coverage)}</p>'
+        f'<p class="quick-read-note">{esc(L["quick_read_note"])}</p>'
+        f'</section>'
+    )
+
+
 def article_page(cfg, p, posts):
     p = editorial_category_post(p)
     posts = [editorial_category_post(q) for q in posts]
@@ -3236,7 +3287,7 @@ def article_page(cfg, p, posts):
         unc += f'<li>{esc(L["un_single"])}</li>'
     if differ:
         unc += f'<li>{esc(L["un_differ"].format(names=", ".join(dict.fromkeys(differ))))}</li>'
-    fs = f'<h2>{esc(L["what_happened"])}</h2>{happened_html}{detail_notice}'
+    fs = f'<h2 id="what-happened">{esc(L["what_happened"])}</h2>{happened_html}{detail_notice}'
     coverage_html = coverage_snapshot(sources, p["title"], lang)
     context_html = editorial_context_panel(p, lang)
     timeline_html = story_timeline_panel(p, posts, lang)
@@ -3255,11 +3306,21 @@ def article_page(cfg, p, posts):
         ' <span class="badge badge-translation">मशीन अनुवाद</span>'
         if is_machine_translated(p) else ""
     )
+    quick_read_html = quick_read_panel(p, lang, sources)
+    story_nav = (
+        f'<nav class="story-jump-nav" aria-label="{esc(L["jump_label"])}">'
+        f'<a href="#what-happened">{esc(L["jump_happened"])}</a>'
+        f'<a href="#intel-title">{esc(L["jump_intelligence"])}</a>'
+        f'<a href="#coverage-title">{esc(L["jump_coverage"])}</a>'
+        f'<a href="#source-reports">{esc(L["jump_sources"])}</a>'
+        f'<a href="#not-confirmed">{esc(L["jump_unknowns"])}</a>'
+        '</nav>'
+    )
     body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
-            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{quick_read_html}{story_nav}{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<h2 id="source-reports">{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2 id="not-confirmed">{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
