@@ -503,6 +503,27 @@
       "category": "world",
       "market": "AU",
       "weight": 2
+    },
+    {
+      "name": "BBC Hindi (direct publisher feed)",
+      "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+      "lang": "hi",
+      "category": "world",
+      "weight": 2
+    },
+    {
+      "name": "Amar Ujala Editors' Pick (direct publisher feed)",
+      "url": "https://www.amarujala.com/rss/editors-pick.xml",
+      "lang": "hi",
+      "category": "india",
+      "weight": 2
+    },
+    {
+      "name": "Amar Ujala Breaking News (direct publisher feed)",
+      "url": "https://www.amarujala.com/rss/breaking-news.xml",
+      "lang": "hi",
+      "category": "india",
+      "weight": 2
     }
   ],
   "max_review_items_per_run": 20,
