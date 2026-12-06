@@ -408,9 +408,22 @@ class Accessibility(unittest.TestCase):
         self.assertNotIn('role="search"', p)
         self.assertIn('for="story-search"', p)
         self.assertIn('id="search-status"', p)
+        self.assertIn('class="reader-personalisation"', p)
+        self.assertIn('id="for-you-filter"', p)
+        self.assertIn('data-interest="business"', p)
+        self.assertIn('data-saved-template=', p)
         self.assertIn('role="status"', p)
         self.assertIn('aria-live="polite"', p)
         self.assertIn('width=device-width, initial-scale=1', p)
+
+
+    def test_personalised_feed_privacy_disclosure_is_bilingual(self):
+        en = (ROOT / "en/privacy.html").read_text(encoding="utf-8")
+        hi = (ROOT / "hi/privacy.html").read_text(encoding="utf-8")
+        self.assertIn("stored only in this browser's local storage on this device", en)
+        self.assertIn("not sent to TrendPulse", en)
+        self.assertIn("लोकल स्टोरेज", hi)
+        self.assertIn("TrendPulse को नहीं भेजा जाता", hi)
 
     def test_no_external_requests_in_pages(self):
         for f in ROOT.rglob("*.html"):
@@ -427,15 +440,21 @@ class JavaScript(unittest.TestCase):
     def test_syntax(self):
         self.assertEqual(subprocess.run(["node", "--check", str(ROOT / "assets/app.js")], capture_output=True).returncode, 0)
 
-    def test_category_filter_logic(self):
-        code = ("const {matches}=require(process.argv[1]);"
+    def test_category_and_personalised_feed_filter_logic(self):
+        code = ("const {matches,normalizeInterests}=require(process.argv[1]);"
                 "const india={cat:'india'}, technology={cat:'technology'}, sports={cat:'sports'};"
+                "const followed=['technology','sports'];"
                 "const r=[matches(india,'all'),matches(technology,'technology'),"
                 "matches(technology,'sports'),matches(sports,'technology'),"
-                "matches(india,'india'),matches(technology,'all')];"
+                "matches(india,'india'),matches(technology,'all'),"
+                "matches(technology,'following','',followed),"
+                "matches(india,'following','',followed),"
+                "matches(sports,'following','',followed),"
+                "matches(technology,'following','model',followed),"
+                "normalizeInterests(['sports','sports','unknown','technology'],['technology','sports'])];"
                 "console.log(JSON.stringify(r))")
         out = subprocess.run(["node", "-e", code, str(ROOT / "assets/app.js")], capture_output=True, text=True)
-        self.assertEqual(json.loads(out.stdout), [True, True, False, False, True, True], out.stderr)
+        self.assertEqual(json.loads(out.stdout), [True, True, False, False, True, True, True, False, True, True, ['sports','technology']], out.stderr)
 
 
 class Workflows(unittest.TestCase):
