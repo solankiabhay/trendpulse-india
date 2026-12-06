@@ -1967,3 +1967,70 @@ class SourceDocumentRoleSignalTests(unittest.TestCase):
         self.assertIn("not proof", english)
         self.assertIn("संभावित मूल रिकॉर्ड", hindi)
         self.assertIn("प्रामाणिकता", hindi)
+
+class EnrichmentShortlistTests(unittest.TestCase):
+    def test_india_gets_priority_budget_and_held_hindi_aggregators_are_skipped(self):
+        candidates = []
+        for i in range(12):
+            candidates.append({
+                "market": "IN", "lang": "hi", "score": 100 - i,
+                "title": f"India Hindi aggregator {i}", "feed": "Google News NATION (hi)",
+            })
+        for i in range(20):
+            candidates.append({
+                "market": "IN", "lang": "en", "score": 100 - i,
+                "title": f"India English source {i}", "feed": "Direct India publisher",
+            })
+        for market in ("US", "GB", "CA", "AU", "AE"):
+            for i in range(8):
+                candidates.append({
+                    "market": market, "lang": "en", "score": 100 - i,
+                    "title": f"{market} source {i}", "feed": f"{market} publisher",
+                })
+        candidates.append({
+            "market": "IN", "lang": "en", "score": 200,
+            "title": "Machine translated copy", "feed": "English source",
+            "machine_translated": True,
+        })
+        cfg = {
+            **engine.DEFAULTS,
+            "max_enrich_candidates_per_run": 24,
+            "enrichment_priority_market": "IN",
+            "enrichment_priority_candidates": 16,
+            "review_hindi_aggregator_candidates": True,
+        }
+
+        selected_ids = engine.enrichment_shortlist(candidates, cfg)
+        selected = [candidate for candidate in candidates if id(candidate) in selected_ids]
+        india = [candidate for candidate in selected if candidate["market"] == "IN"]
+        international = [candidate for candidate in selected if candidate["market"] != "IN"]
+
+        self.assertEqual(len(selected), 24)
+        self.assertEqual(len(india), 16)
+        self.assertEqual(len(international), 8)
+        self.assertTrue(all(candidate["lang"] != "hi" for candidate in india))
+        self.assertTrue(all(not candidate.get("machine_translated") for candidate in selected))
+        self.assertTrue(all(not engine.requires_hindi_editorial_review(candidate, cfg)
+                            for candidate in selected))
+
+    def test_shortlist_fills_unused_india_budget_with_other_markets(self):
+        candidates = [
+            {"market": "US", "lang": "en", "score": 50, "title": f"US {i}"}
+            for i in range(8)
+        ]
+        cfg = {
+            **engine.DEFAULTS,
+            "max_enrich_candidates_per_run": 6,
+            "enrichment_priority_market": "IN",
+            "enrichment_priority_candidates": 4,
+        }
+        selected = engine.enrichment_shortlist(candidates, cfg)
+        self.assertEqual(len(selected), 6)
+        self.assertTrue(all(candidate["market"] == "US"
+                            for candidate in candidates if id(candidate) in selected))
+
+    def test_shortlist_zero_budget_selects_nothing(self):
+        candidates = [{"market": "IN", "lang": "en", "title": "India story"}]
+        cfg = {**engine.DEFAULTS, "max_enrich_candidates_per_run": 0}
+        self.assertEqual(engine.enrichment_shortlist(candidates, cfg), set())
+
