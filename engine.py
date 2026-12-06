@@ -1374,7 +1374,7 @@ T = {
         "home": "Home", "english": "English", "hindi": "हिंदी", "categories": "Categories", "about": "About",
         "contact": "Contact", "privacy": "Privacy Policy", "editorial": "Editorial Policy", "skip": "Skip to main content",
         "search": "Search", "search_ph": "Search topics", "all": "All", "read_more": "Read the digest",
-        "sources": "Sources", "latest": "Latest articles", "trending": "Trending now", "related": "Related topics",
+        "sources": "Sources", "latest": "Latest articles", "trending": "Trending now", "related": "Related topics", "digest_updated": "Digest last updated",
         "trend_topics": "Google Trends in India", "trend_read": "Read related article", "trend_search": "Search Google",
         "hero_title": "The stories shaping India — and the world around it.",
         "hero_text": "Follow the conversations, decisions and developments shaping India. Explore the global stories connected to them, compare coverage across sources, and go straight to the original reporting — in English or Hindi.",
@@ -1420,7 +1420,7 @@ T = {
         "home": "होम", "english": "English", "hindi": "हिंदी", "categories": "श्रेणियाँ", "about": "हमारे बारे में",
         "contact": "संपर्क", "privacy": "गोपनीयता नीति", "editorial": "संपादकीय नीति", "skip": "मुख्य सामग्री पर जाएँ",
         "search": "खोजें", "search_ph": "विषय खोजें", "all": "सभी", "read_more": "पूरा सार पढ़ें",
-        "sources": "स्रोत", "latest": "ताज़ा लेख", "trending": "अभी चर्चा में", "related": "संबंधित विषय",
+        "sources": "स्रोत", "latest": "ताज़ा लेख", "trending": "अभी चर्चा में", "related": "संबंधित विषय", "digest_updated": "डाइजेस्ट आख़िरी बार अपडेट हुआ",
         "trend_topics": "Google पर ट्रेंड कर रहे विषय", "trend_read": "संबंधित लेख पढ़ें", "trend_search": "Google पर खोजें",
         "hero_title": "भारत की तस्वीर बदलती खबरें — और उनसे जुड़ती दुनिया।",
         "hero_text": "भारत को आकार देने वाली चर्चाओं, फैसलों और घटनाक्रमों को समझें। उनसे जुड़ी वैश्विक खबरें देखें, अलग-अलग स्रोतों की रिपोर्टिंग की तुलना करें और सीधे मूल खबर तक पहुँचें — हिंदी और अंग्रेज़ी में।",
@@ -3236,7 +3236,8 @@ def article_page(cfg, p, posts):
     )
     body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
-            f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
+            f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
+            + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
             f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
