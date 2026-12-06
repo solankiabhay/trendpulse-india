@@ -73,7 +73,7 @@
           interestStatus.textContent = preferencePanel.getAttribute('data-storage-unavailable') || '';
         } else {
           interestStatus.textContent = (preferencePanel.getAttribute('data-saved-template') || '')
-            .replace('{n}', String(followed.length));
+            .replace('__N__', String(followed.length));
         }
       } else {
         interestStatus.textContent = preferencePanel.getAttribute('data-empty-text') || '';
