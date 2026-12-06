@@ -386,7 +386,8 @@ class ParsingTests(unittest.TestCase):
         extra = ('<ht:approx_traffic>1K+</ht:approx_traffic>' + '<ht:news_item><ht:news_item_title>Team wins final in Mumbai</ht:news_item_title><ht:news_item_url>https://s1.example/1</ht:news_item_url><ht:news_item_source>S1</ht:news_item_source></ht:news_item>'
                  '<ht:news_item><ht:news_item_title>Final won by home side</ht:news_item_title><ht:news_item_url>https://s2.example/2</ht:news_item_url><ht:news_item_source>S2</ht:news_item_source></ht:news_item>')
         x = rss([f'<item><title>ipl final</title><pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate>{extra}</item>'])
-        c = engine.parse_feed(x, FEED_EN)[0]
+        trends_feed = dict(FEED_EN, url="https://trends.google.com/trending/rss?geo=IN", category="trending", name="Google Trends India")
+        c = engine.parse_feed(x, trends_feed)[0]
         self.assertEqual(c["title"], "Team wins final in Mumbai"); self.assertEqual(c["keyword"], "ipl final")
         self.assertEqual(c["trend_traffic"], "1K+")
         self.assertEqual(len(c["sources"]), 2)
