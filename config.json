@@ -230,6 +230,17 @@
       "market": "AE"
     },
     {
+      "name": "Press Information Bureau English (official releases)",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+      "lang": "en",
+      "category": "india",
+      "weight": 2,
+      "market": "IN",
+      "publisher": "Press Information Bureau",
+      "country": "IN",
+      "note": "Official PIB feed. Reproduce only PIB-owned material accurately with prominent source acknowledgement; exclude third-party copyrighted material."
+    },
+    {
       "name": "Press Information Bureau Hindi (official releases)",
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3",
       "lang": "hi",
