@@ -1813,6 +1813,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         safe = json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
         ld = '<script type="application/ld+json">' + safe + "</script>\n"
     cl = "en" if lang not in LANGS else lang
+    active = {"en": "english", "hi": "hindi"}.get(active, active)  # listing pages pass the language code
     nav = [("home", up + "index.html", ""), ("english", up + "en/index.html", ""), ("hindi", up + "hi/index.html", "hi"),
            ("countries", f"{up}{cl}/countries.html", ""), ("markets", f"{up}{cl}/markets.html", ""), ("about", f"{up}{cl}/about.html", "")]
     navh = "".join(
@@ -1820,6 +1821,9 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         for k, h, lg in nav)
     foot = "".join(f'<li><a href="{up}{cl}/{p}.html">{esc(L[p])}</a></li>' for p in INFO_PAGES)
     script = f'<script src="{up}assets/app.js" defer></script>\n' if app else ""
+    cur_en = ' aria-current="true"' if lang == "en" else ""
+    cur_hi = ' aria-current="true"' if lang == "hi" else ""
+    drawer_foot = "".join(f'<li><a href="{up}{cl}/{p}.html">{esc(L[p])}</a></li>' for p in INFO_PAGES if p != "about")
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -1841,16 +1845,25 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 <meta name="twitter:title" content="{esc(full_title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:url" content="{esc(canonical)}">
-{social}<link rel="stylesheet" href="{up}assets/style.css">
-{ld}{script}</head>
+{social}<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="{up}assets/style.css">
+{ld}<script src="{up}assets/nav.js" defer></script>
+{script}</head>
 <body>
 <a class="skip" href="#main">{esc(L['skip'])}</a>
 <header class="site-header">
-<div class="utility-bar"><div class="wrap utility-inner"><span>INDIA FIRST <i aria-hidden="true">•</i> GLOBAL PERSPECTIVE</span><span>ENGLISH <i aria-hidden="true">/</i> हिंदी</span></div></div>
+<div class="utility-bar"><div class="wrap utility-inner"><span>INDIA FIRST <i aria-hidden="true">•</i> GLOBAL PERSPECTIVE</span><span class="utility-lang"><a href="{up}en/index.html" hreflang="en" lang="en"{cur_en}>ENGLISH</a> <i aria-hidden="true">/</i> <a href="{up}hi/index.html" hreflang="hi" lang="hi"{cur_hi}>हिंदी</a></span></div></div>
 <div class="wrap bar">
 <a class="brand" href="{up}index.html"><span>{esc(name)}</span><small>REAL NEWS · GLOBAL CONTEXT</small></a>
-<nav class="primary-nav" aria-label="{esc(L['nav'])}"><ul>{navh}</ul></nav>
+<nav class="primary-nav" id="site-drawer" aria-label="{esc(L['nav'])}">
+<div class="drawer-head"><strong>{esc(L['menu'])}</strong><button type="button" class="drawer-close" aria-label="{esc(L['close_menu'])}">{CLOSE_SVG}</button></div>
+<ul>{navh}</ul>
+<div class="drawer-lang" role="group" aria-label="{esc(L['lang_label'])}"><a href="{up}en/index.html" hreflang="en" lang="en"{cur_en}>English</a><a href="{up}hi/index.html" hreflang="hi" lang="hi"{cur_hi}>हिंदी</a></div>
+<ul class="drawer-links">{drawer_foot}</ul>
+</nav>
+<div class="header-actions"><a class="icon-btn" href="{up}{cl}/index.html#story-search" aria-label="{esc(L['search'])}">{SEARCH_SVG}</a><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-drawer" aria-label="{esc(L['menu'])}" data-label-open="{esc(L['menu'])}" data-label-close="{esc(L['close_menu'])}"><span class="bars"></span></button></div>
 </div></header>
+<div class="drawer-overlay" hidden></div>
 <main id="main" class="wrap">
 {body}
 </main>
@@ -2555,6 +2568,18 @@ def trend_pages(cfg, posts, now=None) -> dict:
     return files
 
 
+T["en"].update({
+    "menu": "Menu", "close_menu": "Close menu", "lang_label": "Language", "clear_search": "Clear search",
+})
+T["hi"].update({
+    "menu": "मेन्यू", "close_menu": "मेन्यू बंद करें", "lang_label": "भाषा", "clear_search": "खोज साफ़ करें",
+})
+SEARCH_SVG = ('<svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>')
+CLOSE_SVG = ('<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+             'aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>')
+
+
 def card(p, up, compact=False, priority=False):
     L = T[p["lang"]]
     category = p.get("category", "trending")
@@ -2816,7 +2841,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
 {multi_country}
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
   <div class="category-heading"><span class="category-kicker">TRENDPULSE</span><strong>{esc(L['categories'])}</strong><span class="category-hint">{esc(L['cats_label'])}</span></div>
-  <label class="category-search" for="story-search"><span class="sr">{esc(L['search'])}</span><input id="story-search" type="search" placeholder="{esc(L['search_ph'])}" autocomplete="off" aria-label="{esc(L['search_ph'])}"></label>
+  <div class="category-search"><label class="sr" for="story-search">{esc(L['search'])}</label>{SEARCH_SVG}<input id="story-search" type="search" placeholder="{esc(L['search_ph'])}" autocomplete="off" enterkeyhint="search" aria-label="{esc(L['search_ph'])}"><button type="button" class="search-clear" aria-label="{esc(L['clear_search'])}" hidden>{CLOSE_SVG}</button><kbd class="search-hint" aria-hidden="true">/</kbd></div>
   <nav id="categories" aria-label="{esc(L['cats_label'])}" class="cats">{btns}</nav>
   <p id="search-status" class="category-hint" role="status" aria-live="polite"></p>
 </section>
