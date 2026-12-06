@@ -347,6 +347,16 @@ class ParsingTests(unittest.TestCase):
         self.assertEqual(c["title"], "Parliament budget session to begin next week")
         self.assertEqual({s["publisher"] for s in c["sources"]}, {"The Hindu", "Mint"})
         self.assertEqual(c["published"], datetime(2026, 10, 17, 4, 0, tzinfo=timezone.utc))
+        hindu = next(s for s in c["sources"] if s["publisher"] == "The Hindu")
+        mint = next(s for s in c["sources"] if s["publisher"] == "Mint")
+        self.assertEqual(hindu["feed_timestamp"], "2026-10-17T04:00:00+00:00")
+        self.assertNotIn("feed_timestamp", mint)  # Related links do not inherit the parent feed date.
+        post = engine.build_post(c, NOW)
+        self.assertEqual(post["sources"][0]["feed_timestamp"], "2026-10-17T04:00:00+00:00")
+        cfg = engine.load_config(make_root() / "config.json")
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertIn("Feed timestamp:", rendered)
+        self.assertIn("2026-10-17 09:30 IST", rendered)
 
     def test_unrelated_description_links_are_not_counted_as_sources(self):
         related = [
@@ -389,6 +399,19 @@ class ParsingTests(unittest.TestCase):
         c = engine.parse_feed(x, FEED_EN)[0]
         self.assertEqual(c["title"], "Team wins final in Mumbai"); self.assertEqual(c["keyword"], "ipl final")
         self.assertEqual(len(c["sources"]), 2)
+        self.assertTrue(all("feed_timestamp" not in source for source in c["sources"]),
+                        "Google Trends item timestamps must not be mistaken for publisher timestamps")
+
+    def test_trends_item_preserves_each_news_item_timestamp(self):
+        extra = (
+            '<ht:news_item><ht:news_item_title>Team wins final in Mumbai</ht:news_item_title>'
+            '<ht:news_item_url>https://s1.example/1</ht:news_item_url>'
+            '<ht:news_item_source>S1</ht:news_item_source>'
+            '<ht:news_item_pub_date>Sat, 17 Oct 2026 03:40:00 GMT</ht:news_item_pub_date></ht:news_item>'
+        )
+        data = rss([f'<item><title>ipl final</title><pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate>{extra}</item>'])
+        parsed = engine.parse_feed(data, FEED_EN)[0]
+        self.assertEqual(parsed["sources"][0]["feed_timestamp"], "2026-10-17T03:40:00+00:00")
 
     def test_empty_feed(self):
         self.assertEqual(engine.parse_feed(rss([]), FEED_EN), [])

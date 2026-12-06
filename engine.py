@@ -814,7 +814,7 @@ def _parse_item(it, feed):
     d.feed(_text(it, "description") or _text(it, "summary") or _text(it, "content"))
     sources, seen = [], set()
 
-    def add(t, u, p):
+    def add(t, u, p, feed_timestamp=None):
         nu = safe_url(u)
         host = host_of(nu).casefold().split(":")[0].removeprefix("www.") if nu else ""
         # Do not present ad/attribution redirectors as original reporting sources.
@@ -822,7 +822,12 @@ def _parse_item(it, feed):
             return
         if nu and nu not in seen:
             seen.add(nu)
-            sources.append({"title": normalize_text(t), "url": nu, "publisher": canonical_publisher(p, nu)})
+            source = {"title": normalize_text(t), "url": nu, "publisher": canonical_publisher(p, nu)}
+            # Keep only timestamps supplied for this specific source item. Related
+            # recommendation links in descriptions do not inherit the parent date.
+            if feed_timestamp:
+                source["feed_timestamp"] = feed_timestamp.isoformat()
+            sources.append(source)
 
     news = [c for c in it if _local(c.tag) == "news_item"]
     keyword, title = None, clean_title(raw_title, publisher)
@@ -831,9 +836,14 @@ def _parse_item(it, feed):
         n0_pub = normalize_text(_text(news[0], "news_item_source"))
         title = clean_title(_text(news[0], "news_item_title"), n0_pub) or raw_title
         for n in news:
-            add(_text(n, "news_item_title"), _text(n, "news_item_url"), _text(n, "news_item_source"))
+            news_date = parse_date(
+                _text(n, "news_item_pub_date") or _text(n, "pubDate")
+                or _text(n, "published") or _text(n, "updated")
+            )
+            add(_text(n, "news_item_title"), _text(n, "news_item_url"),
+                _text(n, "news_item_source"), news_date)
     else:
-        add(title, _link(it), publisher)
+        add(title, _link(it), publisher, pub)
     # RSS descriptions often append unrelated recommendation links from a publisher.
     # A publisher already represented by the primary item/news-item URL is not an
     # additional independent source, so keep only the first link per canonical label.
@@ -1436,6 +1446,7 @@ T = {
         "nomatch": "No articles match your search.", "results": "{n} articles shown",
         "coverage": "Coverage from {n} sources: {names}.", "reported_by": "Reported by",
         "feed_summary": "Summary from the source feed", "published": "Published",
+        "feed_timestamp": "Feed timestamp",
         "what_happened": "What happened", "each_source": "What each source reports", "unconfirmed": "What is not confirmed",
         "coverage_snapshot": "Coverage snapshot", "publisher_count": "Publisher labels", "source_link_count": "Original source links",
         "headline_wording": "Headline wording comparison", "similar_wording": "closely matches the topic wording",
@@ -1482,6 +1493,7 @@ T = {
         "nomatch": "आपकी खोज से कोई लेख मेल नहीं खाता।", "results": "{n} लेख दिखाए जा रहे हैं",
         "coverage": "{n} स्रोतों की रिपोर्ट: {names}।", "reported_by": "रिपोर्ट करने वाले स्रोत",
         "feed_summary": "स्रोत फ़ीड का सारांश", "published": "प्रकाशित",
+        "feed_timestamp": "फ़ीड में दर्ज समय",
         "what_happened": "क्या हुआ", "each_source": "हर स्रोत क्या रिपोर्ट करता है", "unconfirmed": "क्या पुष्टि नहीं हुई है",
         "coverage_snapshot": "कवरेज की झलक", "publisher_count": "प्रकाशक लेबल", "source_link_count": "मूल स्रोतों के लिंक",
         "headline_wording": "सुर्खियों की भाषा की तुलना", "similar_wording": "विषय की भाषा से काफ़ी मेल खाती है",
@@ -1612,6 +1624,15 @@ def short_summary(c) -> str:
     return T[c["lang"]]["coverage"].format(n=len(names), names=", ".join(names[:3]))
 
 
+def stored_source(source: dict) -> dict:
+    """Persist a source's feed timestamp only when the feed supplied a valid date."""
+    result = {key: source[key] for key in ("title", "url", "publisher") if key in source}
+    timestamp = parse_date(source.get("feed_timestamp", ""))
+    if timestamp:
+        result["feed_timestamp"] = timestamp.isoformat()
+    return result
+
+
 def build_post(c, now) -> dict:
     lang = c["lang"]
     return {
@@ -1622,7 +1643,7 @@ def build_post(c, now) -> dict:
         "keyword": c["keyword"], "score": c.get("score", 0),
         "market": c.get("market", "IN"),
         "trend_markets": [dict(t) for t in c.get("trend_markets", [])],
-        "sources": [{"title": s["title"], "url": s["url"], "publisher": s["publisher"]} for s in c["sources"]],
+        "sources": [stored_source(s) for s in c["sources"]],
         "image_url": safe_url(c.get("image_url", "")) or "",
         "image_search_title": c.get("image_search_title", ""),
         "source_title": c.get("source_title", ""),
@@ -1790,6 +1811,12 @@ def cat_label(key, lang):
 
 def ist_date(iso: str) -> str:
     return parse_date(iso).astimezone(IST).strftime("%Y-%m-%d")
+
+
+def ist_datetime(iso: str) -> str:
+    """Format a source-provided timestamp in IST without implying a verified update time."""
+    dt = parse_date(iso)
+    return dt.astimezone(IST).strftime("%Y-%m-%d %H:%M IST") if dt else ""
 
 
 def canon_path(path: str) -> str:
@@ -3250,7 +3277,14 @@ def article_page(cfg, p, posts):
         publisher = normalize_text(source["publisher"])
         snippet = attributed.get(publisher.casefold(), "")
         detail = f'<p class="source-detail">{esc(_short_attributed_text(snippet, max_words=22))}</p>' if snippet and not article_body else ""
-        src_items.append(f'<li><strong>{esc(publisher)}</strong>: <a href="{esc(source["url"])}" rel="noopener noreferrer">{esc(source["title"] or publisher)}</a>{detail}</li>')
+        feed_time = source.get("feed_timestamp", "")
+        parsed_feed_time = parse_date(feed_time)
+        timestamp = (
+            f'<small class="source-time">{esc(L["feed_timestamp"])}: '
+            f'<time datetime="{esc(parsed_feed_time.isoformat())}">{esc(ist_datetime(feed_time))}</time></small>'
+            if parsed_feed_time else ""
+        )
+        src_items.append(f'<li><strong>{esc(publisher)}</strong>: <a href="{esc(source["url"])}" rel="noopener noreferrer">{esc(source["title"] or publisher)}</a>{detail}{timestamp}</li>')
     srcs = "".join(src_items)
     if not happened_parts and has_story_detail:
         happened_parts = [tidy(p["summary"])]
