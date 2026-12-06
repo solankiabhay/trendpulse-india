@@ -2078,3 +2078,17 @@ class GoogleTrendsRadarTests(unittest.TestCase):
             )["en/trends.html"]
             self.assertIn("shown as historical, not live", rendered)
             self.assertIn('name="robots" content="noindex,follow"', rendered)
+
+
+    def test_radar_only_lifts_noindex_after_five_fresh_topics(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            feed_health = [{"name": self.feed["name"], "status": "ok"}]
+            candidates = [
+                dict(self.candidate, keyword=f"policy topic {number}")
+                for number in range(5)
+            ]
+            engine.update_trend_snapshots(tmp, self.cfg, candidates, feed_health, NOW)
+            data = engine.load_trend_snapshots(Path(tmp) / engine.TREND_SNAPSHOT_FILE)
+            rendered = engine.trend_pages(self.cfg, [], now=NOW, snapshots=data)["en/trends.html"]
+            self.assertIn('name="robots" content="index,follow', rendered)
+            self.assertNotIn('name="robots" content="noindex,follow"', rendered)
