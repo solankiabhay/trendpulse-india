@@ -383,11 +383,12 @@ class ParsingTests(unittest.TestCase):
         self.assertEqual(len(c), 1); self.assertEqual(c[0]["sources"][0]["url"], "https://a.example/x")
 
     def test_trends_item_uses_news_headline(self):
-        extra = ('<ht:news_item><ht:news_item_title>Team wins final in Mumbai</ht:news_item_title><ht:news_item_url>https://s1.example/1</ht:news_item_url><ht:news_item_source>S1</ht:news_item_source></ht:news_item>'
+        extra = ('<ht:approx_traffic>1K+</ht:approx_traffic>' + '<ht:news_item><ht:news_item_title>Team wins final in Mumbai</ht:news_item_title><ht:news_item_url>https://s1.example/1</ht:news_item_url><ht:news_item_source>S1</ht:news_item_source></ht:news_item>'
                  '<ht:news_item><ht:news_item_title>Final won by home side</ht:news_item_title><ht:news_item_url>https://s2.example/2</ht:news_item_url><ht:news_item_source>S2</ht:news_item_source></ht:news_item>')
         x = rss([f'<item><title>ipl final</title><pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate>{extra}</item>'])
         c = engine.parse_feed(x, FEED_EN)[0]
         self.assertEqual(c["title"], "Team wins final in Mumbai"); self.assertEqual(c["keyword"], "ipl final")
+        self.assertEqual(c["trend_traffic"], "1K+")
         self.assertEqual(len(c["sources"]), 2)
 
     def test_empty_feed(self):
@@ -1967,3 +1968,112 @@ class SourceDocumentRoleSignalTests(unittest.TestCase):
         self.assertIn("not proof", english)
         self.assertIn("संभावित मूल रिकॉर्ड", hindi)
         self.assertIn("प्रामाणिकता", hindi)
+
+
+class GoogleTrendsRadarTests(unittest.TestCase):
+    def setUp(self):
+        self.cfg = engine.load_config(ROOT / "config.json")
+        self.feed = next(
+            feed for feed in self.cfg["feeds"]
+            if feed.get("name", "").startswith("Google Trends ") and feed.get("market") == "IN"
+        )
+        self.candidate = {
+            "feed": self.feed["name"], "market": "IN", "keyword": "sample policy topic",
+            "published": NOW, "trend_traffic": "200+",
+            "sources": [{
+                "title": "Publisher explains the policy update",
+                "publisher": "Example News",
+                "url": "https://publisher.example/policy-update",
+            }],
+        }
+
+    def test_trends_feed_without_related_news_still_keeps_keyword_and_traffic_band(self):
+        feed = {
+            "url": "https://trends.google.com/trending/rss?geo=IN",
+            "lang": "en", "category": "trending", "name": "Google Trends India", "market": "IN",
+        }
+        data = rss([
+            "<item><title>Search topic without news links</title>"
+            "<pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate>"
+            "<ht:approx_traffic>500+</ht:approx_traffic></item>"
+        ])
+        candidate = engine.parse_feed(data, feed)[0]
+        self.assertEqual(candidate["keyword"], "Search topic without news links")
+        self.assertEqual(candidate["trend_traffic"], "500+")
+        self.assertEqual(candidate["sources"], [])
+
+    def test_traffic_bands_are_comparable_without_claiming_exact_counts(self):
+        self.assertEqual(engine.traffic_bucket_floor("200+"), 200)
+        self.assertEqual(engine.traffic_bucket_floor("1K+"), 1000)
+        self.assertEqual(engine.traffic_bucket_floor("1.5M+"), 1_500_000)
+        self.assertIsNone(engine.traffic_bucket_floor("unknown"))
+
+    def test_successful_snapshots_record_band_changes_and_related_source_links(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            health = [{"name": self.feed["name"], "status": "ok"}]
+            engine.update_trend_snapshots(tmp, self.cfg, [self.candidate], health, NOW)
+            first = engine.load_trend_snapshots(Path(tmp) / engine.TREND_SNAPSHOT_FILE)
+            item = first["markets"]["IN"]["items"][0]
+            self.assertEqual(item["traffic_bucket"], "200+")
+            self.assertEqual(len(item["observations"]), 1)
+            first_html = engine.trend_pages(self.cfg, [], now=NOW, snapshots=first)["en/trends.html"]
+            self.assertIn("Google Trends Radar", first_html)
+            self.assertIn("200+", first_html)
+            self.assertNotIn("moved up", first_html)
+
+            second_candidate = dict(self.candidate, trend_traffic="500+")
+            second_time = NOW + timedelta(hours=2)
+            engine.update_trend_snapshots(
+                tmp, self.cfg, [second_candidate], health, second_time
+            )
+            second = engine.load_trend_snapshots(Path(tmp) / engine.TREND_SNAPSHOT_FILE)
+            item = second["markets"]["IN"]["items"][0]
+            self.assertEqual(len(item["observations"]), 2)
+            self.assertEqual(item["observations"][-1]["traffic_bucket"], "500+")
+            english = engine.trend_pages(self.cfg, [], now=second_time, snapshots=second)["en/trends.html"]
+            hindi = engine.trend_pages(self.cfg, [], now=second_time, snapshots=second)["hi/trends.html"]
+            self.assertIn("moved up", english)
+            self.assertIn("200+ → 500+", english)
+            self.assertIn("publisher.example/policy-update", english)
+            self.assertIn("अनुमानित ट्रैफ़िक बैंड", hindi)
+            self.assertIn("200+ → 500+", hindi)
+
+    def test_failed_feed_retains_last_successful_snapshot_and_marks_failure(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ok = [{"name": self.feed["name"], "status": "ok"}]
+            failed = [{"name": self.feed["name"], "status": "failed", "error_type": "FetchError"}]
+            engine.update_trend_snapshots(tmp, self.cfg, [self.candidate], ok, NOW)
+            before = engine.load_trend_snapshots(Path(tmp) / engine.TREND_SNAPSHOT_FILE)
+            checked_at = before["markets"]["IN"]["checked_at"]
+            failed_at = NOW + timedelta(hours=2)
+            engine.update_trend_snapshots(tmp, self.cfg, [], failed, failed_at)
+            after = engine.load_trend_snapshots(Path(tmp) / engine.TREND_SNAPSHOT_FILE)
+            self.assertEqual(after["markets"]["IN"]["checked_at"], checked_at)
+            self.assertEqual(len(after["markets"]["IN"]["items"]), 1)
+            self.assertEqual(after["markets"]["IN"]["failure_since"], failed_at.isoformat())
+            rendered = engine.trend_pages(self.cfg, [], now=failed_at, snapshots=after)["en/trends.html"]
+            self.assertIn("later feed check failed", rendered)
+
+    def test_empty_success_clears_current_items_but_keeps_history(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ok = [{"name": self.feed["name"], "status": "ok"}]
+            empty = [{"name": self.feed["name"], "status": "empty"}]
+            engine.update_trend_snapshots(tmp, self.cfg, [self.candidate], ok, NOW)
+            engine.update_trend_snapshots(tmp, self.cfg, [], empty, NOW + timedelta(hours=2))
+            data = engine.load_trend_snapshots(Path(tmp) / engine.TREND_SNAPSHOT_FILE)
+            self.assertEqual(data["markets"]["IN"]["status"], "empty")
+            self.assertEqual(data["markets"]["IN"]["items"], [])
+            self.assertEqual(len(data["markets"]["IN"]["history"]), 1)
+
+    def test_failed_and_old_snapshot_is_not_treated_as_live(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ok = [{"name": self.feed["name"], "status": "ok"}]
+            failed = [{"name": self.feed["name"], "status": "failed"}]
+            engine.update_trend_snapshots(tmp, self.cfg, [self.candidate], ok, NOW)
+            engine.update_trend_snapshots(tmp, self.cfg, [], failed, NOW + timedelta(hours=5))
+            data = engine.load_trend_snapshots(Path(tmp) / engine.TREND_SNAPSHOT_FILE)
+            rendered = engine.trend_pages(
+                self.cfg, [], now=NOW + timedelta(hours=5), snapshots=data
+            )["en/trends.html"]
+            self.assertIn("shown as historical, not live", rendered)
+            self.assertIn('name="robots" content="noindex,follow"', rendered)
