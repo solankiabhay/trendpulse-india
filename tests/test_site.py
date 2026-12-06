@@ -335,6 +335,19 @@ class HtmlSeo(unittest.TestCase):
         self.assertNotIn('href="https://publisher-b.example/story"', rendered)
         self.assertIn("not independent TrendPulse reporting", rendered)
 
+    def test_quick_read_keeps_non_publisher_colon_prefixes(self):
+        post = {
+            "lang": "en",
+            "summary": "Who: India vs West Indies. What: A scheduled international match.",
+            "sources": [
+                {"publisher": "Cricbuzz", "title": "India vs West Indies preview", "url": "https://cricbuzz.com/story"},
+            ],
+        }
+        rendered = engine.quick_read_panel(post, "en")
+        self.assertIn("Who: India vs West Indies", rendered)
+        self.assertNotIn("Feed excerpt from", rendered)
+        self.assertNotIn('href="https://cricbuzz.com/story"', rendered)
+
     def test_quick_read_does_not_invent_an_excerpt_when_summary_is_missing(self):
         post = {"lang": "hi", "summary": "", "source_summary": "", "sources": []}
         rendered = engine.quick_read_panel(post, "hi")
