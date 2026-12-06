@@ -3196,7 +3196,7 @@ def correction_feedback_panel(cfg, post, lang):
     query = urllib.parse.urlencode({
         "subject": L["correction_subject"].format(title=title[:120]),
         "body": L["correction_body"].format(title=title, url=story_url),
-    })
+    }, quote_via=urllib.parse.quote)
     href = f"mailto:{email}?{query}"
     return (
         f'<aside class="correction-feedback" aria-labelledby="correction-feedback-title">'
