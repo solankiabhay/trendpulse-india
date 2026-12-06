@@ -2855,7 +2855,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
   <nav id="categories" aria-label="{esc(L['cats_label'])}" class="cats">{btns}</nav>
   <p id="search-status" class="category-hint" role="status" aria-live="polite"></p>
 </section>
-{trending}
+{pulse}
 <section aria-labelledby="latest"><h2 id="latest">{esc(L['latest'])}</h2>{grid}</section>
 {archive}"""
     title = L["home_all_title"] if scope == "all" else L["home_lang_title"]
