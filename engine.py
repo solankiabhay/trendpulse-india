@@ -1395,6 +1395,15 @@ T = {
         "home": "Home", "english": "English", "hindi": "हिंदी", "categories": "Categories", "about": "About",
         "contact": "Contact", "privacy": "Privacy Policy", "editorial": "Editorial Policy", "skip": "Skip to main content",
         "search": "Search", "search_ph": "Search topics", "all": "All", "read_more": "Read the digest",
+        "reader_personalise": "Make this feed yours",
+        "reader_personalise_note": "Choose the subjects you follow. Your choices stay in this browser on this device.",
+        "reader_choose_topics": "Choose topics",
+        "reader_for_you": "For you",
+        "reader_clear": "Clear topics",
+        "reader_empty": "Choose topics to build a feed around your interests.",
+        "reader_saved": "{n} topics saved on this device.",
+        "reader_storage_unavailable": "Your browser did not allow saving. These choices will last only until this page is closed.",
+        "reader_no_matches": "No recent stories match these topics right now. Try another subject or check back after the next update.",
         "sources": "Sources", "latest": "Latest articles", "trending": "Trending now", "related": "Related topics", "digest_updated": "Digest last updated",
         "trend_topics": "Google Trends in India", "trend_read": "Read related article", "trend_search": "Search Google",
         "hero_title": "The stories shaping India — and the world around it.",
@@ -1441,6 +1450,15 @@ T = {
         "home": "होम", "english": "English", "hindi": "हिंदी", "categories": "श्रेणियाँ", "about": "हमारे बारे में",
         "contact": "संपर्क", "privacy": "गोपनीयता नीति", "editorial": "संपादकीय नीति", "skip": "मुख्य सामग्री पर जाएँ",
         "search": "खोजें", "search_ph": "विषय खोजें", "all": "सभी", "read_more": "पूरा सार पढ़ें",
+        "reader_personalise": "अपनी पसंद की खबरें पाएँ",
+        "reader_personalise_note": "अपनी रुचि के विषय चुनें। आपकी पसंद इसी डिवाइस के इसी ब्राउज़र में रहेगी।",
+        "reader_choose_topics": "विषय चुनें",
+        "reader_for_you": "आपके लिए",
+        "reader_clear": "विषय हटाएँ",
+        "reader_empty": "अपनी पसंद की खबरें पाने के लिए विषय चुनें।",
+        "reader_saved": "{n} विषय इस डिवाइस पर सहेजे गए हैं।",
+        "reader_storage_unavailable": "आपके ब्राउज़र ने पसंद सहेजने की अनुमति नहीं दी। ये विकल्प केवल यह पेज खुला रहने तक रहेंगे।",
+        "reader_no_matches": "अभी इन विषयों पर कोई नई खबर नहीं है। कोई दूसरा विषय चुनें या अगले अपडेट के बाद फिर देखें।",
         "sources": "स्रोत", "latest": "ताज़ा लेख", "trending": "अभी चर्चा में", "related": "संबंधित विषय", "digest_updated": "डाइजेस्ट आख़िरी बार अपडेट हुआ",
         "trend_topics": "Google पर ट्रेंड कर रहे विषय", "trend_read": "संबंधित लेख पढ़ें", "trend_search": "Google पर खोजें",
         "hero_title": "भारत की तस्वीर बदलती खबरें — और उनसे जुड़ती दुनिया।",
@@ -1506,6 +1524,7 @@ INFO = {
         "privacy": ("Privacy Policy", "How TrendPulse India handles visitor data.", [
             "<ul><li>The site has no accounts, comments or forms.</li>",
             "<li>At present it sets no cookies and uses no analytics tools.</li>",
+            "<li>If you choose topics for a personalised feed, those preferences are stored only in this browser's local storage on this device. They are not sent to TrendPulse or used for behavioural analytics. Use “Clear topics” on the homepage or clear this site's browser storage to remove them.</li>",
             "<li>The hosting provider may keep technical logs such as IP addresses under its own policy.</li>",
             "<li>Articles link to external sites that have their own privacy policies.</li>",
             "<li>If advertising or analytics is added in future, this policy will be updated before it goes live, including cookies and third-party vendors.</li></ul>"]),
@@ -1537,6 +1556,7 @@ INFO = {
         "privacy": ("गोपनीयता नीति", "TrendPulse India आगंतुकों के डेटा को कैसे संभालता है।", [
             "<ul><li>इस साइट पर खाते, टिप्पणियाँ या फ़ॉर्म नहीं हैं।</li>",
             "<li>फ़िलहाल साइट कोई कुकी सेट नहीं करती और कोई एनालिटिक्स टूल इस्तेमाल नहीं करती।</li>",
+            "<li>अगर आप अपनी पसंद की फ़ीड के लिए विषय चुनते हैं, तो वे पसंद केवल इसी डिवाइस के इसी ब्राउज़र के लोकल स्टोरेज में रहेंगी। उन्हें TrendPulse को नहीं भेजा जाता और व्यवहार-आधारित एनालिटिक्स के लिए इस्तेमाल नहीं किया जाता। उन्हें हटाने के लिए होमपेज पर “विषय हटाएँ” चुनें या इस साइट का ब्राउज़र स्टोरेज साफ़ करें।</li>",
             "<li>होस्टिंग प्रदाता तकनीकी लॉग (जैसे IP पता) अपनी नीति के अनुसार रख सकता है।</li>",
             "<li>लेख बाहरी साइटों से जुड़ते हैं, जिनकी अपनी गोपनीयता नीतियाँ हैं।</li>",
             "<li>भविष्य में विज्ञापन या एनालिटिक्स जोड़े गए, तो उनके शुरू होने से पहले यह नीति कुकी और तृतीय-पक्ष सेवाओं की जानकारी के साथ अपडेट की जाएगी।</li></ul>"]),
@@ -2773,6 +2793,20 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
     # Crawlable category URLs also provide shareable filter states.
     btns = f'<a class="cat-btn" data-cat="all" href="?cat=all" aria-current="true">{esc(L["all"])}</a>' + "".join(
         f'<a class="cat-btn" data-cat="{c}" href="?cat={c}">{esc(cat_label(c, lang))}</a>' for c in cats)
+    interest_options = "".join(
+        f'<label class="reader-interest-option"><input type="checkbox" data-interest="{esc(c)}" value="{esc(c)}"><span>{esc(cat_label(c, lang))}</span></label>'
+        for c in cats
+    )
+    reader_personalisation = (
+        f'<section class="reader-personalisation" aria-labelledby="reader-personalise-title">'
+        f'<div class="reader-personalisation-top"><div><h3 id="reader-personalise-title">{esc(L["reader_personalise"])}</h3>'
+        f'<p>{esc(L["reader_personalise_note"])}</p></div>'
+        f'<button type="button" id="for-you-filter" class="cat-btn" aria-pressed="false" disabled>{esc(L["reader_for_you"])}</button></div>'
+        f'<details class="reader-interest-settings"><summary>{esc(L["reader_choose_topics"])}</summary>'
+        f'<div class="reader-interest-options">{interest_options}</div>'
+        f'<button type="button" id="clear-interests" class="reader-clear" disabled>{esc(L["reader_clear"])}</button>'
+        f'</details><p id="interest-status" class="reader-interest-status" role="status" aria-live="polite">{esc(L["reader_empty"])}</p></section>'
+    )
     trending = ""
     if top:
         trending = f'<section aria-labelledby="trend"><h2 id="trend">{esc(L["trending"])}</h2><div class="grid">' + "".join(card(p, up, True, priority=(i == 0)) for i, p in enumerate(top)) + "</div></section>"
@@ -2838,6 +2872,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
   <div class="category-heading"><span class="category-kicker">TRENDPULSE</span><strong>{esc(L['categories'])}</strong><span class="category-hint">{esc(L['cats_label'])}</span></div>
   <label class="category-search" for="story-search"><span class="sr">{esc(L['search'])}</span><input id="story-search" type="search" placeholder="{esc(L['search_ph'])}" autocomplete="off" aria-label="{esc(L['search_ph'])}"></label>
+  {reader_personalisation}
   <nav id="categories" aria-label="{esc(L['cats_label'])}" class="cats">{btns}</nav>
   <p id="search-status" class="category-hint" role="status" aria-live="polite"></p>
 </section>
