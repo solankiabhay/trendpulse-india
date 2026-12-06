@@ -2792,9 +2792,13 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
 
     if latest_items:
         grid = '<div class="grid" id="grid">' + "".join(card(p, up) for p in latest_items) + "</div>"
+        latest_section = f'<section aria-labelledby="latest"><h2 id="latest">{esc(L["latest"])}</h2>{grid}</section>'
+    elif not top:
+        grid = f'<div id="grid"></div><p class="empty">{esc(L["empty"])}</p>'
+        latest_section = f'<section aria-labelledby="latest"><h2 id="latest">{esc(L["latest"])}</h2>{grid}</section>'
     else:
-        empty_message = L["caught_up"] if top else L["empty"]
-        grid = f'<div id="grid"></div><p class="empty">{esc(empty_message)}</p>'
+        # When all fresh stories are already in the Pulse, avoid an empty Latest heading.
+        latest_section = ""
     archive = ""
     if archive_items:
         archive = (f'<section aria-labelledby="archive"><h2 id="archive">{esc(L["archive"])}</h2>'
@@ -2856,7 +2860,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
   <p id="search-status" class="category-hint" role="status" aria-live="polite"></p>
 </section>
 {pulse}
-<section aria-labelledby="latest"><h2 id="latest">{esc(L['latest'])}</h2>{grid}</section>
+{latest_section}
 {archive}"""
     title = L["home_all_title"] if scope == "all" else L["home_lang_title"]
     desc = L["home_all_desc"] if scope == "all" else L["home_lang_desc"]
