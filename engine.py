@@ -790,6 +790,8 @@ def google_trends_radar(snapshots, lang, now=None):
         notices = []
         if not checked:
             notices.append(L["radar_waiting"])
+            if record.get("failure_since"):
+                notices.append(L["radar_failed"].format(time=date_label(record.get("failure_since"))))
         else:
             notices.append(L["radar_last_checked"].format(time=date_label(record.get("checked_at"))))
             if record.get("failure_since"):
@@ -2704,9 +2706,9 @@ T["en"].update({
     "radar_sources": "Related coverage supplied with the Trends feed",
     "radar_no_sources": "No related publisher links were supplied in this snapshot.",
     "radar_search": "Explore on Google Trends",
-    "radar_band_up": "Approximate traffic band moved up across the last two observations: {previous} → {current}.",
+    "radar_band_up": "Approximate traffic band moved up across the last two recorded traffic bands: {previous} → {current}.",
     "radar_band_down": "Approximate traffic band moved down across the last two observations: {previous} → {current}.",
-    "radar_band_same": "The approximate traffic band was unchanged across the last two observations ({current}).",
+    "radar_band_same": "The approximate traffic band was unchanged across the last two recorded traffic bands ({current}).",
     "radar_source_note": "Google supplies the related links shown here. They do not explain why people searched, prove causation, or independently verify the linked reports.",
     "coverage_movement_title": "TrendPulse coverage movement",
     "coverage_movement_note": "A separate measure: these tables count TrendPulse stories that passed our publishing checks. They describe our collected coverage, not Google search interest or the total news output across the web.",
@@ -2745,9 +2747,9 @@ T["hi"].update({
     "radar_sources": "Trends फ़ीड द्वारा दिए गए संबंधित लिंक",
     "radar_no_sources": "इस स्नैपशॉट में प्रकाशकों के संबंधित लिंक नहीं दिए गए।",
     "radar_search": "Google Trends पर देखें",
-    "radar_band_up": "पिछले दो अवलोकनों में अनुमानित ट्रैफ़िक बैंड बढ़ा: {previous} → {current}।",
-    "radar_band_down": "पिछले दो अवलोकनों में अनुमानित ट्रैफ़िक बैंड घटा: {previous} → {current}।",
-    "radar_band_same": "पिछले दो अवलोकनों में अनुमानित ट्रैफ़िक बैंड समान रहा ({current})।",
+    "radar_band_up": "पिछले दो दर्ज ट्रैफ़िक बैंड में अनुमानित ट्रैफ़िक बैंड बढ़ा: {previous} → {current}।",
+    "radar_band_down": "पिछले दो दर्ज ट्रैफ़िक बैंड में अनुमानित ट्रैफ़िक बैंड घटा: {previous} → {current}।",
+    "radar_band_same": "पिछले दो दर्ज ट्रैफ़िक बैंड में अनुमानित ट्रैफ़िक बैंड समान रहा ({current})।",
     "radar_source_note": "यहाँ संबंधित लिंक Google फ़ीड से मिले हैं। ये नहीं बताते कि लोगों ने खोज क्यों की, कारण साबित नहीं करते और लिंक की गई रिपोर्टों की स्वतंत्र पुष्टि नहीं करते।",
     "coverage_movement_title": "TrendPulse की समाचार कवरेज में बदलाव",
     "coverage_movement_note": "यह एक अलग माप है: इन तालिकाओं में TrendPulse द्वारा प्रकाशित और हमारी जाँच पास करने वाली ख़बरें गिनी जाती हैं। यह हमारी एकत्रित कवरेज बताता है, Google पर खोज की रुचि या पूरी वेब की समाचार मात्रा नहीं।",
