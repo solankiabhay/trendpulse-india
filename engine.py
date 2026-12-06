@@ -758,7 +758,7 @@ def update_trend_snapshots(root, cfg, candidates, feed_health, now=None):
 
 def traffic_bucket_floor(value):
     """Parse only comparable Google-provided approximate traffic bands; never infer exact counts."""
-    match = re.fullmatch(r"([\\d,.]+)\\s*([KMB]?)\\s*\\+?", normalize_text(value or ""), re.I)
+    match = re.fullmatch(r"([0-9,.]+)[ ]*([KMB]?)[ ]*[+]?", normalize_text(value or ""), re.I)
     if not match:
         return None
     try:
@@ -2092,7 +2092,8 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         ld = '<script type="application/ld+json">' + safe + "</script>\n"
     cl = "en" if lang not in LANGS else lang
     nav = [("home", up + "index.html", ""), ("english", up + "en/index.html", ""), ("hindi", up + "hi/index.html", "hi"),
-           ("countries", f"{up}{cl}/countries.html", ""), ("markets", f"{up}{cl}/markets.html", ""), ("about", f"{up}{cl}/about.html", "")]
+           ("countries", f"{up}{cl}/countries.html", ""), ("trends", f"{up}{cl}/trends.html", ""),
+           ("markets", f"{up}{cl}/markets.html", ""), ("about", f"{up}{cl}/about.html", "")]
     navh = "".join(
         f'<li><a href="{esc(h)}"{(" hreflang=hi lang=hi" if lg else "")}{(" aria-current=page" if k == active else "")}>{esc(L[k])}</a></li>'
         for k, h, lg in nav)
@@ -2682,9 +2683,33 @@ def home_country_strip(cfg, lang, posts, up, now):
 # ---------------------------------------------------------------- trend intelligence (real data only)
 T["en"].update({
     "trends": "Trend intelligence",
-    "trends_title": "Trend Intelligence: What Is Rising, Steady or Fading Across India, USA, UK, Canada, Australia and UAE",
-    "trends_h1": "Trend intelligence",
-    "trends_desc": "Week-over-week movement of the stories TrendPulse has published, by country, category and recurring topic, computed from real publication data.",
+    "trends_title": "Google Trends Radar and TrendPulse Coverage Intelligence across India and Global Markets",
+    "trends_h1": "Google Trends Radar",
+    "trends_desc": "Recent Google Trends RSS snapshots with approximate traffic bands and related source links, plus separate week-over-week TrendPulse story-coverage movements.",
+    "radar_title": "Google Trends Radar",
+    "radar_intro": "Recent topics surfaced in Google Trends RSS for India, the US, UK, Canada, Australia and UAE. Traffic bands are approximate ranges supplied by the feed, not exact search counts. Feed order is not a popularity ranking. TrendPulse began storing observations when this feature launched; earlier history is not backfilled.",
+    "radar_last_checked": "Last successful check: {time}",
+    "radar_failed": "A later feed check failed from {time}; the last successful snapshot is retained.",
+    "radar_stale": "Last successful data is older than {hours} hours and is shown as historical, not live.",
+    "radar_waiting": "No successful snapshot has been recorded for this market yet.",
+    "radar_no_snapshot": "This market will appear after its first successful Google Trends feed check.",
+    "radar_empty": "The latest successful feed check returned no active topics.",
+    "radar_items_label": "{count} topics in this RSS snapshot. The order follows the feed, not a traffic ranking.",
+    "radar_traffic": "Approximate traffic band",
+    "radar_started": "Trend started",
+    "radar_first_seen": "First seen by TrendPulse",
+    "radar_checks": "Successful observations",
+    "radar_not_provided": "Not supplied",
+    "radar_unknown": "Not available",
+    "radar_sources": "Related coverage supplied with the Trends feed",
+    "radar_no_sources": "No related publisher links were supplied in this snapshot.",
+    "radar_search": "Explore on Google Trends",
+    "radar_band_up": "Approximate traffic band moved up across the last two observations: {previous} → {current}.",
+    "radar_band_down": "Approximate traffic band moved down across the last two observations: {previous} → {current}.",
+    "radar_band_same": "The approximate traffic band was unchanged across the last two observations ({current}).",
+    "radar_source_note": "Google supplies the related links shown here. They do not explain why people searched, prove causation, or independently verify the linked reports.",
+    "coverage_movement_title": "TrendPulse coverage movement",
+    "coverage_movement_note": "A separate measure: these tables count TrendPulse stories that passed our publishing checks. They describe our collected coverage, not Google search interest or the total news output across the web.",
     "trends_method": "Computed from the {n} stories TrendPulse published between {start} and {end}. It measures coverage that passed our quality checks, not search volume or total news output. Windows compare the last 7 days with the 7 days before.",
     "trends_sparse": "Not enough data yet: fewer than {n} stories fall in these windows, so no trend states are shown.",
     "trends_stale": "Coverage is stale: the latest qualifying story was published on {date}, more than 48 hours ago. Treat these movements as historical coverage, not a live trend snapshot.",
@@ -2699,9 +2724,33 @@ T["en"].update({
 })
 T["hi"].update({
     "trends": "ट्रेंड विश्लेषण",
-    "trends_title": "ट्रेंड विश्लेषण: भारत, अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया और यूएई में क्या बढ़ रहा है, स्थिर है या घट रहा है",
-    "trends_h1": "ट्रेंड विश्लेषण",
-    "trends_desc": "TrendPulse द्वारा प्रकाशित ख़बरों का साप्ताहिक बदलाव, देश, श्रेणी और बार-बार आने वाले विषय के अनुसार, वास्तविक प्रकाशन-डेटा से।",
+    "trends_title": "Google Trends Radar और TrendPulse की समाचार कवरेज: भारत और वैश्विक बाज़ार",
+    "trends_h1": "Google Trends Radar",
+    "trends_desc": "Google Trends RSS के हालिया स्नैपशॉट, अनुमानित ट्रैफ़िक बैंड और संबंधित स्रोत लिंक; साथ में TrendPulse द्वारा प्रकाशित ख़बरों की अलग साप्ताहिक कवरेज तुलना।",
+    "radar_title": "Google Trends Radar",
+    "radar_intro": "भारत, अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया और यूएई के Google Trends RSS फ़ीड में दिखे हालिया विषय। ट्रैफ़िक बैंड फ़ीड द्वारा दिए गए अनुमानित दायरे हैं, सटीक खोज संख्या नहीं। फ़ीड का क्रम लोकप्रियता की रैंकिंग नहीं है। TrendPulse ने यह सुविधा शुरू होने के बाद से ही अवलोकन सहेजना शुरू किया है; पुराना इतिहास जोड़ा नहीं गया है।",
+    "radar_last_checked": "आख़िरी सफल जाँच: {time}",
+    "radar_failed": "{time} से बाद की फ़ीड जाँच विफल हुई; पिछला सफल स्नैपशॉट सुरक्षित रखा गया है।",
+    "radar_stale": "आख़िरी सफल डेटा {hours} घंटे से पुराना है; इसे लाइव नहीं, पुराना डेटा समझें।",
+    "radar_waiting": "इस बाज़ार के लिए अभी कोई सफल स्नैपशॉट दर्ज नहीं हुआ है।",
+    "radar_no_snapshot": "Google Trends फ़ीड की पहली सफल जाँच के बाद यह बाज़ार यहाँ दिखेगा।",
+    "radar_empty": "आख़िरी सफल फ़ीड जाँच में कोई सक्रिय विषय नहीं मिला।",
+    "radar_items_label": "इस RSS स्नैपशॉट में {count} विषय हैं। क्रम फ़ीड के अनुसार है, ट्रैफ़िक रैंकिंग नहीं।",
+    "radar_traffic": "अनुमानित ट्रैफ़िक बैंड",
+    "radar_started": "ट्रेंड शुरू हुआ",
+    "radar_first_seen": "TrendPulse ने पहली बार देखा",
+    "radar_checks": "सफल अवलोकन",
+    "radar_not_provided": "उपलब्ध नहीं",
+    "radar_unknown": "जानकारी उपलब्ध नहीं",
+    "radar_sources": "Trends फ़ीड द्वारा दिए गए संबंधित लिंक",
+    "radar_no_sources": "इस स्नैपशॉट में प्रकाशकों के संबंधित लिंक नहीं दिए गए।",
+    "radar_search": "Google Trends पर देखें",
+    "radar_band_up": "पिछले दो अवलोकनों में अनुमानित ट्रैफ़िक बैंड बढ़ा: {previous} → {current}।",
+    "radar_band_down": "पिछले दो अवलोकनों में अनुमानित ट्रैफ़िक बैंड घटा: {previous} → {current}।",
+    "radar_band_same": "पिछले दो अवलोकनों में अनुमानित ट्रैफ़िक बैंड समान रहा ({current})।",
+    "radar_source_note": "यहाँ संबंधित लिंक Google फ़ीड से मिले हैं। ये नहीं बताते कि लोगों ने खोज क्यों की, कारण साबित नहीं करते और लिंक की गई रिपोर्टों की स्वतंत्र पुष्टि नहीं करते।",
+    "coverage_movement_title": "TrendPulse की समाचार कवरेज में बदलाव",
+    "coverage_movement_note": "यह एक अलग माप है: इन तालिकाओं में TrendPulse द्वारा प्रकाशित और हमारी जाँच पास करने वाली ख़बरें गिनी जाती हैं। यह हमारी एकत्रित कवरेज बताता है, Google पर खोज की रुचि या पूरी वेब की समाचार मात्रा नहीं।",
     "trends_method": "यह {start} से {end} के बीच TrendPulse द्वारा प्रकाशित {n} ख़बरों से निकाला गया है। यह हमारी गुणवत्ता-जाँच पास कर चुकी कवरेज को मापता है, खोज की मात्रा या कुल समाचार को नहीं। पिछले 7 दिनों की तुलना उससे पहले के 7 दिनों से की गई है।",
     "trends_sparse": "अभी पर्याप्त डेटा नहीं: इन अवधियों में {n} से कम ख़बरें हैं, इसलिए कोई ट्रेंड स्थिति नहीं दिखाई गई।",
     "trends_stale": "कवरेज पुरानी है: आख़िरी योग्य ख़बर {date} को प्रकाशित हुई थी, यानी 48 घंटे से अधिक पहले। इन बदलावों को लाइव ट्रेंड नहीं, ऐतिहासिक कवरेज समझें।",
@@ -2787,7 +2836,7 @@ def trend_intel(cfg, posts, lang, now) -> dict:
             "country": country, "category": category, "topics": topic_rows[:15]}
 
 
-def trend_pages(cfg, posts, now=None) -> dict:
+def trend_pages(cfg, posts, now=None, snapshots=None) -> dict:
     now, base, files = now or datetime.now(timezone.utc), cfg["site_url"], {}
     for lang in LANGS:
         L, path = T[lang], f"{lang}/trends.html"
@@ -2825,11 +2874,17 @@ def trend_pages(cfg, posts, now=None) -> dict:
                      f'<h2>{esc(L["tr_category"])}</h2><div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(L["tr_cols_cat"])}</th>'
                      f'<th scope="col">{esc(L["tr_cur"])}</th><th scope="col">{esc(L["tr_prev"])}</th><th scope="col">{esc(L["tr_state"])}</th></tr></thead><tbody>{catrows}</tbody></table></div>'
                      f'<h2>{esc(L["tr_topics"])}</h2>{topics_html}')
-        body = f'<article class="country-page"><h1>{esc(L["trends_h1"])}</h1>{inner}</article>'
+         radar_html, radar_current = google_trends_radar(snapshots or {"version": 1, "markets": {}}, lang, now)
+         coverage_html = (
+             f'<section class="trend-coverage" aria-labelledby="coverage-movement-title">'
+             f'<h2 id="coverage-movement-title">{esc(L["coverage_movement_title"])}</h2>'
+             f'<p class="editorial-muted">{esc(L["coverage_movement_note"])}</p>{inner}</section>'
+         )
+         body = f'<article class="country-page"><h1>{esc(L["trends_h1"])}</h1>{radar_html}{coverage_html}</article>'
         graph = [org_node(cfg), website_node(cfg), {"@type": "WebPage", "name": L["trends_title"], "url": f"{base}/{canon_path(path)}",
                  "inLanguage": "hi-IN" if lang == "hi" else "en-IN", "isPartOf": {"@id": f"{base}/#website"}}]
         files[path] = page(cfg, lang, path, L["trends_title"], trim_text(L["trends_desc"], 158), body, [(l, f"{l}/trends.html") for l in LANGS],
-                           jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=sparse, active="countries")
+                           jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=(sparse and not radar_current), active="trends")
     return files
 
 
@@ -3604,7 +3659,8 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     for lang in LANGS:
         files[f"{lang}/feed.xml"] = rss_xml(cfg, posts, lang)
     country_files = country_pages(cfg, posts, now)
-    country_files.update(trend_pages(cfg, posts, now))
+    trend_snapshots = load_trend_snapshots(Path(root) / TREND_SNAPSHOT_FILE)
+    country_files.update(trend_pages(cfg, posts, now, trend_snapshots))
     files.update(country_files)
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
@@ -3986,6 +4042,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     new_posts, queue = [], []
     if not render_only and not refresh_only:
         cands = collect(cfg, fetcher, stats)
+        if live_fetcher and not dry_run:
+            update_trend_snapshots(root, cfg, cands, stats.get("feed_health", []), now)
         if not stats["all_feeds_failed"]:
             for c in cands:
                 c["score"] = score(c, cfg, now)
