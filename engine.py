@@ -2241,7 +2241,7 @@ def attribution_panel(p, lang):
     else:
         source = f'<dd>{esc(L["geo_unknown"])}</dd>'
     return (f'<section class="geo-panel" aria-labelledby="geo-title"><h2 id="geo-title">{esc(L["geo_panel"])}</h2><dl>'
-            f'<dt>{esc(L["geo_trending"])}</dt>{pulse}<dd class="editorial-muted">{esc(L["geo_trending_help"])}</dd>'
+            f'<dt>{esc(L["geo_trending"])}</dt>{trending}<dd class="editorial-muted">{esc(L["geo_trending_help"])}</dd>'
             f'<dt>{esc(L["geo_event"])}</dt>{event}<dd class="editorial-muted">{esc(L["geo_event_help"])}</dd>'
             f'<dt>{esc(L["geo_source"])}</dt>{source}<dd class="editorial-muted">{esc(L["geo_source_help"])}</dd></dl>'
             f'<p class="editorial-muted">{esc(L["geo_method"])}</p></section>')
