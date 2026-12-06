@@ -1395,7 +1395,7 @@ T = {
         "home": "Home", "english": "English", "hindi": "हिंदी", "categories": "Categories", "about": "About",
         "contact": "Contact", "privacy": "Privacy Policy", "editorial": "Editorial Policy", "skip": "Skip to main content",
         "search": "Search", "search_ph": "Search topics", "all": "All", "read_more": "Read the digest",
-        "sources": "Sources", "latest": "Latest articles", "trending": "Trending now", "related": "Related topics", "digest_updated": "Digest last updated",
+        "sources": "Sources", "latest": "Latest articles", "trending": "Trending now", "top_stories": "Today’s Pulse", "pulse_note": "Selected by freshness and publisher coverage — not by page views or popularity.", "caught_up": "You’re caught up with the featured stories. Check back as coverage develops.", "related": "Related topics", "digest_updated": "Digest last updated",
         "trend_topics": "Google Trends in India", "trend_read": "Read related article", "trend_search": "Search Google",
         "hero_title": "The stories shaping India — and the world around it.",
         "hero_text": "Follow the conversations, decisions and developments shaping India. Explore the global stories connected to them, compare coverage across sources, and go straight to the original reporting — in English or Hindi.",
@@ -1441,7 +1441,7 @@ T = {
         "home": "होम", "english": "English", "hindi": "हिंदी", "categories": "श्रेणियाँ", "about": "हमारे बारे में",
         "contact": "संपर्क", "privacy": "गोपनीयता नीति", "editorial": "संपादकीय नीति", "skip": "मुख्य सामग्री पर जाएँ",
         "search": "खोजें", "search_ph": "विषय खोजें", "all": "सभी", "read_more": "पूरा सार पढ़ें",
-        "sources": "स्रोत", "latest": "ताज़ा लेख", "trending": "अभी चर्चा में", "related": "संबंधित विषय", "digest_updated": "डाइजेस्ट आख़िरी बार अपडेट हुआ",
+        "sources": "स्रोत", "latest": "ताज़ा लेख", "trending": "अभी चर्चा में", "top_stories": "आज की अहम खबरें", "pulse_note": "ताज़गी और प्रकाशक कवरेज के आधार पर चुनी गईं — पेज व्यू या लोकप्रियता के आधार पर नहीं।", "caught_up": "आपने प्रमुख खबरें देख ली हैं। नई जानकारी आने पर फिर देखें।", "related": "संबंधित विषय", "digest_updated": "डाइजेस्ट आख़िरी बार अपडेट हुआ",
         "trend_topics": "Google पर ट्रेंड कर रहे विषय", "trend_read": "संबंधित लेख पढ़ें", "trend_search": "Google पर खोजें",
         "hero_title": "भारत की तस्वीर बदलती खबरें — और उनसे जुड़ती दुनिया।",
         "hero_text": "भारत को आकार देने वाली चर्चाओं, फैसलों और घटनाक्रमों को समझें। उनसे जुड़ी वैश्विक खबरें देखें, अलग-अलग स्रोतों की रिपोर्टिंग की तुलना करें और सीधे मूल खबर तक पहुँचें — हिंदी और अंग्रेज़ी में।",
@@ -2241,7 +2241,7 @@ def attribution_panel(p, lang):
     else:
         source = f'<dd>{esc(L["geo_unknown"])}</dd>'
     return (f'<section class="geo-panel" aria-labelledby="geo-title"><h2 id="geo-title">{esc(L["geo_panel"])}</h2><dl>'
-            f'<dt>{esc(L["geo_trending"])}</dt>{trending}<dd class="editorial-muted">{esc(L["geo_trending_help"])}</dd>'
+            f'<dt>{esc(L["geo_trending"])}</dt>{pulse}<dd class="editorial-muted">{esc(L["geo_trending_help"])}</dd>'
             f'<dt>{esc(L["geo_event"])}</dt>{event}<dd class="editorial-muted">{esc(L["geo_event_help"])}</dd>'
             f'<dt>{esc(L["geo_source"])}</dt>{source}<dd class="editorial-muted">{esc(L["geo_source_help"])}</dd></dl>'
             f'<p class="editorial-muted">{esc(L["geo_method"])}</p></section>')
@@ -2764,23 +2764,37 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
     # The indexability gate controls search indexing, not whether readers can browse
     # an already-published story from the site archive.
     archive_items = [p for p, dt in dated if dt and dt < cutoff][:cfg.get("max_list_items", 60)]
-    # Only genuinely recent items appear in Trending, Latest, category filters, and search.
+    # Only genuinely recent, substantive stories enter the public homepage and its filters.
     visible_items = [p for p in items if indexable(p, cfg)]
-    top = [p for p in sorted(items, key=lambda p: p.get("score", 0), reverse=True)[:3] if indexable(p, cfg)]
+    # The Pulse is an editorial ranking based on the pipeline's freshness/source-coverage
+    # score. It is deliberately not described as "most read" or "most popular".
+    top = sorted(visible_items, key=lambda p: (p.get("score", 0), p.get("published_at", "")), reverse=True)[:3]
+    featured_ids = {p.get("id") or p.get("url") for p in top}
+    latest_items = [p for p in visible_items if (p.get("id") or p.get("url")) not in featured_ids]
     # Render every category on both language pages. Filtering is client-side
     # across fresh stories and the archive, so older Hindi stories remain usable.
     cats = list(CATEGORIES)
     # Crawlable category URLs also provide shareable filter states.
     btns = f'<a class="cat-btn" data-cat="all" href="?cat=all" aria-current="true">{esc(L["all"])}</a>' + "".join(
         f'<a class="cat-btn" data-cat="{c}" href="?cat={c}">{esc(cat_label(c, lang))}</a>' for c in cats)
-    trending = ""
+    pulse = ""
     if top:
-        trending = f'<section aria-labelledby="trend"><h2 id="trend">{esc(L["trending"])}</h2><div class="grid">' + "".join(card(p, up, True, priority=(i == 0)) for i, p in enumerate(top)) + "</div></section>"
+        pulse = (
+            '<section class="pulse-section" aria-labelledby="pulse-title">'
+            '<div class="pulse-heading"><div>'
+            f'<p class="pulse-kicker">TRENDPULSE</p><h2 id="pulse-title">{esc(L["top_stories"])}</h2>'
+            f'<p class="pulse-note">{esc(L["pulse_note"])}</p>'
+            '</div></div>'
+            '<div class="grid pulse-grid">'
+            + "".join(card(p, up, True, priority=(i == 0)) for i, p in enumerate(top))
+            + "</div></section>"
+        )
 
-    if visible_items:
-        grid = '<div class="grid" id="grid">' + "".join(card(p, up) for p in visible_items) + "</div>"
+    if latest_items:
+        grid = '<div class="grid" id="grid">' + "".join(card(p, up) for p in latest_items) + "</div>"
     else:
-        grid = f'<div id="grid"></div><p class="empty">{esc(L["empty"])}</p>'
+        empty_message = L["caught_up"] if top else L["empty"]
+        grid = f'<div id="grid"></div><p class="empty">{esc(empty_message)}</p>'
     archive = ""
     if archive_items:
         archive = (f'<section aria-labelledby="archive"><h2 id="archive">{esc(L["archive"])}</h2>'
