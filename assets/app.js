@@ -180,7 +180,13 @@
       clearInterests.addEventListener('click', function () {
         followed = [];
         followingMode = false;
-        persistInterests();
+        try {
+          window.localStorage.removeItem(PREFERENCES_KEY);
+          storageAvailable = true;
+        } catch (error) {
+          storageAvailable = false;
+        }
+        updatePreferenceControls();
         syncUrl();
         apply();
       });
