@@ -746,11 +746,10 @@
       ],
       "summary_refresh_attempted_at": "2026-12-06T17:34:33.978417+00:00",
       "summary_refresh_version": 21,
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "image_lookup_version": 2,
+      "image_url": "",
+      "image_lookup_version": 1,
       "image_source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQm5UYVdfU1A1SkNsQ3V3d3VkREkzYXlVOVJVd0lEMF9GLVVjeEhKcndlNUNPNDdoUFJhRzVvTFNRSkN0NHp5UmRKbTJuNENqMGd2UTBJMnBRcExzTTVoaFNHd2dGREZ3Tnk1eENaSHdXY2p1OGQtcHJhWVB4SFRRenI3Um1iSi0tWFpWR3hRNlpUTjVvWDFyNTdpT1U?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "image_credit": "Mashable",
-      "image_lookup_attempted_at": "2026-12-05T09:01:45.844675+00:00"
+      "image_credit": "Mashable"
     },
     {
       "id": "en-399a677b5e",
@@ -10230,14 +10229,15 @@
           "publisher": "The Times of India"
         }
       ],
-      "image_url": "",
+      "image_url": "https://ss-i.thgim.com/public/incoming/yif34p/article71688845.ece/alternates/LANDSCAPE_1200/SIN09259-edited.jpg",
       "image_search_title": "",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-12T00:27:06.094263+00:00",
       "summary_refresh_version": 21,
-      "image_source": "https://theprint.in/sport/india-need-draw-against-maldives-to-qualify-for-saff-championships-semifinal/3095165/",
-      "image_credit": "ThePrint",
-      "image_lookup_attempted_at": "2026-11-29T10:11:42.933543+00:00"
+      "image_source": "https://sportstar.thehindu.com/football/india-vs-maldives-live-score-updates-saff-championship-2026-highlights-ind-v-mdv-goals-streaming/article71688810.ece",
+      "image_credit": "Sportstar",
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_path": "assets/news-images/5455fc6305fb4e68c5ea.jpg"
     },
     {
       "id": "en-2ad9fd0da1",
@@ -27167,7 +27167,10 @@
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
-      "translation_reviewed": false
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/aaa99484e9f5fe86be4e.webp"
     },
     {
       "id": "en-a72466d96d",
@@ -27357,7 +27360,11 @@
       "machine_translated": false,
       "translation_reviewed": false,
       "summary_refresh_attempted_at": "2026-12-06T16:30:34.784718+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_version": 21,
+      "image_source": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2
     },
     {
       "id": "en-3d4084c516",
@@ -27412,12 +27419,12 @@
       "slug": "the-anti-gentrification-coffee-club-wants-black-memphians-to-6c1f096953",
       "url": "en/posts/the-anti-gentrification-coffee-club-wants-black-memphians-to-6c1f096953.html",
       "title": "The Anti-Gentrification Coffee Club wants Black Memphians to celebrate themselves",
-      "summary": "The Tennessee third space has an all-Black supply chain and barista exchange program between Ethiopia and Rwanda and the USHistorically, coffeehouses and salons were places that shaped literature…",
-      "source_summary": "The Tennessee third space has an all-Black supply chain and barista exchange program between Ethiopia and Rwanda and the USHistorically, coffeehouses and salons were places that shaped literature, politics, art and culture. They were public spaces where people met to exchange ideas and be in communion with each other. But in recent times, the vibe has shifted.Coffee shops today tend to be more sterile – often painted in shades of millennial gray with uncomfortable seating. They’re typically great for photos, but not for building community.",
-      "article_body": "",
+      "summary": "The Guardian: Cxffeeblack, a coffee brand that touts an all-Black supply chain, from Ethiopia to Memphis , wants to bring back the third-space atmosphere coffeehouses used to have. The…",
+      "source_summary": "The Guardian: Cxffeeblack, a coffee brand that touts an all-Black supply chain, from Ethiopia to Memphis , wants to bring back the third-space atmosphere coffeehouses used to have. The husband-and-wife duo behind the brand recently celebrated one year in its flagship shop, called the Anti Gentrification Coffee…",
+      "article_body": "The Guardian: “Cxffeeblack, a coffee brand that touts an all-Black supply chain, from Ethiopia to Memphis , wants to bring back the third-space atmosphere coffeehouses used to…”\n\nThe Guardian (additional detail): “The husband-and-wife duo behind the brand recently celebrated one year in its flagship shop, called the Anti Gentrification Coffee Club, a cozy building, often packed…”",
       "category": "world",
       "published_at": "2026-12-06T12:00:56+00:00",
-      "generated_at": "2026-12-06T13:14:10.696323+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 63.32,
@@ -27439,7 +27446,9 @@
       "image_source": "https://www.theguardian.com/us-news/2026/dec/06/memphis-coffee-anti-gentrification",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T13:15:49.271615+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-8541ba108b",
@@ -27519,12 +27528,12 @@
       "slug": "immigration-authorities-retaliate-against-hunger-striking-de-f4dee4ffd0",
       "url": "en/posts/immigration-authorities-retaliate-against-hunger-striking-de-f4dee4ffd0.html",
       "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
-      "summary": "Striking detainees at ICE facility face threats, violence and transfers, five women told the GuardianFamily members of immigrants who recently participated in a mass hunger strike inside a detention…",
-      "source_summary": "Striking detainees at ICE facility face threats, violence and transfers, five women told the GuardianFamily members of immigrants who recently participated in a mass hunger strike inside a detention center say that immigration officials and correctional guards retaliated against their loved ones for protesting against conditions of their confinement.Five women who spoke with the Guardian described the response by immigration authorities and private contractors to a hunger strike launched inside the River correctional center, a privately run facility in Ferriday, , on 23 November.",
+      "summary": "The Guardian: Five women who spoke with the Guardian described the response by immigration authorities and private contractors to a hunger strike launched inside the River correctional center, a…",
+      "source_summary": "The Guardian: Five women who spoke with the Guardian described the response by immigration authorities and private contractors to a hunger strike launched inside the River correctional center, a privately run Immigration and Customs Enforcement (ICE) facility in Ferriday, Louisiana , on 23 November.",
       "article_body": "The Guardian: “Five women who spoke with the Guardian described the response by immigration authorities and private contractors to a hunger strike launched inside the River correctional…”\n\nThe Guardian (additional detail): “Family members of immigrants who recently participated in a mass hunger strike inside a Louisiana detention center say that immigration officials and correctional guards retaliated…”",
       "category": "world",
       "published_at": "2026-12-06T12:02:00+00:00",
-      "generated_at": "2026-12-06T16:22:06.475601+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 91.59,
@@ -27573,7 +27582,9 @@
       "image_source": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-18c1a5f126",
@@ -27678,7 +27689,7 @@
           "feed_timestamp": "2026-12-06T13:22:16+00:00"
         }
       ],
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
@@ -27687,8 +27698,9 @@
       "image_lookup_version": 2,
       "image_source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUnh5VzJmUW05UjRteXFZMTNIT2tPbV9fcHB5MUxBQTFfdG45WUVXLUE2S3VXd0JzcHJxZjRuNjJrRlFDakRROFJ0S2JjcHE5M1VfS2FlMm9xMXI2TVMtOXQxNy1rMG9SWlByMFJ0M1IyVW1lc1hwNHl1TEd4R2RXd3ZYc1lBOWg0U3Z4NmZQWmxESWxabF84R0Z5Wkg3SnFiU19lRE95RlM5RHZB0gGyAUFVX3lxTE52YXF1Z3ZTMkhDS1gwZ3dzSXhBOGcwdGp1eUNjdzVrVHk3YkE3YUhHamtvd2FYc3k3U0RYeFdkd0tEQVRoV1ZzalZ1ZEljQlBkN3h3ZHFlQ29oTnJ4UWVXbVozNlBYb05tTkZNdkxmYkJxQmRTWmZZNXc4ejVkZnoxYkNLa2hlV2dDSXhkQnVDcVEwU25KbXo1MXI4dUx4X0xoZDNSOUNxR0pXWHNkVVpHNmc?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "Al Jazeera",
-      "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
-      "image_path": "assets/news-images/f3be8e361f793954368f.png"
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00"
     },
     {
       "id": "en-4c28cc9250",
@@ -28314,12 +28326,12 @@
       "slug": "usas-kate-douglass-breaks-50m-freestyle-world-record-for-thi-55c02812f3",
       "url": "en/posts/usas-kate-douglass-breaks-50m-freestyle-world-record-for-thi-55c02812f3.html",
       "title": "USA’s Kate Douglass breaks 50m freestyle world record for third time at short course championships",
-      "summary": "American swimmers set four world records on SundayAustralia’s Lani Pallister continues brilliant runThe United States set four world records to dominate the last night of the short-course world…",
-      "source_summary": "American swimmers set four world records on SundayAustralia’s Lani Pallister continues brilliant runThe United States set four world records to dominate the last night of the short-course world swimming championships in Beijing on Sunday, with Australia’s Lani Pallister and French star Léon Marchand again on song.USA’s Kate Douglass crushed her own 50m freestyle world record with a time of 22.57sec, lowering her own mark from the previous evening’s semi-finals by eight-hundredths of a second. She had also set a world record in the qualifying heats.",
-      "article_body": "",
+      "summary": "The Guardian: USA’s Kate Douglass crushed her own 50m freestyle world record with a time of 22.57sec, lowering her own mark from the previous evening’s semi-finals by eight-hundredths of a second.…",
+      "source_summary": "The Guardian: USA’s Kate Douglass crushed her own 50m freestyle world record with a time of 22.57sec, lowering her own mark from the previous evening’s semi-finals by eight-hundredths of a second. She had also set a world record in the qualifying heats.",
+      "article_body": "The Guardian: “USA’s Kate Douglass crushed her own 50m freestyle world record with a time of 22.57sec, lowering her own mark from the previous evening’s semi-finals by…”\n\nThe Guardian (additional detail): “She had also set a world record in the qualifying heats.”",
       "category": "world",
       "published_at": "2026-12-06T14:00:34+00:00",
-      "generated_at": "2026-12-06T16:30:34.784718+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 62.61,
@@ -28342,7 +28354,9 @@
       "image_source": "https://www.theguardian.com/sport/2026/dec/06/usas-kate-douglass-breaks-50m-freestyle-world-record-for-third-time-at-short-course-championships",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-ee65f2f14e",
@@ -28393,12 +28407,12 @@
       "slug": "athletic-club-1-1-real-madrid-dean-huijsen-grabs-leveller-fo-1eea00329f",
       "url": "en/posts/athletic-club-1-1-real-madrid-dean-huijsen-grabs-leveller-fo-1eea00329f.html",
       "title": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors",
-      "summary": "BBC: Dean Huijsen's finish earns 10-man Real Madrid a battling draw against Athletic Club - but Barcelona now lead La Liga by eight points\n\nReal Madrid CF | Web Oficial: José Mourinho spoke in the…",
-      "source_summary": "BBC: Dean Huijsen's finish earns 10-man Real Madrid a battling draw against Athletic Club - but Barcelona now lead La Liga by eight points\n\nReal Madrid CF | Web Oficial: José Mourinho spoke in the press room of the Ciudad Real Madrid ahead of the match against Athletic Club, corresponding to matchday 15 of LaLiga, which will be held at San Mamés (4:15 pm CEST; Orange TV and Movistar LaLiga). The coach said: “It’s always…\n\nManaging Madrid: Real Madrid have published their starting lineup for the upcoming match against Athletic Bilbao in La Liga. [Media: STARTING LINEUPS Real Madrid starting XI: Courtois; Fede, Rüdiger, Huijsen, Cucurella; Tchouameni, Camavinga; Diomande, Güler, Vinicius; Bellingham. Athletic Bilbao starting XI (TBC): Simón; Rincón, Paredes, Laporte, Yuri…",
-      "article_body": "BBC: “Carlos Espí (Real Madrid) header from the centre of the box is saved in the centre of the goal by Unai Simón (Athletic Club).”\n\nBBC (additional detail): “Kylian Mbappé (Real Madrid) right footed shot from the centre of the box is blocked.”\n\nReal Madrid CF | Web Oficial: “José Mourinho spoke in the press room of the Ciudad Real Madrid ahead of the match against Athletic Club, corresponding to matchday 15 of LaLiga…”\n\nReal Madrid CF | Web Oficial (additional detail): “Not because he’s my friend, but they have a great coach (Edin Terzić), who is gradually implementing his influence, ideas, and style of play.”\n\nManaging Madrid: “Real Madrid have published their starting lineup for the upcoming match against Athletic Bilbao in La Liga.”\n\nManaging Madrid (additional detail): “[Media: STARTING LINEUPS Real Madrid starting XI: Courtois; Fede, Rüdiger, Huijsen, Cucurella; Tchouameni, Camavinga; Diomande, Güler, Vinicius; Bellingham.”",
+      "summary": "BBC: Dean Huijsen earned 10-man Real Madrid a battling draw against Athletic Club - but Jose Mourinho's side still lost ground on La Liga leaders Barcelona.\n\nReal Madrid CF | Web Oficial: José…",
+      "source_summary": "BBC: Dean Huijsen earned 10-man Real Madrid a battling draw against Athletic Club - but Jose Mourinho's side still lost ground on La Liga leaders Barcelona.\n\nReal Madrid CF | Web Oficial: José Mourinho spoke in the press room of the Ciudad Real Madrid ahead of the match against Athletic Club, corresponding to matchday 15 of LaLiga, which will be held at San Mamés (4:15 pm CEST; Orange TV and Movistar LaLiga). The coach said: “It’s always…\n\nManaging Madrid: Real Madrid have published their starting lineup for the upcoming match against Athletic Bilbao in La Liga. [Media: STARTING LINEUPS Real Madrid starting XI: Courtois; Fede, Rüdiger, Huijsen, Cucurella; Tchouameni, Camavinga; Diomande, Güler, Vinicius; Bellingham. Athletic Bilbao starting XI (TBC): Simón; Rincón, Paredes, Laporte, Yuri…",
+      "article_body": "BBC: “Dean Huijsen earned 10-man Real Madrid a battling draw against Athletic Club - but Jose Mourinho's side still lost ground on La Liga leaders Barcelona.”\n\nBBC (additional detail): “Carlos Espí (Real Madrid) header from the centre of the box is saved in the centre of the goal by Unai Simón (Athletic Club).”\n\nReal Madrid CF | Web Oficial: “José Mourinho spoke in the press room of the Ciudad Real Madrid ahead of the match against Athletic Club, corresponding to matchday 15 of LaLiga…”\n\nReal Madrid CF | Web Oficial (additional detail): “Not because he’s my friend, but they have a great coach (Edin Terzić), who is gradually implementing his influence, ideas, and style of play.”\n\nManaging Madrid: “Real Madrid have published their starting lineup for the upcoming match against Athletic Bilbao in La Liga.”\n\nManaging Madrid (additional detail): “[Media: STARTING LINEUPS Real Madrid starting XI: Courtois; Fede, Rüdiger, Huijsen, Cucurella; Tchouameni, Camavinga; Diomande, Güler, Vinicius; Bellingham.”",
       "category": "trending",
       "published_at": "2026-12-06T17:20:00+00:00",
-      "generated_at": "2026-12-06T17:34:33.978417+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
       "kind": "digest",
       "keyword": "kylian mbappé",
       "score": 94.87,
@@ -28443,7 +28457,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/2b7ef99e46cc68d67f2a.jpg"
+      "image_path": "assets/news-images/2b7ef99e46cc68d67f2a.jpg",
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-98e783a7af",
@@ -28451,12 +28467,12 @@
       "slug": "israeli-ultra-orthodox-leaders-discuss-joining-eisenkot-coal-98e783a7af",
       "url": "en/posts/israeli-ultra-orthodox-leaders-discuss-joining-eisenkot-coal-98e783a7af.html",
       "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
-      "summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessfulIsraeli ultra-Orthodox leaders are considering backing a government led by prime ministerial…",
-      "source_summary": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessfulIsraeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-imposed Sunday deadline to form a coalition.Eisenkot, a former head of Israel’s military, is trying to broker a deal with ultra-Orthodox lawmakers because several members of his own Jewish opposition bloc refuse to join a government that relies on votes from Palestinian-led parties.",
-      "article_body": "",
+      "summary": "The Guardian: Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-imposed…",
+      "source_summary": "The Guardian: Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-imposed Sunday deadline to form a coalition.",
+      "article_body": "The Guardian: “Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet…”\n\nThe Guardian (additional detail): “The UTJ delegation in charge of the negotiations on Saturday evening presented Eisenkot’s latest proposal to one of the party’s spiritual leaders, Rabbi Moshe Hillel…”",
       "category": "world",
       "published_at": "2026-12-06T13:22:16+00:00",
-      "generated_at": "2026-12-06T17:34:33.978417+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 91.66,
@@ -28505,7 +28521,9 @@
       "image_source": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-12fbe1c67e",
@@ -28514,11 +28532,11 @@
       "url": "en/posts/comedian-haarsh-limbachiyaa-thanks-fans-for-praising-his-lyr-12fbe1c67e.html",
       "title": "Comedian Haarsh Limbachiyaa thanks fans for praising his lyrics in Malang title song",
       "summary": "India Today: Television host, comedian and screenwriter Haarsh Limbachiyaa has expressed gratitude to fans for their love and appreciation as the Malang title track resurfaces online. The 2020 song…",
-      "source_summary": "India Today: Television host, comedian and screenwriter Haarsh Limbachiyaa has expressed gratitude to fans for their love and appreciation as the Malang title track resurfaces online. The 2020 song, featuring actors Aditya Roy Kapur and Disha Patani, has sparked renewed praise for Haarsh's work as one of…\n\nNews18: Harsh Limbachiyaa must be ruling your Instagram feed right now, and rarely would someone with a social media account have not seen the reel praising Harsh for writing the lyrics of Malang’s title track. The song, co-written with Kunal Vermaa, has been ruling the internet.…",
-      "article_body": "India Today: “Television host, comedian and screenwriter Haarsh Limbachiyaa has expressed gratitude to fans for their love and appreciation as the Malang title track resurfaces online.”\n\nIndia Today (additional detail): “The 2020 song, featuring actors Aditya Roy Kapur and Disha Patani, has sparked renewed praise for Haarsh's work as one of its lyricists.Haarsh shared a…”\n\nNews18: “Harsh Limbachiyaa must be ruling your Instagram feed right now, and rarely would someone with a social media account have not seen the reel praising…”\n\nNews18 (additional detail): “The song, co-written with Kunal Vermaa, has been ruling the internet.”",
+      "source_summary": "India Today: Television host, comedian and screenwriter Haarsh Limbachiyaa has expressed gratitude to fans for their love and appreciation as the Malang title track resurfaces online. The 2020 song, featuring actors Aditya Roy Kapur and Disha Patani, has sparked renewed praise for Haarsh's work as one of…\n\nNews18: Harsh Limbachiyaa must be ruling your Instagram feed right now, and rarely would someone with a social media account have not seen the reel praising Harsh for writing the lyrics of Malang’s title track. The song, co-written with Kunal Vermaa, has been ruling the internet.…\n\nIndia TV News: An unexpected Bollywood connection has given social media something new to talk about. Haarsh Limbachiyaa, widely recognised for his comedy and television appearances, has found himself trending after internet users discovered that he co-wrote the title track of Aditya Roy Kapur and Disha Patani's 2020…",
+      "article_body": "India Today: “Television host, comedian and screenwriter Haarsh Limbachiyaa has expressed gratitude to fans for their love and appreciation as the Malang title track resurfaces online.”\n\nIndia Today (additional detail): “The 2020 song, featuring actors Aditya Roy Kapur and Disha Patani, has sparked renewed praise for Haarsh's work as one of its lyricists.Haarsh shared a…”\n\nNews18: “Harsh Limbachiyaa must be ruling your Instagram feed right now, and rarely would someone with a social media account have not seen the reel praising…”\n\nNews18 (additional detail): “The song, co-written with Kunal Vermaa, has been ruling the internet.”\n\nIndia TV News: “An unexpected Bollywood connection has given social media something new to talk about.”\n\nIndia TV News (additional detail): “Haarsh Limbachiyaa, widely recognised for his comedy and television appearances, has found himself trending after internet users discovered that he co-wrote the title track of…”",
       "category": "trending",
       "published_at": "2026-12-06T17:20:00+00:00",
-      "generated_at": "2026-12-06T17:34:33.978417+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
       "kind": "digest",
       "keyword": "malang song writer haarsh limbachiyaa",
       "score": 89.87,
@@ -28554,7 +28572,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/cd24e543ba31219dc8e3.jpg"
+      "image_path": "assets/news-images/cd24e543ba31219dc8e3.jpg",
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-2d698ec595",
@@ -28603,7 +28623,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/0c2f3e4b065f47fdf3df.jpg"
+      "image_path": "assets/news-images/0c2f3e4b065f47fdf3df.jpg",
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-96dade7f43",
@@ -28701,7 +28723,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/6a658121ddf60f9a3781.jpg"
+      "image_path": "assets/news-images/6a658121ddf60f9a3781.jpg",
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-af80dcf5b4",
@@ -28709,12 +28733,12 @@
       "slug": "the-guardian-view-on-lebanon-the-devastation-of-israels-spri-af80dcf5b4",
       "url": "en/posts/the-guardian-view-on-lebanon-the-devastation-of-israels-spri-af80dcf5b4.html",
       "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
-      "summary": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately neededThe shocking scale and scope of Israel’s spring pummelling of Lebanon already bitterly familiar with war.…",
-      "source_summary": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately neededThe shocking scale and scope of Israel’s spring pummelling of Lebanon already bitterly familiar with war. It displaced a fifth of the population, killed almost 3,800 people and wounded at least 11,700. Israel launched devastating airstrikes and a ground invasion in early March after Hezbollah in retaliation for the US-Israeli strikes that killed Iran’s supreme leader, Ayatollah Ali Khamenei.Israel said it was targeting Hezbollah, but UN documents show that its leaders invoked “the Gaza model” to justify depopulating much of southern Lebanon. Benjamin Netanyahu told the military to “leave nothing behind”. The far-right minister Itamar Ben-Gvir said that “all of Lebanon must burn ... you need to go berserk. To obliterate.”",
-      "article_body": "",
+      "summary": "The Guardian: T he shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war. It displaced a fifth of the population, killed almost 3,800…",
+      "source_summary": "The Guardian: T he shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war. It displaced a fifth of the population, killed almost 3,800 people and wounded at least 11,700. Israel launched devastating airstrikes and a ground invasion in…\n\nnewyorker.com: In the immediate aftermath of October 7th, Hezbollah made the decision to support Gaza by waging a low-intensity conflict on Israel’s northern borders. That opened the door for Israel. And I think this is where Hezbollah completely misread the situation. I don’t think many of…",
+      "article_body": "The Guardian: “T he shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war.”\n\nThe Guardian (additional detail): “It displaced a fifth of the population, killed almost 3,800 people and wounded at least 11,700.”\n\nnewyorker.com: “In the immediate aftermath of October 7th, Hezbollah made the decision to support Gaza by waging a low-intensity conflict on Israel’s northern borders.”\n\nnewyorker.com (additional detail): “And I think this is where Hezbollah completely misread the situation.”",
       "category": "world",
       "published_at": "2026-12-06T17:30:00+00:00",
-      "generated_at": "2026-12-06T17:34:33.978417+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 73.96,
@@ -28742,7 +28766,9 @@
       "image_source": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T21:48:29.085005+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-8bf8fd1f74",
@@ -28792,6 +28818,455 @@
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/ba9a6a994ef7d8f2d337.png"
+    },
+    {
+      "id": "en-ddfda46cb9",
+      "lang": "en",
+      "slug": "israels-eisenkot-announces-he-can-form-government-and-oust-n-ddfda46cb9",
+      "url": "en/posts/israels-eisenkot-announces-he-can-form-government-and-oust-n-ddfda46cb9.html",
+      "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+      "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin…",
+      "source_summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week.If it passes, the former head of Israel’s military will become its 15th prime minister, taking leadership of a country mired in a multi-front war, riven by deep domestic divisions, isolated internationally and of committing genocide in Gaza.",
+      "article_body": "The Guardian: “Those parties have pledged a “safety net” of support to Eisenkot’s bid to unseat Netanyahu, but after a racist election campaign, and amid a climate…”\n\nThe Guardian (additional detail): “Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu , which he will put to a vote…”",
+      "category": "world",
+      "published_at": "2026-12-06T20:27:00+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.25,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T19:22:11+00:00"
+        },
+        {
+          "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaTVrbU5ZLVl0UXFrY2gyWmk1TTYyckxzemdiNmxtbGplNWVqbmdHRGNEN3o1QnNzQ3BCdmNXVllBRi1KWTI4TS10WW9GUHFxSGU3UGo3RXNDOHo5d2p6cGxNbjkwU0xvaEtERnl5MkpJREZLV1E0ekUzeTg3ZGlpR2V6TnBsdVNCUFNOM3phd0dKMF9rQkpWRTJnT01TOUJhSXQzd2NR?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T20:27:00+00:00"
+        },
+        {
+          "title": "Israel latest: Eisenkot says he has reached deal to become next PM",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbDJIQzJ1cTd1ay1vN1pBOF9rOG5tYV81RkhYR2FOZ0wwNDh6ckVPelhIeFE3bGkzZmxfLUVlbFl1N0JKUnBOZG5Gc3c4RVVWSGZnNzFZNTNXWk9MRUpIb3hHOENKRzJWZHZRd1BLLVA1WG1BNUZndjR1cUVTVDBRNFNqTzMyVGxCMW02Q1FmTGdrbUIzYmtZeWVaX2NVTEFLWDNz?oc=5",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "Eisenkot says he’s close to forming an Israeli government. There are still obstacles",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTM2YzRlWUczVEZacnN5SXJ4SFdSRGY5TERnWU1iSFBvNGN5dy1HekNkTTU4OW9vZWdteDNLdElZdXdPYXVZNmdUZ3p3MURoSkpkbmo3ZzFWVWpMNTRuQmllWTRKTm56eFUxTUVwU01ZZWRieDIwc29oLVhXem54WGNHVm1GWW9kVTVkNDJtTWQ2ekNnc0RQVHY0NEtqWUVta0llZnFXMkhBNjZhczVTNVNHanc4QQ?oc=5",
+          "publisher": "AP News"
+        },
+        {
+          "title": "All six members of Bennett’s B’Yachad to join Yashar, bringing it even with Likud",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQenNyZnlQSjBoT3ktVGxpWEVPMDNwQ2tkNkJ3NndLaWVZbU53bTNZczduQzlwcHhDOXh1UDY5QVYxRFRib1I1cFdZR29OX3dpTmtLOWJOeU42WGF6N0szeUhCU09QV19WOWNXTjJpZDVWRVpNd2s1eS1kOFdYR3Y0N19xa25ONERrUjZSdXRybEUza1R0Q2lmY3pyX19HYkNjS1Q1NnVaZ0R0N0N5VkRKcFhiSS1YRDNrMHZJelhsOXZuQQ?oc=5",
+          "publisher": "The Times of Israel"
+        },
+        {
+          "title": "Netanyahu on course to be ousted as Gadi Eisenkot announces new government, but challenges remain",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5",
+          "publisher": "CNN"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/a15be6238ef56fd54818567236892c0c6c2b08ee/261_0_2855_2284/master/2855.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=704231db0abb02a1c42a1739643d8ed8",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-3bcd754b02",
+      "lang": "en",
+      "slug": "live-returned-traveller-from-congo-tested-for-ebola-in-nsw-3bcd754b02",
+      "url": "en/posts/live-returned-traveller-from-congo-tested-for-ebola-in-nsw-3bcd754b02.html",
+      "title": "Live: Returned traveller from Congo tested for Ebola in NSW",
+      "summary": "A person is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.\n\nABC…",
+      "source_summary": "A person is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo, with the state's chief health officer describing the risk to the public as negligible.\n\nABC News Australia: A returned traveller is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo (DRC), which is in the midst of an outbreak.",
+      "article_body": "ABC News Australia: “A returned traveller is being tested for Ebola after arriving in New South Wales from the Democratic Republic of Congo (DRC), which is in the…”\n\nABC News Australia (additional detail): “A person recently returned from the Democratic Republic of Congo is being tested for Ebola after showing non-specific symptoms.”",
+      "category": "world",
+      "published_at": "2026-12-06T19:48:35+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.89,
+      "market": "AU",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Live: Returned traveller from Congo tested for Ebola in NSW",
+          "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576",
+          "publisher": "ABC News Australia",
+          "feed_timestamp": "2026-12-06T19:48:35+00:00"
+        },
+        {
+          "title": "Returned traveller from Congo tested for Ebola in NSW",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUswUk1zQkxWc2diU1BvX0hkQ0FoazNpN0g4V3pjU3J6LVJJM1czdmVDZUREdUtsUlI1Q0QtSVZKYlFJQjFNZzlIQmRpNWxET1dwZ0xKSjUtYTdZRTg5SDJKVm02aVJvREJUNW5YbnMtNkNKcEZyaXVZZW1PM3hYag?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "feed_timestamp": "2026-12-06T19:48:35+00:00"
+        },
+        {
+          "title": "NSW resident tested for Ebola",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV2ZaYzAteE1iQmw1ZG9waHd2d2poUF9BYW1xT2RlMzdPLU43dXBLMVRqQUo4bVpFc2FHZWRMc3hRZW5CWFMzWEt4cFRXM0xfUlgtVnRkMHJmOEZ6QS1wa0pRcUtmYUJUeUo1em9zTzFONGhrd3FmWjFGUlo1cERiQU1xNGdGTVdXUi1WTFhn?oc=5",
+          "publisher": "The Age"
+        },
+        {
+          "title": "NSW man isolating as possible first Ebola case in Australia",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNTFjbFozSzR1MVRkMExYMlhhSWdlSi01VE5CaVBXUXZBTEx2MkVGREFJMUV0Y0RDb2hFZGR3aGlwME81VzFpb0Z3MWtnUWdLQTVZT1pIa19qdGNfckg1X3pqaEx0QzhhYlliYXpJT3lXZFljeF94M0NHTE9EYjZLN1hUMWZwRTl4ajkyT3hjMmZ0OGxnU1E5VlIwWC1OTGFsX3lkeGNPU05mYThwN09wUndleVg?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "NSW resident to be quarantined after possibly contracting Ebola while in Congo",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0hnd3U2Q3JtN0w5N3dLb1RNRkMwUERpWG11Q3M3bVRZcXNnLTY1ZUlxa0RfZHdMNThjLUF0NGEwdlc0QlN6MlVWVEZCamtiYS1fWXp6ZWhyNkxUcXlUSk4xOTZaUHl5NWJGX2dweURSTUxBS0ZEbkFMWWs4S1RDLWNsX1lMejNqY09zTm9YNEdBd0E5b3ExMWozZ1Z1a2xWVkpXU21CWXJKT0Q1N2g2RU1DT1Jiel8tOHRGRzh0eHlUa2c1SWdlU2hUd21qQ0s2?oc=5",
+          "publisher": "SMH.com.au"
+        },
+        {
+          "title": "First possible case of Ebola detected in Australia",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWlSWDRvV205Mk5UTnZuREpFTURLalNuUzR3bzNtTE9BeDdEVl9HeG4xNFQ4UDY0M2VqaWg0bE11Ml90d3JybG9idjhXSWF5RDhJMEliN1ZOaFY0SGR2bERKLW1hVlgtSGdkUzBjdXg4b0QxTDZYdWFOOUp6VllscDhVMEVzaW5SZGRYTzB3UGVOVndwaEEzVUZjMkg2cEU?oc=5",
+          "publisher": "The Canberra Times"
+        }
+      ],
+      "image_url": "https://live-production.wcms.abc-cdn.net.au/d1b385ce228fdb084fb7a588d18622ca?impolicy=wcms_watermark_news&cropH=720&cropW=1280&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/2391f9b718155aa63924.jpg"
+    },
+    {
+      "id": "en-c0567461db",
+      "lang": "en",
+      "slug": "wall-streets-opening-bell-sounds-a-different-tune-as-23-hour-c0567461db",
+      "url": "en/posts/wall-streets-opening-bell-sounds-a-different-tune-as-23-hour-c0567461db.html",
+      "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+      "summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on…",
+      "source_summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on Wall Street . But those chimes will become less significant as the US stock market embraces round-the-clock trading.From Sunday night, trading in US equities is being expanded to 23 hours a day, five days a week. Rather than trading starting and stopping each day, the US markets will operate from 9pm ET on Sunday (2am GMT Monday) until 8pm ET on Friday.Overnight: 9pm to 4amETPremarket: 4am to 9:30amRegular trading: 9:30am to 4pmAfter-hours: 4pm to 8pm",
+      "article_body": "The Guardian: “The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years .”\n\nThe Guardian (additional detail): “But those chimes will become less significant as the US stock market embraces round-the-clock trading.”\n\nnyse.com: “In the Exchange’s early years, stock trading continued on an informal basis in nearby coffeehouses where merchants typically gathered.”\n\nnyse.com (additional detail): “By 1817, the stock market was active enough to encourage the brokers to create a formal organization.”",
+      "category": "world",
+      "published_at": "2026-12-06T18:35:00+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.21,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+          "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T14:39:33+00:00"
+        },
+        {
+          "title": "for more than 100 years",
+          "url": "https://www.nyse.com/history-of-nyse",
+          "publisher": "nyse.com"
+        },
+        {
+          "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T18:35:00+00:00"
+        },
+        {
+          "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "Wall Street’s New Hours Won’t Keep CFOs Up at Night, Exclusive: Higgsfield AI Hires First CFO",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1RjcTFZRVl0TnlvTWg3NWFvRWFGU0VOMG40S2lic29jWXZHMm5kV2pNd3BLa0JtSDVoM2gzdDc4WXAtNHh0R1RKb1A2OHNPajlOcVlGR2ZHME1aS1kxN2dGN3lGUDJ2VWd1YWQ1WEE4dmozRHV0YnZncmhvc2NFQW04RDlDMjBaazEwcktnUm90UjlGYzhoWkNMLWVpRmV3eFdNbXdxV2Zrd0lQdF85RTM0NFB5RUJDSkdfTTBR?oc=5",
+          "publisher": "Bloomberg"
+        },
+        {
+          "title": "It's called '23/5' — and it marks a big change for stocks in the US",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEZxQU5jeXNzVWJSZmktZ2tLejNKaEhJYUdMcG1mWU9USll5akQ3OHFURVdUcE1FNmhvLWlVQ2hSbFlIMFVleWF1UllpclB1dndldFRQRWVMbHdERXB1OUxPN2FZMk5wcGk0MVpaN0I1Z3M0d0xrdlNuNUl3cGxYTHA0ZE56c3ctVGs2M01ORWMzLUowWXBYSFI4aXA?oc=5",
+          "publisher": "NPR"
+        },
+        {
+          "title": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlHVVhReFQ0TEN2TlFHUHRzN1dzUzZNMUk4NkNxdTQweUZZY3NCLXpSSGZEczNYcHlxVDg1NThxdHd5clVQUVRTNVowOXlnNnpHTHpuV3FRVXpHQm43RDNLWkd3NzExdmozT092OVM3OThndGlOTFlxYWVQblVtTV9DMzN3bGdLSUFBUGM0dklfbklfSkkzWEpVWmNkVkVEdUdEU3pFeXBhTnJXenpLTUh3NjEyYm1k?oc=5",
+          "publisher": "WSJ"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/2b7c0d5ab4fb1c92d327affd0bee95ae9d7d9840/509_0_5031_4024/master/5031.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=abf435df5e6bbc6b73a7cdf5a5f674d6",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-556d4e06c4",
+      "lang": "en",
+      "slug": "the-guardian-view-on-englands-housebuilding-crisis-an-opport-556d4e06c4",
+      "url": "en/posts/the-guardian-view-on-englands-housebuilding-crisis-an-opport-556d4e06c4.html",
+      "title": "The Guardian view on England’s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
+      "summary": "England’s speculative development model guarantees an undersupply of unaffordable homes. More imaginative solutions are availableVistry, one of Britain’s largest housebuilders, on a housing recovery…",
+      "source_summary": "England’s speculative development model guarantees an undersupply of unaffordable homes. More imaginative solutions are availableVistry, one of Britain’s largest housebuilders, on a housing recovery and land sales to help pay down its debts. Instead, it announced plans to raise £500m from shareholders last week and warned of a bigger pre-tax loss than forecast. Its shares crashed 75% in a day. A developer can sit on land in a country like England desperately short of housing and still struggle to turn it into cash. Higher borrowing and building costs squeeze firms when house prices stall. Berkeley’s shares after it warned of lower selling prices. Labour’s housing targets depend on companies that can build less when margins shrink. England needs a way to keep building homes even in a downturn.The heart of the issue is that developers bid for land that is to account for prospective planning approval. This has driven up the cost of land, which from 1995 to 2016, and has deterred the creation of genuinely affordable homes. Developers only build when they can guarantee a significant return, so they drip-feed homes into the market to keep prices high and hoard land to prevent competition. One suggested housebuilders were sitting on more than a million plots of usable land. With England’s Land Registry still behind a , there is no precise figure for how much is being deliberately held back.",
+      "article_body": "The Guardian: “As households shrink, more large homes are likely to come on the market.”\n\nThe Guardian (additional detail): “Councils could turn them into flats for social rent, cutting the £2.8bn annual bill for temporary accommodation and reducing the housing benefit paid to private…”\n\nons.gov.uk: “Since 1995 the value of land has increased more than fivefold, making it our most valuable asset.”\n\nons.gov.uk (additional detail): “At £5 trillion, it accounts for just over half of the total net worth of the UK at end-2016.”",
+      "category": "business",
+      "published_at": "2026-12-06T17:25:00+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.56,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "The Guardian view on England’s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T17:25:00+00:00"
+        },
+        {
+          "title": "speculatively priced",
+          "url": "https://thinkhouse.org.uk/site/assets/files/1567/ippr0818.pdf?googsrc=ai-uk",
+          "publisher": "thinkhouse.org.uk"
+        },
+        {
+          "title": "increased fivefold",
+          "url": "https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/2017estimates?googsrc=ai-uk",
+          "publisher": "ons.gov.uk"
+        },
+        {
+          "title": "2023 estimate",
+          "url": "https://assets.publishing.service.gov.uk/media/65548ec2c684c4000db64d6b/A._Local_concentration_and_land_banks_working_paper.pdf",
+          "publisher": "assets.publishing.service.gov.uk"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/0d342ea2656211cc0b38236ec9a284f85cb4998c/798_0_4233_3387/master/4233.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5d4006085355ad2a1c485c4760806d4b",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-31313fde80",
+      "lang": "en",
+      "slug": "sydney-auction-clearance-rate-remains-at-six-year-low-before-31313fde80",
+      "url": "en/posts/sydney-auction-clearance-rate-remains-at-six-year-low-before-31313fde80.html",
+      "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+      "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality dataGet our , or For a second week running, Sydney’s auctions…",
+      "source_summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality dataGet our , or For a second week running, Sydney’s auctions have recorded their worst results since the Covid pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday.Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to property data firm Cotality.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T14:00:59+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 89.67,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T14:00:59+00:00"
+        },
+        {
+          "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0ZGYzhEeE43TExzeG9DYTlYbllRVHEwRW92UHpKck1aZlBETm9mZEM0SG9jTnJIUHUxZnFxWEpiclowV3VVcThhazFhTFhwUmZKcnl5WlZnSFpWazFkakNvUlZVc3NsZXUzbTAyMTA0N0tnUm9VMGhieklRMTVwNTFaUEtVQ1RmODRkUThvQzJySUk1SkNIMDBlLVBQTmMzMlBTaGkxTXNBWmN1VFg4WjhMSW9KbG52WjEzeFRLVDREZk9IRVk5Mm5DQ2xsX1RFa0Y3dg?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T14:00:00+00:00"
+        },
+        {
+          "title": "Housing won’t have a V-shaped recovery, and that’s OK",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUVdHS1gtekVpN3k5Qk1oWW41Uy1UTXpGWXZoWU9YM0owQV9waTFCN1dYTzlFNlZ4SWZnczFPQVc3aGtzSVB5SW1oZ1hWaVFHdWU2bm95T3ktcm9EQ2J4bWtXUV9pMEVLM0hGVVI1aC1pX2dKQS1oNnc2MFZ4Nm9BTnZpdUVOa25uME5vNG1lc1o5SElYeWdUYXVzQ05uSTNLN05BTmdXVE90eUxFSTVFd2lXd1NFbklo?oc=5",
+          "publisher": "SMH.com.au"
+        },
+        {
+          "title": "Seven charts that explain the rapid fall in Australian house prices",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1VBUmJxbXBCN184enVKTm1QZFAyZ3lnQnFJXzFYalpLY0lmZUVfcG9mNk9QRmJZYjhwZjRMTkdGWU5wVm9YOWVTUlBqYm54RElfeUJhTTVueFhzWUZmaGV5RUN1RTFzTm5Yam5sbE9oY3VTLU1SS3FxamdoQ01CQ3p6ZXBFRzItaUlUMFRpTXF6akpEQmMtdENjU3g4bm45RXZ0YjRB?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Australia’s housing market just experienced a historic reversal – but there’s a silver lining for strategic investors | Domain’s 2026 Year End Wrap",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQVFzcmpwQWIzY29ubzVqMXVlRWlQOVhQQ2RSY2xXT0VnY1BIcDNqN01ESDJrTGpfYkVGLS1WUFNhT1gySGt4UVJZVkRYUkNGQ0ZmRTdtcC1lRUFsNG1iNVhYbnlXMmpZZ1E2S3VQWG1wSktuYXJSU0dGbENiWVlmUmpEQ3J2MnpBeV9OSVF2d3VsajVXYk5WeDdfcHBzVGJtZUUzODZsRmJqWk80aXBXczlvbXNDbTNJM2swSHVHQmRCeFQwRzJhWlJOTzJKeXhTRFhmNF91VENrSXBXT1QyOE1uZUQyOXBIMHZyOXBGaENqbEZiUWRLeTVidVpWSW0y?oc=5",
+          "publisher": "Property Update"
+        },
+        {
+          "title": "Australia’s twin housing crashes",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNeHFkZDh2emswWGVEY1BOSGRkYmlKWjlKMl9FdjNCOFNMNzFEeGFBZ2JhV3R5cUkzWHQ3ZS15d3FtcmptbmhBSEpwQ29zVUZqY25ucjkyWEFmSF9pTWhXQzJVNTgxYkVCQ0ZrNWRURWtBOWVsZ0NudjA1TDI5QQ?oc=5",
+          "publisher": "MacroBusiness"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/991adbb5211e66d07ff5a3d7cf75ba6550d8e103/498_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b84229e821d267a97a570aa3e72439d1",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-24254cedd5",
+      "lang": "en",
+      "slug": "southern-california-beaches-close-after-storm-related-sewage-24254cedd5",
+      "url": "en/posts/southern-california-beaches-close-after-storm-related-sewage-24254cedd5.html",
+      "title": "Southern California beaches close after storm-related sewage spills into ocean",
+      "summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfersSeveral beaches in Los Angeles and Ventura are scheduled to be closed until Monday after…",
+      "source_summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfersSeveral beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California.The Los Angeles county department of public health and the county of Ventura on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T20:00:04+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 83.0,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Southern California beaches close after storm-related sewage spills into ocean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T20:00:04+00:00"
+        },
+        {
+          "title": "issued",
+          "url": "https://rma.venturacounty.gov/divisions/environmental-health/ocean-water-quality-sampling-results/",
+          "publisher": "rma.venturacounty.gov"
+        },
+        {
+          "title": "statements",
+          "url": "http://www.publichealth.lacounty.gov/phcommon/public/media/mediapubhpdetail.cfm?prid=5507",
+          "publisher": "publichealth.lacounty.gov"
+        }
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fire_and_water_in_Southern_California%27s_mountains_%28IA_firewaterinsouth03colm%29.pdf/page1-960px-Fire_and_water_in_Southern_California%27s_mountains_%28IA_firewaterinsouth03colm%29.pdf.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://commons.wikimedia.org/wiki/File:Fire_and_water_in_Southern_California%27s_mountains_(IA_firewaterinsouth03colm).pdf",
+      "image_credit": "Colman, E. A",
+      "image_license": "Public domain",
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/44fb9e2d3fb9cedf1c5b.jpg"
+    },
+    {
+      "id": "en-05607215f6",
+      "lang": "en",
+      "slug": "gta-6-pc-release-confirmed-in-copyright-complaint-against-un-05607215f6",
+      "url": "en/posts/gta-6-pc-release-confirmed-in-copyright-complaint-against-un-05607215f6.html",
+      "title": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+      "summary": "PCMag: In its bid to shut down unauthorized efforts to run Grand Theft Auto 6 on Windows and macOS, Take-Two Interactive has ironically confirmed that a PC release is in the works. This week…",
+      "source_summary": "PCMag: In its bid to shut down unauthorized efforts to run Grand Theft Auto 6 on Windows and macOS, Take-Two Interactive has ironically confirmed that a PC release is in the works. This week, Rockstar Games' parent company sent two waves of copyright infringement notices to…\n\nXDA: Following takedown efforts focused on unofficial GTA 6 PC ports Leonida and VIctory , Rockstar's parent company, Take-Two Interactive, has focused on XCL, an open-source Xbox Series X/S compatibility layer for Windows. GitHub has pulled 1,200 repositories tied to the project , including all of…\n\nNotebookcheck: On December 1, Take-Two Interactive filed eleven DMCA notices with GitHub. Ten of them targeted fan projects trying to build an unofficial PC version of GTA VI , and together they took down roughly 7,855 repositories once you count forks. That number is a measure…",
+      "article_body": "PCMag: “In its bid to shut down unauthorized efforts to run Grand Theft Auto 6 on Windows and macOS, Take-Two Interactive has ironically confirmed that a…”\n\nPCMag (additional detail): “This week, Rockstar Games' parent company sent two waves of copyright infringement notices to take down 21 unauthorized GTA 6 projects on GitHub.”\n\nXDA: “Following takedown efforts focused on unofficial GTA 6 PC ports Leonida and VIctory , Rockstar's parent company, Take-Two Interactive, has focused on XCL, an open-source…”\n\nXDA (additional detail): “GitHub has pulled 1,200 repositories tied to the project , including all of its forks.”\n\nNotebookcheck: “On December 1, Take-Two Interactive filed eleven DMCA notices with GitHub.”\n\nNotebookcheck (additional detail): “Ten of them targeted fan projects trying to build an unofficial PC version of GTA VI , and together they took down roughly 7,855 repositories…”",
+      "category": "trending",
+      "published_at": "2026-12-06T21:20:00+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": "gta6 pc",
+      "score": 89.74,
+      "market": "IN",
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+          "url": "https://www.pcmag.com/news/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
+          "publisher": "PCMag"
+        },
+        {
+          "title": "Rockstar's GTA 6 PC port whack-a-mole continues as 1,200 Xbox compatibility layer projects get pulled",
+          "url": "https://www.xda-developers.com/rockstar-gta-6-pc-port-whack-a-mole-continues-as-1200-xbox-compatibility-layer-projects-get-pulled/",
+          "publisher": "XDA"
+        },
+        {
+          "title": "Take-Two's own takedown notices all but confirm GTA VI is coming to PC",
+          "url": "https://www.notebookcheck.net/Take-Two-s-own-takedown-notices-all-but-confirm-GTA-VI-is-coming-to-PC.1467195.0.html",
+          "publisher": "Notebookcheck"
+        }
+      ],
+      "image_url": "https://i.pcmag.com/imagery/articles/04khulWHUThQY4ayr3X2lJy-1.fit_lim.size_1200x630.v1796400913.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/f741f44f286e39d06e92.jpg"
+    },
+    {
+      "id": "en-fee2bd2a3f",
+      "lang": "en",
+      "slug": "heres-the-first-full-avengers-doomsday-clip-from-marvel-fee2bd2a3f",
+      "url": "en/posts/heres-the-first-full-avengers-doomsday-clip-from-marvel-fee2bd2a3f.html",
+      "title": "Here’s The First Full ‘Avengers: Doomsday’ Clip From Marvel",
+      "summary": "The Direct: Fresh footage from Avengers: Doomsday reveals what happens when Loki shows up to help Steve Rogers and Peggy Carter. Marvel Studios has been building connective tissue between the MCU and…",
+      "source_summary": "The Direct: Fresh footage from Avengers: Doomsday reveals what happens when Loki shows up to help Steve Rogers and Peggy Carter. Marvel Studios has been building connective tissue between the MCU and its upcoming Avengers film, starting with a new post-credit scene in Avengers: Endgame Encore…\n\nYahoo: The first official clip released from \"Doomsday\" (watch below) shows Thor (Chris Hemsworth) facing Doom and reveals another piece of the doctor's magic.",
+      "article_body": "The Direct: “Fresh footage from Avengers: Doomsday reveals what happens when Loki shows up to help Steve Rogers and Peggy Carter.”\n\nThe Direct (additional detail): “Marvel Studios has been building connective tissue between the MCU and its upcoming Avengers film, starting with a new post-credit scene in Avengers: Endgame Encore…”\n\nYahoo: “The first official clip released from \"Doomsday\" (watch below) shows Thor (Chris Hemsworth) facing Doom and reveals another piece of the doctor's magic.”\n\nYahoo (additional detail): “Marvel has released an official Avengers: Doomsday clip that shows Doctor Doom using a horrific (but familiar) supernatural ability to take Thor down.”",
+      "category": "trending",
+      "published_at": "2026-12-06T20:50:00+00:00",
+      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "kind": "digest",
+      "keyword": "loki",
+      "score": 89.46,
+      "market": "IN",
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Here’s The First Full ‘Avengers: Doomsday’ Clip From Marvel",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/04/heres-the-first-full-avengers-doomsday-clip-from-marvel/",
+          "publisher": "Forbes"
+        },
+        {
+          "title": "Avengers: Doomsday's New 7-Minute Scene Shows The TVA Invading Steve & Peggy's Home When Loki Comes To Save Them",
+          "url": "https://thedirect.com/article/avengers-doomsday-tva-steve-peggy-loki",
+          "publisher": "The Direct"
+        },
+        {
+          "title": "Avengers: Doomsday's First Official Clip Reveals Doctor Doom Has A Horrifying Power",
+          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsdays-first-official-clip-204238378.html",
+          "publisher": "Yahoo"
+        }
+      ],
+      "image_url": "https://images.thedirect.com/media/article_full/1000014784.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/cfea630f7d0b5d09cbce.jpg"
     }
   ]
 }
