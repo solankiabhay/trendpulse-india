@@ -16,7 +16,7 @@
 
   function matches(item, cat, query, followed) {
     var categoryMatch = cat === 'following'
-      ? normalizeInterests(followed, followed || []).indexOf(item.cat) !== -1
+      ? Array.isArray(followed) && followed.indexOf(item.cat) !== -1
       : (!cat || cat === 'all' || item.cat === cat);
     var needle = String(query || '').trim().toLocaleLowerCase();
     var haystack = String(item.text || '').toLocaleLowerCase();
