@@ -511,6 +511,27 @@ def balanced_candidates(candidates):
     return ordered
 
 
+def record_market_outcome(stats, market, outcome, reasons=None):
+    """Track why candidates from each market do or do not reach publication."""
+    market = market or "IN"
+    outcomes = stats.setdefault("market_outcomes", {})
+    bucket = outcomes.setdefault(market, {
+        "considered": 0, "published": 0, "duplicates": 0,
+        "quality_rejected": 0, "review_only": 0,
+        "invalid_generated_post": 0, "errors": 0,
+        "rejection_reasons": {},
+    })
+    if outcome == "considered":
+        bucket["considered"] += 1
+    elif outcome in ("published", "duplicates", "review_only", "invalid_generated_post", "errors"):
+        bucket[outcome] += 1
+    elif outcome == "quality_rejected":
+        bucket["quality_rejected"] += 1
+    for reason in reasons or []:
+        counts = bucket["rejection_reasons"]
+        counts[reason] = counts.get(reason, 0) + 1
+
+
 def hindi_translation_sources(candidates, limit=24):
     """Choose a bounded, market-balanced set of English candidates for Hindi editions.
 
@@ -3703,7 +3724,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
-             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "feed_health": [], "feeds_empty": 0,
+             "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "market_outcomes": {}, "feed_health": [], "feeds_empty": 0,
              "geo_signals_added": 0, "clustered_candidates": 0}
     new_posts, queue = [], []
     if not render_only and not refresh_only:
@@ -3743,6 +3764,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             for c in balanced_candidates(cands):
                 if len(new_posts) >= cfg["max_new_posts_per_run"]:
                     break
+                record_market_outcome(stats, c.get("market", "IN"), "considered")
                 try:
                     if live_fetcher and enriched_count < cfg.get("max_enrich_candidates_per_run", 20):
                         enriched_count += 1
@@ -3757,6 +3779,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
                             queue.append(review_item(c, now, review_reasons))
                         stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
+                        record_market_outcome(stats, c.get("market", "IN"), "review_only", review_reasons)
                         continue
                     if requires_hindi_editorial_review(c, cfg):
                         # Google News can localize English headlines into Hindi without
@@ -3765,26 +3788,35 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
                             queue.append(review_item(c, now, review_reasons))
                         stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
+                        record_market_outcome(stats, c.get("market", "IN"), "review_only", review_reasons)
                         continue
                     if reasons:
                         if (reasons == ["insufficient_value"]
                                 and len(queue) < cfg.get("max_review_items_per_run", 20)
                                 and not duplicate):
                             queue.append(review_item(c, now, reasons))  # bounded queue for human review
-                        stats["rejected"].append({"title": c["title"], "reasons": reasons}); continue
+                        stats["rejected"].append({"title": c["title"], "reasons": reasons})
+                        record_market_outcome(stats, c.get("market", "IN"), "quality_rejected", reasons)
+                        continue
                     if duplicate:
                         if attach_geo_signals(posts_doc, c, cfg["duplicate_similarity"]):
                             stats["geo_signals_added"] += 1
-                        stats["duplicates"] += 1; continue
+                        stats["duplicates"] += 1
+                        record_market_outcome(stats, c.get("market", "IN"), "duplicates")
+                        continue
                     post = build_post(c, now)
                     if not valid_post(post):
-                        stats["rejected"].append({"title": c["title"], "reasons": ["invalid_generated_post"]}); continue
+                        stats["rejected"].append({"title": c["title"], "reasons": ["invalid_generated_post"]})
+                        record_market_outcome(stats, c.get("market", "IN"), "invalid_generated_post", ["invalid_generated_post"])
+                        continue
                     new_posts.append(post)
                     market = post.get("market", "IN")
                     stats["published_markets"][market] = stats["published_markets"].get(market, 0) + 1
+                    record_market_outcome(stats, market, "published")
                     known.append({"id": post["id"], "lang": post["lang"], "title": post["title"]})
                 except Exception as e:  # isolate failures to this one topic
                     stats["errors"] += 1
+                    record_market_outcome(stats, c.get("market", "IN"), "errors")
                     log.exception("candidate failed (%s): %s", c.get("title"), e)
     if dry_run:
         stats["published"] = [p["id"] for p in new_posts]
@@ -3917,6 +3949,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             write_json(root / "review.json", {"version": 1, "items": kept + fresh})
         stats["queued_for_review"] = len(fresh)
     stats["published"] = [p["id"] for p in new_posts]
+    log.info("market outcomes: %s", json.dumps(stats["market_outcomes"], sort_keys=True))
     log.info("run complete: %d new post(s), %d feed(s) ok, %d failed", len(new_posts), stats["feeds_ok"], stats["feeds_failed"])
     return stats
 
