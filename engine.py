@@ -625,6 +625,257 @@ def load_published(path):
     return load_json(path, {"version": 1, "items": []}, ok)
 
 
+TREND_SNAPSHOT_FILE = "trend_snapshots.json"
+TREND_SNAPSHOT_RETENTION_DAYS = 30
+TREND_OBSERVATION_RETENTION_DAYS = 14
+TREND_RADAR_FRESH_HOURS = 4
+
+
+def load_trend_snapshots(path):
+    """Load the RSS observations captured by TrendPulse, not a reconstructed search history."""
+    valid = lambda data: (
+        isinstance(data, dict) and data.get("version") == 1
+        and isinstance(data.get("markets"), dict)
+    )
+    return load_json(path, {"version": 1, "markets": {}}, valid)
+
+
+def update_trend_snapshots(root, cfg, candidates, feed_health, now=None):
+    """Persist successful Google Trends RSS observations; failed feeds never erase the last good snapshot."""
+    now = now or datetime.now(timezone.utc)
+    now_iso = now.replace(microsecond=0).isoformat()
+    health_by_name = {item.get("name"): item for item in feed_health if item.get("name")}
+    feeds = [
+        feed for feed in cfg.get("feeds", [])
+        if feed.get("enabled", True) and "trends.google.com" in feed.get("url", "")
+    ]
+    if not feeds:
+        return False
+
+    path = Path(root) / TREND_SNAPSHOT_FILE
+    data = load_trend_snapshots(path)
+    changed = False
+    observation_cutoff = now - timedelta(days=TREND_OBSERVATION_RETENTION_DAYS)
+    history_cutoff = now - timedelta(days=TREND_SNAPSHOT_RETENTION_DAYS)
+
+    for feed in feeds:
+        name = feed.get("name", feed.get("url", "Google Trends"))
+        health = health_by_name.get(name)
+        # A missing health result is not evidence that a country had zero trends.
+        if not health:
+            continue
+        market = normalize_text(feed.get("market", "IN")).upper() or "IN"
+        market_data = data["markets"].setdefault(market, {
+            "feed_name": name, "status": "waiting", "checked_at": None,
+            "failure_since": None, "items": [], "history": [],
+        })
+        market_data["feed_name"] = name
+        if health.get("status") not in ("ok", "empty"):
+            # Keep the previous successful data. Record only the first failure after it,
+            # so an outage does not create a new commit on every scheduled retry.
+            if not market_data.get("failure_since"):
+                market_data["failure_since"] = now_iso
+                changed = True
+            continue
+
+        old_history = {
+            item.get("key"): item for item in market_data.get("history", [])
+            if isinstance(item, dict) and item.get("key")
+        }
+        current_items, current_keys = [], set()
+        for candidate in candidates:
+            if candidate.get("feed") != name:
+                continue
+            keyword = normalize_text(candidate.get("keyword", ""))
+            if not keyword:
+                continue
+            published = candidate.get("published")
+            started = published if isinstance(published, datetime) else parse_date(published)
+            started_at = started.replace(microsecond=0).isoformat() if started else ""
+            key_material = keyword.casefold() + "|" + started_at
+            key = hashlib.sha256(key_material.encode("utf-8")).hexdigest()[:24]
+            if key in current_keys:
+                continue
+            current_keys.add(key)
+
+            previous = old_history.get(key, {})
+            observations = [
+                sample for sample in previous.get("observations", [])
+                if isinstance(sample, dict)
+                and (parse_date(sample.get("captured_at", "")) or datetime.min.replace(tzinfo=timezone.utc)) >= observation_cutoff
+            ]
+            bucket = normalize_text(candidate.get("trend_traffic", ""))
+            if not observations or observations[-1].get("captured_at") != now_iso:
+                observations.append({"captured_at": now_iso, "traffic_bucket": bucket})
+            observations = observations[-30:]
+
+            source_rows = []
+            seen_urls = set()
+            for source in candidate.get("sources", [])[:3]:
+                url = safe_url(source.get("url", ""))
+                if not url or url in seen_urls:
+                    continue
+                seen_urls.add(url)
+                source_rows.append({
+                    "title": normalize_text(source.get("title", ""))[:220],
+                    "publisher": normalize_text(source.get("publisher", ""))[:90],
+                    "url": url,
+                })
+
+            record = {
+                "key": key,
+                "keyword": keyword[:160],
+                "started_at": started_at or None,
+                "first_seen_at": previous.get("first_seen_at") or now_iso,
+                "last_seen_at": now_iso,
+                "traffic_bucket": bucket or previous.get("traffic_bucket", ""),
+                "observations": observations,
+                "sources": source_rows or previous.get("sources", []),
+            }
+            old_history[key] = record
+            current_items.append(record)
+
+        retained = []
+        for record in old_history.values():
+            last_seen = parse_date(record.get("last_seen_at", ""))
+            if last_seen and last_seen >= history_cutoff:
+                retained.append(record)
+        retained.sort(key=lambda item: item.get("last_seen_at", ""), reverse=True)
+        market_data.update({
+            "feed_name": name,
+            "status": "empty" if health.get("status") == "empty" else "ok",
+            "checked_at": now_iso,
+            "failure_since": None,
+            "items": current_items,
+            "history": retained[:250],
+        })
+        changed = True
+
+    if changed:
+        write_json(path, data)
+    return changed
+
+
+def traffic_bucket_floor(value):
+    """Parse only comparable Google-provided approximate traffic bands; never infer exact counts."""
+    match = re.fullmatch(r"([\\d,.]+)\\s*([KMB]?)\\s*\\+?", normalize_text(value or ""), re.I)
+    if not match:
+        return None
+    try:
+        amount = float(match.group(1).replace(",", ""))
+    except ValueError:
+        return None
+    multiplier = {"": 1, "K": 1_000, "M": 1_000_000, "B": 1_000_000_000}
+    return amount * multiplier[match.group(2).upper()]
+
+
+def google_trends_radar(snapshots, lang, now=None):
+    """Render the latest saved Google Trends RSS observations with explicit freshness and uncertainty."""
+    now, L = now or datetime.now(timezone.utc), T[lang]
+    markets = snapshots.get("markets", {}) if isinstance(snapshots, dict) else {}
+    sections, has_current_data = [], False
+    market_order = ("IN", "US", "GB", "CA", "AU", "AE")
+
+    def date_label(value):
+        dt = parse_date(value or "")
+        return dt.astimezone(IST).strftime("%d %b %Y · %H:%M IST") if dt else L["radar_unknown"]
+
+    for code in market_order:
+        record = markets.get(code, {})
+        checked = parse_date(record.get("checked_at", ""))
+        age = now - checked if checked else None
+        fresh = bool(age is not None and timedelta(0) <= age <= timedelta(hours=TREND_RADAR_FRESH_HOURS))
+        status = record.get("status", "waiting")
+        items = record.get("items", []) if isinstance(record.get("items", []), list) else []
+        notices = []
+        if not checked:
+            notices.append(L["radar_waiting"])
+        else:
+            notices.append(L["radar_last_checked"].format(time=date_label(record.get("checked_at"))))
+            if record.get("failure_since"):
+                notices.append(L["radar_failed"].format(time=date_label(record.get("failure_since"))))
+            if not fresh:
+                notices.append(L["radar_stale"].format(hours=TREND_RADAR_FRESH_HOURS))
+        current = fresh and status in ("ok", "empty") and not record.get("failure_since")
+        if current and items:
+            has_current_data = True
+            notices.append(L["radar_items_label"].format(count=len(items)))
+        elif current:
+            notices.append(L["radar_empty"])
+
+        cards = []
+        for item in items[:12]:
+            keyword = normalize_text(item.get("keyword", ""))
+            if not keyword:
+                continue
+            bucket = normalize_text(item.get("traffic_bucket", ""))
+            traffic = bucket or L["radar_not_provided"]
+            observations = [
+                sample for sample in item.get("observations", [])
+                if isinstance(sample, dict) and traffic_bucket_floor(sample.get("traffic_bucket", "")) is not None
+            ]
+            movement = ""
+            if len(observations) >= 2:
+                previous, latest = observations[-2], observations[-1]
+                old_band, new_band = previous["traffic_bucket"], latest["traffic_bucket"]
+                old_floor, new_floor = traffic_bucket_floor(old_band), traffic_bucket_floor(new_band)
+                if new_floor > old_floor:
+                    movement = L["radar_band_up"].format(previous=old_band, current=new_band)
+                elif new_floor < old_floor:
+                    movement = L["radar_band_down"].format(previous=old_band, current=new_band)
+                else:
+                    movement = L["radar_band_same"].format(current=new_band)
+            seen_count = len(item.get("observations", []))
+            started = date_label(item.get("started_at"))
+            first_seen = date_label(item.get("first_seen_at"))
+            source_links = []
+            for source in item.get("sources", [])[:3]:
+                url = safe_url(source.get("url", ""))
+                if not url:
+                    continue
+                publisher = normalize_text(source.get("publisher", ""))
+                title = normalize_text(source.get("title", "")) or publisher or url
+                label = f"{publisher}: {title}" if publisher and publisher.casefold() not in title.casefold() else title
+                source_links.append(f'<li><a href="{esc(url)}" rel="noopener noreferrer">{esc(label)}</a></li>')
+            source_html = (
+                f'<ul class="radar-sources">{"".join(source_links)}</ul>'
+                if source_links else f'<p class="radar-muted">{esc(L["radar_no_sources"])}</p>'
+            )
+            search_url = "https://trends.google.com/trends/explore?" + urllib.parse.urlencode({"geo": code, "q": keyword})
+            movement_html = f'<p class="radar-movement">{esc(movement)}</p>' if movement else ""
+            cards.append(
+                f'<article class="radar-card"><div class="radar-card-top"><h4>{esc(keyword)}</h4>'
+                f'<span class="radar-traffic">{esc(traffic)}</span></div>'
+                f'<dl class="radar-meta"><div><dt>{esc(L["radar_traffic"])}</dt><dd>{esc(traffic)}</dd></div>'
+                f'<div><dt>{esc(L["radar_started"])}</dt><dd>{esc(started)}</dd></div>'
+                f'<div><dt>{esc(L["radar_first_seen"])}</dt><dd>{esc(first_seen)}</dd></div>'
+                f'<div><dt>{esc(L["radar_checks"])}</dt><dd>{seen_count}</dd></div></dl>'
+                f'{movement_html}<h5>{esc(L["radar_sources"])}</h5>{source_html}'
+                f'<p class="radar-actions"><a href="{esc(search_url)}" target="_blank" rel="noopener noreferrer">{esc(L["radar_search"])}</a></p>'
+                f'</article>'
+            )
+        body = "".join(cards)
+        if not body and not checked:
+            body = f'<p class="radar-muted">{esc(L["radar_no_snapshot"])}</p>'
+        elif not body and status == "empty" and fresh:
+            body = ""
+        sections.append(
+            f'<section class="radar-market" aria-labelledby="radar-{code.lower()}">'
+            f'<div class="radar-market-heading"><h3 id="radar-{code.lower()}">{esc(geo.country_name(code, lang))}</h3>'
+            f'<p class="radar-market-status">{" · ".join(esc(note) for note in notices)}</p></div>'
+            f'<div class="radar-grid">{body}</div></section>'
+        )
+
+    intro = f'<p class="radar-intro">{esc(L["radar_intro"])}</p>'
+    note = f'<p class="radar-footnote">{esc(L["radar_source_note"])}</p>'
+    return (
+        f'<section class="google-trends-radar" aria-labelledby="google-trends-radar-title">'
+        f'<h2 id="google-trends-radar-title">{esc(L["radar_title"])}</h2>'
+        f'{intro}{"".join(sections)}{note}</section>',
+        has_current_data,
+    )
+
+
 def load_config(path) -> dict:
     p = Path(path)
     if not p.exists():
@@ -793,15 +1044,20 @@ def _parse_item(it, feed):
             sources.append({"title": normalize_text(t), "url": nu, "publisher": canonical_publisher(p, nu)})
 
     news = [c for c in it if _local(c.tag) == "news_item"]
-    keyword, title = None, clean_title(raw_title, publisher)
-    if news:  # Google Trends item: the keyword is not a headline, use its first news item
+    is_trends_feed = "trends.google.com" in feed.get("url", "")
+    keyword, title = (raw_title if is_trends_feed else None), clean_title(raw_title, publisher)
+    if news:  # Google Trends item: the keyword is not a headline, use its first related news item
         keyword = raw_title
         n0_pub = normalize_text(_text(news[0], "news_item_source"))
         title = clean_title(_text(news[0], "news_item_title"), n0_pub) or raw_title
         for n in news:
             add(_text(n, "news_item_title"), _text(n, "news_item_url"), _text(n, "news_item_source"))
+    elif is_trends_feed:
+        # Keep a search term even when the feed has no related publisher link.
+        title = raw_title
     else:
         add(title, _link(it), publisher)
+    trend_traffic = normalize_text(_text(it, "approx_traffic")) if is_trends_feed else ""
     # RSS descriptions often append unrelated recommendation links from a publisher.
     # A publisher already represented by the primary item/news-item URL is not an
     # additional independent source, so keep only the first link per canonical label.
@@ -832,8 +1088,9 @@ def _parse_item(it, feed):
             "sources": sources[:6], "lang": feed["lang"], "category": feed["category"],
             "weight": feed.get("weight", 0), "feed": feed.get("name", feed["url"]),
             "market": feed.get("market", "IN"), "feed_country": feed.get("country", ""),
+            "trend_traffic": trend_traffic,
             "trend_markets": ([{"country": feed["market"], "feed": feed.get("name", feed["url"])}]
-                              if feed.get("market") and "trends.google.com" in feed["url"] else [])}
+                              if feed.get("market") and is_trends_feed else [])}
 
 
 
