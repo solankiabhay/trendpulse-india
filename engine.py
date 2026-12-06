@@ -1434,7 +1434,7 @@ T = {
         "correction_cta": "Send a correction",
         "correction_note": "Your email app will open. Nothing is submitted or tracked on this page. Please do not include private personal information.",
         "correction_subject": "Correction request: {title}",
-        "correction_body": "Please review this TrendPulse India digest.\\n\\nStory: {title}\\nArticle URL: {url}\\n\\nWhat appears incorrect or outdated?\\n\\nLink to an original report, document or other supporting evidence:\\n\\n",
+        "correction_body": "Please review this TrendPulse India digest.\n\nStory: {title}\nArticle URL: {url}\n\nWhat appears incorrect or outdated?\n\nLink to an original report, document or other supporting evidence:\n\n",
 
         "un_headline": "Only headlines and short feed summaries were available. Details beyond them are not confirmed here; read the original reports.",
         "un_single": "Only one publisher is cited so far, so this has not been cross-checked against other reports.",
@@ -1486,7 +1486,7 @@ T = {
         "correction_cta": "सुधार भेजें",
         "correction_note": "आपका ईमेल ऐप खुलेगा। इस पेज पर कोई जानकारी जमा या ट्रैक नहीं होती। कृपया निजी व्यक्तिगत जानकारी न भेजें।",
         "correction_subject": "सुधार का अनुरोध: {title}",
-        "correction_body": "कृपया TrendPulse India के इस डाइजेस्ट की समीक्षा करें।\\n\\nखबर: {title}\\nलेख का लिंक: {url}\\n\\nक्या गलत या पुराना लग रहा है?\\n\\nमूल रिपोर्ट, दस्तावेज़ या सहायक प्रमाण का लिंक:\\n\\n",
+        "correction_body": "कृपया TrendPulse India के इस डाइजेस्ट की समीक्षा करें।\n\nखबर: {title}\nलेख का लिंक: {url}\n\nक्या गलत या पुराना लग रहा है?\n\nमूल रिपोर्ट, दस्तावेज़ या सहायक प्रमाण का लिंक:\n\n",
 
         "un_headline": "सिर्फ़ सुर्खियाँ और छोटे फ़ीड सारांश उपलब्ध थे। उनसे आगे की जानकारी यहाँ पुष्ट नहीं है; मूल रिपोर्ट पढ़ें।",
         "un_single": "अभी सिर्फ़ एक प्रकाशक का हवाला है, इसलिए इसे दूसरी रिपोर्टों से मिलाकर नहीं देखा गया है।",
