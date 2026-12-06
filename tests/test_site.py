@@ -304,6 +304,12 @@ class HtmlSeo(unittest.TestCase):
         for lang in ("en", "hi"):
             post = next(p for p in posts if p.get("lang") == lang and len(p.get("sources", [])) >= 2)
             html = engine.article_page(self.cfg, post, posts)
+            self.assertIn('class="quick-read"', html)
+            self.assertIn(engine.T[lang]["quick_read_note"], html)
+            self.assertIn('class="story-jump-nav"', html)
+            self.assertIn('href="#what-happened"', html)
+            self.assertIn('href="#source-reports"', html)
+            self.assertIn('id="not-confirmed"', html)
             self.assertIn('class="coverage-panel"', html)
             self.assertIn('class="coverage-stats"', html)
             self.assertIn(engine.T[lang]["publisher_count"], html)
@@ -311,6 +317,30 @@ class HtmlSeo(unittest.TestCase):
             self.assertIn(engine.T[lang]["coverage_method"], html)
             self.assertIn('class="reader-checklist"', html)
             self.assertIn(engine.T[lang]["check_independent"], html)
+
+    def test_quick_read_attributes_excerpt_to_matching_publisher(self):
+        post = {
+            "lang": "en",
+            "summary": "Publisher A: Officials published the final policy notice after the cabinet meeting today.",
+            "sources": [
+                {"publisher": "Publisher A", "title": "Policy notice published", "url": "https://publisher-a.example/story"},
+                {"publisher": "Publisher B", "title": "What the new policy changes", "url": "https://publisher-b.example/story"},
+            ],
+        }
+        rendered = engine.quick_read_panel(post, "en")
+        self.assertIn('Feed excerpt from <a href="https://publisher-a.example/story"', rendered)
+        self.assertIn("Officials published the final policy notice", rendered)
+        self.assertIn("2 publisher labels", rendered)
+        self.assertIn("2 source links", rendered)
+        self.assertNotIn('href="https://publisher-b.example/story"', rendered)
+        self.assertIn("not independent TrendPulse reporting", rendered)
+
+    def test_quick_read_does_not_invent_an_excerpt_when_summary_is_missing(self):
+        post = {"lang": "hi", "summary": "", "source_summary": "", "sources": []}
+        rendered = engine.quick_read_panel(post, "hi")
+        self.assertIn(engine.T["hi"]["quick_read_unavailable"], rendered)
+        self.assertIn(engine.T["hi"]["quick_read_note"], rendered)
+        self.assertNotIn('class="quick-read-excerpt"', rendered)
 
     def test_editorial_context_and_timeline_are_localized_and_cautious(self):
         posts = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
