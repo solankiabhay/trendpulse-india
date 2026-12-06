@@ -1383,3 +1383,37 @@ main > section[aria-labelledby] > h2::before {
   .primary-nav ul { flex-wrap: wrap; width: auto; min-width: 0; gap: .2rem .3rem; }
   .site-header nav a { min-height: 40px; padding: .35rem .6rem; }
 }
+
+
+/* Reader-first article brief: source-attributed quick read and in-page navigation. */
+.quick-read {
+  margin: 1.25rem 0 1rem;
+  padding: clamp(1rem, 2.5vw, 1.45rem);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--orange);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fff 0%, #f8fbff 100%);
+  box-shadow: 0 8px 24px rgba(11, 31, 58, .055);
+}
+.quick-read-heading { display: flex; flex-direction: column; gap: .2rem; }
+.quick-read-kicker { color: var(--orange-dark); font-size: .7rem; font-weight: 850; letter-spacing: .1em; text-transform: uppercase; }
+.quick-read h2 { margin: 0 0 .45rem; padding: 0; border: 0; color: var(--navy); font-size: 1.2rem; letter-spacing: -.02em; }
+.quick-read-excerpt { margin: .2rem 0 .65rem; color: var(--ink); font-size: clamp(1rem, 1.5vw, 1.1rem); line-height: 1.7; }
+.quick-read-source { margin: .25rem 0; color: var(--muted); font-size: .85rem; }
+.quick-read-source a { font-weight: 750; }
+.quick-read-meta { margin: .65rem 0 .15rem; color: var(--navy-light); font-size: .82rem; font-weight: 750; }
+.quick-read-note, .quick-read-unavailable { margin: .2rem 0 0; color: var(--muted); font-size: .82rem; line-height: 1.55; }
+.story-jump-nav { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1rem 0 1.5rem; }
+.story-jump-nav a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 38px; padding: .35rem .75rem;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: #fff; color: var(--navy); font-size: .82rem; font-weight: 700;
+}
+.story-jump-nav a:hover { border-color: var(--blue); background: var(--soft); color: var(--blue); }
+#what-happened, #intel-title, #coverage-title, #source-reports, #not-confirmed { scroll-margin-top: 1rem; }
+@media (max-width: 42rem) {
+  .quick-read { margin: 1rem 0; padding: 1rem; }
+  .story-jump-nav { gap: .35rem; }
+  .story-jump-nav a { min-height: 40px; padding: .4rem .65rem; font-size: .78rem; }
+}
