@@ -9226,12 +9226,12 @@
           "publisher": "Squawka"
         }
       ],
-      "image_url": "",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
       "image_search_title": "",
       "image_lookup_version": 2,
       "image_source": "https://www.bbc.com/sport/football/live/c679py38w41yt",
       "image_credit": "BBC",
-      "summary_refresh_attempted_at": "2026-12-04T11:33:10.507432+00:00",
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
       "summary_refresh_version": 21,
       "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
     },
@@ -14297,7 +14297,7 @@
       "image_lookup_attempted_at": "2026-11-29T20:22:06.893275+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/4f7f5812cc01fdab87f0.png",
-      "summary_refresh_attempted_at": "2026-12-04T11:24:16.898295+00:00",
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
       "summary_refresh_version": 21
     },
     {
@@ -14537,7 +14537,7 @@
       "image_credit": "Scroll.in",
       "image_lookup_attempted_at": "2026-12-04T05:54:50.108756+00:00",
       "image_lookup_version": 2,
-      "summary_refresh_attempted_at": "2026-12-04T11:24:16.898295+00:00",
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
       "summary_refresh_version": 21
     },
     {
@@ -14891,10 +14891,10 @@
           "publisher": "Binance"
         }
       ],
-      "image_url": "",
+      "image_url": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
       "image_search_title": "",
       "image_lookup_version": 2,
-      "summary_refresh_attempted_at": "2026-12-04T11:33:10.507432+00:00",
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
       "summary_refresh_version": 21,
       "image_lookup_attempted_at": "2026-12-04T11:48:58.296232+00:00"
     },
@@ -24485,7 +24485,7 @@
           "publisher": "The Guardian"
         }
       ],
-      "image_url": "https://i.guim.co.uk/img/media/2a536cd93e646a63169f1ef1f41ba20df06d5099/720_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b6cfbe74883a3a499816b0e0b13ac1ad",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
@@ -24493,10 +24493,10 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-05T12:35:12.935453+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-12-05T12:47:08.614749+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-06T05:23:32.766771+00:00"
     },
     {
       "id": "en-2934b1b7f2",
@@ -26862,12 +26862,12 @@
       "slug": "wilson-government-weighs-cancellation-of-melbourne-suburban-b0500bcca3",
       "url": "en/posts/wilson-government-weighs-cancellation-of-melbourne-suburban-b0500bcca3.html",
       "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
-      "summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interestsGet our , or Victoria’s Coalition government will…",
-      "source_summary": "Sir Rod Eddington to lead review into controversial transport development as new premier Jess Wilson asks whether SRL is in Victoria’s best interestsGet our , or Victoria’s Coalition government will investigate cancelling Melbourne’s controversial in a three-month review of the costly project already under construction.Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest of the proposed loop.",
-      "article_body": "",
+      "summary": "The Guardian: Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction.",
+      "source_summary": "The Guardian: Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction.",
+      "article_body": "The Guardian: “Victoria’s Coalition government will investigate cancelling Melbourne’s controversial Suburban Rail Loop in a three-month review of the costly project already under construction.”\n\nThe Guardian (additional detail): “Jess Wilson said the review, one of her first acts as premier, would determine whether the project’s eastern arm was worth progressing without the rest…”",
       "category": "world",
       "published_at": "2026-12-06T03:55:29+00:00",
-      "generated_at": "2026-12-06T05:08:14.096655+00:00",
+      "generated_at": "2026-12-06T05:21:46.536131+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 63.33,
@@ -26889,7 +26889,9 @@
       "image_source": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T05:09:26.385148+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-15c4be5334",
@@ -26897,12 +26899,12 @@
       "slug": "nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-15c4be5334",
       "url": "en/posts/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-15c4be5334.html",
       "title": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
-      "summary": "Investigation found Karen Booth made serious clinical errors and performed operations beyond her abilities, BBC reportsA heart surgeon linked to the deaths of seven patients at a hospital has…",
-      "source_summary": "Investigation found Karen Booth made serious clinical errors and performed operations beyond her abilities, BBC reportsA heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed by her NHS trust.An investigation by Newcastle upon Tyne hospitals NHS foundation trust found that Karen Booth made serious clinical errors, performed operations beyond her level of skill and experience, and failed to seek help when needed, the BBC reported.",
-      "article_body": "",
+      "summary": "The Guardian: A heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed by her NHS trust.",
+      "source_summary": "The Guardian: A heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed by her NHS trust.",
+      "article_body": "The Guardian: “A heart surgeon linked to the deaths of seven patients at a hospital has reportedly been dismissed by her NHS trust.”\n\nThe Guardian (additional detail): “Eight families were later contacted by the hospital over failures by Booth, seven in relation to patients who had died and one surviving patient who…”",
       "category": "world",
       "published_at": "2026-12-05T15:37:33+00:00",
-      "generated_at": "2026-12-06T05:08:14.096655+00:00",
+      "generated_at": "2026-12-06T05:21:46.536131+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 56.49,
@@ -26924,7 +26926,9 @@
       "image_source": "https://www.theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T05:09:26.385148+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-9d8b90a103",
@@ -26932,12 +26936,12 @@
       "slug": "germany-returns-lost-stone-age-artefacts-stolen-from-greece-9d8b90a103",
       "url": "en/posts/germany-returns-lost-stone-age-artefacts-stolen-from-greece-9d8b90a103.html",
       "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-      "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupationThe German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts…",
-      "source_summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupationThe German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said.For decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost.",
-      "article_body": "",
+      "summary": "The Guardian: The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have…",
+      "source_summary": "The Guardian: The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said.",
+      "article_body": "The Guardian: “The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes…”\n\nThe Guardian (additional detail): “The return to Greece of more than 8,000 archaeological finds from the Seidi Cave in Boeotia is an extremely important moment for Greek cultural heritage.”",
       "category": "world",
       "published_at": "2026-12-05T14:07:48+00:00",
-      "generated_at": "2026-12-06T05:08:14.096655+00:00",
+      "generated_at": "2026-12-06T05:21:46.536131+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 55.66,
@@ -26959,7 +26963,9 @@
       "image_source": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T05:09:26.385148+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-b2bc29e8a8",
@@ -26967,12 +26973,12 @@
       "slug": "storage-hunter-simulator-review-what-gaming-riches-might-be-b2bc29e8a8",
       "url": "en/posts/storage-hunter-simulator-review-what-gaming-riches-might-be-b2bc29e8a8.html",
       "title": "Storage Hunter Simulator review – what gaming riches might be hidden among the trash?",
-      "summary": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon EntertainmentThe latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a…",
-      "source_summary": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon EntertainmentThe latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a surreally shabby open worldThe reality TV show was my guilty pleasure during the early 2010s: a ridiculous carnival attraction, based around the practice of auctioning abndoned storage units to a rabble of eccentric misfits. Alongside its rival show, Storage Wars, it took the reality format away from talent shows and celebrity lifestyles, and into grittier territory – inspired perhaps by the 2008 financial crisis. The hope was that behind every corrugated iron door there may be a fortune hiding amid the piles of clothes and broken furniture. It was grimly fascinating viewing.Now it’s back as fresh meat in the , a genre that has become its own cottage industry since the success of Euro Truck Simulator, Farming Simulator and . Released a while ago on PC, but now updated for Xbox and PlayStation 5, Storage Hunter Simulator puts you in the role of a young storage auction newbie living in a rural open world consisting mostly of junk yards, pawn shops and, naturally, storage facilities.",
-      "article_body": "",
+      "summary": "The Guardian: Each day you check your diary for new auctions, view the containers on offer and place bids based on a fleeting glimpse of the contents. If you’re successful, you pack the goods on to…",
+      "source_summary": "The Guardian: Each day you check your diary for new auctions, view the containers on offer and place bids based on a fleeting glimpse of the contents. If you’re successful, you pack the goods on to your truck then either sell them at a pawn shop or…",
+      "article_body": "The Guardian: “Each day you check your diary for new auctions, view the containers on offer and place bids based on a fleeting glimpse of the contents.”\n\nThe Guardian (additional detail): “If you’re successful, you pack the goods on to your truck then either sell them at a pawn shop or drive them to an expert…”",
       "category": "technology",
       "published_at": "2026-12-05T14:00:27+00:00",
-      "generated_at": "2026-12-06T05:08:14.096655+00:00",
+      "generated_at": "2026-12-06T05:21:46.536131+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 55.59,
@@ -26994,7 +27000,9 @@
       "image_source": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T05:09:26.385148+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-139e6497e4",
@@ -27002,12 +27010,12 @@
       "slug": "how-a-completely-fake-phone-call-is-linked-to-mi6-chiefs-war-139e6497e4",
       "url": "en/posts/how-a-completely-fake-phone-call-is-linked-to-mi6-chiefs-war-139e6497e4.html",
       "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
-      "summary": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli The head of Britain’s overseas intelligence service has warned of AI…",
-      "source_summary": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli The head of Britain’s overseas intelligence service has warned of AI being used to “accelerate conflict” and “drive mistrust”, while laying blame on Russia for its “fake story” portraying France and the UK as hostile powers in a .Speaking in Doha on Saturday, Blaise Metreweli said the “peril is real” with reference to a spate of as well as the “dangerous” fake news spread by Russian media “just this week”.",
-      "article_body": "",
+      "summary": "The Guardian: “Just this week, Russian media spread a completely fake story about my prime minister and President Macron,” said Metreweli. “These fakes are dangerous and we will continue to call them…",
+      "source_summary": "The Guardian: “Just this week, Russian media spread a completely fake story about my prime minister and President Macron,” said Metreweli. “These fakes are dangerous and we will continue to call them out when we see them.",
+      "article_body": "The Guardian: “Just this week, Russian media spread a completely fake story about my prime minister and President Macron,” said Metreweli.”\n\nThe Guardian (additional detail): “These fakes are dangerous and we will continue to call them out when we see them.”",
       "category": "world",
       "published_at": "2026-12-05T13:31:47+00:00",
-      "generated_at": "2026-12-06T05:08:14.096655+00:00",
+      "generated_at": "2026-12-06T05:21:46.536131+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 55.33,
@@ -27020,7 +27028,7 @@
           "publisher": "The Guardian"
         }
       ],
-      "image_url": "https://i.guim.co.uk/img/media/2a536cd93e646a63169f1ef1f41ba20df06d5099/720_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b6cfbe74883a3a499816b0e0b13ac1ad",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
@@ -27028,8 +27036,10 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-06T05:09:26.385148+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-06T05:23:32.766771+00:00"
     },
     {
       "id": "en-0211808983",
@@ -27037,12 +27047,12 @@
       "slug": "even-an-aggressive-moratorium-may-not-be-enough-to-stop-this-0211808983",
       "url": "en/posts/even-an-aggressive-moratorium-may-not-be-enough-to-stop-this-0211808983.html",
       "title": "Even an aggressive moratorium may not be enough to stop this huge datacenter",
-      "summary": "The Tonawanda Seneca Nation in is fighting plans to build a hyperscale datacenter next to a cherished forest When Grandell Logan was growing up, his dad would take him into the Big Woods, a…",
-      "source_summary": "The Tonawanda Seneca Nation in is fighting plans to build a hyperscale datacenter next to a cherished forest When Grandell Logan was growing up, his dad would take him into the Big Woods, a 400-hectare (1,000 acre) forest on the Tonawanda reservation near Buffalo, , to teach him about plant medicines and the spirituality behind them. “It’s something that I cherish: the fact that he had taken the time to do that with me,” said Logan, who is a member of the Tonawanda Seneca Nation and its language resource coordinator. His father, Scott Logan, is one of the Nation’s chiefs.The Big Woods are a special place for tribal members, who hunt, fish and gather plants there. But the tribe is facing a looming threat: a developer wants to build a hyperscale datacenter next door.",
-      "article_body": "",
+      "summary": "The Guardian: This year, New York’s governor signed an executive order placing a moratorium on large datacenters – one of the strongest in the country. It places a one-year pause on discretionary…",
+      "source_summary": "The Guardian: This year, New York’s governor signed an executive order placing a moratorium on large datacenters – one of the strongest in the country. It places a one-year pause on discretionary state environmental permits for “hyperscale” datacenters over 50MW, but the state has not yet decided…",
+      "article_body": "The Guardian: “This year, New York’s governor signed an executive order placing a moratorium on large datacenters – one of the strongest in the country.”\n\nThe Guardian (additional detail): “It places a one-year pause on discretionary state environmental permits for “hyperscale” datacenters over 50MW, but the state has not yet decided whether the executive…”",
       "category": "technology",
       "published_at": "2026-12-03T13:00:52+00:00",
-      "generated_at": "2026-12-06T05:08:14.096655+00:00",
+      "generated_at": "2026-12-06T05:21:46.536131+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 28.38,
@@ -27064,6 +27074,43 @@
       "image_source": "https://www.theguardian.com/us-news/2026/dec/03/new-york-datacenter-moratorium-indigenous",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T05:09:26.385148+00:00",
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-06T05:21:46.536131+00:00",
+      "summary_refresh_version": 21
+    },
+    {
+      "id": "en-4b8a9e35c8",
+      "lang": "en",
+      "slug": "putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-4b8a9e35c8",
+      "url": "en/posts/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-4b8a9e35c8.html",
+      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligenceVladimir Putin is unlikely to consider a…",
+      "source_summary": "⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligenceVladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said.The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T05:15:15+00:00",
+      "generated_at": "2026-12-06T05:21:46.536131+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 63.94,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+          "publisher": "The Guardian"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/4295cec2ad04c6a8989d1c4b5585e0595fcd3379/1270_0_6359_5090/master/6359.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2ffe09e5832a87b5724d5dbc858b4f6",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-06T05:23:32.766771+00:00",
       "image_lookup_version": 2
     }
   ]
