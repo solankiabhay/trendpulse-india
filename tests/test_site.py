@@ -1,4 +1,6 @@
 import json, re, shutil, subprocess, sys, unittest
+from html import unescape
+from urllib.parse import parse_qs, urlsplit
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -263,6 +265,25 @@ class HtmlSeo(unittest.TestCase):
         urls = [e.text for e in ET.parse(ROOT / "sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
         self.assertTrue(urls and all(u.startswith(self.cfg["site_url"]) for u in urls)); self.assertEqual(len(urls), len(set(urls)))
         self.assertIn(f"Sitemap: {self.cfg['site_url']}/sitemap.xml", (ROOT / "robots.txt").read_text())
+
+    def test_article_correction_feedback_prefills_the_right_story_and_language(self):
+        posts = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
+        for lang in ("en", "hi"):
+            post = next(p for p in posts if p.get("lang") == lang and p.get("sources"))
+            rendered = engine.article_page(self.cfg, post, posts)
+            self.assertIn('class="correction-feedback"', rendered)
+            self.assertIn(engine.T[lang]["correction_title"], rendered)
+            self.assertIn(engine.T[lang]["correction_note"], rendered)
+            match = re.search(r'<a class="correction-feedback-link" href="([^"]+)"', rendered)
+            self.assertIsNotNone(match)
+            mailto = urlsplit(unescape(match.group(1)))
+            self.assertEqual(mailto.scheme, "mailto")
+            self.assertEqual(mailto.path, self.cfg["contact_email"])
+            query = parse_qs(mailto.query)
+            self.assertEqual(query["subject"][0], engine.T[lang]["correction_subject"].format(title=post["title"][:120]))
+            self.assertIn(post["title"], query["body"][0])
+            self.assertIn(f'{self.cfg["site_url"]}/{post["url"]}', query["body"][0])
+            self.assertIn(engine.T[lang]["correction_cta"], rendered)
 
     def test_article_social_preview_and_structured_image_metadata(self):
         posts = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
