@@ -3193,8 +3193,10 @@ def quick_read_panel(post, lang, sources=None):
              if normalize_text(item.get("publisher", "")).casefold() == label.casefold()),
             None,
         )
-        excerpt = normalize_text(match.group(2))
+        # Strip the prefix only when it matches a publisher in this story's source list.
+        # Otherwise it may be normal prose such as "Who: ..." rather than attribution.
         if source:
+            excerpt = normalize_text(match.group(2))
             url = safe_url(source.get("url", ""))
             publisher = normalize_text(source.get("publisher", ""))
             if url and publisher:
