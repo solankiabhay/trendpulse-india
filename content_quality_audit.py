@@ -128,7 +128,7 @@ def audit_article(path: Path, now=None):
 
     return {
         "path": path.as_posix(),
-        "language": path.parts[0] if path.parts and path.parts[0] in {"en", "hi"} else "unknown",
+        "language": path.parent.parent.name if path.parent.parent.name in {"en", "hi"} else "unknown",
         "title": title,
         "quality_score": max(0, score),
         "context_word_count": len(words),
