@@ -746,10 +746,12 @@
       ],
       "summary_refresh_attempted_at": "2026-12-06T17:34:33.978417+00:00",
       "summary_refresh_version": 21,
-      "image_url": "",
-      "image_lookup_version": 1,
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_lookup_version": 2,
       "image_source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQm5UYVdfU1A1SkNsQ3V3d3VkREkzYXlVOVJVd0lEMF9GLVVjeEhKcndlNUNPNDdoUFJhRzVvTFNRSkN0NHp5UmRKbTJuNENqMGd2UTBJMnBRcExzTTVoaFNHd2dGREZ3Tnk1eENaSHdXY2p1OGQtcHJhWVB4SFRRenI3Um1iSi0tWFpWR3hRNlpUTjVvWDFyNTdpT1U?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
-      "image_credit": "Mashable"
+      "image_credit": "Mashable",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_path": "assets/news-images/f3be8e361f793954368f.png"
     },
     {
       "id": "en-399a677b5e",
@@ -4328,11 +4330,12 @@
       ],
       "summary_refresh_attempted_at": "2026-10-26T23:40:03.891607+00:00",
       "summary_refresh_version": 21,
-      "image_url": "",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
       "image_source": "https://www.bbc.com/sport/football/live/ck1wvl8w944yt",
       "image_credit": "BBC",
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-11-29T10:11:42.933543+00:00"
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_path": "assets/news-images/70d02c23030e0beae27a.jpg"
     },
     {
       "id": "en-0f429f0345",
@@ -9669,7 +9672,7 @@
       "image_search_title": "",
       "image_source": "https://www.wtatennis.com/news/4606011/eala-tops-sakkari-in-rain-impacted-semifinal-to-set-hong-kong-final-against-liu",
       "image_credit": "WTA Tennis",
-      "image_lookup_attempted_at": "2026-11-30T03:21:15.042853+00:00",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-08T21:56:54.359255+00:00",
       "summary_refresh_version": 21
@@ -9750,7 +9753,7 @@
       "image_search_title": "",
       "image_source": "https://www.bcci.tv/news/article/india-a-squad-for-acc-rising-stars-asia-cup-update",
       "image_credit": "BCCI",
-      "image_lookup_attempted_at": "2026-11-30T03:21:15.042853+00:00",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-11-08T21:56:54.359255+00:00",
       "summary_refresh_version": 21
@@ -20217,14 +20220,14 @@
           "publisher": "The Guardian"
         }
       ],
-      "image_url": "",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
       "image_lookup_version": 2,
-      "summary_refresh_attempted_at": "2026-12-05T08:24:20.654849+00:00",
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
       "summary_refresh_version": 21,
       "image_lookup_attempted_at": "2026-12-05T08:32:05.112202+00:00"
     },
@@ -27708,12 +27711,12 @@
       "slug": "stab-in-the-back-sellers-close-shops-on-etsy-in-key-christma-4c28cc9250",
       "url": "en/posts/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christma-4c28cc9250.html",
       "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-      "summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train modelsArtists and makers are closing their shops on Etsy even though it means…",
-      "source_summary": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train modelsArtists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train models.The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new policy.",
+      "summary": "The Guardian: It is not the first furore that Etsy – which sold $2.6bn-worth (£2bn) of goods in the three months to 30 September – has faced over new tech, with the site previously criticised for…",
+      "source_summary": "The Guardian: It is not the first furore that Etsy – which sold $2.6bn-worth (£2bn) of goods in the three months to 30 September – has faced over new tech, with the site previously criticised for being flooded with AI content, counterfeits and cheap Chinese sellers. This…\n\nLondon School of Business and Research (LSBR): A significant number of sellers on the online marketplace Etsy have announced they will cease trading during the crucial Christmas shopping season. This collective action is a direct protest against the platform’s newly introduced artificial intelligence policies, which many creators view as a betrayal of…\n\nFortune: Millard isn’t coming back, and he’s not alone in walking away. Other artists and creators have taken to social media to voice their frustration with the new terms or announce their departures. Cognitive Surplus, for example, a small business selling science-inspired stationery and gifts, announced…",
       "article_body": "The Guardian: “It is not the first furore that Etsy – which sold $2.6bn-worth (£2bn) of goods in the three months to 30 September – has faced…”\n\nThe Guardian (additional detail): “This led to Etsy updating its policies in October with stipulations including that listings must include “at least one unedited photo of the actual item…”\n\nLondon School of Business and Research (LSBR): “A significant number of sellers on the online marketplace Etsy have announced they will cease trading during the crucial Christmas shopping season.”\n\nLondon School of Business and Research (LSBR) (additional detail): “This collective action is a direct protest against the platform’s newly introduced artificial intelligence policies, which many creators view as a betrayal of the site’s…”\n\nFortune: “Millard isn’t coming back, and he’s not alone in walking away.”\n\nFortune (additional detail): “Other artists and creators have taken to social media to voice their frustration with the new terms or announce their departures.”",
       "category": "world",
       "published_at": "2026-12-06T16:10:00+00:00",
-      "generated_at": "2026-12-06T16:22:06.475601+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": "etsy ai policy",
       "score": 84.89,
@@ -27750,7 +27753,9 @@
       "image_source": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T16:23:58.332020+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-0de74bc252",
@@ -28189,11 +28194,11 @@
       "url": "en/posts/king-charles-and-queen-camilla-reveal-2026-christmas-card-100556880e.html",
       "title": "King Charles and Queen Camilla reveal 2026 Christmas card",
       "summary": "ABC News - Breaking News, Latest News and Videos: King Charles III and Queen Camilla are marking the holiday season with the release of their 2026 Christmas card, featuring a photograph taken during…",
-      "source_summary": "ABC News - Breaking News, Latest News and Videos: King Charles III and Queen Camilla are marking the holiday season with the release of their 2026 Christmas card, featuring a photograph taken during this year's Trooping the Colour celebrations.\n\nThe Telegraph: The King and Queen have chosen a photograph taken at Trooping the Colour as their Christmas card image.\n\nBBC: King Charles III and Queen Camilla have chosen a photograph taken during Trooping the Colour for their 2026 Christmas card.",
-      "article_body": "ABC News - Breaking News, Latest News and Videos: “King Charles III and Queen Camilla are marking the holiday season with the release of their 2026 Christmas card, featuring a photograph taken during this…”\n\nABC News - Breaking News, Latest News and Videos (additional detail): “King Charles III and Queen Camilla unveil their 2026 Christmas card, featuring a photograph of the royal couple at Trooping the Colour in June.”\n\nThe Telegraph: “The King and Queen have chosen a photograph taken at Trooping the Colour as their Christmas card image.”\n\nThe Telegraph (additional detail): “The Christmas card breaks the pattern of the previous couple of years, because the King and Queen have used a formal picture.”\n\nBBC: “King Charles III and Queen Camilla have chosen a photograph taken during Trooping the Colour for their 2026 Christmas card.”\n\nBBC (additional detail): “The King and Queen's 2024 Christmas card featured an image of them smiling in the garden of Buckingham Palace, as Charles returned to public duties…”",
+      "source_summary": "ABC News - Breaking News, Latest News and Videos: King Charles III and Queen Camilla are marking the holiday season with the release of their 2026 Christmas card, featuring a photograph taken during this year's Trooping the Colour celebrations.\n\nBBC: King Charles III and Queen Camilla have chosen a photograph taken during Trooping the Colour for their 2026 Christmas card.",
+      "article_body": "ABC News - Breaking News, Latest News and Videos: “King Charles III and Queen Camilla are marking the holiday season with the release of their 2026 Christmas card, featuring a photograph taken during this…”\n\nABC News - Breaking News, Latest News and Videos (additional detail): “King Charles III and Queen Camilla unveil their 2026 Christmas card, featuring a photograph of the royal couple at Trooping the Colour in June.”\n\nBBC: “King Charles III and Queen Camilla have chosen a photograph taken during Trooping the Colour for their 2026 Christmas card.”\n\nBBC (additional detail): “The King and Queen's 2024 Christmas card featured an image of them smiling in the garden of Buckingham Palace, as Charles returned to public duties…”",
       "category": "trending",
       "published_at": "2026-12-06T16:10:00+00:00",
-      "generated_at": "2026-12-06T16:30:34.784718+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": "queen",
       "score": 89.81,
@@ -28229,7 +28234,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T16:32:33.737169+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/fa4a071471c3b6429e39.jpg"
+      "image_path": "assets/news-images/fa4a071471c3b6429e39.jpg",
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-b255455820",
@@ -28634,11 +28641,11 @@
       "url": "en/posts/denzel-dumfries-deeply-unhappy-and-approaches-real-madrid-hi-96dade7f43.html",
       "title": "Denzel Dumfries deeply unhappy and approaches Real Madrid hierarchy",
       "summary": "Goal.com: Denzel Dumfries' move to Real Madrid has been far from a success. The 82-cap Netherlands international is spending more and more time on the bench, and it's taking its toll.\n\nNewsBreak…",
-      "source_summary": "Goal.com: Denzel Dumfries' move to Real Madrid has been far from a success. The 82-cap Netherlands international is spending more and more time on the bench, and it's taking its toll.\n\nNewsBreak: Local News & Alerts: Real Madrid right-back Trent Alexander-Arnold Trent Alexander-Arnold was one of the world’s best right-backs during his time at Liverpool , but at Real Madrid, he has been a pale shadow of his former self. Alexander-Arnold came through the Liverpool youth system to establish himself in…",
-      "article_body": "Goal.com: “Denzel Dumfries' move to Real Madrid has been far from a success.”\n\nGoal.com (additional detail): “The 82-cap Netherlands international is spending more and more time on the bench, and it's taking its toll.”\n\nNewsBreak: Local News & Alerts: “Real Madrid right-back Trent Alexander-Arnold Trent Alexander-Arnold was one of the world’s best right-backs during his time at Liverpool , but at Real Madrid, he…”\n\nNewsBreak: Local News & Alerts (additional detail): “Alexander-Arnold came through the Liverpool youth system to establish himself in the Merseyside club’s first team.”",
+      "source_summary": "Goal.com: Denzel Dumfries' move to Real Madrid has been far from a success. The 82-cap Netherlands international is spending more and more time on the bench, and it's taking its toll.\n\nNewsBreak: Local News & Alerts: Real Madrid right-back Trent Alexander-Arnold Trent Alexander-Arnold was one of the world’s best right-backs during his time at Liverpool , but at Real Madrid, he has been a pale shadow of his former self. Alexander-Arnold came through the Liverpool youth system to establish himself in…\n\nشبكة تواصل الإخبارية: Against Real Sociedad, José Mourinho is without English midfielder Jude Bellingham after his dismissal for a second booking late in the last game. The referee showed him a second yellow card for simulation after initially awarding a penalty, then overturning it following VAR intervention.",
+      "article_body": "Goal.com: “Denzel Dumfries' move to Real Madrid has been far from a success.”\n\nGoal.com (additional detail): “The 82-cap Netherlands international is spending more and more time on the bench, and it's taking its toll.”\n\nNewsBreak: Local News & Alerts: “Real Madrid right-back Trent Alexander-Arnold Trent Alexander-Arnold was one of the world’s best right-backs during his time at Liverpool , but at Real Madrid, he…”\n\nNewsBreak: Local News & Alerts (additional detail): “Alexander-Arnold came through the Liverpool youth system to establish himself in the Merseyside club’s first team.”\n\nشبكة تواصل الإخبارية: “Against Real Sociedad, José Mourinho is without English midfielder Jude Bellingham after his dismissal for a second booking late in the last game.”\n\nشبكة تواصل الإخبارية (additional detail): “The referee showed him a second yellow card for simulation after initially awarding a penalty, then overturning it following VAR intervention.”",
       "category": "trending",
       "published_at": "2026-12-06T17:00:00+00:00",
-      "generated_at": "2026-12-06T17:34:33.978417+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": "denzel dumfries",
       "score": 89.68,
@@ -28674,7 +28681,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/5269d342249401839a29.jpg"
+      "image_path": "assets/news-images/5269d342249401839a29.jpg",
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-2046a0a61d",
@@ -28825,12 +28834,12 @@
       "slug": "israels-eisenkot-announces-he-can-form-government-and-oust-n-ddfda46cb9",
       "url": "en/posts/israels-eisenkot-announces-he-can-form-government-and-oust-n-ddfda46cb9.html",
       "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
-      "summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin…",
-      "source_summary": "Confidence vote expected within days to determine whether opposition leader can unseat current PM Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu, which he will put to a vote in the Knesset this week.If it passes, the former head of Israel’s military will become its 15th prime minister, taking leadership of a country mired in a multi-front war, riven by deep domestic divisions, isolated internationally and of committing genocide in Gaza.",
-      "article_body": "The Guardian: “Those parties have pledged a “safety net” of support to Eisenkot’s bid to unseat Netanyahu, but after a racist election campaign, and amid a climate…”\n\nThe Guardian (additional detail): “Gadi Eisenkot announced late on Sunday that he has formed an “emergency government” to oust Benjamin Netanyahu , which he will put to a vote…”",
+      "summary": "The Guardian: Those parties have pledged a “safety net” of support for Eisenkot’s attempt to unseat Netanyahu, but after a racist election campaign, and amid a climate of extreme incitement against…",
+      "source_summary": "The Guardian: Those parties have pledged a “safety net” of support for Eisenkot’s attempt to unseat Netanyahu, but after a racist election campaign, and amid a climate of extreme incitement against Palestinian citizens of Israel , several Jewish Israeli politicians have ruled out forming a government that…",
+      "article_body": "The Guardian: “Those parties have pledged a “safety net” of support for Eisenkot’s attempt to unseat Netanyahu, but after a racist election campaign, and amid a climate…”\n\nThe Guardian (additional detail): “If Eisenkot is able to form a minority government, he is unlikely to get much of a honeymoon from Washington or other allies, however relieved…”",
       "category": "world",
       "published_at": "2026-12-06T20:27:00+00:00",
-      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 93.25,
@@ -28879,7 +28888,9 @@
       "image_source": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-3bcd754b02",
@@ -28948,12 +28959,12 @@
       "slug": "wall-streets-opening-bell-sounds-a-different-tune-as-23-hour-c0567461db",
       "url": "en/posts/wall-streets-opening-bell-sounds-a-different-tune-as-23-hour-c0567461db.html",
       "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
-      "summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on…",
-      "source_summary": "Move prompted by popularity of global retail trading apps and 24-hour dealing in assets such as crypto and FXThe ringing of the opening and closing bell has marked the start and end of trading on Wall Street . But those chimes will become less significant as the US stock market embraces round-the-clock trading.From Sunday night, trading in US equities is being expanded to 23 hours a day, five days a week. Rather than trading starting and stopping each day, the US markets will operate from 9pm ET on Sunday (2am GMT Monday) until 8pm ET on Friday.Overnight: 9pm to 4amETPremarket: 4am to 9:30amRegular trading: 9:30am to 4pmAfter-hours: 4pm to 8pm",
+      "summary": "The Guardian: The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years . But those chimes will become less significant as the US…",
+      "source_summary": "The Guardian: The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years . But those chimes will become less significant as the US stock market embraces round-the-clock trading.\n\nnyse.com: In the Exchange’s early years, stock trading continued on an informal basis in nearby coffeehouses where merchants typically gathered. By 1817, the stock market was active enough to encourage the brokers to create a formal organization. A constitution was adopted on March 8, 1817, creating…",
       "article_body": "The Guardian: “The ringing of the opening and closing bell has marked the start and end of trading on Wall Street for more than 100 years .”\n\nThe Guardian (additional detail): “But those chimes will become less significant as the US stock market embraces round-the-clock trading.”\n\nnyse.com: “In the Exchange’s early years, stock trading continued on an informal basis in nearby coffeehouses where merchants typically gathered.”\n\nnyse.com (additional detail): “By 1817, the stock market was active enough to encourage the brokers to create a formal organization.”",
       "category": "world",
       "published_at": "2026-12-06T18:35:00+00:00",
-      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 92.21,
@@ -29007,7 +29018,9 @@
       "image_source": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-556d4e06c4",
@@ -29015,12 +29028,12 @@
       "slug": "the-guardian-view-on-englands-housebuilding-crisis-an-opport-556d4e06c4",
       "url": "en/posts/the-guardian-view-on-englands-housebuilding-crisis-an-opport-556d4e06c4.html",
       "title": "The Guardian view on England’s housebuilding crisis: an opportunity to rethink how homes are provided | Editorial",
-      "summary": "England’s speculative development model guarantees an undersupply of unaffordable homes. More imaginative solutions are availableVistry, one of Britain’s largest housebuilders, on a housing recovery…",
-      "source_summary": "England’s speculative development model guarantees an undersupply of unaffordable homes. More imaginative solutions are availableVistry, one of Britain’s largest housebuilders, on a housing recovery and land sales to help pay down its debts. Instead, it announced plans to raise £500m from shareholders last week and warned of a bigger pre-tax loss than forecast. Its shares crashed 75% in a day. A developer can sit on land in a country like England desperately short of housing and still struggle to turn it into cash. Higher borrowing and building costs squeeze firms when house prices stall. Berkeley’s shares after it warned of lower selling prices. Labour’s housing targets depend on companies that can build less when margins shrink. England needs a way to keep building homes even in a downturn.The heart of the issue is that developers bid for land that is to account for prospective planning approval. This has driven up the cost of land, which from 1995 to 2016, and has deterred the creation of genuinely affordable homes. Developers only build when they can guarantee a significant return, so they drip-feed homes into the market to keep prices high and hoard land to prevent competition. One suggested housebuilders were sitting on more than a million plots of usable land. With England’s Land Registry still behind a , there is no precise figure for how much is being deliberately held back.",
+      "summary": "The Guardian: As households shrink, more large homes are likely to come on the market. Councils could turn them into flats for social rent, cutting the £2.8bn annual bill for temporary accommodation…",
+      "source_summary": "The Guardian: As households shrink, more large homes are likely to come on the market. Councils could turn them into flats for social rent, cutting the £2.8bn annual bill for temporary accommodation and reducing the housing benefit paid to private landlords. The housebuilding crisis is merely the…\n\nons.gov.uk: “Since 1995 the value of land has increased more than fivefold, making it our most valuable asset. At £5 trillion, it accounts for just over half of the total net worth of the UK at end-2016. At over £800 billion, the rise in the nation’s…",
       "article_body": "The Guardian: “As households shrink, more large homes are likely to come on the market.”\n\nThe Guardian (additional detail): “Councils could turn them into flats for social rent, cutting the £2.8bn annual bill for temporary accommodation and reducing the housing benefit paid to private…”\n\nons.gov.uk: “Since 1995 the value of land has increased more than fivefold, making it our most valuable asset.”\n\nons.gov.uk (additional detail): “At £5 trillion, it accounts for just over half of the total net worth of the UK at end-2016.”",
       "category": "business",
       "published_at": "2026-12-06T17:25:00+00:00",
-      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 91.56,
@@ -29058,7 +29071,9 @@
       "image_source": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-englands-housebuilding-crisis-an-opportunity-to-rethink-how-homes-are-provided",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-31313fde80",
@@ -29066,12 +29081,12 @@
       "slug": "sydney-auction-clearance-rate-remains-at-six-year-low-before-31313fde80",
       "url": "en/posts/sydney-auction-clearance-rate-remains-at-six-year-low-before-31313fde80.html",
       "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
-      "summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality dataGet our , or For a second week running, Sydney’s auctions…",
-      "source_summary": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality dataGet our , or For a second week running, Sydney’s auctions have recorded their worst results since the Covid pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday.Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to property data firm Cotality.",
-      "article_body": "",
+      "summary": "The Guardian: Melbourne recorded an early clearance rate of 50.4%, lifting the national average. It has recorded higher rates than Sydney for most of 2026, even though sellers are now required to…",
+      "source_summary": "The Guardian: Melbourne recorded an early clearance rate of 50.4%, lifting the national average. It has recorded higher rates than Sydney for most of 2026, even though sellers are now required to disclose their reserve price, a measure introduced by the former state government in a bid…",
+      "article_body": "The Guardian: “Melbourne recorded an early clearance rate of 50.4%, lifting the national average.”\n\nThe Guardian (additional detail): “It has recorded higher rates than Sydney for most of 2026, even though sellers are now required to disclose their reserve price, a measure introduced…”",
       "category": "world",
       "published_at": "2026-12-06T14:00:59+00:00",
-      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 89.67,
@@ -29120,7 +29135,9 @@
       "image_source": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-24254cedd5",
@@ -29128,12 +29145,12 @@
       "slug": "southern-california-beaches-close-after-storm-related-sewage-24254cedd5",
       "url": "en/posts/southern-california-beaches-close-after-storm-related-sewage-24254cedd5.html",
       "title": "Southern California beaches close after storm-related sewage spills into ocean",
-      "summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfersSeveral beaches in Los Angeles and Ventura are scheduled to be closed until Monday after…",
-      "source_summary": "Closure affects beaches in Los Angeles and Ventura as discharge poses health risks to swimmers and surfersSeveral beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California.The Los Angeles county department of public health and the county of Ventura on Thursday and Friday warning beach visitors to avoid the coastal strip extending from the Ventura county line down to Las Tunas State Beach.",
-      "article_body": "",
+      "summary": "The Guardian: Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers…",
+      "source_summary": "The Guardian: Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers in southern California .\n\nrma.venturacounty.gov: Rainfall Advisory A Rainfall Advisory is issued if rainfall is significant enough to result in runoff which can flow into storm drains, channels, creeks, and rivers that empty onto the beaches of Ventura County. In general, 0.2 inches (2 tenths of an inch) of rainfall…\n\npublichealth.lacounty.gov: The Los Angeles County Department of Public Health has issued a new ocean water closure for the following area due to a release of approximately 4.79 million gallons of combined partially treated wastewater and stormwater from the Tapia Water Reclamation Facility in Calabasas . The…",
+      "article_body": "The Guardian: “Several beaches in Los Angeles and Ventura are scheduled to be closed until Monday after millions of gallons of sewage and storm runoff were discharged…”\n\nThe Guardian (additional detail): “According to the statement, the Tapia Water Reclamation Facility in Calabasas discharged about 4.79m gallons of wastewater and stormwater into Malibu Lagoon.”\n\nrma.venturacounty.gov: “Rainfall Advisory A Rainfall Advisory is issued if rainfall is significant enough to result in runoff which can flow into storm drains, channels, creeks, and…”\n\nrma.venturacounty.gov (additional detail): “In general, 0.2 inches (2 tenths of an inch) of rainfall may be enough to create significant runoff conditions.”\n\npublichealth.lacounty.gov: “The Los Angeles County Department of Public Health has issued a new ocean water closure for the following area due to a release of approximately…”\n\npublichealth.lacounty.gov (additional detail): “The release discharged to Malibu Lagoon and impacts beaches from El Matador Beach to Las Tunas Beach in Malibu.”",
       "category": "world",
       "published_at": "2026-12-06T20:00:04+00:00",
-      "generated_at": "2026-12-06T21:48:29.085005+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 83.0,
@@ -29168,7 +29185,9 @@
       "image_license": "Public domain",
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/44fb9e2d3fb9cedf1c5b.jpg"
+      "image_path": "assets/news-images/44fb9e2d3fb9cedf1c5b.jpg",
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-05607215f6",
@@ -29217,7 +29236,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/f741f44f286e39d06e92.jpg"
+      "image_path": "assets/news-images/f741f44f286e39d06e92.jpg",
+      "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-fee2bd2a3f",
@@ -29267,6 +29288,452 @@
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/cfea630f7d0b5d09cbce.jpg"
+    },
+    {
+      "id": "en-74b3ae7e49",
+      "lang": "en",
+      "slug": "incorrect-targeting-us-says-f-16-jet-went-down-near-hormuz-a-74b3ae7e49",
+      "url": "en/posts/incorrect-targeting-us-says-f-16-jet-went-down-near-hormuz-a-74b3ae7e49.html",
+      "title": "'Incorrect targeting': US says F-16 jet went down near Hormuz after being hit by another American aircraf",
+      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forcesUS military said that an F-16 fighter jet went down near the strait of Hormuz last week due to…",
+      "source_summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forcesUS military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.US Central Command (Centcom) on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an emergency ejection. A full investigation was still underway, according to the post.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T23:19:00+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.74,
+      "market": "IN",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "'Incorrect targeting': US says F-16 jet went down near Hormuz after being hit by another American aircraf",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOR0gzYVNjb2pRcVJPYVZJU01JM1F2OC1mY25lTFBhSHp2NF9qbzkzZWpPRVlEd3hNZ1hIUllENTIwSmk0MG96TTA0YWw3cmZzazJkcnI1UUo1c0VENjluUnQtbU1kUVMyTloxWE9TMHl5TjIxdnhLZzZzN0k2TjFEYkhLOFRyQTJYN2M1NDVVSTR4bkxnZ3lUODR5Uy04bTBwbVE5OE9LajRhSE9VM2xGaUlTMUNrcGhKY2NPSnRwTERFcll5SW8tYm5rUUhNVkJnSzVDeXJoWnFPZ3FERm5OYTlMdWItcVYtdVgzMk1obFBidE5meUJab2pQQzcwdmtBMkZpMNIBigJBVV95cUxNYjN0SFc5VUFLSm01TnRHSVppa09INVJSQ05tdmxyZzByaHpwSi1kR1JrMlZhYkdTV2xEN1BzcWg1X1l6OG02YzZsYkg3aG5ycW5JT3VtUlZJZjlhTjJ6d0pPYmYyc1I2OW1aYkZ6QnlISVBqUEFkcUxqdkNsR2FIWGlEQXF0bGpKSlZFOVpIMS1jTldCZ1dweFQ3c0wycGhUWFZqWWR3R2wyMFR5UjB4Q19SbEdTcjAtYm1Oa1FSRjJlNDRpVlZ1V055S29wZXhVOTN3b0tlUlg4YUVSVDgtel9LUEJwanlvU0NRV1ZyLXJ0MnNWRVVUY3NJbVU3LVdyaTloQk1NVUxpUQ?oc=5",
+          "publisher": "The Times of India",
+          "feed_timestamp": "2026-12-06T21:19:00+00:00"
+        },
+        {
+          "title": "US fighter jet downed near Hormuz was friendly fire incident",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
+          "publisher": "WSJ"
+        },
+        {
+          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "F-16 crashed in West Asia after ‘incorrect targeting’ by another U.S. aircraft, military says",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeFV3MU1SanQ3bkpqd1ZDOTBWM3Q0a2JXT3N6eTYzV3I5TXRmLUViWk5RRjdaZm5XbGVMZ0FJMzVZeXdZXzhHWUp6akdzWlRGLWtWQllEWE9wek9xclgzV0VoWjg5a2ZfN0daTlJ3X3hNUnFMLTF4ZzFYVWhNQV9iSnJhYklFRUVDR3hhZG5GaURib3U0S1lIUEw4Nkt0OS1hOGdfWlRwVnR0cVpNTGprcmM0U2xIY0JyNjFjRUc4MUhnZ1FNQ3dMWmZvUklvRVA1djg1TzFUYmxfbUR2TG5RakNIV0I0dE3SAe4BQVVfeXFMTTZNNDROd0xzUTNNOWlUM1ZJLVluS1hPTVNIdlF2SVlhMEEwY2dWTHZ6cWNPRE9YV0I3NUtsZ3hNbndRWWtRczhqTVktUHN6OXdrQXNUUFB0V3dLVnZFdmdXckNlMjQwWW5BaXFSS3NKOXBtSUVRZ09sSHNTS1pMVFd2OHlCcGNBYnpydk5uNkNQWVVYX09GZXBuQzVYUGgxeHc3cjUyTFRqTF9sTzd4M2pBTjVkTzU1akFnVU1KWVI1VHhxdmFqa0lWMWJ1Rk1mZjQzM2VIc3J4ZkhWa2w2REJ2eXR6XzNwV1VOQ1NWQQ?oc=5",
+          "publisher": "The Hindu"
+        },
+        {
+          "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T23:12:36+00:00"
+        },
+        {
+          "title": "F-16 went down after 'incorrect targeting' by another US aircraft",
+          "url": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
+          "publisher": "Sky News",
+          "feed_timestamp": "2026-12-06T20:47:00+00:00"
+        },
+        {
+          "title": "F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says",
+          "url": "https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370?cmp=rss",
+          "publisher": "CBC News",
+          "feed_timestamp": "2026-12-06T21:22:22+00:00"
+        }
+      ],
+      "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-f-16-fighter-jet-iran_7426635.jpg?20261206213550=",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/c262b98c2f9db97d0b03.jpg"
+    },
+    {
+      "id": "en-8b81f15a8f",
+      "lang": "en",
+      "slug": "kevin-godley-10cc-drummer-singer-songwriter-and-music-video-8b81f15a8f",
+      "url": "en/posts/kevin-godley-10cc-drummer-singer-songwriter-and-music-video-8b81f15a8f.html",
+      "title": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+      "summary": "Godley was part of rock band 10cc and directed music videos for artists including the Beatles, Duran Duran, the Police and Elton John alongside his creative partner Lol CremeKevin Godley, the…",
+      "source_summary": "Godley was part of rock band 10cc and directed music videos for artists including the Beatles, Duran Duran, the Police and Elton John alongside his creative partner Lol CremeKevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love and Dreadlock Holiday, has died aged 81.His death was announced by his long-term friend and publicist Lynne Franks, who wrote online: “The saddest news today from his wife Sue, that my dear friend of 50 years, the talented Kevin Godley, brilliant filmmaker, songwriter and of course member of 10cc, left us this weekend .... I am so saddened as will be all our friends from those extraordinary creative days of the eighties. The nicest guy.” No cause of death was given.",
+      "article_body": "The Guardian: “Kevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love and Dreadlock Holiday…”\n\nThe Guardian (additional detail): “The nicest guy.” No cause of death was given.”",
+      "category": "world",
+      "published_at": "2026-12-07T02:44:00+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.64,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+          "url": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-07T01:30:55+00:00"
+        },
+        {
+          "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2NDRJamRjRF82dGJuNktwVEl4NHRRTU5tX3BQcHJOUWQ3WmRMaGRCOE02T2tfR3otYzZjcnBLQ2NjSktVX0FsY3dvVlczQTF2SkpJQmRCdll1d2JGQkE?oc=5",
+          "publisher": "BBC",
+          "feed_timestamp": "2026-12-06T21:45:56+00:00"
+        },
+        {
+          "title": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUMzdjl2c0hudGhnUWI0MFdveWNlUmY2ck50b1BKUFhMTm93SlNSa05ZTVVmcFVMcmxZTEVkMHlCS0pGOFE4anFlYzhTX2w1Yzk0VnhNcWs3YzktRGhGSUpHbWVuWXRkYk1oMk1qb0kxYmVPMll1Q2dLVE5YLU5JUjZkMGpzNTVsYXd1M2pjMWEtLWRUdi1jVkJYd0lDZ0ZBLXE1Qw?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Kevin Godley obituary: 10cc co-founder who shaped the look of 1980s pop",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2dXaXhlbkZwMlVKZDdjVmxyWXhFNmRCODBuVm1zSVJOdkZHZ0Vrd0Qxck1fWjkybUpFRm1FcE5IMU8tZjlndWNwaHEwckZ1c0dkRjZWdlRrVHFpeDloSDcxOFNpenNmUEF4N1BFd0JQeUpwRXhrVTZjbjNabVlpdk92SXEwYXZkRmx4Y2pxT3B2UktzX21RWHllZUlMRDBnN3NRRlRKQjQybVl5bmZyZ3hhN1JmemJndDhMcllHNWFZUDEwSEE?oc=5",
+          "publisher": "The Times"
+        },
+        {
+          "title": "10cc frontman Kevin Godley dies aged 81",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzV5MExPZF9PanFoR0dwNVhNX2pTc1Z5al9XUlpDYmtDaVdneC1QUTJsN19IQ1RJUTVIZEVXSXVPTlJmRExxQ3hhTTRmYXN4bzdlMF9ZSXdQbTZ0Tk1wLWxvS1NkVGhyVVJSSjAtV3V0UTVkczNpb2g0RmdjREZ3cW1sdmJyXzRlX3p1VE1ReXo?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nSVBmM0xDamdEZ3E3Z1dQTG5sZ3M5Yy1haGFCS0ZicGpJOFpLQjBpWXVGZ0p3WTd1Z3FldmFkQzhFaHo2TnZYcm1EQXo2QWF6eE9NNmF6Y2JNd1k?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Ex-10cc/Godley & Creme man Kevin Godley dead at 81",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaHlzSWVaeHpGN0dfazdFT0EzRUxZOEhSd0FtYnprQXVYbWFHVTNsMWRVeDB6Q21Pc3lCaE85aEQ3cDQ4eWZ3OGVVUUQ5a0YzX1otQXRvMlA4X3NkcUVzY3hRRmhXNE0tVWxLTlBqMXZjUU5KMlY4bmhIYnkyWnhHWjZDNWl5am43Z2F2QzhYUUZZdlhtLUEtbzdR?oc=5",
+          "publisher": "Louder"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/647c185effbbb8af9887ecfdcc4708ae93e61c65/304_0_2841_2272/master/2841.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=160bc8a065ed5d7b3ae38628d2d17ad1",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-c4694f6b97",
+      "lang": "en",
+      "slug": "tornado-injures-at-least-25-in-arkansas-as-severe-storm-move-c4694f6b97",
+      "url": "en/posts/tornado-injures-at-least-25-in-arkansas-as-severe-storm-move-c4694f6b97.html",
+      "title": "Tornado injures at least 25 in Arkansas as severe storm moves across South",
+      "summary": "Overall, there is an enhanced risk of severe thunderstorms over parts of the Tennessee Valley and the Southeast as a storm system pushes south.\n\nGlobal News: A strong tornado whipped through a small…",
+      "source_summary": "Overall, there is an enhanced risk of severe thunderstorms over parts of the Tennessee Valley and the Southeast as a storm system pushes south.\n\nGlobal News: A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured. The twister was part of an outbreak from a large storm system moving across the Plains and…",
+      "article_body": "Global News: “A strong tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two…”\n\nGlobal News (additional detail): “The twister was part of an outbreak from a large storm system moving across the Plains and the U.S.”",
+      "category": "world",
+      "published_at": "2026-12-06T23:59:00+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.11,
+      "market": "CA",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Tornado injures at least 25 in Arkansas as severe storm moves across South",
+          "url": "https://globalnews.ca/news/12181127/tornadoes-arkansas-louisiana-mississippi/",
+          "publisher": "Global News",
+          "feed_timestamp": "2026-12-06T17:03:07+00:00"
+        },
+        {
+          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB?oc=5",
+          "publisher": "AP News",
+          "feed_timestamp": "2026-12-06T23:59:00+00:00"
+        },
+        {
+          "title": "See it: State of emergency declared as tornado outbreak leaves dozens injured, Arkansas community in ruins",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQncxd0FBOVVTM3VuMXBURnNydVJhMEM2RE11QzJuN0xMMlVrdWREM1hLeVFwZnBsNklkOS1pb1hadHdJQ2FoMlNMaFl5QXdwX3NqT3NsWkdJVy01SXlMdHF5c0xzSVVaVDBGRy01NWkwaG1lOXNkWHJUTzVfWUNxaFVMTUFpeEtMaWVKZ3BDRDRrb1BYakhydFIzQkVMREhueDJqS05IU3hheUnSAbABQVVfeXFMTS1yWFBqMnVXMHlLZ2lKWVVKbDNhTE5TZVg3RW5rOHUtdXpjeGV4VTMyeTBjdzdST0pMOFdsNXJRMU5Vemc5Q2lJOVFwQzRpVVlHOUxHcDh6YXhEM1Y0bi1qT2paMTU2QlN4TmEtRW5aRm9aS0hfcmJ5UkNNcThkY0RKNlVQMVo1VW0zSWt5T3labHUyU3NmVzQzbnRELXRnX2NsendSa0ZOUjE2M05PRHQ?oc=5",
+          "publisher": "FOX Weather"
+        },
+        {
+          "title": "Dozens injured as tornado hits Arkansas",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDhjaWt0amZzZ3BRY1k5dEJ5ZkN4RWF5blVUODhlNlJEM2RycXBtenM4YVZHSk5JVHowbE9Bd3Q2WWpxTEtLRmo1bzZkUTJFUGdYN2RaZFhPZGtSMXVKRkdkLWktMmIxQVMtU3pXQ0hjVmVxNTBmd216WE9wZFR3dWw4aXZCYllyaUNaRU45M0VoaFR1SnFVektRSV9DaGxiUnNhSkFaVkw?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "Tornado in Siloam Springs causes 'significant' damage | Live updates",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSTBjNmN6MFpLVFN1bWVCbTBzNFc1Nm1uQk1IZ0tQdkdnbnBFRWs0bF9pc1pGM3BoakdqMi1IZ25ha04tbkJTc2xnSmoxZ0FjbWwyOUZodDV1V0l3YU1Lc2QtRmhxQ3pBRVhzRGowMlFORVZmUVBvcWdaeVNabVBrTnB3VXVjZF9NYmZYWUpodTZac0ZFdDhtSGJSV0taNlV2bW5kLUx4b0dMWGl3clhsUHUyLWZaU2p3NU8ydEp2M1d2bi1pb1MzVUdBODlMa19kMFh3?oc=5",
+          "publisher": "5newsonline.com"
+        },
+        {
+          "title": "Tornadoes Strike the South, Injuring Dozens in an Arkansas City",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnZvdWdzWFZTQk9KbGVWb05RR2ZIbHVjWFFpUld3VURUVDVMR1g2dUlvZ1l1OEhCVjk3Vy0yRUlJdkFJRk9TbWhwN293TGN4aGlxV1hxUFVFNEFCY0dkcjNlZXVTY0JiSHVGU0U0OVdwWjV4d2JQYkNQQ2lIaGJoSDlPNmlwbWFaVUJhaWZwOA?oc=5",
+          "publisher": "The New York Times"
+        }
+      ],
+      "image_url": "https://globalnews.ca/wp-content/uploads/2026/12/southern-weather.jpg?quality=65&strip=all&w=720&h=480&crop=1",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/fe05c5b9961ed8feba5a.jpg"
+    },
+    {
+      "id": "en-596f530cec",
+      "lang": "en",
+      "slug": "nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-596f530cec",
+      "url": "en/posts/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-596f530cec.html",
+      "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+      "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sackHospitals with the worst levels of are to be named and shamed in league tables…",
+      "source_summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sackHospitals with the worst levels of are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month.Corridor care will be included as a key measure of performance for the first time in the history of the health service, alongside traditional targets such as A&E and cancer-care waits, as part of a series of measures designed by ministers to tackle the crisis.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T23:45:00+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.98,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+          "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T22:30:06+00:00"
+        },
+        {
+          "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZjNiTElTUURNU1k1cEpoNkMxN183Z0NuWjU0aEZLcHJ3RjJvQk5hekR5MkxyQzR3QUFMSTdXRkltTEhHWWpNMFN4Q2JJOFJmMGRqUXhKT0lKSU56aEJpN2dGWVZTN3B1OGk4NkREdWZ5MzVJaUw0Y2lmQWF6MnBscWZpbThkRWxlLTQ4ZXJBanNnbmNKYWFDdU5JNHNqYkM3ZkpGM2hmbjFqbzFlMGpkTndJQ0Uwd0lvbFZ3RGNCTVdDenNjU3hyY083YXU?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T23:45:00+00:00"
+        },
+        {
+          "title": "Yvette Cooper secretly visits hospitals to expose corridor care",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVV9uQWFkdkgwRjV1eTlTRWRVUDFYMFk2MURvQTdCdU01Vm1hUzBNajJ0YjdONGtGV09jeUJWbVZoU1JDdy1pWGVrOHJTMnk5bF80VW9yY1phZ3JldHhnZm95X2xfanJpbGlKQm9SdmdiU3VfOTA4S0pab0NVSE9rTGhLT0FlLXhQdGNTTGNCTTRGTnVpQUlCUmdZaGdNaVdXczMyWVktOFJCQW9CUDZXQ1gxR0VySzdBemc?oc=5",
+          "publisher": "The Times"
+        },
+        {
+          "title": "Hospitals given deadline to end corridor care after ITV News investigation | ITV News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE9QajBlUHRjMm5NY2VuRjZZbkhhTXlFM1lRbmRsMGZXWkVtWldNMVNCUHg4VFhsRElISkw0VURxVWJPR1diVnhsSlZ0MEowZUg2aEhPd0VmT1pXTXVXMlF5R1dXaGNGMGdPZUZtb0ZualpZeUx4ekYtMTZFODQ5emZ1TTRZeVdYcXM5dE9tUEtpaHM5WWdKVTFVX0ppRUI2c1Q3Y1REOTVHdUFicHRr?oc=5",
+          "publisher": "ITVX"
+        },
+        {
+          "title": "'Everyone's mum deserves better,' the harrowing tale which shows the stark reality of dying in hospital",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YcDNSWkVNc1Q3dVYtNVg5elBLaHMzTW02eWxjYmF2YTNjcElpOU10MnpSd3hFcGdrMXRrcTZCMWlHTXV2NjRKTlFXUk1pdjhQMWRyRy1na3hnMUkwSU5tVmNDR18xNEdLc3MwSTc0VS11OEVsNHFPZGNUR0dSUGfSAYQBQVVfeXFMT1J6d3c0SmxMSzNPZG1xdmZqNENPTUFIMEgxalc4QTVnYU9Fb1B4WnhOUklxMU5MZ2hNZ1VxWmtSMTIxS3VQanlaYjVROWxkNDRjNlAxelZvLXZVbmdtNW1ocFZKbVlqOGI4XzVzLUozbW9rRUxydzk0Z1dCeERLa2ZIN09Y?oc=5",
+          "publisher": "The Mirror"
+        },
+        {
+          "title": "Hospitals that fail to tackle corridor care to be named and shamed",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZS1MWFRzWlB1Mmlrd0x2RWlYZWwtaGFqaUZ1eDFweEFhbGdiNVRuS2I0bkF1NEk4VXU3R245ci1lRTNKdEwwX0paTXR3R2lUbkVBeUFrZHJUN0RlZi1mRVNrX05mVjZ0NkZnM1c2d1lpZlAxUVRUd1A2NzFIRE9WVkRmRjdPRGIzaXN6eExR?oc=5",
+          "publisher": "The Telegraph"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/4234a71eabf660be1e2e57f3cbff53dab2fb14e2/0_0_2374_1899/master/2374.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b387d42f74fdfed934f7e30d652444a8",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-71856a08e6",
+      "lang": "en",
+      "slug": "father-of-man-who-died-from-apricot-kernel-poisoning-calls-f-71856a08e6",
+      "url": "en/posts/father-of-man-who-died-from-apricot-kernel-poisoning-calls-f-71856a08e6.html",
+      "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+      "summary": "Joe Robinson, 26, died from cyanide poisoning after accidentally overdosing on health supplement containing kernel extractThe father of a 26-year-old man who died after consuming too many apricot…",
+      "source_summary": "Joe Robinson, 26, died from cyanide poisoning after accidentally overdosing on health supplement containing kernel extractThe father of a 26-year-old man who died after consuming too many apricot kernels in a health supplement has called for them to be banned from sale in the UK.Joe Robinson accidentally overdosed on capsules containing apricot kernel extract, leading to his death by cyanide poisoning.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T20:45:00+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 90.31,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T13:30:06+00:00"
+        },
+        {
+          "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlVuMDU0UkY4NmItZ3o2MzhpSWhHOFY4dURackdlM0Z6dnZVbk1vZktvQ3dGZ2tPMk5vcFo4TEtBTFF4WTd2Y0pZakl3T1Mxb0FHLTFwYzI2YVh1OWtDU0J5cC14ZHNxemNrc0lkQTItcDRNWU4yeEtjUkI2VDh6aGd1My0zU2FIUHpHckQ3Z0NDanZSUENKc1QtaWdsODczNTJJ?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T20:45:00+00:00"
+        },
+        {
+          "title": "Man's death prompts apricot kernel poison warning",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13SEU1Qy10ckdPZEhaN3FGekQtRXNyakM0d2p1d0x1YXFpZ2ZPOFEtV0ZWblFhNWc3N1QzOHFHdWpHMzJtSm5GRjFXNVc3QXNaMFZZZWJjbzROcnM?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Father of graduate, 26, who died from eating too many apricot kernels calls for them to be banned in Britain",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDhCLWcxTjlPYnhmaGhtV1dRTjVVTGVoMWNTUTNpY2Z5WEJQekxNMHZCcnFiX3FyUXNMdkFTODRPcmZpX3JFNFFfS19NTTNSRDJkb1dMNzhSTTFKLXdlay1rVHh0Wll0MHk3TklHcWJzZXRFR19SX1ZMaU9BaEVOb3oxRExDVHB4TFpzcWZnckFkS3RobWc?oc=5",
+          "publisher": "LBC"
+        },
+        {
+          "title": "Cyanide poisoning death at Leighton Hospital prompts coroner to call for warning labels on apricot kernels",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRlAyN2lfQkpsSVNidUJ1dFZNZVUwV0pnendiaVJfanMxNUdsSDdid21SVl95U2VULUJ2b1FZbmRqczVlemlwMG1oUWdibXNPMWo1R1hPR0cweWRrazFwZHZxOTBTWTRqQTdpSHpzWDZzX1VZMFlXdXNtMjliUi04cmQ1RmZQblphR2tCanZiWndSeThwYVBSdEdYNzMyMzFuMzBKV09fWGJsNkRxejlVSlJnSWtZMnpha3I1X2tYY1pnMTVrV253Q0NNcUxzb1lSbDFyWVJCMnNrZWJkM0FmNDVFREpOd0UzUTlLSFJuRnhyYUdGQ2c?oc=5",
+          "publisher": "Sandbach Nub News"
+        },
+        {
+          "title": "Andy Burnham told to bring in fruit ban for UK after death of graduate, 26",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WWERRcFFfVzdNQW5PZVZibzZlMDUwb3Q1Qjh2MW1GVUoySHZBdHZvM0ladmZpTVZLclpnZHlzNU1SSUxuWlJYMXJIVmcyOTlLRFdIRnZGZ1N2UEYtcmFFTVhGMFFhWHB3SHMxRXVvZUFkcGFwZnpVT3F3?oc=5",
+          "publisher": "Yahoo News UK"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/11c71f0032f9b5c43fee2074c614ce877ef8756c/386_0_4320_3456/master/4320.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=805d2290dc475cad79c4fc45b92873f1",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-8e912689f6",
+      "lang": "en",
+      "slug": "encube-ethicals-ipo-should-investors-consider-8e912689f6",
+      "url": "en/posts/encube-ethicals-ipo-should-investors-consider-8e912689f6.html",
+      "title": "Encube Ethicals IPO: Should investors consider?",
+      "summary": "BusinessLine: The IPO of Encube Ethicals, a pharmaceutical with expertise in generic topicals manufacturing (creams), will be open till December 7. The issue, entirely offer for sale (OFS), hopes to…",
+      "source_summary": "BusinessLine: The IPO of Encube Ethicals, a pharmaceutical with expertise in generic topicals manufacturing (creams), will be open till December 7. The issue, entirely offer for sale (OFS), hopes to raise ₹2,830 crore. The fast-growing company, with strong development and manufacturing competency, will be valued at…\n\nETCFO.com: New Delhi, Prominent investors, including Radhakishan Damani , Amansa Investments and Enam Holdings, have invested around Rs 170 crore in speciality pharmaceutical firm Encube Ethicals through a secondary share sale ahead of its initial public offering (IPO).",
+      "article_body": "BusinessLine: “The IPO of Encube Ethicals, a pharmaceutical with expertise in generic topicals manufacturing (creams), will be open till December 7.”\n\nBusinessLine (additional detail): “The issue, entirely offer for sale (OFS), hopes to raise ₹2,830 crore.”\n\nETCFO.com: “New Delhi, Prominent investors, including Radhakishan Damani , Amansa Investments and Enam Holdings, have invested around Rs 170 crore in speciality pharmaceutical firm Encube Ethicals…”\n\nETCFO.com (additional detail): “Prominent investors have invested approximately Rs 170 crore in Encube Ethicals through a secondary share sale.”",
+      "category": "trending",
+      "published_at": "2026-12-07T03:00:00+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": "encube ethicals ipo",
+      "score": 89.79,
+      "market": "IN",
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Encube Ethicals IPO: Should investors consider?",
+          "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/encube-ethicals-ipo-should-investors-consider/article71772650.ece",
+          "publisher": "BusinessLine"
+        },
+        {
+          "title": "Soframycin Maker Encube Ethicals IPO Review",
+          "url": "https://www.indmoney.com/blog/ipo/encube-ethicals-ipo-review",
+          "publisher": "INDmoney"
+        },
+        {
+          "title": "Damani, Amansa, Enam, others invest Rs 170 cr in Encube Ethicals ahead of IPO",
+          "url": "https://cfo.economictimes.indiatimes.com/news/corporate-finance/damani-amansa-enam-others-invest-rs-170-cr-in-encube-ethicals-ahead-of-ipo/136360910",
+          "publisher": "ETCFO.com"
+        }
+      ],
+      "image_url": "https://bl-i.thgim.com/public/incoming/9g0q7x/article71776951.ece/alternates/LANDSCAPE_1200/PO06_Encube_3.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/c67aead5e88d94bdc95b.webp"
+    },
+    {
+      "id": "en-7c55574eaf",
+      "lang": "en",
+      "slug": "nfl-roundup-devito-leads-pats-to-thrilling-win-over-bills-ca-7c55574eaf",
+      "url": "en/posts/nfl-roundup-devito-leads-pats-to-thrilling-win-over-bills-ca-7c55574eaf.html",
+      "title": "NFL roundup: DeVito leads Pats to thrilling win over Bills; Cardinals clinch wild victory over Eagles",
+      "summary": "Brock Purdy throws four TDs for 11-1 49ersSanders wins in first start after Watson injuryThe New England Patriots stopped Josh Allen on a fourth-and-goal play from the one-yard line with 1:56 to play…",
+      "source_summary": "Brock Purdy throws four TDs for 11-1 49ersSanders wins in first start after Watson injuryThe New England Patriots stopped Josh Allen on a fourth-and-goal play from the one-yard line with 1:56 to play ⁠and held on to defeat the visiting Buffalo Bills. The Patriots (7-5) took over inside their ⁠one-yard line and picked up ⁠two first ​downs to run out the clock. New England quarterback Tommy DeVito completed 19-of-25 passes for 265 yards and two touchdowns in the ⁠win. He completed his first 10 passes in the game. New England had four field goals from Andy Borregales. Buffalo (10-2) recorded six sacks in ⁠the loss, which ended the team’s seven- game winning streak.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-07T00:49:47+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 62.58,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "NFL roundup: DeVito leads Pats to thrilling win over Bills; Cardinals clinch wild victory over Eagles",
+          "url": "https://www.theguardian.com/sport/2026/dec/06/nfl-roundup-football-scores-sunday",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-07T00:49:47+00:00"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/7bcdf78254513409374b4d64e75fc7fdc8b8d117/530_87_4106_3285/master/4106.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=448fd33feb2e68a587d2cc56b649e43a",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/sport/2026/dec/06/nfl-roundup-football-scores-sunday",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-e50b5b5c2b",
+      "lang": "en",
+      "slug": "cignetti-rails-against-corrupted-and-rigged-cfp-after-champi-e50b5b5c2b",
+      "url": "en/posts/cignetti-rails-against-corrupted-and-rigged-cfp-after-champi-e50b5b5c2b.html",
+      "title": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
+      "summary": "Bulldogs and Utes have been top teams for five weeksUSC and Alabama could not force way into bracketGeorgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake…",
+      "source_summary": "Bulldogs and Utes have been top teams for five weeksUSC and Alabama could not force way into bracketGeorgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the top four programs awarded first-round byes in the bracket released on Sunday.But the most striking moment of the day was when Curt Cignetti, who heads the reigning national champions and back-to-back Big Ten champions Indiana, railed at having to go on the road to face BYU in the first round.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T21:56:47+00:00",
+      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 60.98,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
+          "url": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T21:56:47+00:00"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/86bf01962af07475b0c43c517cd9a72a439e8501/31_0_3937_3149/master/3937.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9aa458e18851e9970c9d3113a5731d09",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2
     }
   ]
 }
