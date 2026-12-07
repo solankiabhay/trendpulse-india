@@ -1,0 +1,35 @@
+name: Content Quality Audit
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "content_quality_audit.py"
+      - ".github/workflows/content-quality-audit.yml"
+      - "en/posts/**"
+      - "hi/posts/**"
+  schedule:
+    - cron: "30 3 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate English and Hindi content quality report
+        run: python content_quality_audit.py --output reports/content-quality-audit.json
+      - name: Upload audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendpulse-content-quality-audit
+          path: reports/content-quality-audit.json
+          if-no-files-found: error
+          retention-days: 14
