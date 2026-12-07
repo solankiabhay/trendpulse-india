@@ -746,12 +746,11 @@
       ],
       "summary_refresh_attempted_at": "2026-12-06T17:34:33.978417+00:00",
       "summary_refresh_version": 21,
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_url": "",
       "image_lookup_version": 2,
       "image_source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQm5UYVdfU1A1SkNsQ3V3d3VkREkzYXlVOVJVd0lEMF9GLVVjeEhKcndlNUNPNDdoUFJhRzVvTFNRSkN0NHp5UmRKbTJuNENqMGd2UTBJMnBRcExzTTVoaFNHd2dGREZ3Tnk1eENaSHdXY2p1OGQtcHJhWVB4SFRRenI3Um1iSi0tWFpWR3hRNlpUTjVvWDFyNTdpT1U?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "Mashable",
-      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
-      "image_path": "assets/news-images/f3be8e361f793954368f.png"
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00"
     },
     {
       "id": "en-399a677b5e",
@@ -20220,7 +20219,7 @@
           "publisher": "The Guardian"
         }
       ],
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
@@ -20229,7 +20228,7 @@
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-12-07T03:23:12.332469+00:00",
       "summary_refresh_version": 21,
-      "image_lookup_attempted_at": "2026-12-05T08:32:05.112202+00:00"
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00"
     },
     {
       "id": "en-3da6b3775d",
@@ -27122,12 +27121,12 @@
       "slug": "canada-s-barrick-suspends-pakistan-mining-operations-after-m-8a92a7042d",
       "url": "en/posts/canada-s-barrick-suspends-pakistan-mining-operations-after-m-8a92a7042d.html",
       "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South…",
-      "source_summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans\n\nNPR: Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the…",
-      "article_body": "NPR: “Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight…”\n\nNPR (additional detail): “An injured victim of an attack by militants on a copper and gold mining camp is treated at a hospital in Quetta, Pakistan, Sunday, Dec.”",
+      "summary": "NPR: Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "source_summary": "NPR: Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "article_body": "NPR: “Naqvi spoke during a televised news conference in Islamabad hours after Canadian mining company Barrick said it was suspending all operations at the site.”\n\nNPR (additional detail): “The company gave no timeline for resuming work.”",
       "category": "world",
       "published_at": "2026-12-06T08:53:14+00:00",
-      "generated_at": "2026-12-06T13:14:10.696323+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 91.58,
@@ -27136,7 +27135,7 @@
       "sources": [
         {
           "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
           "publisher": "NPR"
         },
         {
@@ -27173,7 +27172,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T21:49:29.162602+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/aaa99484e9f5fe86be4e.webp"
+      "image_path": "assets/news-images/aaa99484e9f5fe86be4e.webp",
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-a72466d96d",
@@ -27496,12 +27497,12 @@
       "slug": "you-have-shown-us-the-meaning-of-community-anthony-albanese-3719c86379",
       "url": "en/posts/you-have-shown-us-the-meaning-of-community-anthony-albanese-3719c86379.html",
       "title": "'You have shown us the meaning of community': Anthony Albanese speaks at Bondi anniversary – video",
-      "summary": "A Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack on 14 December last year. On Sunday, the same place was home to the largest Jewish gathering in the…",
-      "source_summary": "A Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack on 14 December last year. On Sunday, the same place was home to the largest Jewish gathering in the country’s history. About 15,000 people came together at Bondi Beach Park on Sunday evening for the event, which was given the title of We Are One – From Darkness to Light. Thousands of others gathered in areas outside the park",
-      "article_body": "",
+      "summary": "The Guardian: A Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack on 14 December last year. On Sunday, the same place was home to the largest Jewish…",
+      "source_summary": "The Guardian: A Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack on 14 December last year. On Sunday, the same place was home to the largest Jewish gathering in the country’s history. About 15,000 people came together at Bondi Beach Park…",
+      "article_body": "The Guardian: “A Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack on 14 December last year.”\n\nThe Guardian (additional detail): “On Sunday, the same place was home to the largest Jewish gathering in the country’s history.”",
       "category": "world",
       "published_at": "2026-12-06T12:38:23+00:00",
-      "generated_at": "2026-12-06T13:14:10.696323+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 63.67,
@@ -27523,7 +27524,9 @@
       "image_source": "https://www.theguardian.com/australia-news/video/2026/dec/06/anthony-albanese-bondi-beach-terror-attack-anniversary-video",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T13:15:49.271615+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-f4dee4ffd0",
@@ -27595,12 +27598,12 @@
       "slug": "chuck-schumer-to-retire-in-2028-after-bid-to-oust-him-as-sen-18c1a5f126",
       "url": "en/posts/chuck-schumer-to-retire-in-2028-after-bid-to-oust-him-as-sen-18c1a5f126.html",
       "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate leader",
-      "summary": "New York senator confirms he will not seek re-election amid calls for change in Democratic party after midterms successNew York senator , after fending off a bid to oust him as the Democratic leader…",
-      "source_summary": "New York senator confirms he will not seek re-election amid calls for change in Democratic party after midterms successNew York senator , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making way for generational change after his decades-long run as a dominant force in the party.“It’s time to pass the torch,” Schumer told the . Schumer’s office also confirmed his retirement plans to the .",
+      "summary": "The Guardian: New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making way for generational change after his…",
+      "source_summary": "The Guardian: New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making way for generational change after his decades-long run as a dominant force in the party.",
       "article_body": "The Guardian: “New York senator Chuck Schumer , after fending off a bid to oust him as the Democratic leader, will not seek re-election in 2028, making…”\n\nThe Guardian (additional detail): “Democrats last week elected Schumer as Senate majority leader for the next Congress after rejecting a challenge from Chris Van Hollen of Maryland that was…”",
       "category": "world",
       "published_at": "2026-12-06T15:34:04+00:00",
-      "generated_at": "2026-12-06T16:22:06.475601+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 93.56,
@@ -27639,7 +27642,9 @@
       "image_source": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-06T16:23:58.332020+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-8895894ea6",
@@ -28826,7 +28831,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-06T17:35:46.987242+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/ba9a6a994ef7d8f2d337.png"
+      "image_path": "assets/news-images/ba9a6a994ef7d8f2d337.png",
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-ddfda46cb9",
@@ -29352,15 +29359,16 @@
           "feed_timestamp": "2026-12-06T21:22:22+00:00"
         }
       ],
-      "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-f-16-fighter-jet-iran_7426635.jpg?20261206213550=",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/c262b98c2f9db97d0b03.jpg"
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00"
     },
     {
       "id": "en-8b81f15a8f",
@@ -29368,12 +29376,12 @@
       "slug": "kevin-godley-10cc-drummer-singer-songwriter-and-music-video-8b81f15a8f",
       "url": "en/posts/kevin-godley-10cc-drummer-singer-songwriter-and-music-video-8b81f15a8f.html",
       "title": "Kevin Godley, 10cc drummer, singer-songwriter and music video director, dies aged 81",
-      "summary": "Godley was part of rock band 10cc and directed music videos for artists including the Beatles, Duran Duran, the Police and Elton John alongside his creative partner Lol CremeKevin Godley, the…",
-      "source_summary": "Godley was part of rock band 10cc and directed music videos for artists including the Beatles, Duran Duran, the Police and Elton John alongside his creative partner Lol CremeKevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love and Dreadlock Holiday, has died aged 81.His death was announced by his long-term friend and publicist Lynne Franks, who wrote online: “The saddest news today from his wife Sue, that my dear friend of 50 years, the talented Kevin Godley, brilliant filmmaker, songwriter and of course member of 10cc, left us this weekend .... I am so saddened as will be all our friends from those extraordinary creative days of the eighties. The nicest guy.” No cause of death was given.",
+      "summary": "The Guardian: Kevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love and Dreadlock Holiday, has died aged 81.",
+      "source_summary": "The Guardian: Kevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love and Dreadlock Holiday, has died aged 81.",
       "article_body": "The Guardian: “Kevin Godley, the singer-songwriter and drummer for 10cc who played on the band’s No 1 hits Rubber Bullets, I’m Not In Love and Dreadlock Holiday…”\n\nThe Guardian (additional detail): “The nicest guy.” No cause of death was given.”",
       "category": "world",
       "published_at": "2026-12-07T02:44:00+00:00",
-      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 93.64,
@@ -29427,7 +29435,9 @@
       "image_source": "https://www.theguardian.com/music/2026/dec/07/kevin-godley-10cc-drummer-singer-songwriter-dies-aged-81",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-c4694f6b97",
@@ -29496,17 +29506,22 @@
       "slug": "nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-596f530cec",
       "url": "en/posts/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-596f530cec.html",
       "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
-      "summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sackHospitals with the worst levels of are to be named and shamed in league tables…",
-      "source_summary": "Exclusive: Practice to be key performance measure for first time in England and failing hospital bosses will face sackHospitals with the worst levels of are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every month.Corridor care will be included as a key measure of performance for the first time in the history of the health service, alongside traditional targets such as A&E and cancer-care waits, as part of a series of measures designed by ministers to tackle the crisis.",
-      "article_body": "",
+      "summary": "The Guardian: Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian…",
+      "source_summary": "The Guardian: Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans to end the practice, as a Guardian analysis reveals more than 100,000 patients are being left in overflow areas every…",
+      "article_body": "The Guardian: “Hospitals with the worst levels of corridor care are to be named and shamed in league tables and failing NHS bosses sacked under radical plans…”\n\nThe Guardian (additional detail): “Corridor care will be included as a key measure of performance for the first time in the history of the health service, alongside traditional targets…”",
       "category": "world",
       "published_at": "2026-12-06T23:45:00+00:00",
-      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 91.98,
       "market": "GB",
-      "trend_markets": [],
+      "trend_markets": [
+        {
+          "country": "GB",
+          "feed": "Google Trends United Kingdom"
+        }
+      ],
       "sources": [
         {
           "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
@@ -29550,7 +29565,9 @@
       "image_source": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-71856a08e6",
@@ -29661,7 +29678,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/c67aead5e88d94bdc95b.webp"
+      "image_path": "assets/news-images/c67aead5e88d94bdc95b.webp",
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-7c55574eaf",
@@ -29669,12 +29688,12 @@
       "slug": "nfl-roundup-devito-leads-pats-to-thrilling-win-over-bills-ca-7c55574eaf",
       "url": "en/posts/nfl-roundup-devito-leads-pats-to-thrilling-win-over-bills-ca-7c55574eaf.html",
       "title": "NFL roundup: DeVito leads Pats to thrilling win over Bills; Cardinals clinch wild victory over Eagles",
-      "summary": "Brock Purdy throws four TDs for 11-1 49ersSanders wins in first start after Watson injuryThe New England Patriots stopped Josh Allen on a fourth-and-goal play from the one-yard line with 1:56 to play…",
-      "source_summary": "Brock Purdy throws four TDs for 11-1 49ersSanders wins in first start after Watson injuryThe New England Patriots stopped Josh Allen on a fourth-and-goal play from the one-yard line with 1:56 to play ⁠and held on to defeat the visiting Buffalo Bills. The Patriots (7-5) took over inside their ⁠one-yard line and picked up ⁠two first ​downs to run out the clock. New England quarterback Tommy DeVito completed 19-of-25 passes for 265 yards and two touchdowns in the ⁠win. He completed his first 10 passes in the game. New England had four field goals from Andy Borregales. Buffalo (10-2) recorded six sacks in ⁠the loss, which ended the team’s seven- game winning streak.",
-      "article_body": "",
+      "summary": "The Guardian: Chad Ryland kicked a go-ahead 32-yard field goal, Mack Wilson Sr picked off two of Joe Milton’s passes late in the fourth quarter and the Arizona Cardinals snapped a four-game losing…",
+      "source_summary": "The Guardian: Chad Ryland kicked a go-ahead 32-yard field goal, Mack Wilson Sr picked off two of Joe Milton’s passes late in the fourth quarter and the Arizona Cardinals snapped a four-game losing streak with a stunning victory over the Philadelphia Eagles. The Eagles (4-8) led 35-20…",
+      "article_body": "The Guardian: “Chad Ryland kicked a go-ahead 32-yard field goal, Mack Wilson Sr picked off two of Joe Milton’s passes late in the fourth quarter and the…”\n\nThe Guardian (additional detail): “The Eagles (4-8) led 35-20 with 4:57 left in the third quarter, then collapsed down the stretch to deal a crushing blow to their already…”",
       "category": "world",
       "published_at": "2026-12-07T00:49:47+00:00",
-      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 62.58,
@@ -29697,7 +29716,9 @@
       "image_source": "https://www.theguardian.com/sport/2026/dec/06/nfl-roundup-football-scores-sunday",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-e50b5b5c2b",
@@ -29705,12 +29726,12 @@
       "slug": "cignetti-rails-against-corrupted-and-rigged-cfp-after-champi-e50b5b5c2b",
       "url": "en/posts/cignetti-rails-against-corrupted-and-rigged-cfp-after-champi-e50b5b5c2b.html",
       "title": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
-      "summary": "Bulldogs and Utes have been top teams for five weeksUSC and Alabama could not force way into bracketGeorgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake…",
-      "source_summary": "Bulldogs and Utes have been top teams for five weeksUSC and Alabama could not force way into bracketGeorgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the top four programs awarded first-round byes in the bracket released on Sunday.But the most striking moment of the day was when Curt Cignetti, who heads the reigning national champions and back-to-back Big Ten champions Indiana, railed at having to go on the road to face BYU in the first round.",
-      "article_body": "",
+      "summary": "The Guardian: Just seven minutes after ESPN unveiled the four teams that get to host first-round games, Cignetti gave his views. “Corrupted and rigged ... google it!” he posted, a riff off an old…",
+      "source_summary": "The Guardian: Just seven minutes after ESPN unveiled the four teams that get to host first-round games, Cignetti gave his views. “Corrupted and rigged ... google it!” he posted, a riff off an old favorite quote of his.",
+      "article_body": "The Guardian: “Just seven minutes after ESPN unveiled the four teams that get to host first-round games, Cignetti gave his views.”\n\nThe Guardian (additional detail): “google it!” he posted, a riff off an old favorite quote of his.”",
       "category": "world",
       "published_at": "2026-12-06T21:56:47+00:00",
-      "generated_at": "2026-12-07T03:23:12.332469+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 60.98,
@@ -29733,6 +29754,399 @@
       "image_source": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-07T03:24:13.560671+00:00",
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-07T03:44:31.664202+00:00",
+      "summary_refresh_version": 21
+    },
+    {
+      "id": "en-75d17a7bfa",
+      "lang": "en",
+      "slug": "los-angeles-lakers-vs-oklahoma-city-thunder-live-score-and-s-75d17a7bfa",
+      "url": "en/posts/los-angeles-lakers-vs-oklahoma-city-thunder-live-score-and-s-75d17a7bfa.html",
+      "title": "Los Angeles Lakers vs. Oklahoma City Thunder Live Score and Stats - December 6, 2026 Gametracker",
+      "summary": "CBS Sports: Get real-time NBA Basketball coverage and scores as Los Angeles Lakers takes on Oklahoma City Thunder. We bring you the latest game previews, live stats, expert picks and recaps on…",
+      "source_summary": "CBS Sports: Get real-time NBA Basketball coverage and scores as Los Angeles Lakers takes on Oklahoma City Thunder. We bring you the latest game previews, live stats, expert picks and recaps on CBSSports.com\n\nBleacher Report: Two of the league's biggest stars battled it out on Sunday as Luka Doncic and the Los Angeles Lakers faced Shai Gilgeous-Alexander and the Oklahoma City Thunder.\n\nYahoo Sports: This article originally appeared on Oklahoman: OKC Thunder drops under .500 for first time since 2023 after loss to Luka Doncic, Lakers",
+      "article_body": "CBS Sports: “Get real-time NBA Basketball coverage and scores as Los Angeles Lakers takes on Oklahoma City Thunder.”\n\nCBS Sports (additional detail): “OKLAHOMA CITY (AP) Luka Doncic scored 27 points, Austin Reaves had 12 of his 26 in the fourth quarter and the Los Angles Los Angeles…”\n\nBleacher Report: “Two of the league's biggest stars battled it out on Sunday as Luka Doncic and the Los Angeles Lakers faced Shai Gilgeous-Alexander and the Oklahoma…”\n\nBleacher Report (additional detail): “The Lakers have had an opposite start to the season, thriving in the post-LeBron James era.”\n\nYahoo Sports: “Next up for the 11-12 Thunder — which fell under .500 for the first time since 2023 — is a road game against the Phoenix…”\n\nYahoo Sports (additional detail): “A late fumble by Alex Caruso cost the Thunder a chance to tie, sealing a 117-113 loss to the Los Angeles Lakers.”",
+      "category": "trending",
+      "published_at": "2026-12-07T03:20:00+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": "lakers vs oklahoma city thunder",
+      "score": 86.77,
+      "market": "US",
+      "trend_markets": [
+        {
+          "country": "US",
+          "feed": "Google Trends United States"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Los Angeles Lakers vs. Oklahoma City Thunder Live Score and Stats - December 6, 2026 Gametracker",
+          "url": "https://www.cbssports.com/nba/gametracker/live/NBA_20261206_LAL@OKC/",
+          "publisher": "CBS Sports"
+        },
+        {
+          "title": "Lakers Beat Thunder, Box Score Stats, Highlights for Luka, SGA, Reaves, Caruso, Top Players",
+          "url": "https://bleacherreport.com/articles/25542318-lakers-beat-thunder-box-score-stats-highlights-luka-sga-reaves-caruso-top-players",
+          "publisher": "Bleacher Report"
+        },
+        {
+          "title": "OKC Thunder drops under .500 for first time since 2023 after loss to Luka Doncic, Lakers",
+          "url": "https://sports.yahoo.com/nba/articles/okc-thunder-drops-below-500-024935313.html",
+          "publisher": "Yahoo Sports"
+        }
+      ],
+      "image_url": "https://sportsfly.cbsistatic.com/fly-918/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/709d24a215743a15a3ca.png"
+    },
+    {
+      "id": "en-41e2c62a99",
+      "lang": "en",
+      "slug": "f-16-fighter-jet-went-down-after-incorrect-targeting-by-us-a-41e2c62a99",
+      "url": "en/posts/f-16-fighter-jet-went-down-after-incorrect-targeting-by-us-a-41e2c62a99.html",
+      "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+      "summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forcesUS military said that an F-16 fighter jet went down near the strait of Hormuz last week due to…",
+      "source_summary": "US official confirms that aircraft crashed near strait of Hormuz after being fired on by American forcesUS military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.US Central Command (Centcom) on Sunday that the downing on Friday followed multiple “aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz” by Iran’s paramilitary Revolutionary Guard. The US military added that the pilot was in good condition after making an emergency ejection. A full investigation was still underway, according to the post.",
+      "article_body": "The Guardian: “US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.”\n\nThe Guardian (additional detail): “On Friday, a US official speaking on condition of anonymity to discuss the operation said a drone boat was involved in the rescue of the…”",
+      "category": "world",
+      "published_at": "2026-12-06T23:38:00+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.72,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T23:12:36+00:00"
+        },
+        {
+          "title": "F-16 went down after 'incorrect targeting' by another US aircraft",
+          "url": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
+          "publisher": "Sky News",
+          "feed_timestamp": "2026-12-06T20:47:00+00:00"
+        },
+        {
+          "title": "F-16 jet went down after 'incorrect targeting' by another U.S. aircraft, military says",
+          "url": "https://www.cbc.ca/news/world/us-f16-targeted-emergency-ejection-9.7450370?cmp=rss",
+          "publisher": "CBC News",
+          "feed_timestamp": "2026-12-06T21:22:22+00:00"
+        },
+        {
+          "title": "F-16 went down near Strait of Hormuz after 'incorrect targeting' by another US aircraft",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0kwOTNLdGVpUzJrYzV3b1pBckxmRDNrSzlZT09TWmlodTljTmR4TGtVWnVqb2tjb2c4NHN0dDNaQ25OV0VwcG83VWZDVFhDUUFWZkpZTWZCQWxBeEl3YlpkcFV3SGJFNDdUQmF2TEF6YzZ5dnl2MTdtM09SMkxMTFNXckZaODNiLVFIcUN6YXRNd2dWZzE2WUJVUzdwT0p4MHhTVFlJNmE4bldGcm50OUswU1lkY0FRWUdHNktR?oc=5",
+          "publisher": "Sky News",
+          "feed_timestamp": "2026-12-06T22:21:02+00:00"
+        },
+        {
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
+          "publisher": "WSJ"
+        },
+        {
+          "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS0NnZjNkcXBCTDhDczloR083VHhpcW1SNEJUV1l6aVhQdnZWdUxGWVk0R2hwRTc5ZWVlX1NleDl5b1pXTG5QbHd2QWhETWZOZk9udlo2NDBjOGRIMEFscE1qb0FSeW9qRjJOZEJCdHFVUlRiN2psOUdab2pDMlNQeHl5ZUVvU2M?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLS1FQzllWXRHZEp4WHVxX2d0Ujh5aGhSXzFpTHdaM21PaUlTX3lIdHcta2tjRnM1Sy1aWTFZMnhBWjkzX3h4dDZOMUtqVHpabXllTXh4MVItSXZCdU95bjcwWnhZNmZSOXMyUjU4ZXdkLVp1QWE4MEh4QTZBVndMTzl4cHR3Z9IBiwFBVV95cUxQMGlGcWRyZzdLVm1Ic1JORXhsM1lTWkVsOW1nRHdnN0o5VlBjTWgydUdVc3BXSXVxZHJOaWVQNTJicU02dUlPTS1MR0dMME53amZpZ3A5Nm9nRDJQUm1uZUJtcmtfb0t6UVFGUE9aRktzZ0s3MjR1VnFpbV9JRkoxQVRIb1lreXhHTWhZ?oc=5",
+          "publisher": "CNBC"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/4305777e2a9e34c2cc8dccfc5781b2f38369618d/41_0_2412_1931/master/2412.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=626b8960bbd64e4c1769516fcdbf910a",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_source": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00"
+    },
+    {
+      "id": "en-43de71b50f",
+      "lang": "en",
+      "slug": "clayton-confirmed-to-debut-in-perth-mcdonald-43de71b50f",
+      "url": "en/posts/clayton-confirmed-to-debut-in-perth-mcdonald-43de71b50f.html",
+      "title": "Clayton confirmed to debut in Perth: McDonald",
+      "summary": "cricket.com.au: Jack Clayton is \"a certainty\" to make his Test debut in Perth after coach Andrew McDonald confirmed his inclusion on Saturday.\n\nBrisbane Times: Per coach Andrew McDonald on Saturday…",
+      "source_summary": "cricket.com.au: Jack Clayton is \"a certainty\" to make his Test debut in Perth after coach Andrew McDonald confirmed his inclusion on Saturday.\n\nBrisbane Times: Per coach Andrew McDonald on Saturday, Clayton has been told where he will be batting in Australia’s brittle line-up at Optus Stadium. It will either be at No.3 or No.4, but no further light was shed than that.\n\nFox Sports: Jack Clayton will make his Test debut for Australia in the first Test against New Zealand - but the make-up of the batting order is still uncertain. Coach Andrew McDonald confirmed on Saturday that the Queensland left-hander, who had surged into the squad off the…",
+      "article_body": "cricket.com.au: “Jack Clayton is \"a certainty\" to make his Test debut in Perth after coach Andrew McDonald confirmed his inclusion on Saturday.”\n\ncricket.com.au (additional detail): “(Clayton's) a certainty to start and then we'll just get down to what that batting order looks like over the next couple of days,\" McDonald…”\n\nBrisbane Times: “Per coach Andrew McDonald on Saturday, Clayton has been told where he will be batting in Australia’s brittle line-up at Optus Stadium.”\n\nBrisbane Times (additional detail): “It will either be at No.3 or No.4, but no further light was shed than that.”\n\nFox Sports: “Jack Clayton will make his Test debut for Australia in the first Test against New Zealand - but the make-up of the batting order is…”\n\nFox Sports (additional detail): “Coach Andrew McDonald confirmed on Saturday that the Queensland left-hander, who had surged into the squad off the back of a rich vein of Sheffield…”",
+      "category": "trending",
+      "published_at": "2026-12-07T03:30:00+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": "jack clayton",
+      "score": 89.87,
+      "market": "IN",
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Clayton confirmed to debut in Perth: McDonald",
+          "url": "https://www.cricket.com.au/news/4619156/jack-clayton-confirmed-to-debut-in-perth-test-australia-new-zealand-series-opener-andrew-mcdonald",
+          "publisher": "cricket.com.au"
+        },
+        {
+          "title": "Sing, stare, then face 140km/h: The mind games behind Australia’s latest batting hope",
+          "url": "https://www.brisbanetimes.com.au/sport/cricket/sing-stare-then-face-140km-h-the-mind-games-behind-australia-s-latest-batting-hope-20261206-p61jsx.html",
+          "publisher": "Brisbane Times"
+        },
+        {
+          "title": "'A certainty': Major debutant reveal in new-look Aussie set-up ... but key mystery remains",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/australia-cricket-andrew-mcdonald-confirms-jack-clayton-debut-for-first-test/1rzt7c13r2f7j1fmpb9tdcasqg",
+          "publisher": "Fox Sports"
+        }
+      ],
+      "image_url": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/05/ac8830b1-9435-48c5-9ec6-755c3fa3e293/Clayton-trains.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.cricket.com.au/news/4619156/jack-clayton-confirmed-to-debut-in-perth-test-australia-new-zealand-series-opener-andrew-mcdonald",
+      "image_credit": "cricket.com.au",
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-23529313e9",
+      "lang": "en",
+      "slug": "icc-cricket-world-cup-qualifier-2026-playoffs-match-7-8-kuwa-23529313e9",
+      "url": "en/posts/icc-cricket-world-cup-qualifier-2026-playoffs-match-7-8-kuwa-23529313e9.html",
+      "title": "ICC Cricket World Cup Qualifier 2026 Playoffs - Match 7 & 8 - Kuwait vs Jersey; Canada vs UAE - Cricket Match Predictions: December 7",
+      "summary": "Cricket World: Here are the Predictions for ICC Cricket World Cup Qualifier Playoff 2026, 7th Match - Kuwait vs Jersey and 8th Match - Canada vs UAE, to be played on the 7th of December at the…",
+      "source_summary": "Cricket World: Here are the Predictions for ICC Cricket World Cup Qualifier Playoff 2026, 7th Match - Kuwait vs Jersey and 8th Match - Canada vs UAE, to be played on the 7th of December at the Tribhuvan University Cricket Ground, Kirtipur and Upper Mulpani Cricket Ground…\n\nRobinhood: If the Canada vs United Arab Emirates men's professional ICC Cricket World Cup Qualifiers Playoff cricket match originally scheduled for Dec 6, 2026 at 10:15 PM EST ends in a tie, draw, no result (NR), abandonment, or cancellation, and no official winner is declared, all…\n\nIndia Today: Check out the latest news from India and around the world. Latest India news on Bollywood, Politics, Business, Cricket, Technology and Travel.",
+      "article_body": "Cricket World: “Here are the Predictions for ICC Cricket World Cup Qualifier Playoff 2026, 7th Match - Kuwait vs Jersey and 8th Match - Canada vs UAE…”\n\nCricket World (additional detail): “7th Match - Kuwait vs Jersey (Tribhuvan University Cricket Ground, Kirtipur) Ground Stat: Average First Innings Total at Tribhuvan University Cricket Ground, Kirtipur (Men's ODI's)…”\n\nRobinhood: “If the Canada vs United Arab Emirates men's professional ICC Cricket World Cup Qualifiers Playoff cricket match originally scheduled for Dec 6, 2026 at 10:15…”\n\nRobinhood (additional detail): “In the event of a forfeit, disqualification, or concession: If it occurs before the match begins, all markets will resolve to $0.50.”\n\nIndia Today: “Check out the latest news from India and around the world.”\n\nIndia Today (additional detail): “Latest India news on Bollywood, Politics, Business, Cricket, Technology and Travel.”",
+      "category": "trending",
+      "published_at": "2026-12-07T03:20:00+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": "kuwait vs jersey",
+      "score": 89.77,
+      "market": "IN",
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "ICC Cricket World Cup Qualifier 2026 Playoffs - Match 7 & 8 - Kuwait vs Jersey; Canada vs UAE - Cricket Match Predictions: December 7",
+          "url": "https://www.cricketworld.com/icc-cricket-world-cup-qualifier-2026-playoffs-match-7-8-kuwait-vs-jersey-canada-vs-uae-cricket-match-predictions-december-7/114651.htm",
+          "publisher": "Cricket World"
+        },
+        {
+          "title": "December 6, 2026: Canada vs United Arab Emirates Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/canada-vs-united-arab-emirates-dec-06-2026/",
+          "publisher": "Robinhood"
+        },
+        {
+          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+          "url": "https://www.indiatoday.in/live-score/cricket/kuwait-jersey-live-cricket-scorecard-276093",
+          "publisher": "India Today"
+        }
+      ],
+      "image_url": "https://www.cricketworld.com/media/img/a/d/171388.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/a7664c067d8a2dd7ad3e.jpg"
+    },
+    {
+      "id": "en-707b8a1fc3",
+      "lang": "en",
+      "slug": "this-monk-wants-thar-6-pack-and-endless-money-the-internet-l-707b8a1fc3",
+      "url": "en/posts/this-monk-wants-thar-6-pack-and-endless-money-the-internet-l-707b8a1fc3.html",
+      "title": "This Monk Wants Thar, 6-Pack And Endless Money. The Internet Loves It",
+      "summary": "The Times of India: A Mahindra Thar, a muscular physique and a bank balance that never runs dry. It sounds like the wish list of someone dreaming of a luxurious lifestyle. But what happens when a…",
+      "source_summary": "The Times of India: A Mahindra Thar, a muscular physique and a bank balance that never runs dry. It sounds like the wish list of someone dreaming of a luxurious lifestyle. But what happens when a Buddhist monk makes these very requests while dancing to a catchy rap song?A…\n\nMoneycontrol.com: Who says monks cannot have a wish list of their own? From owning a Mahindra Thar to getting six-pack abs and having money that never runs out, one Buddhist monk from Sikkim seems to have it all figured out. His dance to a rap song…",
+      "article_body": "The Times of India: “A Mahindra Thar, a muscular physique and a bank balance that never runs dry.”\n\nThe Times of India (additional detail): “It sounds like the wish list of someone dreaming of a luxurious lifestyle.”\n\nMoneycontrol.com: “Who says monks cannot have a wish list of their own?”\n\nMoneycontrol.com (additional detail): “From owning a Mahindra Thar to getting six-pack abs and having money that never runs out, one Buddhist monk from Sikkim seems to have it…”",
+      "category": "trending",
+      "published_at": "2026-12-07T03:20:00+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": "sikkim",
+      "score": 89.77,
+      "market": "IN",
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "This Monk Wants Thar, 6-Pack And Endless Money. The Internet Loves It",
+          "url": "https://www.ndtv.com/offbeat/monk-who-wants-a-ferrari-buddhist-monks-funny-thar-request-goes-viral-12415393",
+          "publisher": "NDTV"
+        },
+        {
+          "title": "‘Hey Bhagwaan ek Thar dedo’: Sikkim monk's hilarious rap performance featuring wishes for a luxury SUV, s",
+          "url": "https://timesofindia.indiatimes.com/life-style/people/hey-bhagwaan-ek-thar-dedo-sikkim-monks-hilarious-rap-performance-featuring-wishes-for-a-luxury-suv-six-pack-abs-and-endless-money-has-the-internet-laughing/articleshow/136473839.cms",
+          "publisher": "The Times of India"
+        },
+        {
+          "title": "'Hey Bhagwaan ek Thar dedo': Sikkim monk's dance to quirky rap goes viral, wins hearts...",
+          "url": "https://www.moneycontrol.com/news/trends/hey-bhagwaan-ek-thar-dedo-sikkim-monk-s-dance-to-quirky-rap-goes-viral-wins-hearts-online-14095950.html",
+          "publisher": "Moneycontrol.com"
+        }
+      ],
+      "image_url": "https://static.toiimg.com/thumb/msid-136473879,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/86d012b4aac089b68dc8.jpg"
+    },
+    {
+      "id": "en-b2464e6333",
+      "lang": "en",
+      "slug": "aerials-show-tornado-destruction-in-arkansas-as-severe-weath-b2464e6333",
+      "url": "en/posts/aerials-show-tornado-destruction-in-arkansas-as-severe-weath-b2464e6333.html",
+      "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
+      "summary": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several residents. Nearly 5…",
+      "source_summary": "Aerial footage shows the destruction wreaked upon the small city of Siloam Springs in Arkansas after a tornado ripped through it, devastating much of the town and injuring several residents. Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forceful winds across the southern US. A tornado cloud was also captured on video passing through Burkburnett in Texas on Saturday as the dangerous storm system continued to push across the country.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T19:50:59+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 59.62,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Aerials show tornado destruction in Arkansas as severe weather hits southern US – video",
+          "url": "https://www.theguardian.com/us-news/video/2026/dec/06/aerial-footage-arkansas-tornado-storms-south",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T19:50:59+00:00"
+        }
+      ],
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/NOAA_Satellites_Monitor_Severe_Weather_Outbreak_20250314.gif/960px-NOAA_Satellites_Monitor_Severe_Weather_Outbreak_20250314.gif",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Monitor_Severe_Weather_Outbreak_20250314.gif",
+      "image_credit": "NOAA",
+      "image_license": "Public domain",
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-37a7641c1f",
+      "lang": "en",
+      "slug": "the-picturesque-california-city-under-siege-from-the-sea-wer-37a7641c1f",
+      "url": "en/posts/the-picturesque-california-city-under-siege-from-the-sea-wer-37a7641c1f.html",
+      "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
+      "summary": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven stormOn an otherwise postcard-perfect December morning in Pacifica, California, sunshine…",
+      "source_summary": "Amid a historic El Niño year coupled with king tides, Pacifica races to recover before the next climate-driven stormOn an otherwise postcard-perfect December morning in Pacifica, California, sunshine poked through the haze and sparkled off the soaked streets, revealing miles of destruction.The small city that hugs the Pacific coast, just south of San Francisco, has spent weeks under siege from the sea.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-06T16:00:01+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 57.48,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-06T16:00:01+00:00"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/3f61ebdf011946b3670f7d88da5010615e1bf863/908_0_4029_3226/master/4029.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2de195f979b028a3a8716c702b495db3",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/us-news/2026/dec/06/california-el-nino-storms-pacifica",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-c3d123cf15",
+      "lang": "en",
+      "slug": "jacinta-nampijinpa-price-ordered-to-pay-150-000-in-damages-f-c3d123cf15",
+      "url": "en/posts/jacinta-nampijinpa-price-ordered-to-pay-150-000-in-damages-f-c3d123cf15.html",
+      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+      "summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our , or The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large…",
+      "source_summary": "Liberal senator defamed Central Land Council chief executive Les Turner in a media release Get our , or The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release.The Central Land Council chief executive, Lesley Turner, that claimed there was a no-confidence motion against him.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-07T00:47:03+00:00",
+      "generated_at": "2026-12-07T03:44:31.664202+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 72.36,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-07T00:47:03+00:00"
+        },
+        {
+          "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRmFTTHMwekhTY2ZldWNodFdFWXBhUmZaZ2ZzeVdTRG5LSUdfcF8teHdFSG8yc21RNUg1VkM2ckU4MWpWQWFlT1poa2NaV2xxajJhRHQwTjBnXzRjNHFnZlJIMUFJNlJwYTNQV1ROTkxnaDB2WjFLUFF5RVVfSDB4WW9la1VabTVpSC1fbGRfOG5ldWxoMGZhQmI4M3g5SzBQVjhzZ2prYWlNV19sdzg5aHVwcmZzVzVLSjdxNnF3UVRZaTU2Y3dGNlFWN0E4TkVkU29lRmtjRUNtNEJ0T2lpQ0VJbGR0TW8?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-07T00:47:00+00:00"
+        },
+        {
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2poNktMSUVoRU5sQkJXaFZxVTRDZ0FQAQ?hl=en-AU&gl=AU&ceid=AU%3Aen&oc=5",
+          "publisher": "news.google.com"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/ed53f29219f20fe7fee78cf8bf1067d103cf170f/644_0_6415_5135/master/6415.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6cd1a9ad0df1f16dd00cf333ce5323bf",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-07T03:46:10.910220+00:00",
       "image_lookup_version": 2
     }
   ]
