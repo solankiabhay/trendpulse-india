@@ -30,6 +30,26 @@ class ContentQualityAuditTests(unittest.TestCase):
         self.assertIn("page_is_noindex", result["flags"])
         self.assertEqual(result["quality_score"], 45)
 
+
+    def test_hindi_heading_is_counted_and_google_news_redirects_are_not_domains(self):
+        html = """<!doctype html><html lang="hi"><head>
+        <meta name="description" content="हिंदी सारांश">
+        <meta property="article:published_time" content="2026-12-06T10:00:00+00:00">
+        <link rel="canonical" href="https://example.test/story">
+        </head><body><article><h1>हिंदी समाचार</h1>
+        <h2>क्या हुआ</h2><p>यह एक विस्तृत हिंदी संदर्भ है जिसमें घटना का विवरण, पृष्ठभूमि और पाठकों के लिए उपयोगी जानकारी शामिल है। यह अनुच्छेद केवल शीर्षक दोहराने के बजाय विषय को समझाता है।</p>
+        <a href="https://news.google.com/rss/articles/example">Aggregator</a>
+        <a href="https://publisher-one.example/story">Publisher one</a>
+        <a href="https://publisher-two.example/story">Publisher two</a>
+        </article></body></html>"""
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "hi" / "posts" / "sample.html"
+            path.parent.mkdir(parents=True)
+            path.write_text(html, encoding="utf-8")
+            result = audit.audit_article(path, now=datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertGreater(result["context_word_count"], 20)
+        self.assertEqual(result["distinct_source_domains"], ["publisher-one.example", "publisher-two.example"])
+
     def test_report_splits_english_and_hindi_counts(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
