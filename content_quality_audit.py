@@ -44,12 +44,13 @@ class ArticleParser(HTMLParser):
         elif tag == "h2":
             self._capture = "heading"
             self._heading_buffer = []
-        elif tag == "p" and self.heading.casefold() == "what happened":
+        elif tag == "p" and self.heading.casefold() in {"what happened", "क्या हुआ"}:
             self._capture = "paragraph"
             self._paragraph = []
-        elif tag == "a" and self.heading.casefold() == "what each source reports":
+        elif tag == "a":
             href = attrs.get("href", "")
-            if href.startswith(("https://", "http://")):
+            host = (urlsplit(href).hostname or "").lower().removeprefix("www.")
+            if href.startswith(("https://", "http://")) and host and host != "news.google.com" and not host.endswith("github.io"):
                 self.source_urls.append(href)
 
     def handle_endtag(self, tag):
