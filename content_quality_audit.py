@@ -20,6 +20,7 @@ class ArticleParser(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.meta = {}
+        self.canonical = ""
         self.title = []
         self.h1 = []
         self.heading = ""
@@ -34,6 +35,8 @@ class ArticleParser(HTMLParser):
             key = (attrs.get("name") or attrs.get("property") or "").lower()
             if key:
                 self.meta[key] = attrs.get("content", "")
+        elif tag == "link" and attrs.get("rel", "").lower() == "canonical":
+            self.canonical = attrs.get("href", "")
         elif tag == "title":
             self._capture = "title"
         elif tag == "h1":
@@ -106,7 +109,7 @@ def audit_article(path: Path, now=None):
     if not parser.meta.get("description"):
         flags.append("missing_meta_description")
         score -= 10
-    if not parser.meta.get("canonical"):
+    if not parser.canonical:
         flags.append("missing_canonical_url")
         score -= 10
     if not published or age_days is None:
