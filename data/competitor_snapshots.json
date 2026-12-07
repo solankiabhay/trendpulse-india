@@ -1,7 +1,129 @@
 {
   "schema_version": 1,
   "market": "IN",
-  "generated_at": null,
-  "notice": "No live snapshot has been collected yet. This file records public homepage metadata only, not audience or traffic metrics.",
-  "competitors": []
+  "generated_at": "2026-12-07T10:31:39.771976+00:00",
+  "notice": "This snapshot measures public homepage metadata only. It does not measure visits, unique users, search rankings, or social reach.",
+  "competitors": [
+    {
+      "id": "ndtv",
+      "name": "NDTV",
+      "url": "https://www.ndtv.com/",
+      "checked_at": "2026-12-07T10:31:39.771976+00:00",
+      "previous_checked_at": null,
+      "metrics_scope": "public_homepage_metadata_only",
+      "status": "http_error",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "url": "https://www.bbc.com/news",
+      "checked_at": "2026-12-07T10:31:39.771976+00:00",
+      "previous_checked_at": null,
+      "metrics_scope": "public_homepage_metadata_only",
+      "status": "ok",
+      "http_status": 200,
+      "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the worldBritish Broadcasting CorporationNewsBritish Broadcasting Corporation",
+      "description": "Visit BBC News for the latest news, breaking news, video, audio and analysis. BBC News provides trusted World, U.S. and U.K. news as well as local and regional perspectives. Also entertainment, climate, business, science, technology and health news.",
+      "og_title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",
+      "canonical": "https://www.bbc.com/news",
+      "html_language": "en-GB",
+      "h1_count": 1,
+      "article_element_count": 1,
+      "jsonld_types": [
+        "NewsMediaOrganization",
+        "WebPage"
+      ]
+    },
+    {
+      "id": "india-today",
+      "name": "India Today",
+      "url": "https://www.indiatoday.in/",
+      "checked_at": "2026-12-07T10:31:39.771976+00:00",
+      "previous_checked_at": null,
+      "metrics_scope": "public_homepage_metadata_only",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics - India Today",
+      "description": "Check out the latest news from India and around the world. Latest India news on Bollywood, Politics, Business, Cricket, Technology and Travel.",
+      "og_title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics - India Today",
+      "canonical": "https://www.indiatoday.in/",
+      "html_language": "en",
+      "h1_count": 1,
+      "article_element_count": 24,
+      "jsonld_types": [
+        "AggregateRating",
+        "BreadcrumbList",
+        "ImageObject",
+        "ItemList",
+        "ListItem",
+        "MobileApplication",
+        "NewsMediaOrganization",
+        "Offer",
+        "Organization",
+        "PostalAddress",
+        "SearchAction",
+        "SiteNavigationElement",
+        "Thing",
+        "WebPage",
+        "WebSite",
+        "itgd_cdp"
+      ]
+    },
+    {
+      "id": "times-of-india",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/",
+      "checked_at": "2026-12-07T10:31:39.771976+00:00",
+      "previous_checked_at": null,
+      "metrics_scope": "public_homepage_metadata_only",
+      "status": "ok",
+      "http_status": 200,
+      "title": "US News: US News, Top News in India, US election news, Business news, Sports & International News | Times of India",
+      "description": "Read Top News in India and around the World on Times of India. Breaking news coverage and analysis on US presidential election, politics, current affairs, business & sports.",
+      "og_title": "US News: US News, Top News in India, US election news, Business news, Sports & International News | Times of India",
+      "canonical": "https://timesofindia.indiatimes.com/us",
+      "html_language": "en",
+      "h1_count": 1,
+      "article_element_count": 0,
+      "jsonld_types": [
+        "EntryPoint",
+        "SearchAction",
+        "WebSite"
+      ]
+    },
+    {
+      "id": "inshorts",
+      "name": "Inshorts",
+      "url": "https://www.inshorts.com/",
+      "checked_at": "2026-12-07T10:31:39.771976+00:00",
+      "previous_checked_at": null,
+      "metrics_scope": "public_homepage_metadata_only",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Short English & Hindi News|Latest News, India News, Current Affairs|Inshorts",
+      "description": "Read latest news with inshorts in less than 60 words, related to business, sports, bollywood and technology in India and around the world in both english & hindi.",
+      "og_title": "Short English & Hindi News|Latest News, India News, Current Affairs|Inshorts",
+      "canonical": "https://inshorts.com",
+      "html_language": "en",
+      "h1_count": 1,
+      "article_element_count": 0,
+      "jsonld_types": [
+        "ImageObject",
+        "NewsMediaOrganization"
+      ]
+    },
+    {
+      "id": "indian-express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/",
+      "checked_at": "2026-12-07T10:31:39.771976+00:00",
+      "previous_checked_at": null,
+      "metrics_scope": "public_homepage_metadata_only",
+      "status": "http_error",
+      "http_status": 403,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
 }
