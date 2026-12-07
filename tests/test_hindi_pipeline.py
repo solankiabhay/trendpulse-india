@@ -110,6 +110,32 @@ class HindiPipelineTests(unittest.TestCase):
             "review_hindi_aggregator_candidates": True
         }))
 
+    def test_verified_direct_hindi_publisher_feeds_are_configured_and_not_held_as_aggregators(self):
+        import json
+        config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        expected = {
+            "BBC Hindi (direct publisher feed)": (
+                "https://feeds.bbci.co.uk/hindi/rss.xml", "world"
+            ),
+            "Amar Ujala Editors' Pick (direct publisher feed)": (
+                "https://www.amarujala.com/rss/editors-pick.xml", "india"
+            ),
+            "Amar Ujala Breaking News (direct publisher feed)": (
+                "https://www.amarujala.com/rss/breaking-news.xml", "india"
+            ),
+        }
+        configured = {feed["name"]: feed for feed in config["feeds"]}
+        for name, (url, category) in expected.items():
+            with self.subTest(feed=name):
+                feed = configured[name]
+                self.assertEqual(feed["url"], url)
+                self.assertEqual(feed["lang"], "hi")
+                self.assertEqual(feed["category"], category)
+                self.assertFalse(engine.requires_hindi_editorial_review(
+                    {"lang": feed["lang"], "feed": feed["name"]},
+                    {"review_hindi_aggregator_candidates": True}
+                ))
+
     def test_review_item_preserves_feed_provenance(self):
         candidate = {
             "lang": "hi", "title": "सरकार ने नई नीति की घोषणा की", "category": "india",
