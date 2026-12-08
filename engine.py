@@ -1118,7 +1118,7 @@ def source_titles_conflict(left: str, right: str) -> bool:
 _FIRST_PERSON_RE = re.compile(r"^[\"“‘']?\s*(?:I|I['’](?:m|ve|ll|d)|We|We['’](?:re|ve|ll)|My|Our|Me)\b")
 
 
-def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en"):
+def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en"):
     """Build a readable, attributed digest from distinct source sentences.
 
     * Clipped RSS/page fragments (no sentence terminator, trailing ellipsis), headline echoes, boilerplate and
@@ -1149,9 +1149,9 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
                 if any(jaccard(tokens(sentence), tokens(old)) >= 0.72 for old in selected + selected_global):
                     continue
                 selected.append(sentence)
-                if len(selected) == 2:
+                if len(selected) == 3:
                     break
-            if len(selected) == 2:
+            if len(selected) == 3:
                 break
         if not selected:
             continue
@@ -3343,7 +3343,7 @@ def article_page(cfg, p, posts):
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
-            f'{translation_notice}<p class="notice">{esc(L["disclaimer"])}</p>{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{coverage_html}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
