@@ -1125,7 +1125,7 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en
       near-duplicates across publishers are never used.
     * First-person statements ("I am pleased to announce...") are skipped: shown under a publisher's name they
       would credit the publisher with the speaker's words.
-    * Up to two details per publisher share one word budget. A sentence longer than its share is shortened with a
+    * Up to three details per publisher share one word budget. A sentence longer than its share is shortened with a
       visible ellipsis, so an excerpt is never presented as a complete sentence. Short evidence stays short.
     """
     paragraphs = []
