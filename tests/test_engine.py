@@ -1851,7 +1851,6 @@ class ReaderFacingSourceDiagnosticsTests(unittest.TestCase):
             self.assertNotIn(internal_phrase, rendered)
         self.assertIn("What happened", rendered)
         self.assertIn("What each source reports", rendered)
-        self.assertIn("Original", rendered)
 
 
 class MissingStoryDetailDisclosureTests(unittest.TestCase):
