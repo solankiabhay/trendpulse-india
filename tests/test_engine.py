@@ -1842,7 +1842,7 @@ class AudienceFirstArticlePageTests(unittest.TestCase):
         rendered = engine.article_page(cfg, post, [post])
         self.assertNotIn("This page is an automatic digest of headlines", rendered)
         self.assertIn("What happened", rendered)
-        self.assertIn("Sources", rendered)
+        self.assertIn("What each source reports", rendered)
 
 
 class MissingStoryDetailDisclosureTests(unittest.TestCase):
