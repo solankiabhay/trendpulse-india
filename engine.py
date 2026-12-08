@@ -2647,7 +2647,7 @@ def card(p, up, compact=False, priority=False):
         visual = f'<img class="card-image" src="{esc(up + image_path)}" alt="{esc(p["title"])}" width="640" height="360" loading="{"eager" if priority else "lazy"}" decoding="async"{" fetchpriority=\"high\"" if priority else ""} data-fallback-category="{esc(category)}" data-fallback-label="{esc(cat)}">'
     else:
         visual = f'<div class="card-image card-image-fallback cat-{esc(category)}" aria-hidden="true"><span>{esc(cat)}</span></div>'
-    translation_badge = (' <span class="badge badge-translation">मशीन अनुवाद</span>'
+    translation_badge = (' <span class="badge badge-translation">हिंदी संस्करण</span>'
                           if is_machine_translated(p) else "")
     # Archive pages remain browsable when full story context is unavailable.
     # Make that limitation visible on the card instead of implying the teaser
@@ -2660,7 +2660,7 @@ def card(p, up, compact=False, priority=False):
             f'<a class="card-visual" href="{esc(up + p["url"])}" tabindex="-1" aria-hidden="true">{visual}</a>'
             f'<p class="meta"><span class="badge badge-{esc(category)}">{esc(cat)}</span>{translation_badge}{detail_badge} <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
             f'<h3><a href="{esc(up + p["url"])}">{esc(p["title"])}</a></h3>'
-            f'<p>{esc(tidy(p["summary"]))}</p><p class="src">{esc(L["sources"])}: {esc(names)}</p>{geo_line(p, p["lang"])}'
+            f'<p>{esc(tidy(p["summary"]))}</p><p class="src">{esc(L["sources"])}: {esc(names)}</p>'
             f'<a class="more" href="{esc(up + p["url"])}">{esc(L["read_more"])}<span class="sr"> — {esc(p["title"])}</span></a></article>')
 
 
@@ -3331,7 +3331,7 @@ def article_page(cfg, p, posts):
     hero = (f'<figure class="post-hero"><img src="../../{esc(hero_path)}" alt="{esc(p["title"])}" loading="eager" fetchpriority="high" decoding="async"></figure>'
             if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path) else "")
     translation_notice = (
-        '<p class="translation-note">यह संस्करण अंग्रेज़ी स्रोतों से मशीन-अनुवादित है। मूल विवरण के लिए नीचे दिए गए स्रोत देखें।</p>'
+        '<p class="translation-note">यह हिंदी संस्करण अंग्रेज़ी स्रोतों पर आधारित है। मूल रिपोर्टें नीचे पढ़ें।</p>'
         + (f'<p class="translation-note">मूल अंग्रेज़ी शीर्षक: {esc(p.get("source_title"))}</p>' if p.get("source_title") else "")
         if is_machine_translated(p) else ""
     )
@@ -3343,7 +3343,7 @@ def article_page(cfg, p, posts):
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
-            f'{translation_notice}{fs}{attribution_panel(p, lang)}{story_intel_panel(p, lang, attributed)}{context_html}{timeline_html}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
