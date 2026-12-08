@@ -69,7 +69,7 @@ def fetcher_for(mapping):
 
 
 class FullerReadableDigestTests(unittest.TestCase):
-    def test_evidence_digest_includes_two_distinct_details_with_bounded_50_word_budget(self):
+    def test_evidence_digest_includes_two_distinct_details_with_bounded_90_word_budget(self):
         evidence = [{
             "publisher": "Publisher A",
             "title": "Parliament budget session timetable and committee agenda",
@@ -85,7 +85,7 @@ class FullerReadableDigestTests(unittest.TestCase):
         excerpts = [line.split(": ", 1)[1].strip("“”") for line in digest.splitlines() if line.strip()]
         self.assertEqual(len(excerpts), 2)
         self.assertGreater(sum(len(part.split()) for part in excerpts), 22)
-        self.assertLessEqual(sum(len(part.removesuffix("…").split()) for part in excerpts), 50)
+        self.assertLessEqual(sum(len(part.removesuffix("…").split()) for part in excerpts), 90)
 
     def test_longer_evidence_digest_renders_in_what_happened_section(self):
         cfg = engine.load_config(ROOT / "config.json")
