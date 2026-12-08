@@ -1118,14 +1118,14 @@ def source_titles_conflict(left: str, right: str) -> bool:
 _FIRST_PERSON_RE = re.compile(r"^[\"“‘']?\s*(?:I|I['’](?:m|ve|ll|d)|We|We['’](?:re|ve|ll)|My|Our|Me)\b")
 
 
-def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en"):
+def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en"):
     """Build a readable, attributed digest from distinct source sentences.
 
     * Clipped RSS/page fragments (no sentence terminator, trailing ellipsis), headline echoes, boilerplate and
       near-duplicates across publishers are never used.
     * First-person statements ("I am pleased to announce...") are skipped: shown under a publisher's name they
       would credit the publisher with the speaker's words.
-    * Up to two details per publisher share one word budget. A sentence longer than its share is shortened with a
+    * Up to three details per publisher share one word budget. A sentence longer than its share is shortened with a
       visible ellipsis, so an excerpt is never presented as a complete sentence. Short evidence stays short.
     """
     paragraphs = []
@@ -1149,9 +1149,9 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=50, lang="en
                 if any(jaccard(tokens(sentence), tokens(old)) >= 0.72 for old in selected + selected_global):
                     continue
                 selected.append(sentence)
-                if len(selected) == 2:
+                if len(selected) == 3:
                     break
-            if len(selected) == 2:
+            if len(selected) == 3:
                 break
         if not selected:
             continue
