@@ -275,10 +275,11 @@ class ImageLookupTests(unittest.TestCase):
         self.assertTrue(post["machine_translated"])
         card = engine.card(post, "../")
         article = engine.article_page(cfg, post, [post])
-        self.assertIn("मशीन अनुवाद", card)
-        self.assertIn("मशीन अनुवाद", article)
-        self.assertIn("अंग्रेज़ी स्रोतों से मशीन-अनुवादित", article)
-        self.assertIn("मूल अंग्रेज़ी शीर्षक: Original English publisher headline", article)
+        self.assertIn("हिंदी संस्करण", card)
+        self.assertIn("हिंदी संस्करण", article)
+        self.assertNotIn("मशीन अनुवाद", card)
+        self.assertNotIn("मशीन अनुवाद", article)
+        self.assertNotIn("Original English publisher headline", article)
 
         native = dict(post)
         native.pop("machine_translated", None)
@@ -1832,6 +1833,26 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
         candidate = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
         self.assertEqual(candidate["market"], "IN")
         self.assertEqual(engine.build_post(candidate, NOW)["market"], "IN")
+
+class ReaderFacingSourceDiagnosticsTests(unittest.TestCase):
+    def test_article_page_hides_internal_source_audit_language_but_keeps_original_sources(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        parsed = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
+        post = engine.build_post(parsed, NOW)
+        rendered = engine.article_page(cfg, post, [post])
+        for internal_phrase in (
+            "Close headline wording can indicate",
+            "Official-domain links",
+            "Route labels identify publisher websites",
+            "These roles are cautious URL-pattern clues",
+            "URL format checked; live link status not checked",
+            "This page is an automatic digest of headlines",
+        ):
+            self.assertNotIn(internal_phrase, rendered)
+        self.assertIn("What happened", rendered)
+        self.assertIn("What each source reports", rendered)
+
 
 class MissingStoryDetailDisclosureTests(unittest.TestCase):
     def test_article_page_discloses_when_only_source_links_are_available(self):

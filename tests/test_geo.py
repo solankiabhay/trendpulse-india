@@ -241,11 +241,15 @@ class CountryPages(unittest.TestCase):
         for c in geo.FOCUS:
             self.assertIn(f"en/country/{geo.COUNTRIES[c]['slug']}.html", home)
 
-    def test_article_shows_where_the_story_sits_and_story_intelligence(self):
+    def test_article_keeps_reader_focused_story_and_hides_internal_diagnostics(self):
         art = next(v for k, v in self.files.items() if k.startswith("en/posts/mumbai-flood-waters"))
-        for needle in ("Where this story sits", "Story intelligence", "Cross-border reach", "Event country", "Trending in"):
-            self.assertIn(needle, art)
-        self.assertIn("does not speculate", art)
+        self.assertIn("What happened", art)
+        self.assertIn("What each source reports", art)
+        self.assertIn("The Hindu", art)
+        for internal_label in ("Where this story sits", "Story intelligence", "Cross-border reach", "Event country", "Trending in"):
+            self.assertNotIn(internal_label, art)
+        self.assertNotIn('class="geo-panel"', art)
+        self.assertNotIn('class="story-intel"', art)
 
     def test_hindi_pages_use_hindi_labels(self):
         self.assertIn("देश के अनुसार", self.files["hi/countries.html"])
