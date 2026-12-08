@@ -378,6 +378,21 @@ class HtmlSeo(unittest.TestCase):
         self.assertTrue(self.cfg["site_url"].startswith("https://"))
 
 
+
+
+class AboutPageReaderCopy(unittest.TestCase):
+    def test_about_pages_explain_reader_value_without_implementation_details(self):
+        english = (ROOT / "en/about.html").read_text(encoding="utf-8")
+        hindi = (ROOT / "hi/about.html").read_text(encoding="utf-8")
+        for page in (english, hindi):
+            self.assertNotIn("Python", page)
+            self.assertNotIn("GitHub Pages", page)
+            self.assertIn("TrendPulse India", page)
+        self.assertIn("not original journalism", english)
+        self.assertIn("original publisher reports", english)
+        self.assertIn("मूल प्रकाशक की रिपोर्ट", hindi)
+
+
 class Accessibility(unittest.TestCase):
     @staticmethod
     def lum(h):
