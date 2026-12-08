@@ -1833,6 +1833,18 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
         self.assertEqual(candidate["market"], "IN")
         self.assertEqual(engine.build_post(candidate, NOW)["market"], "IN")
 
+class AudienceFirstArticlePageTests(unittest.TestCase):
+    def test_article_page_removes_repetitive_automatic_digest_notice_but_keeps_sources(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        parsed = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
+        post = engine.build_post(parsed, NOW)
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertNotIn("This page is an automatic digest of headlines", rendered)
+        self.assertIn("What happened", rendered)
+        self.assertIn("Sources", rendered)
+
+
 class MissingStoryDetailDisclosureTests(unittest.TestCase):
     def test_article_page_discloses_when_only_source_links_are_available(self):
         root = make_root()
