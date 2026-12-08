@@ -3332,7 +3332,6 @@ def article_page(cfg, p, posts):
             if re.fullmatch(r"assets/news-images/[a-f0-9]{20}\.(?:jpg|png|webp|gif|svg)", hero_path) else "")
     translation_notice = (
         '<p class="translation-note">यह हिंदी संस्करण अंग्रेज़ी स्रोतों पर आधारित है। मूल रिपोर्टें नीचे पढ़ें।</p>'
-        + (f'<p class="translation-note">मूल अंग्रेज़ी शीर्षक: {esc(p.get("source_title"))}</p>' if p.get("source_title") else "")
         if is_machine_translated(p) else ""
     )
     translation_badge = (
