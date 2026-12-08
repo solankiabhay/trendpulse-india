@@ -2660,7 +2660,7 @@ def card(p, up, compact=False, priority=False):
             f'<a class="card-visual" href="{esc(up + p["url"])}" tabindex="-1" aria-hidden="true">{visual}</a>'
             f'<p class="meta"><span class="badge badge-{esc(category)}">{esc(cat)}</span>{translation_badge}{detail_badge} <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></p>'
             f'<h3><a href="{esc(up + p["url"])}">{esc(p["title"])}</a></h3>'
-            f'<p>{esc(tidy(p["summary"]))}</p><p class="src">{esc(L["sources"])}: {esc(names)}</p>'
+            f'<p>{esc(tidy(p["summary"]))}</p><p class="src">{esc(L["sources"])}: {esc(names)}</p>{geo_line(p, p["lang"])}'
             f'<a class="more" href="{esc(up + p["url"])}">{esc(L["read_more"])}<span class="sr"> — {esc(p["title"])}</span></a></article>')
 
 
@@ -3336,7 +3336,7 @@ def article_page(cfg, p, posts):
         if is_machine_translated(p) else ""
     )
     translation_badge = (
-        ' <span class="badge badge-translation">मशीन अनुवाद</span>'
+        ' <span class="badge badge-translation">हिंदी संस्करण</span>'
         if is_machine_translated(p) else ""
     )
     body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
