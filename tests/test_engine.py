@@ -143,6 +143,39 @@ class SourceTransparencySignalTests(unittest.TestCase):
         self.assertIn("live link status not checked", rendered)
 
 
+class ArticleSourceAttributionTests(unittest.TestCase):
+    def test_article_page_labels_publisher_and_aggregator_links_without_claiming_verification(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        parsed = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
+        post = engine.build_post(parsed, NOW)
+        post["sources"] = [
+            {"publisher": "The Guardian", "title": "Original report",
+             "url": "https://www.theguardian.com/world/example"},
+            {"publisher": "Google News", "title": "Aggregator result",
+             "url": "https://news.google.com/rss/articles/abc"},
+        ]
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertIn("Publisher website", rendered)
+        self.assertIn("News aggregator link", rendered)
+        self.assertIn("Publisher label matches known domain", rendered)
+        self.assertIn("Publisher/domain pairing not in curated checks", rendered)
+        self.assertIn("not proof that a page is authentic", rendered)
+
+    def test_hindi_article_page_localizes_source_type_labels(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        parsed = engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0]
+        post = engine.build_post(parsed, NOW)
+        post["sources"] = [{
+            "publisher": "Google News", "title": "समाचार",
+            "url": "https://news.google.com/rss/articles/abc",
+        }]
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertIn("न्यूज़ एग्रीगेटर का लिंक", rendered)
+        self.assertIn("URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं", rendered)
+
+
 class NativeHindiFeedConfigTests(unittest.TestCase):
     def test_official_pib_hindi_feed_is_configured_as_native_hindi(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
