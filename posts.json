@@ -29371,9 +29371,10 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-12-08T12:57:58.959817+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00"
     },
     {
       "id": "en-8b81f15a8f",
@@ -30967,7 +30968,11 @@
       "machine_translated": false,
       "translation_reviewed": false,
       "summary_refresh_attempted_at": "2026-12-09T03:44:58.202113+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_version": 21,
+      "image_source": "https://www.theguardian.com/business/2026/dec/07/jim-chalmers-mid-year-budget-australia-unemployment-rate-myefo-economy",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
+      "image_lookup_version": 2
     },
     {
       "id": "en-5207ae31f8",
@@ -31287,12 +31292,12 @@
       "slug": "blue-mountains-crash-boy-dies-and-teenage-girl-critical-as-w-01e0421aad",
       "url": "en/posts/blue-mountains-crash-boy-dies-and-teenage-girl-critical-as-w-01e0421aad.html",
       "title": "Blue Mountains crash: Boy dies and teenage girl critical as woman rescued after car plunges off cliff",
-      "summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospitalA nine-year-old boy has died while another three children were injured – one…",
-      "source_summary": "A 14-year-old boy managed to climb up the cliff to call for help at Hawkesbury Heights, while woman airlifted to hospitalA nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car reportedly drove over a cliff in the Blue Mountains on Monday afternoon.NSW police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights at 4pm following reports a hatchback had driven over a cliff and crashed down an embankment.",
-      "article_body": "The Guardian: “A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage…”\n\nThe Guardian (additional detail): “A 33-year-old woman was found trapped in the car about 50m down the cliff with serious injuries, but was winched to safety on Monday night…”",
+      "summary": "The Guardian: A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over a cliff in the Blue…",
+      "source_summary": "The Guardian: A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over a cliff in the Blue Mountains on Monday afternoon.",
+      "article_body": "The Guardian: “A nine-year-old boy has died while another three children were injured – one critically – and a woman had to be rescued from the wreckage after a car drove over…”\n\nThe Guardian (additional detail): “New South Wales police said emergency services were called to the nearby lookout on Hawkesbury Road, Hawkesbury Heights, at 4pm after reports a hatchback had driven over a cliff and…”\n\nThe Guardian (additional detail): “Acting Supt Michael Marinello from the Blue Mountains police area command told reporters it had been a challenge for rescue officers to get to the car.”",
       "category": "world",
       "published_at": "2026-12-07T15:38:03+00:00",
-      "generated_at": "2026-12-07T16:40:18.569393+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 93.42,
@@ -31341,7 +31346,9 @@
       "image_source": "https://www.theguardian.com/australia-news/2026/dec/07/child-dead-after-car-plunges-over-blue-mountains-cliff-west-of-sydney",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-07T16:41:48.933994+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-f401fdeb7d",
@@ -31581,7 +31588,7 @@
           "feed_timestamp": "2026-12-07T23:15:05+00:00"
         }
       ],
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
@@ -31592,8 +31599,7 @@
       "summary_refresh_version": 21,
       "image_source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdVdoRGVRWEp6cV9Wa0tLamwzRjhoQWxwY0FtOW0zeDNCNVIxNVZuU0YtUXA5R0pGbnVmQnN6OW5ZR3lPZF9senpOcEZKbXIyLWRVN1BrS3Y1U2YxY0tqZC1RcUZnZW8tWTBhWmRhYWJnd25UV0I3VE9uUUVmYXhyVm0yRFRjTGJQV2syTWpKNDB3Y0pBbUloNnhoNldNOHBwYmQtUjNXM2FacmQ5SmRuZ0JMOTNwTGJNZDVZQ3dn0gHGAUFVX3lxTE5Rb0tabkUxZExwQThpaWRzNHdrS3F5al9iXzRhNk9WZkFJeEpVSVhGNU5ETkMxeE9kdDUyYThNREJiU1c1NTZWc1lhR2NCVkJ2NW82M0V1T3BtWW9uNGZFZGt5U2lTaHBuajMtOVZ2VDdVaElOTWNfWlF5V05GWlNPeGtfMF8zcTUwZjRaZnN4RllTYmdFMUpoSmN5M0tWZWdqUEE2bFRqN3pKNWlETUtrR1piNXB5a1A0ektDeklNWGlKd18wUQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "NDTV",
-      "image_lookup_attempted_at": "2026-12-09T12:03:39.924010+00:00",
-      "image_path": "assets/news-images/f3be8e361f793954368f.png"
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00"
     },
     {
       "id": "en-0b6daf4434",
@@ -32004,7 +32010,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-08T05:01:47.594368+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/571fd1a1e15434a4df16.png"
+      "image_path": "assets/news-images/571fd1a1e15434a4df16.png",
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-49724446ec",
@@ -32835,12 +32843,12 @@
       "slug": "openai-claims-breakthrough-on-century-old-mathematics-questi-ef9d09b01e",
       "url": "en/posts/openai-claims-breakthrough-on-century-old-mathematics-questi-ef9d09b01e.html",
       "title": "OpenAI claims breakthrough on century-old mathematics question",
-      "summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistanceOpenAI claims to have made…",
-      "source_summary": "The tech company claimed to have disproven the smooth four-dimensional Poincaré conjecture, the latest in a series of advances in theoretical math via AI’s assistanceOpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of topology: the Poincaré conjecture.In a 177-page published on Friday, OpenAI wrote that it “disproves the smooth four-dimensional Poincaré conjecture” by showing there are infinite ways for a four-dimensional sphere to exist.",
-      "article_body": "",
+      "summary": "The Guardian: OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the…",
+      "source_summary": "The Guardian: OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades. The latest open question to fall to AI is one of the most well-known in the field of topology: the Poincaré conjecture.\n\nalphaxiv.org: This is a fascinating result. We find an interesting structural correspondence with our independent Relational Geometry Program, particularly our work on observational equivalence, reflection, and supplementary information. In our November 13, 2026 paper, we proved that distinct configurations can share identical relational signatures while remaining…",
+      "article_body": "The Guardian: “OpenAI claims to have made another breakthrough that mathematicians have been working towards for decades.”\n\nThe Guardian (additional detail): “The latest open question to fall to AI is one of the most well-known in the field of topology: the Poincaré conjecture.”\n\nThe Guardian (additional detail): “Over the years, mathematicians have studied the conjecture and built upon it.”\n\nalphaxiv.org: “In our November 13, 2026 paper, we proved that distinct configurations can share identical relational signatures while remaining distinguishable through additional information.”\n\nalphaxiv.org (additional detail): “The distinction between topological equivalence and smooth structures suggests an interesting connection with this framework.”",
       "category": "technology",
       "published_at": "2026-12-08T11:02:00+00:00",
-      "generated_at": "2026-12-08T16:56:53.500887+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 90.71,
@@ -32894,7 +32902,9 @@
       "image_source": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-09T03:46:40.035278+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-c4a0b4e16b",
@@ -33307,12 +33317,12 @@
       "slug": "london-private-school-fined-140-000-for-taking-fees-for-chil-8dae5a84e6",
       "url": "en/posts/london-private-school-fined-140-000-for-taking-fees-for-chil-8dae5a84e6.html",
       "title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
-      "summary": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii Ovsiannikov, who was guilty of breach of UK sanctionsA private school in south London has been fined £140,000 for…",
-      "source_summary": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii Ovsiannikov, who was guilty of breach of UK sanctionsA private school in south London has been fined £140,000 for breaching UK sanctions after accepting tuition fees for educating the children of a jailed ally of Vladimir Putin.The Office of Financial Sanctions Implementation (OFSI) announced on Tuesday that it had fined the Royal Russell school in Croydon, whose former pupils include the , for breaching the UK’s Russia sanctions after receiving between 17 June 2020 and 24 April 2024.",
-      "article_body": "",
+      "summary": "The Guardian: A private school in south London has been fined £140,000 for breaching UK sanctions after accepting tuition fees for educating the children of a jailed ally of Vladimir Putin.",
+      "source_summary": "The Guardian: A private school in south London has been fined £140,000 for breaching UK sanctions after accepting tuition fees for educating the children of a jailed ally of Vladimir Putin.",
+      "article_body": "The Guardian: “A private school in south London has been fined £140,000 for breaching UK sanctions after accepting tuition fees for educating the children of a jailed ally of Vladimir Putin.”\n\nThe Guardian (additional detail): “A spokesperson for the school said: “The regulations around financially sanctioned individuals are in place for good reason but are also extremely complex and our procedures around this issue were…”\n\nThe Guardian (additional detail): “As such, we inadvertently breached the rules in the case of historical fees paid by one former parent.”",
       "category": "world",
       "published_at": "2026-12-08T17:06:17+00:00",
-      "generated_at": "2026-12-08T18:06:17.828850+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 83.44,
@@ -33345,7 +33355,9 @@
       "image_source": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-09T03:46:40.035278+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-b3c0a160a2",
@@ -33708,12 +33720,12 @@
       "slug": "bbc-licence-fee-cut-alongside-netflix-tax-would-leave-it-wor-af27e53653",
       "url": "en/posts/bbc-licence-fee-cut-alongside-netflix-tax-would-leave-it-wor-af27e53653.html",
       "title": "BBC licence fee cut alongside ‘Netflix tax’ would leave it worse off, insiders say",
-      "summary": "Extending the fee to streaming services while cutting its price could be a disaster, staff and analysts warnCombining an extension of the BBC’s licence fee to streaming services with a cut to the…",
-      "source_summary": "Extending the fee to streaming services while cutting its price could be a disaster, staff and analysts warnCombining an extension of the BBC’s licence fee to streaming services with a cut to the price of a TV licence will leave the broadcaster worse off, staff and analysts have warned.Andy Burnham has said he will back a new BBC funding model that will put the corporation on a more secure footing than the current licence fee, which has significantly fallen in value. An increasing number of households are also .",
-      "article_body": "",
+      "summary": "The Guardian: There are also concerns that the public backlash against the idea, which has already been labelled a “Netflix tax” by its opponents, would see non-payment of the licence fee increase…",
+      "source_summary": "The Guardian: There are also concerns that the public backlash against the idea, which has already been labelled a “Netflix tax” by its opponents, would see non-payment of the licence fee increase after the reform is introduced.",
+      "article_body": "The Guardian: “There are also concerns that the public backlash against the idea, which has already been labelled a “Netflix tax” by its opponents, would see non-payment of the licence fee increase…”\n\nThe Guardian (additional detail): “BBC insiders have warned that such a plan would spell disaster for the corporation, because the extended licence fee would be all but impossible to enforce.”\n\nThe Guardian (additional detail): “Combining an extension of the BBC’s licence fee to streaming services with a cut to the price of a TV licence will leave the broadcaster worse off, staff and analysts…”",
       "category": "business",
       "published_at": "2026-12-08T22:18:00+00:00",
-      "generated_at": "2026-12-09T03:44:58.202113+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 80.97,
@@ -33752,7 +33764,9 @@
       "image_source": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-09T03:46:40.035278+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-4e59200101",
@@ -33948,7 +33962,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-09T06:41:13.496300+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/14f4f512e65617619fad.png"
+      "image_path": "assets/news-images/14f4f512e65617619fad.png",
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-bb337414eb",
@@ -33956,12 +33972,12 @@
       "slug": "the-united-states-will-not-stand-idly-by-a-brief-history-of-bb337414eb",
       "url": "en/posts/the-united-states-will-not-stand-idly-by-a-brief-history-of-bb337414eb.html",
       "title": "'The United States will not stand idly by': A brief history of Canada-U.S. military relations",
-      "summary": "The U.S. is reportedly planning to shut the Canada out of some U.S.-led military exercises, in the latest sign of the worsening relationship between the two long-time allies. Here's a brief overview…",
-      "source_summary": "The U.S. is reportedly planning to shut the Canada out of some U.S.-led military exercises, in the latest sign of the worsening relationship between the two long-time allies. Here's a brief overview of the military relationship and how it has unfolded over the years.\n\nYahoo Finance: New reporting from the New York Times on Tuesday reveals plans to reverse decades of close cooperation with Canada on military matters and comes as President Trump has threatened new 50% tariffs on Canadian autos and auto parts at the end of this year.",
+      "summary": "Yahoo Finance: New reporting from the New York Times on Tuesday reveals plans to reverse decades of close cooperation with Canada on military matters and comes as President Trump has threatened new…",
+      "source_summary": "Yahoo Finance: New reporting from the New York Times on Tuesday reveals plans to reverse decades of close cooperation with Canada on military matters and comes as President Trump has threatened new 50% tariffs on Canadian autos and auto parts at the end of this year.",
       "article_body": "Yahoo Finance: “New reporting from the New York Times on Tuesday reveals plans to reverse decades of close cooperation with Canada on military matters and comes as President Trump has threatened new…”\n\nYahoo Finance (additional detail): “The trade relationship between the US and Canada has often seemed headed in the wrong direction since this summer, when Trump banned imports of Canadian dairy products, motorcycles, and some…”\n\nYahoo Finance (additional detail): “Carney previously promised that Canada \"will do whatever it takes for as long as it takes\" to avoid what he called a bad deal with the US.”",
       "category": "world",
       "published_at": "2026-12-09T05:20:00+00:00",
-      "generated_at": "2026-12-09T06:39:56.996152+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": "trump tariffs canada",
       "score": 94.26,
@@ -34026,7 +34042,9 @@
       "image_credit": "Yahoo Finance",
       "image_lookup_attempted_at": "2026-12-09T12:03:39.924010+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/6ed072c802f098b7e8ad.webp"
+      "image_path": "assets/news-images/6ed072c802f098b7e8ad.webp",
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-c759126ef6",
@@ -34166,7 +34184,7 @@
           "publisher": "CNN"
         }
       ],
-      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
@@ -34175,8 +34193,7 @@
       "image_lookup_version": 2,
       "image_source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2NKeURHOTlsU0dXOEFCOUV3NlpudXlqNzAzSmM3Vk1vYS04U1N3Nkt6enNRZzhIaDctSUFIR0dUVk5OR0RzWWhGeE9qb1lyeHhjWXlXWXh3RktraWNnNGpsN3RhTUdQVnJOYnJTVzMyQ1FZTXQ5Y05BZjZyYnFTdS1RVmJtLVZuUXhERjlkTklla1RPVnhXZkdCNWNrSmZOX2pnREdB0gGrAUFVX3lxTFBiTGJYeXF3M2VZWFRCOFlwNzdGVDBheDdWQm5FVkh1djJldk16alI1c3BBNmNwUnMtR1c1dy1hb3JzUVNwbVctRWR4LXRPOTNLbVBpZXVxeWI0S1dTTHZlb3JJVFlUU1ZESnc1azhjdDZSOVVzN2lRN3FOaVRrcVBabmJYOHJJR0xLUTZxLXZwWktyWTFPaVhBTUJsVm1mU2VOOV9oWGhLblM1NA?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "Al Jazeera",
-      "image_lookup_attempted_at": "2026-12-09T12:03:39.924010+00:00",
-      "image_path": "assets/news-images/f3be8e361f793954368f.png"
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00"
     },
     {
       "id": "en-e6031a6b65",
@@ -34396,12 +34413,12 @@
       "slug": "karoline-leavitt-reportedly-has-a-book-deal-will-she-spill-t-e5c8939bf1",
       "url": "en/posts/karoline-leavitt-reportedly-has-a-book-deal-will-she-spill-t-e5c8939bf1.html",
       "title": "Karoline Leavitt reportedly has a book deal. Will she spill the tea about Trump? | Arwa Mahdawi",
-      "summary": "The former press secretary could have some very interesting tales of life inside in the White House. Early signs suggest she may not tell them ...Remember former White House press secretary Karoline…",
-      "source_summary": "The former press secretary could have some very interesting tales of life inside in the White House. Early signs suggest she may not tell them ...Remember former White House press secretary Karoline Leavitt? Not the one who lasted and accidentally her husband “my president” during her one and only press briefing: that was Katie Zacharia. Leavitt is the one who made history by becoming the youngest ever press secretary when she took the job at 27. During her tenure she , fawned over Donald Trump and . She left her role in August in order to spend time with her two young children and her much older husband. (They when she was 27 and he was 59.)Leavitt hasn’t exactly embraced the tradwife life after her White House exit. Following in the footsteps of innumerable Trump staffers before her, she is now apparently writing a book. According to , she’s landed a seven-figure book deal with HarperCollins. Details are sparse, but this will apparently not be a work of fiction, despite Leavitt’s talents in the area. Rather, reports that it is focused on “balancing the demands of an intense White House job with motherhood”.",
+      "summary": "The Guardian: Leavitt hasn’t exactly embraced the tradwife life after her White House exit. Following in the footsteps of innumerable Trump staffers before her, she is now apparently writing a book.…",
+      "source_summary": "The Guardian: Leavitt hasn’t exactly embraced the tradwife life after her White House exit. Following in the footsteps of innumerable Trump staffers before her, she is now apparently writing a book. According to Politico , she’s landed a seven-figure book deal with HarperCollins. Details are sparse, but…\n\nyoutube.com: In her first briefing as White House press secretary, Katie Zacharia minced words and mixed up her husband with President Trump when speaking about plans…",
       "article_body": "The Guardian: “Leavitt hasn’t exactly embraced the tradwife life after her White House exit.”\n\nThe Guardian (additional detail): “Following in the footsteps of innumerable Trump staffers before her, she is now apparently writing a book.”\n\nThe Guardian (additional detail): “According to Politico , she’s landed a seven-figure book deal with HarperCollins.”",
       "category": "world",
       "published_at": "2026-12-09T11:00:36+00:00",
-      "generated_at": "2026-12-09T12:02:28.308820+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 93.43,
@@ -34439,7 +34456,9 @@
       "image_source": "https://www.theguardian.com/commentisfree/2026/dec/09/karoline-leavitt-reportedly-has-a-book-deal-will-she-spill-the-tea-about-trump",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-09T12:03:39.924010+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-bad0c0bcc2",
@@ -34637,11 +34656,11 @@
       "url": "en/posts/india-s-red-ball-experience-meets-south-africa-s-homecoming-38e8d9eed8.html",
       "title": "India's red-ball experience meets South Africa's homecoming ambition",
       "summary": "Yahoo Sports: When India's women's team last set foot on South African soil in April, the trip unravelled into a bruising 1–4 T20I defeat, followed two months later by another Proteas setback at the…",
-      "source_summary": "Yahoo Sports: When India's women's team last set foot on South African soil in April, the trip unravelled into a bruising 1–4 T20I defeat, followed two months later by another Proteas setback at the T20 World Cup. Eight months on, the dressing room returns with a familiar…\n\nBCCI: Official website of the Board of Control for Cricket in India - Governing body for Indian cricket\n\nThe Times of India: Deepti Sharma to Sune Luus, OUT! TAKEN! Deepti Sharma gets a massive wicket. Once again, we see a drinks break being a downfall for the batting side. This is floated, full and around off. Sune Luus gets down on one knee for a premeditated reverse…",
-      "article_body": "Yahoo Sports: “When India's women's team last set foot on South African soil in April, the trip unravelled into a bruising 1–4 T20I defeat, followed two months later by another Proteas setback…”\n\nYahoo Sports (additional detail): “Eight months on, the dressing room returns with a familiar spine — Harmanpreet Kaur, Jemimah Rodrigues, Deepti Sharma, and Shafali Verma — yet under an entirely new command structure.”\n\nYahoo Sports (additional detail): “For Smriti Mandhana, who eased into full-time captaincy during October's home whitewashes of Zimbabwe after Harmanpreet stepped down, Wednesday's historic Test at St George's Park — the venue's first women's…”\n\nThe Times of India: “Once again, we see a drinks break being a downfall for the batting side.”\n\nThe Times of India (additional detail): “Sune Luus gets down on one knee for a premeditated reverse sweep.”\n\nThe Times of India (additional detail): “She does not get it from the middle of the bat, and it goes off the bottom edge to first slip, where Shafali Verma shows sharp reflexes to take the…”",
+      "source_summary": "Yahoo Sports: When India's women's team last set foot on South African soil in April, the trip unravelled into a bruising 1–4 T20I defeat, followed two months later by another Proteas setback at the T20 World Cup. Eight months on, the dressing room returns with a familiar…\n\nBCCI: Official website of the Board of Control for Cricket in India - Governing body for Indian cricket\n\nThe Times of India: IND Women vs SA Women Live Score: Rare opportunity in whites The Test will be another landmark occasion for women's cricket, with India playing their first women's Test in South Africa in more than 60 years. The rarity of the format is reflected in the…",
+      "article_body": "Yahoo Sports: “When India's women's team last set foot on South African soil in April, the trip unravelled into a bruising 1–4 T20I defeat, followed two months later by another Proteas setback…”\n\nYahoo Sports (additional detail): “Eight months on, the dressing room returns with a familiar spine — Harmanpreet Kaur, Jemimah Rodrigues, Deepti Sharma, and Shafali Verma — yet under an entirely new command structure.”\n\nYahoo Sports (additional detail): “For Smriti Mandhana, who eased into full-time captaincy during October's home whitewashes of Zimbabwe after Harmanpreet stepped down, Wednesday's historic Test at St George's Park — the venue's first women's…”\n\nThe Times of India: “IND Women vs SA Women Live Score: Rare opportunity in whites The Test will be another landmark occasion for women's cricket, with India playing their first women's Test in South…”\n\nThe Times of India (additional detail): “The rarity of the format is reflected in the experience levels of both squads.”\n\nThe Times of India (additional detail): “None of the 22 players expected to take the field has played 10 or more Tests.”",
       "category": "trending",
       "published_at": "2026-12-09T09:10:00+00:00",
-      "generated_at": "2026-12-09T12:02:28.308820+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": "sa-w vs indw",
       "score": 93.4,
@@ -34691,7 +34710,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-09T12:03:39.924010+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/2ff4be551d5ad5852106.jpg"
+      "image_path": "assets/news-images/2ff4be551d5ad5852106.jpg",
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-ba0fe24e7e",
@@ -34699,12 +34720,12 @@
       "slug": "hacked-in-31-minutes-why-cyber-attacks-are-australias-new-no-ba0fe24e7e",
       "url": "en/posts/hacked-in-31-minutes-why-cyber-attacks-are-australias-new-no-ba0fe24e7e.html",
       "title": "Hacked in 31 minutes: why cyber-attacks are Australia’s new ‘norm’ – and what to do now to protect yourself",
-      "summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick successionGet our , or Two major cyber-attacks in the past week have resulted in…",
-      "source_summary": "The frequency of data breaches is increasing, with Woolworths, Australia Post and Monash IVF all hacked in quick successionGet our , or Two major cyber-attacks in the past week have resulted in millions of Australians’ data being stolen. Supermarket Woolworths shut down its online shopping services on Tuesday after 14 million customer records were compromised in two cyber-attacks over a matter of days, while Australia Post says 5 million customers’ personal details have been affected in a separate incident this week.Australians may be forgiven for becoming frustrated by the frequency of data breaches. In July, hackers accessed the data of of energy retailer Origin Energy. In 2022, were affected in a data breach that was at the time the biggest in Australian history, and included sensitive personal information including passports and driver’s licence details.",
-      "article_body": "",
+      "summary": "The Guardian: Dr Sonika Singh, an expert in consumer data breaches from the University of Technology Sydney, said she was “not surprised” to hear about the most recent Woolworths and Australia Post…",
+      "source_summary": "The Guardian: Dr Sonika Singh, an expert in consumer data breaches from the University of Technology Sydney, said she was “not surprised” to hear about the most recent Woolworths and Australia Post cyber-attacks, which she said were becoming the “norm”.",
+      "article_body": "The Guardian: “Dr Sonika Singh, an expert in consumer data breaches from the University of Technology Sydney, said she was “not surprised” to hear about the most recent Woolworths and Australia Post…”\n\nThe Guardian (additional detail): “Alarms were raised in September by experts about the potential scope of AI-powered data breaches after Australians learned that an artificial intelligence agent built by the US firm OpenAI hacked…”\n\nThe Guardian (additional detail): “The government said no personal medical information had been accessed, but it was described by experts as a portent of more serious attacks to come .”",
       "category": "world",
       "published_at": "2026-12-09T06:01:24+00:00",
-      "generated_at": "2026-12-09T12:02:28.308820+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 90.66,
@@ -34753,7 +34774,9 @@
       "image_source": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-09T12:03:39.924010+00:00",
-      "image_lookup_version": 2
+      "image_lookup_version": 2,
+      "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-1075aba14a",
@@ -34877,6 +34900,384 @@
       "image_source": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
       "image_credit": "The Guardian",
       "image_lookup_attempted_at": "2026-12-09T12:03:39.924010+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-c82196ba06",
+      "lang": "en",
+      "slug": "chatgpt-exchanged-29-000-messages-with-canada-school-shooter-c82196ba06",
+      "url": "en/posts/chatgpt-exchanged-29-000-messages-with-canada-school-shooter-c82196ba06.html",
+      "title": "ChatGPT Exchanged 29,000 Messages With Canada School Shooter Before Attack, Lawsuit Claims",
+      "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootingsChat logs quoted in a new court…",
+      "source_summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootingsChat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history.Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler Ridge, in northern British Columbia, in February before attacking a nearby secondary school. She killed eight people, including five children and an educational assistant at the school, and wounded 27 before killing herself.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-09T10:38:15+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.76,
+      "market": "IN",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "ChatGPT Exchanged 29,000 Messages With Canada School Shooter Before Attack, Lawsuit Claims",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVlhdERVRldvSE5OeUlMd05HaWVRenNqdlBGM2NkUHVjel9rLUVBcXRvcEt3aEhpNWFYYXNEOGs4V0xMQkVnZXdYQTU4NUhOWXVOYkRteUNxUnE4ZUpaYzRHS0RuVDR4eGZlSzVfVWc1QVhvU21uSGx5YlFxTDRqMzgtWE9TTVJfWHdmOUxwOTNKTHlxNjRiVkpfTlp5dmRua0s4eEFzekZUNEtPYV9PT2dJSnMwSXVCdE5mQnBVWHVtWGFaVXFNV3Fn0gHSAUFVX3lxTFB0WlQ4bzJfZTVtMGh4NTZ3UFVINlR2WkJKanp4RUt6bW8zNXVmamgtNG4xcGhMU0E4VnFncHgxTDZ6N2t0QkRtSjAtdENyeHVPdGRXbzNqcXJ6MmZxcGhZYmM4UFhQTjRwNlE3ZFdKSmZCbUZ1Ry1FZUNydUdkeWtLanZwMEZ2NGRtWHZMVE13VWIwZjd6MlZJbVF6dlRBeEQ5eExzWUZVdFE2dEtFYXM4NDJ3OXkxekpMZU5WbVBwelRkNDFoWl9zYlp1ZEZuQzJYdw?oc=5",
+          "publisher": "NDTV",
+          "feed_timestamp": "2026-12-09T10:38:15+00:00"
+        },
+        {
+          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWpOc0lTZXh0b19zQ2Zmb1VMRjFjaFhkQk9JYkthN29aZUk5SFZwQ1RxYzRuSkpOTUYyWmV3RUtxWFBaUlkxSm5pb1E2YnVJbWpMdDZhVkFQTG82dUdEUUgtU0p3M2JGYXNpeUFBMW1xQ1ZGY1lXT2o0QV9BQ0NESk5seFNrQXhp?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "ChatGPT safeguards failed within seconds, alleges Canada mass shooting complaint",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcGY3X1N6VE4xU2hQdGhUTnRLVzAtR2lLcWVJMnpKY0NrODBKWm9KMlpMa0hleGcyU1RrYUM1eG1oWEYySVEyVzlWaVdqSVdueFhxU0Q0NEp0R2ZxdV9TYXFOOHFwblFTZlo4YzloVm1fdXVEM3JNaGlQR0lMd21mQWVJY3JFOG9HdHdOd0xqUFY4bUUxWWhoQW9jSC10Y2MwdklUdXBiSV9kUExvN3FKakc2VWNHcEZDbU82OTBkLTNKTkp2YzlkVzhpRWdDbjliS2xsOUtzSjhWOGtT0gHjAUFVX3lxTFA0UjJCR2xreGg4RHowbkZRblJ4Y0wwVnZDQWZxeEFzZDFVMzJ2azdWeDVEem5KWHZxQW1aTVAtenJvd0dNRHJWcFBlWVBNbktlbGRabmxGekJzOUZ3UDVKWDhCenFhV0s3S0hvVE92Mmtub3hnRi1vRUhMaF83MTdEVnJoeVJSUmJldFRGeHBPMDNNOUJMZW1MaXl2MmR1elAtNGNkZG1VX2V1eGtHQWtKUEgwWTFEbFN3UzA1U3lKRXJiZkZDU0NyWFpCMmowNDlsa3dQWlJfcUhLTmMydkhLRFBN?oc=5",
+          "publisher": "The Hindu"
+        },
+        {
+          "title": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHgxYVhWYWJHckhMR21HZ2JPVFdGR0loM29IZGItZl9BQ0w4NjAydGV2NjYxNVVJZDJkcXRaU2dYRXg5c1hhZWFPVEV5MjFCRXMtbFA2ekMyN1BtLWJ0T2lKcVNJZXJEMkhnTDBGVW1MV3gweFVxN19aeEpjVmhxQW5tU3hMQzlFaGl2NzBtSQ?oc=5",
+          "publisher": "WSJ"
+        },
+        {
+          "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qekNxQlduR0FFaXV6MTlqczV1UnAzMl9UWWluWkZ3ZGJqWDZRbEFva1FncXhXQ0QyLW5XWUdvbENILXJMWXFXMVVnMzBkUjZPRldERS1EQzYtNzVXTWh0dTQ4TWJQWVpySGNGTHV5eUtQV0NF0gF6QVVfeXFMUDVoRU9QSFhtRUI4ejc3X3h0V25FZ2lCYVdaeG1ySkhBRVdrT01Bc3ZDYTVFa2FBNWtfX0lYREdtVXQ4VTdiZmVVOHNNaEN2NElHcDJhWUtEbXA2Y05GX045VDI2SkdzeWlkY2FGTlRVeVh0aXpPUm5aUFE?oc=5",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-09T00:37:21+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00"
+    },
+    {
+      "id": "en-62059eb18c",
+      "lang": "en",
+      "slug": "burnham-and-badenoch-clash-over-bbc-funding-at-pmqs-ahead-of-62059eb18c",
+      "url": "en/posts/burnham-and-badenoch-clash-over-bbc-funding-at-pmqs-ahead-of-62059eb18c.html",
+      "title": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
+      "summary": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’At his press conference, Nigel Farage also announced what he…",
+      "source_summary": "PM says plans for funding of public broadcaster will be announced next week as leader of opposition accuses him of seeking ‘a BBC poll tax’At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy.For the record, they are:1) The UK must not rejoin the European Union; its single market or its customs union.2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdiction of the European courts, including the EU’s ECJ and the ECHR.If you support an independent UK that respects the Brexit vote and all the promises made, but crucially wants to forge ahead with the 21st-century industries without which we will fall into deeper and deeper poverty compared to the growing parts of the world, there is only one party you can trust. It’s called Reform UK. Its previous name was the Brexit party.This, of course, follows on from the farce of , which has totally collapsed given that 21 of the first 30 adopted parliamentary prospective candidates have been advocates of net zero, of support for the European convention on human rights, for remaining in the European Union, or in some cases for all three.It’s quite noticeable also that a number of our own current MPs didn’t seem overly keen to sign it, let alone the House of Lords, because she can’t really sack any of them, can she?",
+      "article_body": "The Guardian: “BBC decision delayed, defence spending, 3% of GDP on defence, that’s been delayed.”\n\nThe Guardian (additional detail): “Six weeks ago they were trumpeting giving some people £100 of the budget.”\n\nThe Guardian (additional detail): “And now the TV tax for people who aren’t even watching TV.”\n\nconservatives.com: “In respect of sitting MPs, compliance with this Covenant will be overseen by the Chief Whip in the usual way, according to the Party Constitution, other than as specifically relates…”\n\nconservatives.com (additional detail): “Under the Leadership of Kemi Badenoch, the Conservative Party is committed to learning from past mistakes, including failures of discipline, unity, fiscal restraint and border control, and to learning from…”\n\nconservatives.com (additional detail): “The Party considers that this Covenant constitutes a formal, political and moral commitment to the Party, its leadership, and its grassroots members.”",
+      "category": "world",
+      "published_at": "2026-12-09T12:42:37+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.91,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Burnham and Badenoch clash over BBC funding at PMQs ahead of their cross-party meeting on social care – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-09T12:42:37+00:00"
+        },
+        {
+          "title": "the Kemi covenant",
+          "url": "https://www.conservatives.com/covenant",
+          "publisher": "conservatives.com"
+        },
+        {
+          "title": "Burnham faces Badenoch at PMQs ahead of their cross-party meeting on social care – UK politics live",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSXRrbWNvQ2YwNElKdXg1clp3QVpJRnpjUkJpNjlEZVhmb3Q2RDVQZ0lKbG5RTWxzaXV3QVU4RzRqSzZtNkJYU1pDVTJHSUc0eWRIRjAxeTU2RUpwaUNsZ3R2MmpZQ2g0ajdKMG5nekZCSkprNm5RRjlhd2haWXNiN2MtYUtWQmVyQnN1cENvcnI3UFJWdGp4ZnI5d1dqSFR2TzVFY1plWnJhcnU4djFjeWRBeldZVHdzaVktR2FNSzF3bWdBUlRPaHVZU3hPOXBpXzFueE9xQkF5TWdQdWJMSlgtTWhIWWJX?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-09T08:47:00+00:00"
+        },
+        {
+          "title": "UK security minister says Iran 'highly likely' behind a cyberattack in July",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU29NeUlpaVpDb2JoS0k4Qmg4T21GYW1yWlI3VmV6dkZlRjRyUDhmZmVrZHkyMDE2MjRHU2EwNEFtcjZ4amRGbDVWbTlkeG1wdW9ubDhrWWxWOHZnb3JOZVU3cWRLTmJQTzlKSVlyaDFZWGEteDlOVjVHZm5lM3Vna0wtYnRCaUNLMzVNVmFhNzk4VHR5dGpmTkkxU21qOGNqMTRVMTc2NExrUmFCcUlLMmNOOUpNWEdF?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Cyber attacks cost UK £15bn a year, security minister warns",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTmNHNENud19DZTVsZkM1ZzJYN1Zic1dMSFRMZmlscHE5Z0c4MGxGZWp4Z1FNS3kwTnNuMkRSZU9DWW1URFFVWl93dm4wblFYSlV4cHo5RHVWNGoyYmp5eDBrMGVkU3UxZ3c0VERwdzNzR1hvb1dSVUY2VDVHM1pJeU9nazQyVjFpdkNfNlpqRk54SFFGNEo1QWFmVGFESlM0OUlYYml1Z1NZVDIyR3FaYWI1Q1A3dw?oc=5",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "UK says Iranian state actors likely carried out July cyberattack that disrupted industrial devices worldwide",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ193MWhKZ1hqbFhxa2JxR2I0RmFpb2tLX29aVF9tQ1ZOeGNDam5BQ05IOHhKeVREU1Z2YXdIZ3Jvc2tYV0dzQzFfMlk2M0EwZVhPZVhBWXFONExLSWFKaE5DeC02ZnA0VGdCbVdqdGoyVlF4SFVIei1laEhiUW11dVJIazJOUWhlMFRabWJxSllUMUlSSGZLTUZXLUpCWC1WMkpucGQ0dHNfNVlnaUVCak9EekN2YUFiVjhXbzh5VG55aXJwTkJnU0hoTDVMbEJPYmtlMFZTM1g0U3laTDFoNk91UW5LR21qYXc?oc=5",
+          "publisher": "The Times of Israel"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/74a327f72b55dc21a3296992c5ef9cb598ee0ee5/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=e2906cde01abf4cefc8b42b1400b8e9e",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-85213b1eb7",
+      "lang": "en",
+      "slug": "man-charged-with-spying-on-uk-foreign-office-staff-for-iran-85213b1eb7",
+      "url": "en/posts/man-charged-with-spying-on-uk-foreign-office-staff-for-iran-85213b1eb7.html",
+      "title": "Man charged with spying on UK Foreign Office staff for Iran",
+      "summary": "British-Iranian national Siavash Rastinifard to appear in court charged with offences under National Security ActThe Iranian ambassador to the UK has been summoned by the foreign secretary after a…",
+      "source_summary": "British-Iranian national Siavash Rastinifard to appear in court charged with offences under National Security ActThe Iranian ambassador to the UK has been summoned by the foreign secretary after a man was charged by police with spying for Iran.It is alleged that Siavash Rastinifard, a British-Iranian national, carried out surveillance on staff at the Foreign, Commonwealth & Development Office (FCDO). The 45-year-old from Borehamwood , Hertfordshire, is accused of conduct that is likely to assist a foreign intelligence service and charged under the National Security Act.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-09T10:03:44+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 82.44,
+      "market": "GB",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Man charged with spying on UK Foreign Office staff for Iran",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-09T08:16:52+00:00"
+        },
+        {
+          "title": "Man charged with spying on UK Foreign Office staff for Iran",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TeXVsWFhjMHd2S3RxZzVpQkY3YVQ4NFdkN25pbnk4d0s3d1k2amdjcFFTMXAxYlc3dVN3bXJqdkJ1THp4aUZqQTN1VXdkVy15aWE3eE96UnFfVG8?oc=5",
+          "publisher": "BBC",
+          "feed_timestamp": "2026-12-09T10:03:44+00:00"
+        },
+        {
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lVdHYzREVoRVVUWnJjWGpBWWR5Z0FQAQ?hl=en-GB&gl=GB&ceid=GB%3Aen&oc=5",
+          "publisher": "news.google.com"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/b3ccd425b125b2748a99b638f980b805674ad23e/382_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=de2dd792cbcf2e37a2bb51952ce8399b",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-61f13698b4",
+      "lang": "en",
+      "slug": "siemens-sees-india-entering-a-very-strong-investment-cycle-61f13698b4",
+      "url": "en/posts/siemens-sees-india-entering-a-very-strong-investment-cycle-61f13698b4.html",
+      "title": "Siemens Sees India Entering a ‘Very Strong’ Investment Cycle",
+      "summary": "Livemint: Defence stocks to buy: India's defence and infrastructure spending could create fresh opportunities for investors, with brokerage Nomura identifying three stocks to buy: Hindustan…",
+      "source_summary": "Livemint: Defence stocks to buy: India's defence and infrastructure spending could create fresh opportunities for investors, with brokerage Nomura identifying three stocks to buy: Hindustan Aeronautics Ltd. (HAL), Bharat Electronics Ltd. (BEL) and GE Vernova T&D India. The brokerage has maintained its Buy rating on all…\n\nTradingView: Nilesh Shah, Managing Director & CEO, Kotak Mahindra Asset Management Company, said India’s private capital expenditure cycle is witnessing a broad- based revival, with nearly 190 companies investing about ₹1,000 crore each across sectors, indicating that the investment momentum is not dependent on a handful…",
+      "article_body": "Livemint: “Defence stocks to buy: India's defence and infrastructure spending could create fresh opportunities for investors, with brokerage Nomura identifying three stocks to buy: Hindustan Aeronautics Ltd.”\n\nLivemint (additional detail): “The brokerage has maintained its Buy rating on all three companies, citing strong order pipelines, earnings visibility and their positioning to benefit from the government's spending priorities.Nomura has also raised…”\n\nLivemint (additional detail): “Nomura expects higher government investment to support defence and infrastructure stocks, naming HAL, BEL and GE Vernova T&D India as Buy picks.”\n\nTradingView: “Nilesh Shah, Managing Director & CEO, Kotak Mahindra Asset Management Company, said India’s private capital expenditure cycle is witnessing a broad- based revival, with nearly 190 companies investing about ₹1,000 crore each across sectors, indicating that the investment momentum is not dependent on a handful…”\n\nTradingView (additional detail): “Kotak Mahindra Asset Management Company expects revival in corporate capital expenditure and attractive valuations should support the market next year.”",
+      "category": "trending",
+      "published_at": "2026-12-09T12:40:00+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": "hal bel stock outlook nomura",
+      "score": 89.88,
+      "market": "IN",
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Siemens Sees India Entering a ‘Very Strong’ Investment Cycle",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/siemens-india-investment-cycle-capex-spending",
+          "publisher": "Bloomberg.com"
+        },
+        {
+          "title": "Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&D; sees up to 43% gains | Check targets, rationale",
+          "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html",
+          "publisher": "Livemint"
+        },
+        {
+          "title": "‘Broad-based private capex revival to support economy, markets next year’",
+          "url": "https://www.tradingview.com/news/moodys:d3937c535716e:0-broad-based-private-capex-revival-to-support-economy-markets-next-year/",
+          "publisher": "TradingView"
+        }
+      ],
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/09/1600x900/logo/Bullish_Defense_Infrastructure_at_Sunrise_17968052_1796805222344_xzWR_1796805222499_mtN4_e4eb4811-bd64-4b76-91eb-e986cc4da4c4_IfWV.png",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html",
+      "image_credit": "Livemint",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-2a376c62cb",
+      "lang": "en",
+      "slug": "why-did-aoc-decide-not-to-run-for-president-moira-donegan-2a376c62cb",
+      "url": "en/posts/why-did-aoc-decide-not-to-run-for-president-moira-donegan-2a376c62cb.html",
+      "title": "Why did AOC decide not to run for president? | Moira Donegan",
+      "summary": "We will never know if being a woman was a reason that held her back, but it is worth considering that possibilityFor anyone else, it would look like an uncommonly smart bit of maneuvering and good…",
+      "source_summary": "We will never know if being a woman was a reason that held her back, but it is worth considering that possibilityFor anyone else, it would look like an uncommonly smart bit of maneuvering and good luck. On Tuesday, congresswoman Alexandria Ocasio-Cortez announced that she would be running for the US Senate in New York in 2028, looking to fill the seat that will be vacated by longtime Democratic Senate leader and centrist stalwart Chuck Schumer when he retires at the end of his current term.Keen observers could perhaps have seen it coming. Ocasio-Cortez has recently been photographed wearing jerseys of the , western New York’s longsuffering football team – something few people do without seeking statewide office. But there were more subtle hints over the past weeks, too. Schumer announced his retirement within days of fending off a leftwing challenge for the Senate majority leader’s post, a quick sequence of events that suggested a bit of backroom horse trading between his own centrist wing and the more progressive party faction that flexed considerable muscle in last month’s midterms. Ocasio-Cortez’s Senate run appears to be the horse.Moira Donegan is a Guardian US columnist",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-09T11:00:36+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 72.96,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Why did AOC decide not to run for president? | Moira Donegan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/09/aoc-senate-run-2028-president",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-09T11:00:36+00:00"
+        },
+        {
+          "title": "Buffalo Bills",
+          "url": "https://sports.yahoo.com/articles/alexandria-ocasio-cortez-mamdani-jump-233024054.html",
+          "publisher": "sports.yahoo.com"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/35c8872ebaa78608a06c18bf3d4acb8a0793a777/755_0_5413_4333/master/5413.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=1782bb82a9b33087b486d584267f3a2f",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/commentisfree/2026/dec/09/aoc-senate-run-2028-president",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-a916a2c75a",
+      "lang": "en",
+      "slug": "go-nets-how-a-work-trip-to-new-york-has-finally-led-to-a-lov-a916a2c75a",
+      "url": "en/posts/go-nets-how-a-work-trip-to-new-york-has-finally-led-to-a-lov-a916a2c75a.html",
+      "title": "Go Nets: how a work trip to New York has finally led to a love of US sports | Sachin Nakrani",
+      "summary": "Years of apathy about what the ‘other’ side of the Atlantic had to offer is no more after a weird and wonderful night in BrooklynIf you grew up in the UK in the 1990s, as I did, it was near…",
+      "source_summary": "Years of apathy about what the ‘other’ side of the Atlantic had to offer is no more after a weird and wonderful night in BrooklynIf you grew up in the UK in the 1990s, as I did, it was near impossible not to be enamoured with US culture. All of it seemed better: the music (hello, peak REM and late-stage Guns N’ Roses), the movies (howdy Quentin, Joel and Ethan), the television (‘sup Kramer and Uncle Phil) ... heck, even America’s head of state . But there was one aspect of US life I simply could not get into, not even a little bit. The sport.Partly this was because none of them were played in British schools, partly because live broadcasts of the NFL, NBA and MLB (the latter two in particular) were hard to find this side of the Atlantic, and partly because what was shown looked ... how can I put this ... silly and boring. Football: big guys constantly crashing into each other, stopping, and then doing the same thing over and over again. Basketball: tall guys constantly running up and down, scoring, and then doing the same thing over and over again. Baseball: all sorts of guys playing the slowest sport ever created over and over and over again. Nope, sorry, not for me.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-09T10:00:05+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 72.4,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Go Nets: how a work trip to New York has finally led to a love of US sports | Sachin Nakrani",
+          "url": "https://www.theguardian.com/sport/2026/dec/09/go-nets-how-a-trip-to-new-york-finally-led-me-to-a-love-of-us-sports",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-09T10:00:05+00:00"
+        },
+        {
+          "title": "was cooler",
+          "url": "https://www.youtube.com/watch?v=a_WuGDYawFQ",
+          "publisher": "youtube.com"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/c643ab7aa3adfd0ddd60e1768e03985e15deab40/924_20_4304_3445/master/4304.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=acbe1e453dbda103ad7fa971a91f2457",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/sport/2026/dec/09/go-nets-how-a-trip-to-new-york-finally-led-me-to-a-love-of-us-sports",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-cf71510f73",
+      "lang": "en",
+      "slug": "democrats-dont-overplay-your-hand-charles-m-blow-cf71510f73",
+      "url": "en/posts/democrats-dont-overplay-your-hand-charles-m-blow-cf71510f73.html",
+      "title": "Democrats, don’t overplay your hand | Charles M Blow",
+      "summary": "What America gave the party was an objective, not a mandateWelcome back to , a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by , author…",
+      "source_summary": "What America gave the party was an objective, not a mandateWelcome back to , a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by , author, political analyst and contributing writer to the Guardian.Democrats don’t seem to understand the cards they’ve been dealt since they seem to be already overplaying their hand.As a matter of messaging, Democrats should focus their attention on states where they won or retained governorships.",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-08T12:00:39+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 60.18,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Democrats, don’t overplay your hand | Charles M Blow",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/democrats-midterms-track-record",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-08T12:00:39+00:00"
+        },
+        {
+          "title": "Charles M",
+          "url": "https://charlesmblow.substack.com/",
+          "publisher": "charlesmblow.substack.com"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/274238cebbb2a40e2b72f213775d6f057cb24187/499_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=4e0f1247e7f024a9dff43d1a6563d33a",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/us-news/2026/dec/08/democrats-midterms-track-record",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-73959f2527",
+      "lang": "en",
+      "slug": "why-aoc-is-choosing-the-senate-over-the-white-house-podcast-73959f2527",
+      "url": "en/posts/why-aoc-is-choosing-the-senate-over-the-white-house-podcast-73959f2527.html",
+      "title": "Why AOC is choosing the Senate over the White House? - podcast",
+      "summary": "Alexandria Ocasio-Cortez has put speculation about a 2028 presidential run to rest – for now – by announcing a bid for the Senate seat that will be vacated by Chuck Schumer, who has revealed plans to…",
+      "source_summary": "Alexandria Ocasio-Cortez has put speculation about a 2028 presidential run to rest – for now – by announcing a bid for the Senate seat that will be vacated by Chuck Schumer, who has revealed plans to retire in two years. Jonathan Yerushalmy and Reged Ahmad examine the source of AOC’s popularity and profile, and why her presidential prospects are far from over.They also discuss the high-stake negotiations to avert yet another US government shutdown. This time, the Trump administration has ratcheted up negotiations considerably with threats to cut aid to Ukraine as it fights Russia, and reduce the US military presence in Europe.And finally, it’s not just Australia experiencing the effects of El Niño. The weather pattern has also caused disruption in the US. How severe has it been, and could it change American attitudes towards the climate crisis?",
+      "article_body": "",
+      "category": "world",
+      "published_at": "2026-12-09T05:32:30+00:00",
+      "generated_at": "2026-12-09T12:52:40.403628+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 59.92,
+      "market": "US",
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Why AOC is choosing the Senate over the White House? - podcast",
+          "url": "https://www.theguardian.com/us-news/audio/2026/dec/09/why-aoc-is-choosing-the-senate-over-the-white-house-for-now-decoding-america-podcast",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-09T05:32:30+00:00"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/41af09636830921923752040cec0f4f3ff2a5116/0_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d046e0a80a0252d5ea280593e37afe19",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/us-news/audio/2026/dec/09/why-aoc-is-choosing-the-senate-over-the-white-house-for-now-decoding-america-podcast",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-09T12:53:59.803712+00:00",
       "image_lookup_version": 2
     }
   ]
