@@ -113,6 +113,12 @@ Pages: `en|hi/countries.html` (hub), `en|hi/country/<slug>.html` (trending / eve
 ## Trend intelligence
 `en|hi/trends.html` compares the last 7 days with the 7 days before, by country, category and recurring keyword, from real publication timestamps in `posts.json`. States (Emerging / Rising / Declining / Steady / Not enough data) follow documented thresholds (`trend_state`); with fewer than 10 stories in the windows the page is `noindex` and shows no states. It measures TrendPulse's own published coverage, not search volume.
 
+## Category archives and SEO protection
+`{lang}/category/<category>.html` (paginated `-2`, `-3`, ...) list the indexable stories of one category so every indexable article has a
+crawlable internal link. Categories with fewer than `category_page_min_items` (default 5) stories are generated as `noindex,follow` and are not in
+the sitemap; `category_page_size` (default 40) sets the page size. `tests/test_seo_protection.py` guards canonicals, robots/noindex,
+the sitemap, orphans, structured data, hreflang and these archives in CI. Details and measured before/after: `docs/SEO_AUDIT_2026-12-09.md`.
+
 ## Market reference-rate pages
 `en/market-data.json` stores up to 90 days (it lives under `en/` because the Auto Blog job already commits that folder, so history persists between runs) of daily reference values (gold 24K/22K, silver, Sensex, Nifty 50, Bank Nifty) fetched from the same free provider used by the homepage ticker. The fetch runs inside the normal pipeline run (`market_enabled`, `market_endpoint`, `market_meta_endpoint` in `config.json`), accepts only final/provisional/estimated observations that were not carried forward, and never fails the run: if the provider is down the previous data stays. From it the build renders static, crawlable pages (`en|hi/markets.html`, `gold-price-today`, `silver-price-today`, `sensex-today`, `nifty-today`) with a history table, related digests and a clear "reference values, not live quotes, not investment advice" notice. With no data, only a `noindex` hub exists and nothing market-related enters the sitemap. History accumulates daily, so these pages gain unique content over time.
 - **Remove a post on purpose:** Actions → Auto Blog → Run workflow → paste IDs (e.g. `en-0123456789`) into *unpublish_ids*. Or locally:

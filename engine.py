@@ -2635,6 +2635,98 @@ def trend_pages(cfg, posts, now=None) -> dict:
     return files
 
 
+# ---------------------------------------------------------------- crawlable category archives (internal-link paths)
+T["en"].update({
+    "cat_title": "{cat} News: Latest Source-Linked Digests",
+    "cat_h1": "{cat}: latest digests",
+    "cat_desc": "{n} source-linked {cat} digests from {start} to {end}, each with links to the original reports.",
+    "cat_page": "Page {n}", "cat_pages_nav": "Pages", "cat_prev": "Previous", "cat_next": "Next",
+    "cat_thin": "There are few stories in this category so far. It fills as more coverage is collected.",
+})
+T["hi"].update({
+    "cat_title": "{cat} समाचार: ताज़ा स्रोत-लिंक डाइजेस्ट",
+    "cat_h1": "{cat}: ताज़ा डाइजेस्ट",
+    "cat_desc": "{start} से {end} तक {cat} के {n} स्रोत-लिंक डाइजेस्ट, हर मूल रिपोर्ट के लिंक के साथ।",
+    "cat_page": "पृष्ठ {n}", "cat_pages_nav": "पृष्ठ", "cat_prev": "पिछला", "cat_next": "अगला",
+    "cat_thin": "इस श्रेणी में अभी कम ख़बरें हैं। अधिक कवरेज जुड़ने पर यह भरेगा।",
+})
+
+
+def category_path(lang: str, cat: str, n: int = 1) -> str:
+    return f"{lang}/category/{cat}.html" if n == 1 else f"{lang}/category/{cat}-{n}.html"
+
+
+def category_groups(cfg, posts) -> dict:
+    """{(lang, category): [posts newest first]} for stories that are allowed into the index."""
+    groups = {}
+    for p in sorted(posts, key=lambda q: q["published_at"], reverse=True):
+        if not indexable(p, cfg):
+            continue
+        cat = editorial_category_post(p)["category"]
+        if cat in CATEGORIES:
+            groups.setdefault((p["lang"], cat), []).append(p)
+    return groups
+
+
+def _pagination(lang, cat, current, total):
+    L = T[lang]
+    if total <= 1:
+        return ""
+    shown = set(range(1, total + 1)) if total <= 7 else {1, 2, total - 1, total, current - 1, current, current + 1}
+    shown = sorted(n for n in shown if 1 <= n <= total)
+    parts, last = [], 0
+    for n in shown:
+        if n - last > 1:
+            parts.append('<span aria-hidden="true">…</span>')
+        name = category_path(lang, cat, n).rsplit("/", 1)[1]
+        if n == current:
+            parts.append(f'<span class="page-current" aria-current="page">{n}</span>')
+        else:
+            parts.append(f'<a href="{name}" aria-label="{esc(L["cat_page"].format(n=n))}">{n}</a>')
+        last = n
+    prev_link = (f'<a rel="prev" href="{category_path(lang, cat, current - 1).rsplit("/", 1)[1]}">{esc(L["cat_prev"])}</a>' if current > 1 else "")
+    next_link = (f'<a rel="next" href="{category_path(lang, cat, current + 1).rsplit("/", 1)[1]}">{esc(L["cat_next"])}</a>' if current < total else "")
+    return f'<nav class="pagination" aria-label="{esc(L["cat_pages_nav"])}">{prev_link}{"".join(parts)}{next_link}</nav>'
+
+
+def category_pages(cfg, posts, now=None):
+    """Paginated category archives. They give every indexable story at least one crawlable inbound link.
+
+    A category with fewer than category_page_min_items stories is still generated as a crawl path but is noindex and
+    stays out of the sitemap, so the thin-content protections are unchanged. Returns (files, index, sitemap_rows).
+    """
+    base, files, index, sitemap_rows = cfg["site_url"], {}, {}, []
+    size, min_items = max(5, int(cfg.get("category_page_size", 40))), int(cfg.get("category_page_min_items", 5))
+    for (lang, cat), items in sorted(category_groups(cfg, posts).items()):
+        L, label = T[lang], cat_label(cat, lang)
+        chunks = [items[i:i + size] for i in range(0, len(items), size)]
+        thin = len(items) < min_items
+        start_day, end_day = ist_date(items[-1]["published_at"]), ist_date(items[0]["published_at"])
+        index[(lang, cat)] = {"pages": len(chunks), "indexable": not thin, "count": len(items), "lastmod": end_day}
+        for n, chunk in enumerate(chunks, 1):
+            path = category_path(lang, cat, n)
+            suffix = f" — {L['cat_page'].format(n=n)}" if n > 1 else ""
+            title = L["cat_title"].format(cat=label) + suffix
+            desc = trim_text(L["cat_desc"].format(n=len(items), cat=label, start=start_day, end=end_day) + suffix, 158)
+            notice = f'<p class="notice">{esc(L["cat_thin"])}</p>' if thin else ""
+            body = (f'<article class="country-page"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["home"])}</a> '
+                    f'<span aria-hidden="true">›</span> {esc(label)}</nav><h1>{esc(L["cat_h1"].format(cat=label))}{esc(suffix)}</h1>{notice}'
+                    f'<div class="grid">{"".join(card(p, "../../", True) for p in chunk)}</div>{_pagination(lang, cat, n, len(chunks))}</article>')
+            graph = [org_node(cfg), website_node(cfg),
+                     {"@type": "CollectionPage", "name": title, "url": f"{base}/{canon_path(path)}", "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
+                      "isPartOf": {"@id": f"{base}/#website"},
+                      "mainEntity": {"@type": "ItemList", "numberOfItems": len(chunk),
+                                     "itemListElement": [{"@type": "ListItem", "position": i, "url": f"{base}/{p['url']}"} for i, p in enumerate(chunk, 1)]}},
+                     {"@type": "BreadcrumbList", "itemListElement": [
+                         {"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"},
+                         {"@type": "ListItem", "position": 2, "name": label, "item": f"{base}/{canon_path(path)}"}]}]
+            files[path] = page(cfg, lang, path, title, desc, body, jsonld={"@context": "https://schema.org", "@graph": graph},
+                               noindex=thin, active="english" if lang == "en" else "hindi")
+            if not thin:
+                sitemap_rows.append((path, end_day))
+    return files, index, sitemap_rows
+
+
 def card(p, up, compact=False, priority=False):
     L = T[p["lang"]]
     category = p.get("category", "trending")
@@ -2803,7 +2895,7 @@ def editorial_category_post(post):
     return classified
 
 
-def list_page(cfg, scope, posts, path, alternates=(), now=None):
+def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     """Render a fresh 72-hour news list plus a clearly labelled older archive."""
     lang = scope if scope in LANGS else "en"
     L, up = T[lang], "../" * path.count("/")
@@ -2834,8 +2926,11 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None):
     # across fresh stories and the archive, so older Hindi stories remain usable.
     cats = list(CATEGORIES)
     # Crawlable category URLs also provide shareable filter states.
+    def chip_href(c):
+        # A real, crawlable category archive when one exists; the script still filters in place and keeps ?cat= for sharing.
+        return f"{up}{category_path(lang, c)}" if (cat_index or {}).get((lang, c)) else f"?cat={c}"
     btns = f'<a class="cat-btn" data-cat="all" href="?cat=all" aria-current="true">{esc(L["all"])}</a>' + "".join(
-        f'<a class="cat-btn" data-cat="{c}" href="?cat={c}">{esc(cat_label(c, lang))}</a>' for c in cats)
+        f'<a class="cat-btn" data-cat="{c}" href="{chip_href(c)}">{esc(cat_label(c, lang))}</a>' for c in cats)
     pulse = ""
     if top:
         pulse = (
@@ -3251,7 +3346,7 @@ def story_timeline_panel(post, posts, lang):
     )
 
 
-def article_page(cfg, p, posts):
+def article_page(cfg, p, posts, cat_index=None):
     p = editorial_category_post(p)
     posts = [editorial_category_post(q) for q in posts]
     lang, L, path = p["lang"], T[p["lang"]], p["url"]
@@ -3338,7 +3433,12 @@ def article_page(cfg, p, posts):
         ' <span class="badge badge-translation">हिंदी संस्करण</span>'
         if is_machine_translated(p) else ""
     )
-    body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="../index.html">{esc(L["latest"])}</a></nav>'
+    crumb_cat = editorial_category_post(p)["category"]
+    crumb_info = (cat_index or {}).get((lang, crumb_cat))
+    crumb_link = bool(crumb_info and crumb_info["indexable"])  # only an indexable archive appears in the breadcrumb and its schema
+    crumbs = (f'<a href="../index.html">{esc(L["home"])}</a>'
+              + (f' <span aria-hidden="true">›</span> <a href="../category/{crumb_cat}.html">{esc(cat_label(crumb_cat, lang))}</a>' if crumb_link else ""))
+    body = (f'<article class="post"><nav aria-label="breadcrumb">{crumbs}</nav>'
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
@@ -3366,10 +3466,10 @@ def article_page(cfg, p, posts):
              "isBasedOn": [source["url"] for source in sources],
              "isAccessibleForFree": True,
              **({"image": [f"{base}/{hero_path}"]} if has_hero else {})},
-            {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"},
-                {"@type": "ListItem", "position": 2, "name": p["title"], "item": canonical}
-            ]}
+            {"@type": "BreadcrumbList", "itemListElement": (
+                [{"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"}]
+                + ([{"@type": "ListItem", "position": 2, "name": cat_label(crumb_cat, lang), "item": f"{base}/{canon_path(category_path(lang, crumb_cat))}"}] if crumb_link else [])
+                + [{"@type": "ListItem", "position": 3 if crumb_link else 2, "name": p["title"], "item": canonical}])}
         ]
     }
     extra = (f'<meta property="article:published_time" content="{esc(published_iso)}">\n'
@@ -3410,9 +3510,11 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     """Return {relative_path: content}; write only changed files when write=True."""
     posts = sorted([p for p in posts if valid_post(p)], key=lambda p: p["published_at"])
     now = (now or datetime.now(timezone.utc)).replace(microsecond=0)
-    files = {"index.html": list_page(cfg, "all", posts, "index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now)}
-    files["en/index.html"] = list_page(cfg, "en", posts, "en/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now)
-    files["hi/index.html"] = list_page(cfg, "hi", posts, "hi/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now)
+    category_files, cat_index, category_urls = category_pages(cfg, posts, now)
+    files = {"index.html": list_page(cfg, "all", posts, "index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)}
+    files["en/index.html"] = list_page(cfg, "en", posts, "en/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)
+    files["hi/index.html"] = list_page(cfg, "hi", posts, "hi/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)
+    files.update(category_files)
     for lang in LANGS:
         for pg in INFO_PAGES:
             title, desc, parts = INFO[lang][pg]
@@ -3421,7 +3523,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
             files[path] = page(cfg, lang, path, title, desc, body,
                                [("en", f"en/{pg}.html"), ("hi", f"hi/{pg}.html")], active="about" if pg == "about" else "")
     for p in posts:
-        files[p["url"]] = article_page(cfg, p, posts)
+        files[p["url"]] = article_page(cfg, p, posts, cat_index)
     market = load_market(Path(root) / MARKET_FILE)
     market_files = market_pages(cfg, market, posts, now)
     files.update(market_files)
@@ -3434,7 +3536,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files.update(country_files)
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day, country_urls)
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day, country_urls + category_urls)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
     if write:
