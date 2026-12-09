@@ -1151,7 +1151,7 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en
                 selected.append(sentence)
                 if len(selected) == 3:
                     break
-            if len(selected) == 2:
+            if len(selected) == 3:
                 break
         if not selected:
             continue
