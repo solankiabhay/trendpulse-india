@@ -1416,3 +1416,14 @@ main > section[aria-labelledby] > h2::before {
   .pulse-section { margin-block: 1.2rem 1.8rem; }
   .pulse-note { font-size: .82rem; }
 }
+
+/* ---- category archives and pagination ---- */
+.pagination { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 1.5rem 0 .5rem; }
+.pagination a, .pagination .page-current {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 .8rem;
+  border: 1px solid var(--control-line); border-radius: 12px; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none;
+}
+.pagination .page-current { background: var(--navy); border-color: var(--navy); color: #fff; }
+.pagination a:hover { background: var(--soft); }
+.pagination a:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+article > nav[aria-label="breadcrumb"] { margin-bottom: .6rem; color: var(--muted); }

@@ -153,7 +153,11 @@ class StructuredData(unittest.TestCase):
         org = next(n for n in graph if n["@type"] == "Organization")
         self.assertTrue(org["logo"]["url"].endswith("assets/logo.png"))
         crumbs = next(n for n in graph if n["@type"] == "BreadcrumbList")["itemListElement"]
-        self.assertEqual([c["position"] for c in crumbs], [1, 2])
+        self.assertIn(len(crumbs), (2, 3))                                  # Home > [Category >] Article
+        self.assertEqual([c["position"] for c in crumbs], list(range(1, len(crumbs) + 1)))
+        self.assertEqual(crumbs[-1]["item"], art["url"])
+        if len(crumbs) == 3:
+            self.assertIn("/category/", crumbs[1]["item"])
         self.assertTrue(all("#" not in c["item"] for c in crumbs))
 
     def test_home_pages_declare_website_and_organization(self):
