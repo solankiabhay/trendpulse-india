@@ -3506,7 +3506,7 @@ def article_page(cfg, p, posts, cat_index=None):
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
-            f'{translation_notice}{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul>'f'<p class="source-attribution-note">{esc("URL/domain labels are source-type clues, not proof that a page is authentic or that its claims are verified." if lang == "en" else "URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं; ये पेज की प्रामाणिकता या दावों की पुष्टि नहीं करते।")}</p>'{duplicate_story_signal(sources, lang)}f'<h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul>'f'<p class="source-attribution-note">{esc("URL/domain labels are source-type clues, not proof that a page is authentic or that its claims are verified." if lang == "en" else "URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं; ये पेज की प्रामाणिकता या दावों की पुष्टि नहीं करते।")}</p>'f'{duplicate_story_signal(sources, lang)}'f'<h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
