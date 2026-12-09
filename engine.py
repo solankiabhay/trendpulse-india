@@ -3263,6 +3263,7 @@ def source_attribution_label(source, lang):
             "aligned": "Publisher label matches known domain",
             "mismatch": "Publisher label does not match known domain",
             "unverified": "Publisher/domain pairing not in curated checks",
+            "invalid": "Publisher/domain pairing unavailable",
         },
         "hi": {
             "public": "सरकारी / नियामक डोमेन",
@@ -3273,6 +3274,7 @@ def source_attribution_label(source, lang):
             "aligned": "प्रकाशक का नाम ज्ञात डोमेन से मेल खाता है",
             "mismatch": "प्रकाशक का नाम ज्ञात डोमेन से मेल नहीं खाता",
             "unverified": "प्रकाशक/डोमेन जोड़ी की curated जाँच उपलब्ध नहीं",
+            "invalid": "प्रकाशक/डोमेन जोड़ी उपलब्ध नहीं",
         },
     }[lang]
     route = source_link_kind(source.get("url", ""))
