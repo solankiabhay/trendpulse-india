@@ -3251,6 +3251,35 @@ def story_timeline_panel(post, posts, lang):
     )
 
 
+def source_attribution_label(source, lang):
+    """Describe a source URL conservatively; never present domain classification as fact verification."""
+    labels = {
+        "en": {
+            "public": "Government / regulator domain",
+            "exchange": "Exchange / market-operator domain",
+            "aggregator": "News aggregator link",
+            "publisher": "Publisher website",
+            "invalid": "Invalid source URL",
+            "aligned": "Publisher label matches known domain",
+            "mismatch": "Publisher label does not match known domain",
+            "unverified": "Publisher/domain pairing not in curated checks",
+        },
+        "hi": {
+            "public": "सरकारी / नियामक डोमेन",
+            "exchange": "एक्सचेंज / बाजार संचालक डोमेन",
+            "aggregator": "न्यूज़ एग्रीगेटर का लिंक",
+            "publisher": "प्रकाशक की वेबसाइट",
+            "invalid": "अमान्य स्रोत URL",
+            "aligned": "प्रकाशक का नाम ज्ञात डोमेन से मेल खाता है",
+            "mismatch": "प्रकाशक का नाम ज्ञात डोमेन से मेल नहीं खाता",
+            "unverified": "प्रकाशक/डोमेन जोड़ी की curated जाँच उपलब्ध नहीं",
+        },
+    }[lang]
+    route = source_link_kind(source.get("url", ""))
+    alignment = publisher_domain_alignment(source)
+    return labels[route] + " · " + labels[alignment]
+
+
 def article_page(cfg, p, posts):
     p = editorial_category_post(p)
     posts = [editorial_category_post(q) for q in posts]
@@ -3302,7 +3331,8 @@ def article_page(cfg, p, posts):
             f'<time datetime="{esc(parsed_feed_time.isoformat())}">{esc(ist_datetime(feed_time))}</time></small>'
             if parsed_feed_time else ""
         )
-        src_items.append(f'<li><strong>{esc(publisher)}</strong>: <a href="{esc(source["url"])}" rel="noopener noreferrer">{esc(source["title"] or publisher)}</a>{detail}{timestamp}</li>')
+        attribution = source_attribution_label(source, lang)
+        src_items.append(f'<li><strong>{esc(publisher)}</strong>: <a href="{esc(source["url"])}" rel="noopener noreferrer">{esc(source["title"] or publisher)}</a><small class="source-attribution">{esc(attribution)}</small>{detail}{timestamp}</li>')
     srcs = "".join(src_items)
     if not happened_parts and has_story_detail:
         happened_parts = [tidy(p["summary"])]
@@ -3342,7 +3372,7 @@ def article_page(cfg, p, posts):
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
-            f'{translation_notice}{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul><h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul>'f'<p class="source-attribution-note">{esc("URL/domain labels are source-type clues, not proof that a page is authentic or that its claims are verified." if lang == "en" else "URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं; ये पेज की प्रामाणिकता या दावों की पुष्टि नहीं करते।")}</p>'f'<h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
