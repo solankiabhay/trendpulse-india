@@ -1449,8 +1449,10 @@ article > nav[aria-label="breadcrumb"] { margin-bottom: .6rem; color: var(--mute
   .mobile-menu-footer { display:grid; gap:.2rem; padding-top:.75rem; border-top:1px solid #e5eaf2; }
   .mobile-menu-footer a { min-height:2.8rem; padding:.65rem .85rem; color:#52647b; font-size:.92rem; }
   body.menu-open { overflow:hidden; }
-  body.menu-open::after { content:""; position:fixed; z-index:1001; inset:0; background:rgba(5,17,34,.56); }
-  body.menu-open .primary-nav { transform:translateX(0); visibility:visible; }
+  /* Keep the header stacking context above the page overlay so the fixed drawer remains bright and tappable. */
+  body.menu-open .site-header { z-index:1002; }
+  body.menu-open::after { content:""; position:fixed; z-index:1001; inset:0; background:rgba(5,17,34,.56); pointer-events:auto; }
+  body.menu-open .primary-nav { z-index:1003; transform:translateX(0); visibility:visible; pointer-events:auto; }
   body.menu-open .menu-toggle { visibility:hidden; }
   @media (prefers-reduced-motion:reduce) { .primary-nav { transition:none; } }
 }
