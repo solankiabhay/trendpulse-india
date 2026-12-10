@@ -1899,7 +1899,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         f'<li><a href="{esc(h)}"{(" hreflang=hi lang=hi" if lg else "")}{(" aria-current=page" if k == active else "")}>{esc(L[k])}</a></li>'
         for k, h, lg in nav)
     foot = "".join(f'<li><a href="{up}{cl}/{p}.html">{esc(L[p])}</a></li>' for p in INFO_PAGES)
-    script = f'<script src="{up}assets/app.js" defer></script>\n' if app else ""
+    script = f'<script src="{up}assets/app.js" defer></script>\n'
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -1929,7 +1929,14 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 <div class="utility-bar"><div class="wrap utility-inner"><span>INDIA FIRST <i aria-hidden="true">•</i> GLOBAL PERSPECTIVE</span><span>ENGLISH <i aria-hidden="true">/</i> हिंदी</span></div></div>
 <div class="wrap bar">
 <a class="brand" href="{up}index.html"><span>{esc(name)}</span><small>REAL NEWS · GLOBAL CONTEXT</small></a>
-<nav class="primary-nav" aria-label="{esc(L['nav'])}"><ul>{navh}</ul></nav>
+<button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="{"मेन्यू खोलें" if lang == "hi" else "Open menu"}">
+<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+</button>
+<nav class="primary-nav" id="primary-navigation" aria-label="{esc(L['nav'])}" tabindex="-1">
+<div class="mobile-menu-heading"><strong>{esc(name)}</strong><button class="menu-close" type="button" aria-label="{"मेन्यू बंद करें" if lang == "hi" else "Close menu"}">×</button></div>
+<ul>{navh}</ul>
+<div class="mobile-menu-footer"><a href="{up}{cl}/editorial.html">{esc(L['editorial'])}</a><a href="{up}{cl}/contact.html">{esc(L['contact'])}</a><a href="{up}{cl}/privacy.html">{esc(L['privacy'])}</a></div>
+</nav>
 </div></header>
 <main id="main" class="wrap">
 {body}
