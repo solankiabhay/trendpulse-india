@@ -3377,6 +3377,39 @@ def source_attribution_label(source, lang):
     return route_label + " · " + alignment_label
 
 
+
+def duplicate_story_signal(sources, lang):
+    """Render a cautious notice only when different publishers use close headline wording."""
+    overlaps = source_headline_overlap(sources)
+    if not overlaps:
+        return ""
+    if lang == "hi":
+        heading = "कुछ स्रोतों की सुर्खियों की भाषा मिलती-जुलती है"
+        note = ("यह केवल सुर्खियों की भाषा का संकेत है। इससे यह साबित नहीं होता कि खबरें कॉपी की गई हैं, "
+                "एक ही एजेंसी से आई हैं या उनकी रिपोर्टिंग स्वतंत्र नहीं है।")
+        item = lambda publisher, others: (
+            f'<li><strong>{esc(publisher)}</strong> की सुर्खी इनकी सुर्खियों से मिलती है: '
+            f'{esc(", ".join(others))}</li>'
+        )
+    else:
+        heading = "Some sources use closely similar headlines"
+        note = ("This is a headline-wording signal only. It does not prove that reports were copied, "
+                "came from the same wire service, or are not independently reported.")
+        item = lambda publisher, others: (
+            f'<li><strong>{esc(publisher)}</strong> uses wording similar to: '
+            f'{esc(", ".join(others))}</li>'
+        )
+    rows = []
+    for index in sorted(overlaps):
+        publisher = normalize_text(sources[index].get("publisher", "")) or ("स्रोत" if lang == "hi" else "Source")
+        rows.append(item(publisher, overlaps[index]))
+    return (
+        f'<aside class="editorial-muted duplicate-story-signal">'
+        f'<h3>{esc(heading)}</h3><ul>{"".join(rows)}</ul>'
+        f'<p>{esc(note)}</p></aside>'
+    )
+
+
 def article_page(cfg, p, posts, cat_index=None):
     p = editorial_category_post(p)
     posts = [editorial_category_post(q) for q in posts]
@@ -3474,7 +3507,7 @@ def article_page(cfg, p, posts, cat_index=None):
             f'<h1>{esc(p["title"])}</h1>{hero}<p class="meta"><span class="badge">{esc(cat_label(p["category"], lang))}</span>{translation_badge} '
             f'{esc(L["published"])}: <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time>'
             + (f' · {esc(L["digest_updated"])}: <time datetime="{esc(p["generated_at"])}">{ist_date(p["generated_at"])}</time>' if parse_date(p.get("generated_at", "")) else '') + '</p>'
-            f'{translation_notice}{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul>'f'<p class="source-attribution-note">{esc("URL/domain labels are source-type clues, not proof that a page is authentic or that its claims are verified." if lang == "en" else "URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं; ये पेज की प्रामाणिकता या दावों की पुष्टि नहीं करते।")}</p>'f'<h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
+            f'{translation_notice}{fs}<h2>{esc(L["each_source"])}</h2><ul>{srcs}</ul>'f'<p class="source-attribution-note">{esc("URL/domain labels are source-type clues, not proof that a page is authentic or that its claims are verified." if lang == "en" else "URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं; ये पेज की प्रामाणिकता या दावों की पुष्टि नहीं करते।")}</p>'f'{duplicate_story_signal(sources, lang)}'f'<h2>{esc(L["unconfirmed"])}</h2><ul>{unc}</ul>{rl}</article>')
     canonical = f"{cfg['site_url']}/{p['url']}"
     description = digest_description(cfg, p)
     base = cfg["site_url"]
