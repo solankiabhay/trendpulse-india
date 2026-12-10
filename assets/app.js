@@ -13,6 +13,50 @@
   if (typeof document === 'undefined') { return; }
 
   document.addEventListener('DOMContentLoaded', function () {
+    var menu = document.getElementById('primary-navigation');
+    var menuToggle = document.querySelector('.menu-toggle');
+    var menuClose = document.querySelector('.menu-close');
+    if (menu && menuToggle) {
+      document.documentElement.classList.add('menu-ready');
+      var lastFocus = null;
+      function closeMenu() {
+        document.body.classList.remove('menu-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        if (lastFocus) { lastFocus.focus(); }
+      }
+      function openMenu() {
+        lastFocus = document.activeElement;
+        document.body.classList.add('menu-open');
+        menuToggle.setAttribute('aria-expanded', 'true');
+        var first = menu.querySelector('a,button');
+        if (first) { first.focus(); }
+      }
+      menuToggle.addEventListener('click', function () {
+        if (menuToggle.getAttribute('aria-expanded') === 'true') { closeMenu(); }
+        else { openMenu(); }
+      });
+      if (menuClose) { menuClose.addEventListener('click', closeMenu); }
+      menu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (event) {
+        if (!document.body.classList.contains('menu-open')) { return; }
+        if (event.key === 'Escape') { closeMenu(); return; }
+        if (event.key === 'Tab') {
+          var focusable = Array.prototype.slice.call(menu.querySelectorAll('a,button')).filter(function (el) {
+            return !el.disabled && el.offsetParent !== null;
+          });
+          if (!focusable.length) { event.preventDefault(); return; }
+          var first = focusable[0], last = focusable[focusable.length - 1];
+          if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+          else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+        }
+      });
+      document.addEventListener('click', function (event) {
+        if (document.body.classList.contains('menu-open') &&
+            !menu.contains(event.target) && !menuToggle.contains(event.target)) { closeMenu(); }
+      });
+    }
     var nav = document.getElementById('categories');
     if (!nav) { return; }
     var cards = Array.prototype.slice.call(document.querySelectorAll('main .card[data-cat]'));
