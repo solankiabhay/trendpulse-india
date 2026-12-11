@@ -1694,7 +1694,7 @@ def hindi_editorial_script_reasons(candidate: dict) -> list:
     reasons = []
     title = normalize_text(candidate.get("title", ""))
     summary = normalize_text(candidate.get("summary", ""))
-    if "\\ufffd" in title or "\\ufffd" in summary:
+    if "\ufffd" in title or "\ufffd" in summary:
         reasons.append("hindi_text_encoding_issue")
     if title and deva_ratio(title) < 0.20 and latin_ratio(title) >= 0.55:
         reasons.append("hindi_title_script_mismatch")
