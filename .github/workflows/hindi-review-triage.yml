@@ -1,0 +1,27 @@
+name: Hindi editorial review triage
+on:
+  schedule:
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate private review triage report
+        run: python hindi_review_triage.py --review review.json --json hindi-review-triage.json --html hindi-review-triage.html
+      - name: Upload private editorial report
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendpulse-hindi-editorial-review
+          path: |
+            hindi-review-triage.json
+            hindi-review-triage.html
+          if-no-files-found: error
+          retention-days: 14
