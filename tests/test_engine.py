@@ -176,6 +176,35 @@ class ArticleSourceAttributionTests(unittest.TestCase):
         self.assertIn("URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं", rendered)
 
 
+class HindiEditorialScriptQualityTests(unittest.TestCase):
+    def test_english_copy_labelled_as_hindi_is_held_for_review(self):
+        candidate = {
+            "lang": "hi",
+            "title": "Government announces a new national transport policy",
+            "summary": "Officials said the policy will be implemented next year.",
+        }
+        reasons = engine.hindi_editorial_script_reasons(candidate)
+        self.assertIn("hindi_title_script_mismatch", reasons)
+        self.assertIn("hindi_summary_script_mismatch", reasons)
+
+    def test_natural_hindi_with_common_latin_acronyms_passes(self):
+        candidate = {
+            "lang": "hi",
+            "title": "भारत में AI और UPI सेवाओं का तेजी से विस्तार",
+            "summary": "सरकार ने नई डिजिटल सेवाओं की शुरुआत की है। इससे नागरिकों को बेहतर सुविधा मिलेगी।",
+        }
+        self.assertEqual(engine.hindi_editorial_script_reasons(candidate), [])
+
+    def test_english_edition_is_not_subject_to_hindi_script_check(self):
+        candidate = {"lang": "en", "title": "Government announces new policy",
+                     "summary": "Officials confirmed the plan."}
+        self.assertEqual(engine.hindi_editorial_script_reasons(candidate), [])
+
+    def test_replacement_character_is_flagged_for_review(self):
+        candidate = {"lang": "hi", "title": "भारत में नई नीति", "summary": "नई नीति लागू होगी �"}
+        self.assertIn("hindi_text_encoding_issue", engine.hindi_editorial_script_reasons(candidate))
+
+
 class NativeHindiFeedConfigTests(unittest.TestCase):
     def test_official_pib_hindi_feed_is_configured_as_native_hindi(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))

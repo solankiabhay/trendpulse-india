@@ -1682,6 +1682,26 @@ def requires_hindi_editorial_review(candidate: dict, cfg: dict) -> bool:
             and candidate.get("lang") == "hi"
             and feed_name.startswith("google news"))
 
+
+def hindi_editorial_script_reasons(candidate: dict) -> list:
+    """Flag Hindi-labelled copy that is predominantly English or contains encoding damage.
+
+    Common Latin acronyms and names remain acceptable when the surrounding text is
+    genuinely written in Devanagari. This is a conservative review signal, not a rewrite.
+    """
+    if candidate.get("lang") != "hi":
+        return []
+    reasons = []
+    title = normalize_text(candidate.get("title", ""))
+    summary = normalize_text(candidate.get("summary", ""))
+    if "\ufffd" in title or "\ufffd" in summary:
+        reasons.append("hindi_text_encoding_issue")
+    if title and deva_ratio(title) < 0.20 and latin_ratio(title) >= 0.55:
+        reasons.append("hindi_title_script_mismatch")
+    if summary and deva_ratio(summary) < 0.15 and latin_ratio(summary) >= 0.65:
+        reasons.append("hindi_summary_script_mismatch")
+    return sorted(set(reasons))
+
 def attach_geo_signals(posts_doc, c, threshold) -> bool:
     """A duplicate of a published story may still prove attention in another country: record that signal."""
     new = [t for t in c.get("trend_markets", []) if t.get("country")]
@@ -4045,6 +4065,16 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         # Google News can localize English headlines into Hindi without
                         # marking the item as machine-translated. Require a human check.
                         review_reasons = sorted(set(reasons + ["hindi_aggregator_editorial_review"]))
+                        if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
+                            queue.append(review_item(c, now, review_reasons))
+                        stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
+                        record_market_outcome(stats, c.get("market", "IN"), "review_only", review_reasons)
+                        continue
+                    hindi_script_reasons = hindi_editorial_script_reasons(c)
+                    if hindi_script_reasons:
+                        # Hold suspicious Hindi-labelled copy for a bounded human review;
+                        # do not rewrite or silently publish it.
+                        review_reasons = sorted(set(reasons + hindi_script_reasons))
                         if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
                             queue.append(review_item(c, now, review_reasons))
                         stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
