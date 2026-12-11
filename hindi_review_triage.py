@@ -65,6 +65,15 @@ def classify(item):
     reasons = [str(x) for x in item.get("reasons", [])]
     if any(x in PRIORITY and PRIORITY[x] == 0 for x in reasons):
         return "script_or_encoding_check"
+    # Mixed-script Hindi titles need human review even when the queue reason
+    # is machine translation. This is a triage signal, not a quality verdict:
+    # names, brands and technical terms can legitimately use Latin characters.
+    if str(item.get("lang", "")).lower() == "hi":
+        title = str(item.get("title", ""))
+        devanagari = script_ratio(title, "devanagari")
+        latin = script_ratio(title, "latin")
+        if devanagari >= 0.2 and latin >= 0.2:
+            return "script_or_encoding_check"
     if item.get("machine_translated") or "machine_translation_review" in reasons:
         return "machine_translation_check"
     if "hindi_aggregator_editorial_review" in reasons:
