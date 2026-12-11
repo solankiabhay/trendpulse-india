@@ -1,0 +1,27 @@
+name: Coverage and freshness audit
+on:
+  schedule:
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate repository coverage and live RSS health report
+        run: python coverage_freshness_audit.py --output coverage-freshness-audit.json --markdown coverage-freshness-audit.md
+      - name: Upload coverage and freshness reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendpulse-coverage-freshness-audit
+          path: |
+            coverage-freshness-audit.json
+            coverage-freshness-audit.md
+          if-no-files-found: error
+          retention-days: 30
