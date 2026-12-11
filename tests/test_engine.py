@@ -242,6 +242,29 @@ class PremiumHomepageTests(unittest.TestCase):
         self.assertIn("मूल स्रोतों के लिंक", rendered)
 
 
+
+class IndiaFirstHomepageRankingTests(unittest.TestCase):
+    def test_measured_india_trend_ranks_above_india_event_and_publisher(self):
+        evidence = {
+            "trend": {"trending_in": ["IN"], "event_countries": [], "source_countries": {}},
+            "event": {"trending_in": [], "event_countries": ["IN"], "source_countries": {}},
+            "publisher": {"trending_in": [], "event_countries": [], "source_countries": {"IN": 2}},
+            "global": {"trending_in": [], "event_countries": ["US"], "source_countries": {"US": 2}},
+        }
+        with mock.patch.object(engine.geo, "attribute", side_effect=lambda post: evidence[post["id"]]):
+            self.assertEqual(engine.homepage_india_priority({"id": "trend"}), 3)
+            self.assertEqual(engine.homepage_india_priority({"id": "event"}), 2)
+            self.assertEqual(engine.homepage_india_priority({"id": "publisher"}), 1)
+            self.assertEqual(engine.homepage_india_priority({"id": "global"}), 0)
+
+    def test_india_priority_is_a_soft_ranking_not_a_visibility_filter(self):
+        # The helper only assigns a rank. It never rejects or removes a global story.
+        evidence = {"trending_in": [], "event_countries": ["US"], "source_countries": {"US": 1}}
+        with mock.patch.object(engine.geo, "attribute", return_value=evidence):
+            self.assertEqual(engine.homepage_india_priority({"id": "global"}), 0)
+
+
+
 class ImageLookupTests(unittest.TestCase):
     def test_hindi_missing_image_gets_unique_branded_svg_fallback(self):
         root = make_root()
