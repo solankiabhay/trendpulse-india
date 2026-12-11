@@ -535,6 +535,94 @@
       "publisher": "Amar Ujala",
       "country": "IN",
       "market": "IN"
+    },
+    {
+      "name": "Aaj Tak Hindi News (direct publisher feed)",
+      "url": "https://www.aajtak.in/rssfeeds/?id=home",
+      "lang": "hi",
+      "category": "india",
+      "weight": 3,
+      "publisher": "Aaj Tak",
+      "country": "IN",
+      "market": "IN"
+    },
+    {
+      "name": "Dainik Jagran Hindi National News (direct publisher feed)",
+      "url": "http://rss.jagran.com/rss/news/national.xml",
+      "lang": "hi",
+      "category": "india",
+      "weight": 3,
+      "publisher": "Dainik Jagran",
+      "country": "IN",
+      "market": "IN"
+    },
+    {
+      "name": "Dainik Bhaskar Hindi National News (direct publisher feed)",
+      "url": "https://www.bhaskar.com/rss-v1--category-1061.xml",
+      "lang": "hi",
+      "category": "india",
+      "weight": 3,
+      "publisher": "Dainik Bhaskar",
+      "country": "IN",
+      "market": "IN"
+    },
+    {
+      "name": "Dainik Bhaskar Hindi Technology & Auto (direct publisher feed)",
+      "url": "https://www.bhaskar.com/rss-v1--category-5707.xml",
+      "lang": "hi",
+      "category": "technology",
+      "weight": 3,
+      "publisher": "Dainik Bhaskar",
+      "country": "IN",
+      "market": "IN"
+    },
+    {
+      "name": "Google News India technology launches & innovation (en)",
+      "url": "https://news.google.com/rss/search?q=India+technology+launches+OR+innovation+OR+AI&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "technology",
+      "weight": 3,
+      "market": "IN"
+    },
+    {
+      "name": "Google News India smartphones & gadgets (en)",
+      "url": "https://news.google.com/rss/search?q=India+smartphone+launch+OR+gadgets+OR+wearables+OR+laptops&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "technology",
+      "weight": 3,
+      "market": "IN"
+    },
+    {
+      "name": "Google News India technology launches & innovation (hi)",
+      "url": "https://news.google.com/rss/search?q=%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4+%E0%A4%A8%E0%A4%88+%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95+OR+%E0%A4%8F%E0%A4%86%E0%A4%88+OR+%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%Aલૉ%E0%A4%9C%E0%A5%80+%E0%A4%B2%E0%A5%89%E0%A4%A8%E0%A5%8D%E0%A4%9A&hl=hi&gl=IN&ceid=IN:hi",
+      "lang": "hi",
+      "category": "technology",
+      "weight": 3,
+      "market": "IN"
+    },
+    {
+      "name": "Google News India smartphones & gadgets (hi)",
+      "url": "https://news.google.com/rss/search?q=%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%AB%E0%A5%8B%E0%A4%A8+OR+%E0%A4%97%E0%A5%88%E0%A4%9C%E0%A5%87%E0%A4%9F%E0%A5%8D%E0%A4%B8+OR+%E0%A4%B2%E0%A5%88%E0%A4%AA%E0%A4%9F%E0%A5%89%E0%A4%AA+OR+%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%89%E0%A4%9A&hl=hi&gl=IN&ceid=IN:hi",
+      "lang": "hi",
+      "category": "technology",
+      "weight": 3,
+      "market": "IN"
+    },
+    {
+      "name": "Google News India AI & emerging technology (en)",
+      "url": "https://news.google.com/rss/search?q=India+artificial+intelligence+OR+robotics+OR+semiconductor+OR+electric+vehicle+technology&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "technology",
+      "weight": 2,
+      "market": "IN"
+    },
+    {
+      "name": "Google News India AI & emerging technology (hi)",
+      "url": "https://news.google.com/rss/search?q=%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4+%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%AE+%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AE%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE+OR+%E0%A4%B0%E0%A5%8B%E0%A4%AC%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B8+OR+%E0%A4%9F%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%B2%E0%A5%89%E0%A4%9C%E0%A5%80&hl=hi&gl=IN&ceid=IN:hi",
+      "lang": "hi",
+      "category": "technology",
+      "weight": 2,
+      "market": "IN"
     }
   ],
   "max_review_items_per_run": 20,
