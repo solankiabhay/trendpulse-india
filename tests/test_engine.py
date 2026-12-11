@@ -2022,6 +2022,41 @@ class SyndicationWordingSignalTests(unittest.TestCase):
 
 
 
+class DuplicateStoryReaderSignalTests(unittest.TestCase):
+    def test_similar_headlines_are_explained_without_claiming_copying(self):
+        sources = [
+            {"publisher": "Publisher A", "title": "Government announces new national transport policy today"},
+            {"publisher": "Publisher B", "title": "Government announces new national transport policy today"},
+        ]
+        rendered = engine.duplicate_story_signal(sources, "en")
+        self.assertIn("Some sources use closely similar headlines", rendered)
+        self.assertIn("Publisher A", rendered)
+        self.assertIn("does not prove that reports were copied", rendered)
+
+    def test_hindi_signal_is_localized(self):
+        sources = [
+            {"publisher": "प्रकाशक अ", "title": "सरकार ने नई राष्ट्रीय परिवहन नीति की आज घोषणा की"},
+            {"publisher": "प्रकाशक ब", "title": "सरकार ने नई राष्ट्रीय परिवहन नीति की आज घोषणा की"},
+        ]
+        rendered = engine.duplicate_story_signal(sources, "hi")
+        self.assertIn("कुछ स्रोतों की सुर्खियों की भाषा मिलती-जुलती है", rendered)
+        self.assertIn("कॉपी की गई हैं", rendered)
+
+    def test_different_angles_do_not_add_a_reader_warning(self):
+        sources = [
+            {"publisher": "Publisher A", "title": "Government announces new national transport policy today"},
+            {"publisher": "Publisher B", "title": "Opposition questions funding timeline for major rail expansion"},
+        ]
+        self.assertEqual(engine.duplicate_story_signal(sources, "en"), "")
+
+    def test_same_publisher_repeated_items_do_not_look_like_cross_publisher_syndication(self):
+        sources = [
+            {"publisher": "Publisher A", "title": "Government announces new national transport policy today"},
+            {"publisher": "publisher a", "title": "Government announces new national transport policy today"},
+        ]
+        self.assertEqual(engine.duplicate_story_signal(sources, "en"), "")
+
+
 
 class SourceDocumentRoleSignalTests(unittest.TestCase):
     def test_official_pdf_route_is_likely_primary_record(self):
