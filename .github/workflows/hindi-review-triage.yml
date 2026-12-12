@@ -14,9 +14,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Generate private review triage report
+      - name: Generate editorial triage report
         run: python hindi_review_triage.py --review review.json --json hindi-review-triage.json --html hindi-review-triage.html
-      - name: Upload private editorial report
+      - name: Upload review artifact (visible to repository readers)
         uses: actions/upload-artifact@v4
         with:
           name: trendpulse-hindi-editorial-review
