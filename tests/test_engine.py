@@ -242,6 +242,69 @@ class PremiumHomepageTests(unittest.TestCase):
         self.assertIn("मूल स्रोतों के लिंक", rendered)
 
 
+
+class IndiaFirstHomepageRankingTests(unittest.TestCase):
+    def test_measured_india_trend_ranks_above_india_event_and_publisher(self):
+        evidence = {
+            "trend": {"trending_in": ["IN"], "trending_evidence": [{"country": "IN", "signal": "google_trends"}], "event_countries": [], "event_confidence": "none", "source_countries": {}},
+            "publisher_only_trending": {"trending_in": ["IN"], "trending_evidence": [{"country": "IN", "signal": "publisher_coverage"}], "event_countries": [], "event_confidence": "none", "source_countries": {"IN": ["Publisher One", "Publisher Two"]}},
+            "event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "high", "source_countries": {}},
+            "low_confidence_event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "low", "source_countries": {}},
+            "single_publisher": {"trending_in": [], "event_countries": [], "event_confidence": "none", "source_countries": {"IN": ["One Indian Publisher"]}},
+            "publisher": {"trending_in": [], "event_countries": [], "event_confidence": "none", "source_countries": {"IN": ["Publisher One", "Publisher Two"]}},
+            "global": {"trending_in": [], "event_countries": ["US"], "event_confidence": "high", "source_countries": {"US": ["US Publisher"]}},
+        }
+        with mock.patch.object(engine.geo, "attribute", side_effect=lambda post: evidence[post["id"]]):
+            self.assertEqual(engine.homepage_india_priority({"id": "trend"}), 3)
+            self.assertEqual(engine.homepage_india_priority({"id": "publisher_only_trending"}), 1)
+            self.assertEqual(engine.homepage_india_priority({"id": "event"}), 2)
+            self.assertEqual(engine.homepage_india_priority({"id": "publisher"}), 1)
+            self.assertEqual(engine.homepage_india_priority({"id": "low_confidence_event"}), 0)
+            self.assertEqual(engine.homepage_india_priority({"id": "single_publisher"}), 0)
+            self.assertEqual(engine.homepage_india_priority({"id": "global"}), 0)
+
+    def test_india_priority_is_a_soft_ranking_not_a_visibility_filter(self):
+        # The helper only assigns a rank. It never rejects or removes a global story.
+        evidence = {"trending_in": [], "event_countries": ["US"], "source_countries": {"US": 1}}
+        with mock.patch.object(engine.geo, "attribute", return_value=evidence):
+            self.assertEqual(engine.homepage_india_priority({"id": "global"}), 0)
+
+
+
+
+class IndiaFirstHomepageRenderingTests(unittest.TestCase):
+    def test_rendered_homepage_places_india_relevant_stories_before_global_stories(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        posts = [
+            {"id": "global", "lang": "en", "title": "Global story fixture", "summary": "Global summary",
+             "url": "en/posts/global.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "world", "score": 100, "published_at": NOW.isoformat()},
+            {"id": "india-event", "lang": "en", "title": "India event fixture", "summary": "India event summary",
+             "url": "en/posts/india-event.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "india", "score": 10, "published_at": NOW.isoformat()},
+            {"id": "india-trend", "lang": "en", "title": "India trend fixture", "summary": "India trend summary",
+             "url": "en/posts/india-trend.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "india", "score": 1, "published_at": NOW.isoformat()},
+            {"id": "neutral", "lang": "en", "title": "Neutral story fixture", "summary": "Neutral summary",
+             "url": "en/posts/neutral.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "world", "score": 50, "published_at": NOW.isoformat()},
+        ]
+        evidence = {
+            "global": {"trending_in": [], "event_countries": ["US"], "event_confidence": "high", "source_countries": {}},
+            "india-event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "high", "source_countries": {}},
+            "india-trend": {"trending_in": ["IN"], "trending_evidence": [{"country": "IN", "signal": "google_trends"}], "event_countries": [], "event_confidence": "none", "source_countries": {}},
+            "neutral": {"trending_in": [], "event_countries": [], "event_confidence": "none", "source_countries": {}},
+        }
+        with mock.patch.object(engine, "indexable", return_value=True), \
+             mock.patch.object(engine.geo, "attribute", side_effect=lambda post: evidence[post["id"]]):
+            rendered = engine.list_page(cfg, "all", posts, "index.html", now=NOW)
+        positions = {story_id: rendered.index(title) for story_id, title in [
+            ("india-trend", "India trend fixture"),
+            ("india-event", "India event fixture"),
+            ("global", "Global story fixture"),
+            ("neutral", "Neutral story fixture"),
+        ]}
+        self.assertLess(positions["india-trend"], positions["india-event"])
+        self.assertLess(positions["india-event"], positions["global"])
+        self.assertLess(positions["global"], positions["neutral"])
+        self.assertIn("Global story fixture", rendered)
+
 class ImageLookupTests(unittest.TestCase):
     def test_hindi_missing_image_gets_unique_branded_svg_fallback(self):
         root = make_root()

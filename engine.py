@@ -2922,6 +2922,34 @@ def editorial_category_post(post):
     return classified
 
 
+
+def homepage_india_priority(post) -> int:
+    """Soft India-first homepage signal; preserves global stories and their visibility.
+
+    Evidence order: measured India trend, India event attribution, then known Indian
+    publisher coverage. Unknown geography remains neutral rather than being guessed.
+    """
+    attribution = geo.attribute(post)
+    # Only Google Trends is direct attention evidence. geo.trending_in also
+    # includes multi-publisher coverage, which belongs in the lower publisher tier.
+    if any(
+        item.get("country") == "IN" and item.get("signal") == "google_trends"
+        for item in attribution.get("trending_evidence", [])
+    ):
+        return 3
+    # Event geography is inferred from story text; ignore low-confidence matches.
+    if (
+        "IN" in attribution.get("event_countries", [])
+        and attribution.get("event_confidence") in {"high", "medium"}
+    ):
+        return 2
+    # A single Indian publisher can syndicate international coverage. Require
+    # multiple India-based publishers before using publisher coverage as a signal.
+    if len(attribution.get("source_countries", {}).get("IN", [])) >= 2:
+        return 1
+    return 0
+
+
 def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     """Render a fresh 72-hour news list plus a clearly labelled older archive."""
     lang = scope if scope in LANGS else "en"
@@ -2946,9 +2974,17 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     visible_items = [p for p in items if indexable(p, cfg)]
     # The Pulse is an editorial ranking based on the pipeline's freshness/source-coverage
     # score. It is deliberately not described as "most read" or "most popular".
-    top = sorted(visible_items, key=lambda p: (p.get("score", 0), p.get("published_at", "")), reverse=True)[:3]
+    top = sorted(
+        visible_items,
+        key=lambda p: (homepage_india_priority(p), p.get("score", 0), p.get("published_at", "")),
+        reverse=True,
+    )[:3]
     featured_ids = {p.get("id") or p.get("url") for p in top}
-    latest_items = [p for p in visible_items if (p.get("id") or p.get("url")) not in featured_ids]
+    latest_items = sorted(
+        (p for p in visible_items if (p.get("id") or p.get("url")) not in featured_ids),
+        key=lambda p: (homepage_india_priority(p), p.get("published_at", "")),
+        reverse=True,
+    )
     # Render every category on both language pages. Filtering is client-side
     # across fresh stories and the archive, so older Hindi stories remain usable.
     cats = list(CATEGORIES)
