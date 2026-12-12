@@ -2930,7 +2930,12 @@ def homepage_india_priority(post) -> int:
     publisher coverage. Unknown geography remains neutral rather than being guessed.
     """
     attribution = geo.attribute(post)
-    if "IN" in attribution.get("trending_in", []):
+    # Only Google Trends is direct attention evidence. geo.trending_in also
+    # includes multi-publisher coverage, which belongs in the lower publisher tier.
+    if any(
+        item.get("country") == "IN" and item.get("signal") == "google_trends"
+        for item in attribution.get("trending_evidence", [])
+    ):
         return 3
     # Event geography is inferred from story text; ignore low-confidence matches.
     if (
