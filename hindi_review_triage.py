@@ -118,7 +118,7 @@ def build_report(review_path, now=None):
         "items_older_than_7_days": sum(row["age_days"] is not None and row["age_days"] > 7 for row in rows),
         "items": rows,
         "limitations": [
-            "This is a private editorial triage aid, not a fact-check, translation-quality certification, or publish recommendation.",
+            "This report is uploaded as a GitHub Actions artifact and is accessible to people with repository read access. It is not a fact-check, translation-quality certification, or publish recommendation.",
             "Script ratios can flag unusual text but cannot judge Hindi grammar, meaning, context, or nuance.",
             "Source-domain count does not prove independent reporting or factual agreement.",
             "No item is approved, modified, published, or deleted by this report.",
@@ -175,7 +175,7 @@ def render_html(report):
         ".meta{color:#5f6368;font-size:13px}h1{font-size:28px}h2{font-size:20px}"
         "a{overflow-wrap:anywhere}summary{cursor:pointer}</style><body>"
         "<h1>TrendPulse — Hindi editorial review queue</h1>"
-        f"<p>Generated {esc(report['generated_at'])}. Private report; not a public site page.</p>"
+        f"<p>Generated {esc(report['generated_at'])}. Workflow artifact; accessible to repository readers, not published as a website page.</p>"
         f"{summary}<h2>Items for human review</h2>{''.join(cards)}"
         f"<h2>Limitations</h2><ul>{notes}</ul></body></html>"
     )
