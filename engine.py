@@ -488,8 +488,24 @@ def cluster_candidates(cands, cfg):
     return clusters
 
 
+def candidate_source_priority(candidate):
+    """Prefer native Hindi publisher reporting over Hindi aggregator/MT candidates.
+
+    Aggregator-localized and machine-translated headlines remain review-only; they
+    must not occupy the small publication shortlist ahead of native Hindi reporting.
+    """
+    if candidate.get("lang") != "hi":
+        return 0
+    if candidate.get("machine_translated"):
+        return 2
+    feed_name = str(candidate.get("feed", "")).strip().casefold()
+    if feed_name.startswith("google news") or "[local hindi edition]" in feed_name:
+        return 1
+    return 0
+
+
 def balanced_candidates(candidates):
-    """Interleave candidates by market, then language, while ranking within each market."""
+    """Interleave candidates by market and language, prioritising publishable native Hindi sources."""
     markets = ("IN", "US", "GB", "CA", "AU", "AE")
     grouped = {}
     for candidate in candidates:
@@ -499,7 +515,10 @@ def balanced_candidates(candidates):
     for language_groups in grouped.values():
         for language in language_groups:
             language_groups[language].sort(
-                key=lambda candidate: candidate.get("score", 0), reverse=True
+                key=lambda candidate: (
+                    candidate_source_priority(candidate),
+                    -candidate.get("score", 0),
+                )
             )
     market_order = list(markets) + sorted(m for m in grouped if m not in markets)
     ordered = []

@@ -1919,6 +1919,27 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
         self.assertEqual(len(ordered), len(candidates))
 
 
+    def test_native_hindi_publishers_rank_ahead_of_review_only_hindi_candidates(self):
+        candidates = [
+            {"market": "IN", "lang": "hi", "score": 100, "title": "Aggregator localized headline",
+             "feed": "Google News NATION (hi)", "machine_translated": False},
+            {"market": "IN", "lang": "hi", "score": 95, "title": "Machine translated headline",
+             "feed": "The Guardian [local Hindi edition]", "machine_translated": True},
+            {"market": "IN", "lang": "hi", "score": 35, "title": "Native Hindi publisher report",
+             "feed": "Aaj Tak Hindi News (direct publisher feed)", "machine_translated": False},
+            {"market": "IN", "lang": "en", "score": 90, "title": "English report",
+             "feed": "Google News NATION (en)", "machine_translated": False},
+        ]
+        ordered = engine.balanced_candidates(candidates)
+        hindi = [item for item in ordered if item["lang"] == "hi"]
+        self.assertEqual(
+            [item["title"] for item in hindi],
+            ["Native Hindi publisher report", "Aggregator localized headline",
+             "Machine translated headline"],
+        )
+        self.assertEqual(ordered[0]["title"], "Native Hindi publisher report")
+
+
     def test_global_google_news_editions_cover_target_markets(self):
         cfg = engine.load_config(ROOT / "config.json")
         feeds = {
