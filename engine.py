@@ -496,10 +496,16 @@ def candidate_source_priority(candidate):
     """
     if candidate.get("lang") != "hi":
         return 0
+    feed_names = [candidate.get("feed", ""), *candidate.get("merged_feeds", [])]
+    normalized_names = [str(name).strip().casefold() for name in feed_names if name]
+    # Clustering can retain the first (often Google News) feed as the primary
+    # provenance while recording direct publisher feeds in merged_feeds.
+    if any("(direct publisher feed)" in name for name in normalized_names):
+        return 0
     if candidate.get("machine_translated"):
         return 2
-    feed_name = str(candidate.get("feed", "")).strip().casefold()
-    if feed_name.startswith("google news") or "[local hindi edition]" in feed_name:
+    if any(name.startswith("google news") or "[local hindi edition]" in name
+           for name in normalized_names):
         return 1
     return 0
 
