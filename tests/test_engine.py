@@ -288,7 +288,7 @@ class IndiaFirstHomepageRenderingTests(unittest.TestCase):
         evidence = {
             "global": {"trending_in": [], "event_countries": ["US"], "event_confidence": "high", "source_countries": {}},
             "india-event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "high", "source_countries": {}},
-            "india-trend": {"trending_in": ["IN"], "event_countries": [], "event_confidence": "none", "source_countries": {}},
+            "india-trend": {"trending_in": ["IN"], "trending_evidence": [{"country": "IN", "signal": "google_trends"}], "event_countries": [], "event_confidence": "none", "source_countries": {}},
             "neutral": {"trending_in": [], "event_countries": [], "event_confidence": "none", "source_countries": {}},
         }
         with mock.patch.object(engine, "indexable", return_value=True), \
