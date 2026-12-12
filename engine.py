@@ -2932,9 +2932,15 @@ def homepage_india_priority(post) -> int:
     attribution = geo.attribute(post)
     if "IN" in attribution.get("trending_in", []):
         return 3
-    if "IN" in attribution.get("event_countries", []):
+    # Event geography is inferred from story text; ignore low-confidence matches.
+    if (
+        "IN" in attribution.get("event_countries", [])
+        and attribution.get("event_confidence") in {"high", "medium"}
+    ):
         return 2
-    if attribution.get("source_countries", {}).get("IN", 0):
+    # A single Indian publisher can syndicate international coverage. Require
+    # multiple India-based publishers before using publisher coverage as a signal.
+    if len(attribution.get("source_countries", {}).get("IN", [])) >= 2:
         return 1
     return 0
 
