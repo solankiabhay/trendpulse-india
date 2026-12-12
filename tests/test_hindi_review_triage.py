@@ -50,7 +50,7 @@ class HindiReviewTriageTests(unittest.TestCase):
             html = triage.render_html(report)
             self.assertIn("TrendPulse — Hindi editorial review queue", html)
             self.assertIn("भारत की खबर", html)
-            self.assertIn("not a public site page", html)
+            self.assertIn("not published as a website page", html)
 
 
 if __name__ == "__main__":
