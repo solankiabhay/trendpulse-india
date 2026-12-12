@@ -246,15 +246,19 @@ class PremiumHomepageTests(unittest.TestCase):
 class IndiaFirstHomepageRankingTests(unittest.TestCase):
     def test_measured_india_trend_ranks_above_india_event_and_publisher(self):
         evidence = {
-            "trend": {"trending_in": ["IN"], "event_countries": [], "source_countries": {}},
-            "event": {"trending_in": [], "event_countries": ["IN"], "source_countries": {}},
-            "publisher": {"trending_in": [], "event_countries": [], "source_countries": {"IN": 2}},
-            "global": {"trending_in": [], "event_countries": ["US"], "source_countries": {"US": 2}},
+            "trend": {"trending_in": ["IN"], "event_countries": [], "event_confidence": "none", "source_countries": {}},
+            "event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "high", "source_countries": {}},
+            "low_confidence_event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "low", "source_countries": {}},
+            "single_publisher": {"trending_in": [], "event_countries": [], "event_confidence": "none", "source_countries": {"IN": ["One Indian Publisher"]}},
+            "publisher": {"trending_in": [], "event_countries": [], "event_confidence": "none", "source_countries": {"IN": ["Publisher One", "Publisher Two"]}},
+            "global": {"trending_in": [], "event_countries": ["US"], "event_confidence": "high", "source_countries": {"US": ["US Publisher"]}},
         }
         with mock.patch.object(engine.geo, "attribute", side_effect=lambda post: evidence[post["id"]]):
             self.assertEqual(engine.homepage_india_priority({"id": "trend"}), 3)
             self.assertEqual(engine.homepage_india_priority({"id": "event"}), 2)
             self.assertEqual(engine.homepage_india_priority({"id": "publisher"}), 1)
+            self.assertEqual(engine.homepage_india_priority({"id": "low_confidence_event"}), 0)
+            self.assertEqual(engine.homepage_india_priority({"id": "single_publisher"}), 0)
             self.assertEqual(engine.homepage_india_priority({"id": "global"}), 0)
 
     def test_india_priority_is_a_soft_ranking_not_a_visibility_filter(self):
