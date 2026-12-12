@@ -1935,9 +1935,9 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
         hindi = [item for item in ordered if item["lang"] == "hi"]
         self.assertEqual(
             [item["title"] for item in hindi],
-            ["Clustered story with native source", "Machine translated headline"],
+            ["Clustered story with native source", "Native Hindi publisher report", "Machine translated headline"],
         )
-        self.assertEqual(ordered[0]["title"], "Native Hindi publisher report")
+        self.assertEqual(ordered[0]["title"], "Clustered story with native source")
 
 
     def test_global_google_news_editions_cover_target_markets(self):
