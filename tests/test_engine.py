@@ -275,13 +275,13 @@ class IndiaFirstHomepageRenderingTests(unittest.TestCase):
         cfg = engine.load_config(ROOT / "config.json")
         posts = [
             {"id": "global", "lang": "en", "title": "Global story fixture", "summary": "Global summary",
-             "url": "en/posts/global.html", "category": "world", "score": 100, "published_at": NOW.isoformat()},
+             "url": "en/posts/global.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "world", "score": 100, "published_at": NOW.isoformat()},
             {"id": "india-event", "lang": "en", "title": "India event fixture", "summary": "India event summary",
-             "url": "en/posts/india-event.html", "category": "india", "score": 10, "published_at": NOW.isoformat()},
+             "url": "en/posts/india-event.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "india", "score": 10, "published_at": NOW.isoformat()},
             {"id": "india-trend", "lang": "en", "title": "India trend fixture", "summary": "India trend summary",
-             "url": "en/posts/india-trend.html", "category": "india", "score": 1, "published_at": NOW.isoformat()},
+             "url": "en/posts/india-trend.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "india", "score": 1, "published_at": NOW.isoformat()},
             {"id": "neutral", "lang": "en", "title": "Neutral story fixture", "summary": "Neutral summary",
-             "url": "en/posts/neutral.html", "category": "world", "score": 50, "published_at": NOW.isoformat()},
+             "url": "en/posts/neutral.html", "sources": [{"publisher": "Fixture Publisher"}], "category": "world", "score": 50, "published_at": NOW.isoformat()},
         ]
         evidence = {
             "global": {"trending_in": [], "event_countries": ["US"], "event_confidence": "high", "source_countries": {}},
