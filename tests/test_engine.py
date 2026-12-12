@@ -246,7 +246,8 @@ class PremiumHomepageTests(unittest.TestCase):
 class IndiaFirstHomepageRankingTests(unittest.TestCase):
     def test_measured_india_trend_ranks_above_india_event_and_publisher(self):
         evidence = {
-            "trend": {"trending_in": ["IN"], "event_countries": [], "event_confidence": "none", "source_countries": {}},
+            "trend": {"trending_in": ["IN"], "trending_evidence": [{"country": "IN", "signal": "google_trends"}], "event_countries": [], "event_confidence": "none", "source_countries": {}},
+            "publisher_only_trending": {"trending_in": ["IN"], "trending_evidence": [{"country": "IN", "signal": "publisher_coverage"}], "event_countries": [], "event_confidence": "none", "source_countries": {"IN": ["Publisher One", "Publisher Two"]}},
             "event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "high", "source_countries": {}},
             "low_confidence_event": {"trending_in": [], "event_countries": ["IN"], "event_confidence": "low", "source_countries": {}},
             "single_publisher": {"trending_in": [], "event_countries": [], "event_confidence": "none", "source_countries": {"IN": ["One Indian Publisher"]}},
@@ -255,6 +256,7 @@ class IndiaFirstHomepageRankingTests(unittest.TestCase):
         }
         with mock.patch.object(engine.geo, "attribute", side_effect=lambda post: evidence[post["id"]]):
             self.assertEqual(engine.homepage_india_priority({"id": "trend"}), 3)
+            self.assertEqual(engine.homepage_india_priority({"id": "publisher_only_trending"}), 1)
             self.assertEqual(engine.homepage_india_priority({"id": "event"}), 2)
             self.assertEqual(engine.homepage_india_priority({"id": "publisher"}), 1)
             self.assertEqual(engine.homepage_india_priority({"id": "low_confidence_event"}), 0)
