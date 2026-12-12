@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a private, read-only editorial triage report from review.json.
+"""Build a read-only editorial triage report from review.json.
 
 This tool never approves, edits, publishes, or deletes review items. It groups
 items for a human editor and exposes mechanical warning signals only.
