@@ -3809,6 +3809,7 @@ def collect(cfg, fetcher, stats) -> list:
     stats.setdefault("feed_health", [])
     out = []
     host_locks = {}
+    host_blocked = {}
     lock_guard = Lock()
 
     def fetch_one(feed):
@@ -3818,8 +3819,21 @@ def collect(cfg, fetcher, stats) -> list:
             host_lock = host_locks.setdefault(host, Lock())
         # Avoid bursts against one publisher/aggregator while allowing unrelated
         # publishers (including native Hindi sources) to progress in parallel.
+        # If a host is rate-limiting or unavailable, skip its remaining feeds for
+        # this run; otherwise dozens of sibling Google News URLs can consume the
+        # workflow timeout while direct publishers wait for their turn.
         with host_lock:
-            data = fetcher(url)
+            if host in host_blocked:
+                raise FetchError(f"host temporarily suppressed after HTTP {host_blocked[host]}")
+            try:
+                data = fetcher(url)
+            except Exception as e:
+                message = str(e)
+                if "HTTP Error 429" in message:
+                    host_blocked[host] = "429"
+                elif "HTTP Error 503" in message:
+                    host_blocked[host] = "503"
+                raise
         return parse_feed(data, feed)
 
     max_workers = max(1, min(int(cfg.get("feed_fetch_workers", 6) or 1), 8, len(feeds) or 1))
