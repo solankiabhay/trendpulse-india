@@ -26,6 +26,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 from html.parser import HTMLParser
@@ -3780,50 +3782,79 @@ def build_site(root, dest) -> None:
 
 # ---------------------------------------------------------------- pipeline
 def collect(cfg, fetcher, stats) -> list:
+    """Fetch independent RSS hosts concurrently while serialising requests per host.
+
+    Results are consumed in configured feed order so candidate ranking and tests
+    stay deterministic. A failing source is isolated and cannot abort the batch.
+    """
     feeds = [f for f in cfg["feeds"] if f.get("enabled", True)]
-    out = []
     stats.setdefault("feed_health", [])
-    for f in feeds:
-        name = f.get("name", f["url"])
-        health = {
-            "name": name,
-            "lang": f.get("lang", ""),
-            "market": f.get("market", "IN"),
-            "category": f.get("category", ""),
-            "status": "ok",
-            "parsed_items": 0,
-            "candidate_items": 0,
-        }
-        try:
-            data = fetcher(f["url"])
-            items = parse_feed(data, f)
-            out.extend(items)
-            health["parsed_items"] = len(items)
-            health["candidate_items"] = len(items)
-            stats["feeds_ok"] += 1
+    host_locks = {}
+    lock_guard = Lock()
+
+    def fetch_one(feed):
+        url = feed["url"]
+        host = host_of(url).casefold()
+        with lock_guard:
+            host_lock = host_locks.setdefault(host, Lock())
+        # Avoid bursts against one publisher/aggregator while allowing unrelated
+        # publishers (including native Hindi sources) to progress in parallel.
+        with host_lock:
+            data = fetcher(url)
+        return parse_feed(data, feed)
+
+    max_workers = max(1, min(int(cfg.get("feed_fetch_workers", 6) or 1), 8, len(feeds) or 1))
+    with ThreadPoolExecutor(max_workers=max_workers, thread_name_prefix="rss-feed") as pool:
+        futures = [pool.submit(fetch_one, feed) for feed in feeds]
+        for feed, future in zip(feeds, futures):
+            name = feed.get("name", feed["url"])
+            health = {
+                "name": name,
+                "lang": feed.get("lang", ""),
+                "market": feed.get("market", "IN"),
+                "category": feed.get("category", ""),
+                "status": "ok",
+                "parsed_items": 0,
+                "candidate_items": 0,
+            }
+            try:
+                items = future.result()
+                health["parsed_items"] = len(items)
+                health["candidate_items"] = len(items)
+                stats["feeds_ok"] += 1
+                if items:
+                    log.info(
+                        "feed ok [%s] market=%s lang=%s category=%s parsed_items=%d",
+                        name, health["market"], health["lang"], health["category"], len(items),
+                    )
+                else:
+                    health["status"] = "empty"
+                    stats["feeds_empty"] = stats.get("feeds_empty", 0) + 1
+                    log.warning(
+                        "feed empty [%s] market=%s lang=%s category=%s",
+                        name, health["market"], health["lang"], health["category"],
+                    )
+            except (FetchError, FeedError) as e:
+                stats["feeds_failed"] += 1
+                health["status"] = "failed"
+                health["error_type"] = type(e).__name__
+                log.warning("feed failed [%s]: %s", name, e)
+                items = []
+            except Exception as e:
+                stats["feeds_failed"] += 1
+                health["status"] = "failed"
+                health["error_type"] = type(e).__name__
+                log.exception("unexpected error in feed %s: %s", name, e)
+                items = []
+            stats["feed_health"].append(health)
+            # Preserve configured order even though network requests overlap.
             if items:
-                log.info(
-                    "feed ok [%s] market=%s lang=%s category=%s parsed_items=%d",
-                    name, health["market"], health["lang"], health["category"], health["parsed_items"],
-                )
-            else:
-                health["status"] = "empty"
-                stats["feeds_empty"] = stats.get("feeds_empty", 0) + 1
-                log.warning(
-                    "feed empty [%s] market=%s lang=%s category=%s",
-                    name, health["market"], health["lang"], health["category"],
-                )
-        except (FetchError, FeedError) as e:
-            stats["feeds_failed"] += 1
-            health["status"] = "failed"
-            health["error_type"] = type(e).__name__
-            log.warning("feed failed [%s]: %s", name, e)
-        except Exception as e:
-            stats["feeds_failed"] += 1
-            health["status"] = "failed"
-            health["error_type"] = type(e).__name__
-            log.exception("unexpected error in feed %s: %s", name, e)
-        stats["feed_health"].append(health)
+                # Appending happens in this coordinator thread, never in workers.
+                if "collected_items" not in stats:
+                    stats["collected_items"] = []
+                stats["collected_items"].extend(items)
+
+    out = stats.pop("collected_items", [])
     stats["all_feeds_failed"] = bool(feeds) and stats["feeds_ok"] == 0
     return out
 
