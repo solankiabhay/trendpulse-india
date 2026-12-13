@@ -637,6 +637,21 @@ class FetchTests(unittest.TestCase):
             with self.assertRaises(engine.FetchError): engine.fetch_url("https://a.example/", retries=2, sleep=lambda s: None)
         self.assertEqual(m.call_count, 3)
 
+    def test_rate_limit_respects_retry_after_header(self):
+        limited = urllib.error.HTTPError(
+            "https://a.example/", 429, "rate limited", {"Retry-After": "7"}, None
+        )
+        resp = mock.MagicMock()
+        resp.__enter__.return_value.read.return_value = b"<rss/>"
+        delays = []
+        with mock.patch("urllib.request.urlopen", side_effect=[limited, resp]) as m:
+            self.assertEqual(
+                engine.fetch_url("https://a.example/", retries=1, sleep=delays.append),
+                b"<rss/>",
+            )
+        self.assertEqual(m.call_count, 2)
+        self.assertEqual(delays, [7.0])
+
     def test_unsafe_scheme_and_oversize(self):
         with self.assertRaises(engine.FetchError): engine.fetch_url("file:///etc/passwd")
         resp = mock.MagicMock(); resp.__enter__.return_value.read.return_value = b"x" * (engine.MAX_FEED_BYTES + 1)
