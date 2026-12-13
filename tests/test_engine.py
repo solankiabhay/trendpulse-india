@@ -176,6 +176,50 @@ class ArticleSourceAttributionTests(unittest.TestCase):
         self.assertIn("URL/डोमेन लेबल केवल स्रोत के प्रकार का संकेत हैं", rendered)
 
 
+class HindiAggregatorNativePublisherTests(unittest.TestCase):
+    def test_google_news_cluster_with_merged_direct_hindi_feed_bypasses_aggregator_hold(self):
+        candidate = {
+            "lang": "hi",
+            "feed": "Google News NATION (hi)",
+            "merged_feeds": ["Aaj Tak Hindi News (direct publisher feed)"],
+            "title": "भारत में नई रेल परियोजना को मंजूरी",
+            "summary": "सरकार ने नई रेल परियोजना को मंजूरी दी है। " * 8,
+            "sources": [],
+        }
+        cfg = {"review_hindi_aggregator_candidates": True}
+        self.assertTrue(engine.has_native_hindi_publisher_evidence(candidate))
+        self.assertFalse(engine.requires_hindi_editorial_review(candidate, cfg))
+        self.assertEqual(engine.candidate_source_priority(candidate), -1)
+
+    def test_google_news_cluster_with_hindi_native_source_link_bypasses_hold(self):
+        candidate = {
+            "lang": "hi",
+            "feed": "Google News NATION (hi)",
+            "merged_feeds": [],
+            "sources": [{
+                "publisher": "Aaj Tak",
+                "title": "भारत सरकार ने नई योजना की घोषणा की",
+                "url": "https://www.aajtak.in/india/story/example",
+            }],
+        }
+        self.assertFalse(engine.requires_hindi_editorial_review(
+            candidate, {"review_hindi_aggregator_candidates": True}))
+
+    def test_google_news_localized_story_without_native_hindi_evidence_stays_held(self):
+        candidate = {
+            "lang": "hi",
+            "feed": "Google News NATION (hi)",
+            "merged_feeds": [],
+            "sources": [{
+                "publisher": "Example International",
+                "title": "Government announces a new transport policy",
+                "url": "https://example.com/news",
+            }],
+        }
+        self.assertTrue(engine.requires_hindi_editorial_review(
+            candidate, {"review_hindi_aggregator_candidates": True}))
+
+
 class HindiEditorialScriptQualityTests(unittest.TestCase):
     def test_english_copy_labelled_as_hindi_is_held_for_review(self):
         candidate = {

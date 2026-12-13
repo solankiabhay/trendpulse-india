@@ -496,6 +496,8 @@ def candidate_source_priority(candidate):
     """
     if candidate.get("lang") != "hi":
         return 0
+    if has_native_hindi_publisher_evidence(candidate):
+        return -1
     feed_names = [candidate.get("feed", ""), *candidate.get("merged_feeds", [])]
     normalized_names = [str(name).strip().casefold() for name in feed_names if name]
     # Clustering can retain the first (often Google News) feed as the primary
@@ -1695,17 +1697,51 @@ def review_item(c, now, reasons) -> dict:
 
 
 
-def requires_hindi_editorial_review(candidate: dict, cfg: dict) -> bool:
-    """Hold Google News Hindi aggregator results for a human language/context check.
+NATIVE_HINDI_PUBLISHER_DOMAINS = (
+    "pib.gov.in", "amarujala.com", "aajtak.in", "jagran.com",
+    "bhaskar.com", "livehindustan.com", "navbharattimes.indiatimes.com",
+)
 
-    Aggregator feeds can expose machine-translated or awkwardly localized headlines
-    as Hindi even when the local translation flag is false. Direct native Hindi feeds
-    (for example, an official publisher feed) remain eligible for the normal quality gate.
+
+def has_native_hindi_publisher_evidence(candidate: dict) -> bool:
+    """Recognise native Hindi publisher evidence even when clustering starts with Google News.
+
+    A Google News cluster can retain its aggregator feed as the primary feed name
+    while merging a direct Hindi publisher feed later. Treat that cluster as native
+    only when the direct feed is recorded, or a known publisher source link carries
+    a Hindi-script source headline. English source headlines do not bypass review.
+    """
+    if candidate.get("lang") != "hi":
+        return False
+    feed_names = [candidate.get("feed", ""), *candidate.get("merged_feeds", [])]
+    if any("(direct publisher feed)" in str(name).strip().casefold()
+           for name in feed_names if name):
+        return True
+    for source in candidate.get("sources", []) or []:
+        if not isinstance(source, dict):
+            continue
+        host = (urllib.parse.urlsplit(str(source.get("url") or "")).hostname or "").casefold()
+        if not any(host == domain or host.endswith("." + domain)
+                   for domain in NATIVE_HINDI_PUBLISHER_DOMAINS):
+            continue
+        if deva_ratio(source.get("title", "")) >= 0.20:
+            return True
+    return False
+
+
+def requires_hindi_editorial_review(candidate: dict, cfg: dict) -> bool:
+    """Hold aggregator-localized Hindi unless a native Hindi publisher backs the cluster.
+
+    Google News can localise an English publisher headline into Hindi. However,
+    clustering may merge a genuine direct Hindi publisher report into that same
+    story. In that case the native publisher is valid provenance and the candidate
+    should proceed through the normal quality, language, duplicate and freshness gates.
     """
     feed_name = str(candidate.get("feed", "")).strip().casefold()
     return (cfg.get("review_hindi_aggregator_candidates", True)
             and candidate.get("lang") == "hi"
-            and feed_name.startswith("google news"))
+            and feed_name.startswith("google news")
+            and not has_native_hindi_publisher_evidence(candidate))
 
 
 def hindi_editorial_script_reasons(candidate: dict) -> list:
