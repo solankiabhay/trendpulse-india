@@ -712,6 +712,7 @@ def fetch_url(url, timeout=15, retries=2, backoff=2, sleep=time.sleep) -> bytes:
         raise FetchError(f"refusing unsafe URL: {url!r}")
     last = None
     for attempt in range(retries + 1):
+        retry_after = None
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "TrendPulseIndia/1.0 (+RSS reader)"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -725,10 +726,27 @@ def fetch_url(url, timeout=15, retries=2, backoff=2, sleep=time.sleep) -> bytes:
             last = e
             if e.code < 500 and e.code != 429:
                 break
+            if e.code in (429, 503):
+                retry_after = e.headers.get("Retry-After") if e.headers else None
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             last = e
         if attempt < retries:
-            sleep(backoff * (attempt + 1))
+            # Exponential backoff; honor a publisher's Retry-After hint when
+            # supplied, but cap it so one unhealthy feed cannot stall the run.
+            delay = min(30, max(0, backoff) * (2 ** attempt))
+            if retry_after:
+                try:
+                    server_delay = float(retry_after)
+                except (TypeError, ValueError):
+                    try:
+                        retry_date = parsedate_to_datetime(retry_after)
+                        if retry_date.tzinfo is None:
+                            retry_date = retry_date.replace(tzinfo=timezone.utc)
+                        server_delay = (retry_date - datetime.now(timezone.utc)).total_seconds()
+                    except (TypeError, ValueError, OverflowError):
+                        server_delay = 0
+                delay = min(60, max(delay, server_delay, 0))
+            sleep(delay)
     raise FetchError(f"{url}: {last}")
 
 
