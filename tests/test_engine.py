@@ -831,6 +831,29 @@ class PipelineTests(unittest.TestCase):
         after = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
         self.assertEqual(after[: len(first)], first); self.assertEqual(len(after), len(first) + 1)
 
+    def test_rate_limited_host_skips_sibling_feeds_but_other_publishers_continue(self):
+        feeds = [
+            {"name": "Google News India", "url": "https://news.google.com/rss/india", "lang": "en", "category": "india"},
+            {"name": "Google News Hindi", "url": "https://news.google.com/rss/hindi", "lang": "hi", "category": "india"},
+            {"name": "Direct Hindi Publisher", "url": "https://publisher.example/rss", "lang": "hi", "category": "india"},
+        ]
+        calls = []
+
+        def fetch(url):
+            calls.append(url)
+            if "news.google.com" in url:
+                raise engine.FetchError(f"{url}: HTTP Error 503: Service Unavailable")
+            return rss([])
+
+        stats = {"feeds_ok": 0, "feeds_failed": 0}
+        self.assertEqual(engine.collect({"feeds": feeds}, fetch, stats), [])
+        google_calls = [url for url in calls if "news.google.com" in url]
+        self.assertEqual(len(google_calls), 1)
+        self.assertIn("https://publisher.example/rss", calls)
+        self.assertEqual(stats["feeds_ok"], 1)
+        self.assertEqual(stats["feeds_failed"], 2)
+        self.assertEqual(stats["feed_health"][2]["status"], "empty")
+
     def test_feed_health_reports_parsed_items_and_failures(self):
         fx = fetcher_for({FEED_EN["url"]: rss([GOOD_EN]), FEED_HI["url"]: engine.FetchError("offline")})
         s = self.run_(fx)
