@@ -3789,6 +3789,7 @@ def collect(cfg, fetcher, stats) -> list:
     """
     feeds = [f for f in cfg["feeds"] if f.get("enabled", True)]
     stats.setdefault("feed_health", [])
+    out = []
     host_locks = {}
     lock_guard = Lock()
 
@@ -3850,11 +3851,7 @@ def collect(cfg, fetcher, stats) -> list:
             # Preserve configured order even though network requests overlap.
             if items:
                 # Appending happens in this coordinator thread, never in workers.
-                if "collected_items" not in stats:
-                    stats["collected_items"] = []
-                stats["collected_items"].extend(items)
-
-    out = stats.pop("collected_items", [])
+                out.extend(items)
     stats["all_feeds_failed"] = bool(feeds) and stats["feeds_ok"] == 0
     return out
 
