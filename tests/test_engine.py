@@ -1912,6 +1912,35 @@ class RefreshOnlyTests(unittest.TestCase):
         self.assertEqual(stored[0]["summary_refresh_version"], engine.SUMMARY_REFRESH_VERSION)
 
 
+
+class BalancedRefreshScheduling(unittest.TestCase):
+    def test_hindi_and_english_refresh_candidates_are_interleaved(self):
+        posts = [
+            {"lang": "en", "id": "e1"},
+            {"lang": "en", "id": "e2"},
+            {"lang": "hi", "id": "h1"},
+            {"lang": "en", "id": "e3"},
+            {"lang": "hi", "id": "h2"},
+        ]
+        ordered = engine.balanced_language_order(posts, lambda item: item["id"])
+        self.assertEqual([item["id"] for item in ordered], ["h1", "e1", "h2", "e2", "e3"])
+
+    def test_priority_is_preserved_inside_each_language(self):
+        posts = [
+            {"lang": "en", "rank": 2, "id": "e2"},
+            {"lang": "hi", "rank": 2, "id": "h2"},
+            {"lang": "en", "rank": 1, "id": "e1"},
+            {"lang": "hi", "rank": 1, "id": "h1"},
+        ]
+        ordered = engine.balanced_language_order(posts, lambda item: item["rank"])
+        self.assertEqual([item["id"] for item in ordered], ["h1", "e1", "h2", "e2"])
+
+    def test_remaining_language_fills_slots_when_other_queue_is_empty(self):
+        posts = [{"lang": "hi", "id": "h1"}, {"lang": "hi", "id": "h2"}]
+        ordered = engine.balanced_language_order(posts, lambda item: item["id"])
+        self.assertEqual([item["id"] for item in ordered], ["h1", "h2"])
+
+
 if __name__ == "__main__":
     unittest.main()
 
