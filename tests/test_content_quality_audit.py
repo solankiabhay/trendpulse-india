@@ -70,6 +70,30 @@ class ContentQualityAuditTests(unittest.TestCase):
         self.assertEqual(report["summary"]["by_language"]["hi"]["articles"], 1)
         self.assertIn("not a fact-check", report["methodology"]["purpose"])
 
+    def test_report_exposes_pipeline_indexability_reason_and_sitemap_membership(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / "hi" / "posts"
+            folder.mkdir(parents=True)
+            (folder / "story.html").write_text(
+                '<html><head><meta name="robots" content="noindex,follow"></head>'
+                '<body><h1>हिंदी समाचार</h1><h2>क्या हुआ</h2><p>सारांश</p></body></html>',
+                encoding="utf-8")
+            (root / "config.json").write_text('{"site_url":"https://example.test","feeds":[]}', encoding="utf-8")
+            (root / "posts.json").write_text(__import__("json").dumps({"posts":[{
+                "url":"hi/posts/story.html","lang":"hi","title":"हिंदी समाचार",
+                "machine_translated":True,"translated_from":"en","translation_reviewed":False,
+                "source_summary":"यह एक हिंदी सारांश है जो छोटा है।","sources":[]
+            }]}), encoding="utf-8")
+            (root / "sitemap.xml").write_text(
+                '<urlset><url><loc>https://example.test/hi/posts/story.html</loc></url></urlset>',
+                encoding="utf-8")
+            report = audit.build_report(root, now=datetime(2026, 12, 7, tzinfo=timezone.utc))
+        row = report["articles"][0]
+        self.assertIn("unreviewed_machine_translation", row["indexability_reasons"])
+        self.assertFalse(row["is_indexable_by_pipeline"])
+        self.assertTrue(row["in_sitemap"])
+
 
 if __name__ == "__main__":
     unittest.main()

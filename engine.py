@@ -209,31 +209,35 @@ def headline_rollup_needs_refresh(text, title="", sources=()) -> bool:
     return matched / len(parts) >= 0.70
 
 
-def indexable(p, cfg) -> bool:
-    """Only summaries with enough readable context may enter search indexes.
-
-    Character count alone is misleading when publisher names and headlines
-    inflate a short teaser. Keep weak article pages noindex until enrichment
-    adds at least 60 words of non-boilerplate source-attributed context.
-    """
+def indexability_reasons(p, cfg) -> list[str]:
+    """Return the exact quality gates keeping an article out of search indexes."""
+    reasons = []
     # Machine-translated Hindi pages stay out of search indexes until a person
     # approves the translation against its original English headline and sources.
     if ((p.get("machine_translated") or p.get("translated_from") == "en")
             and not p.get("translation_reviewed")):
-        return False
+        reasons.append("unreviewed_machine_translation")
     raw_summary = p.get("source_summary", "") or ""
     summary = tidy(raw_summary)
-    if len(summary) < cfg["min_summary_chars"] or summary_needs_refresh(summary):
-        return False
-    if headline_rollup_needs_refresh(raw_summary, p.get("title", ""), p.get("sources", [])) and not p.get("article_body"):
-        return False
+    if len(summary) < cfg["min_summary_chars"]:
+        reasons.append("summary_below_minimum_length")
+    if summary_needs_refresh(summary):
+        reasons.append("summary_needs_refresh")
+    if (headline_rollup_needs_refresh(raw_summary, p.get("title", ""), p.get("sources", []))
+            and not p.get("article_body")):
+        reasons.append("headline_rollup_without_article_body")
     # Avoid indexing a page in the wrong language when its digest is clearly dominated by another script.
     lang = p.get("lang")
     if lang == "hi" and latin_ratio(summary) >= 0.40 and deva_ratio(summary) < 0.40:
-        return False
+        reasons.append("hindi_summary_script_mismatch")
     if lang == "en" and deva_ratio(summary) >= 0.40 and latin_ratio(summary) < 0.40:
-        return False
-    return True
+        reasons.append("english_summary_script_mismatch")
+    return reasons
+
+
+def indexable(p, cfg) -> bool:
+    """Only summaries with enough readable context may enter search indexes."""
+    return not indexability_reasons(p, cfg)
 
 
 
