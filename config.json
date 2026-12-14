@@ -241,6 +241,186 @@
       "note": "Official PIB feed. Reproduce only PIB-owned material accurately with prominent source acknowledgement; exclude third-party copyrighted material."
     },
     {
+      "name": "India: government policy (en)",
+      "url": "https://news.google.com/rss/search?q=India+government+policy+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "India: Union Cabinet decisions (en)",
+      "url": "https://news.google.com/rss/search?q=Union+Cabinet+India+decision+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "India: Supreme Court (en)",
+      "url": "https://news.google.com/rss/search?q=Supreme+Court+of+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "India: Parliament (en)",
+      "url": "https://news.google.com/rss/search?q=Parliament+India+Lok+Sabha+Rajya+Sabha+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "India: RBI and economy (en)",
+      "url": "https://news.google.com/rss/search?q=RBI+Indian+economy+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "business",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "India: ISRO and space (en)",
+      "url": "https://news.google.com/rss/search?q=ISRO+India+space+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "science",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "India: Indian Railways (en)",
+      "url": "https://news.google.com/rss/search?q=Indian+Railways+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "India: monsoon and IMD weather (en)",
+      "url": "https://news.google.com/rss/search?q=IMD+monsoon+weather+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "note": "India-first topic search via Google News: discovers Indian publishers' coverage; publisher links and attribution are preserved."
+    },
+    {
+      "name": "Reserve Bank of India press releases",
+      "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "lang": "en",
+      "category": "business",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "Reserve Bank of India",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "SEBI press releases",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "lang": "en",
+      "category": "business",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "SEBI",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "The Hindu: national",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "The Hindu",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "The Indian Express: India",
+      "url": "https://indianexpress.com/section/india/feed/",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "The Indian Express",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "The Times of India: top stories",
+      "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "The Times of India",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "Hindustan Times: India news",
+      "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "Hindustan Times",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "NDTV: India news",
+      "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "NDTV",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "ThePrint",
+      "url": "https://theprint.in/feed/",
+      "lang": "en",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "ThePrint",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
+      "name": "Mint: news",
+      "url": "https://www.livemint.com/rss/news",
+      "lang": "en",
+      "category": "business",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "Mint",
+      "country": "IN",
+      "enabled": false,
+      "note": "Disabled until rights and the feed URL are verified: this publisher's RSS terms are not confirmed for commercial republication. Verify, then set enabled to true."
+    },
+    {
       "name": "Press Information Bureau Hindi (official releases)",
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3",
       "lang": "hi",
@@ -633,5 +813,9 @@
   "max_refresh_attempts_per_run": 10,
   "translate_english_to_hindi": true,
   "max_hindi_translation_candidates_per_run": 24,
-  "review_hindi_aggregator_candidates": true
+  "review_hindi_aggregator_candidates": true,
+  "india_priority_slots": 4,
+  "india_priority_hindi_slots": 2,
+  "pulse_india_boost": 15,
+  "pulse_min_india": 2
 }

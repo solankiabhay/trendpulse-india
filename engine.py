@@ -37,6 +37,9 @@ MAX_FEED_BYTES = 5_000_000
 SUMMARY_REFRESH_VERSION = 21
 IST = timezone(timedelta(hours=5, minutes=30))
 import geo  # noqa: E402  (sibling module: country attribution)
+import india_coverage  # noqa: E402  (sibling module: India relevance, Pulse selection, coverage metrics)
+import story_events  # noqa: E402  (sibling module: same-event detection)
+import story_kind  # noqa: E402  (sibling module: news vs opinion vs live)
 
 LANGS = ("en", "hi")
 CATEGORIES = {
@@ -57,6 +60,9 @@ DEFAULTS = {
     "max_list_items": 60, "index_min_publishers": 3,
     "max_enrich_candidates_per_run": 10, "max_refresh_attempts_per_run": 10,
     "enrichment_priority_market": "IN", "enrichment_priority_candidates": 16,
+    "reject_opinion_live": True, "event_similarity": 0.36, "event_min_specific": 3, "event_window_hours": 36, "ingest_history_runs": 60,
+    "analytics": {}, "google_site_verification": "",
+    "india_priority_slots": 4, "india_priority_hindi_slots": 2, "pulse_india_boost": 15, "pulse_min_india": 2,
     "max_hindi_translation_candidates_per_run": 24,
     "max_review_items_per_run": 20, "max_review_items": 100, "feeds": [],
     "cluster_similarity": 0.5, "cluster_min_shared_tokens": 3, "country_page_min_items": 4,
@@ -219,6 +225,8 @@ def indexable(p, cfg) -> bool:
     if ((p.get("machine_translated") or p.get("translated_from") == "en")
             and not p.get("translation_reviewed")):
         return False
+    if story_kind.kind(p.get("title", ""), p.get("sources")) != "news":
+        return False  # opinion columns and live blogs stay out of search indexes
     raw_summary = p.get("source_summary", "") or ""
     summary = tidy(raw_summary)
     if len(summary) < cfg["min_summary_chars"] or summary_needs_refresh(summary):
@@ -512,8 +520,16 @@ def candidate_source_priority(candidate):
     return 0
 
 
-def balanced_candidates(candidates):
-    """Interleave candidates by market and language, prioritising publishable native Hindi sources."""
+def candidate_post(c):
+    """A candidate viewed as a post, so the same India-relevance evidence rules apply before publication."""
+    return {"title": c.get("title", ""), "source_summary": c.get("summary", ""), "summary": c.get("summary", ""),
+            "sources": c.get("sources", []), "trend_markets": c.get("trend_markets", []), "category": c.get("category", "trending")}
+
+
+def balanced_candidates(candidates, cfg=None):
+    """Interleave candidates by market and language, prioritising publishable native Hindi sources.
+
+    With india_priority_slots set, stories directly about India get the first attempts at the per-run publishing budget."""
     markets = ("IN", "US", "GB", "CA", "AU", "AE")
     grouped = {}
     for candidate in candidates:
@@ -536,6 +552,15 @@ def balanced_candidates(candidates):
             for language in ("hi", "en"):
                 if languages.get(language):
                     ordered.append(languages[language].pop(0))
+    slots = int((cfg or {}).get("india_priority_slots", 0))
+    if slots > 0:
+        # India-first: stories that are directly about India get the first attempts at the per-run publishing budget.
+        # Quality gates are unchanged, so a weak India story is still rejected and the next candidate is tried.
+        direct = {id(c): india_coverage.is_india_relevant(candidate_post(c)) for c in ordered}
+        head = [c for c in ordered if direct[id(c)] and c.get("lang") == "en"][:slots]
+        head += [c for c in ordered if direct[id(c)] and c.get("lang") == "hi"][:int(cfg.get("india_priority_hindi_slots", 2))]
+        taken = {id(c) for c in head}
+        ordered = head + [c for c in ordered if id(c) not in taken]
     return ordered
 
 
@@ -589,8 +614,10 @@ def enrichment_shortlist(candidates, cfg):
     ]
     priority_market = str(cfg.get("enrichment_priority_market", "IN")).upper()
     priority_limit = min(limit, max(0, int(cfg.get("enrichment_priority_candidates", 0))))
-    priority = [c for c in eligible if str(c.get("market", "IN")).upper() == priority_market]
-    others = [c for c in eligible if str(c.get("market", "IN")).upper() != priority_market]
+    def is_priority(c):
+        return str(c.get("market", "IN")).upper() == priority_market or india_coverage.is_india_relevant(candidate_post(c))
+    priority = [c for c in eligible if is_priority(c)]
+    others = [c for c in eligible if not is_priority(c)]
     selected = priority[:priority_limit]
     selected.extend(others[:limit - len(selected)])
     if len(selected) < limit:
@@ -1419,6 +1446,8 @@ def check_quality(c, cfg, now) -> list:
     r, t = [], c["title"]
     if len(t) < cfg["min_title_chars"] or len(t) > 160:
         r.append("title_length")
+    if cfg.get("reject_opinion_live", True) and story_kind.kind(t, c.get("sources")) != "news":
+        r.append("opinion_or_live")  # columns and rolling live blogs are not news reports a digest can represent
     if CLICKBAIT_RE.search(t):
         r.append("clickbait_title")
     latin = [ch for ch in t if ch.isascii() and ch.isalpha()]
@@ -1953,6 +1982,27 @@ def website_node(cfg) -> dict:
             "inLanguage": ["en-IN", "hi-IN"], "publisher": {"@id": f"{base}/#organization"}}
 
 
+def analytics_snippet(cfg) -> str:
+    """Optional privacy-friendly analytics and Search Console verification. Nothing is emitted unless configured.
+
+    Config: "analytics": {"script_url": "https://.../count.js", "attributes": {"data-goatcounter": "..."}} loads the script only
+    when the visitor has not sent Do Not Track; "google_site_verification": "<token>" adds the verification meta tag.
+    """
+    out = ""
+    token = str(cfg.get("google_site_verification") or "")
+    if re.fullmatch(r"[A-Za-z0-9_\-]{10,100}", token):
+        out += f'<meta name="google-site-verification" content="{esc(token)}">\n'
+    conf = cfg.get("analytics") or {}
+    url = str(conf.get("script_url") or "")
+    if url.startswith("https://") and " " not in url:
+        attrs = {k: str(v) for k, v in (conf.get("attributes") or {}).items() if re.fullmatch(r"data-[a-z0-9\-]+", str(k))}
+        payload = json.dumps({"src": url, "attrs": attrs}).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+        out += ('<script>(function(){if(navigator.doNotTrack==="1"||window.doNotTrack==="1"){return;}var c=' + payload +
+                ';var s=document.createElement("script");s.defer=true;s.src=c.src;for(var k in c.attrs){s.setAttribute(k,c.attrs[k]);}'
+                'document.head.appendChild(s);})();</script>\n')
+    return out
+
+
 def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex=False, active="", app=False, og_type="website", og_image=None, og_image_alt="", extra_head=""):
     up = "../" * path.count("/")
     L, name, base = T[lang], cfg["site_name"], cfg["site_url"]
@@ -1981,6 +2031,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         for k, h, lg in nav)
     foot = "".join(f'<li><a href="{up}{cl}/{p}.html">{esc(L[p])}</a></li>' for p in INFO_PAGES)
     script = f'<script src="{up}assets/app.js" defer></script>\n'
+    analytics_html = analytics_snippet(cfg)
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -2003,7 +2054,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:url" content="{esc(canonical)}">
 {social}<link rel="stylesheet" href="{up}assets/style.css">
-{ld}{script}</head>
+{analytics_html}{ld}{script}</head>
 <body>
 <a class="skip" href="#main">{esc(L['skip'])}</a>
 <header class="site-header">
@@ -2980,6 +3031,8 @@ def editorial_category_post(post):
     classified = dict(post)
     if classified.get("category", "trending") == "trending":
         classified["category"] = infer_trending_category(classified)
+    # Stories whose events are in India are India news even when a feed labelled them trending/world/politics.
+    classified["category"] = india_coverage.refine_category(classified, classified["category"])
     return classified
 
 
@@ -3035,8 +3088,9 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     visible_items = [p for p in items if indexable(p, cfg)]
     # The Pulse is an editorial ranking based on the pipeline's freshness/source-coverage
     # score. It is deliberately not described as "most read" or "most popular".
+    news_only = [p for p in visible_items if story_kind.kind(p.get("title", ""), p.get("sources")) == "news"]  # no columns or live blogs in the top picks
     top = sorted(
-        visible_items,
+        news_only,
         key=lambda p: (homepage_india_priority(p), p.get("score", 0), p.get("published_at", "")),
         reverse=True,
     )[:3]
@@ -3738,7 +3792,15 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
             f = root_path / rel
             if not f.exists() or f.read_text(encoding="utf-8") != content:
                 atomic_write(f, content)
+        for rel in stale_category_pages(root_path, files):
+            (root_path / rel).unlink()  # a category that shrank must not leave an old, unlisted page published
     return files
+
+
+def stale_category_pages(root, files) -> list:
+    """Generated category archive files on disk that the current render no longer produces."""
+    return sorted(p.relative_to(root).as_posix() for lang in LANGS for p in (Path(root) / lang / "category").glob("*.html")
+                  if p.relative_to(root).as_posix() not in files)
 
 
 def _build_info(moment) -> str:
@@ -3760,10 +3822,13 @@ def check_generated(root, now=None) -> bool:
     posts = load_posts(root / "posts.json")["posts"]
     now = now or stored_build_time(root) or datetime.now(timezone.utc)
     ok = True
-    for rel, content in render_site(root, cfg, posts, write=False, now=now).items():
+    rendered = render_site(root, cfg, posts, write=False, now=now)
+    for rel, content in rendered.items():
         f = root / rel
         if not f.exists() or f.read_text(encoding="utf-8") != content:
             log.error("generated file out of date: %s", rel); ok = False
+    for rel in stale_category_pages(root, rendered):
+        log.error("stale generated file no longer produced: %s", rel); ok = False
     return ok
 
 
@@ -4134,13 +4199,21 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             for c in cands:
                 c["score"] = score(c, cfg, now)
             known = known_entries(posts_doc, pub_doc)
+            en_posts = [p for p in posts_doc["posts"] if p.get("lang") == "en"]
+            recent_events = [p["title"] for p in en_posts if (parse_date(p.get("published_at")) or now) >= now - timedelta(hours=cfg["event_window_hours"])]
+            event_index = story_events.EventIndex([p["title"] for p in en_posts if (parse_date(p.get("published_at")) or now) >= now - timedelta(days=14)]
+                                                  + [c["title"] for c in cands if c.get("lang") == "en"])
             enrichment_ids = enrichment_shortlist(cands, cfg) if live_fetcher else set()
-            for c in balanced_candidates(cands):
+            for c in balanced_candidates(cands, cfg):
                 if len(new_posts) >= cfg["max_new_posts_per_run"]:
                     break
                 record_market_outcome(stats, c.get("market", "IN"), "considered")
                 try:
                     duplicate = is_duplicate(c, known, cfg["duplicate_similarity"])
+                    if not duplicate and c.get("lang") == "en" and any(
+                            event_index.same_event(c["title"], t, cfg["event_similarity"], cfg["event_min_specific"]) for t in recent_events):
+                        duplicate = True  # the same event, written differently, was published within the window
+                        stats["same_event_duplicates"] = stats.get("same_event_duplicates", 0) + 1
                     if live_fetcher and id(c) in enrichment_ids and not duplicate:
                         enrich_candidate_summary(c, cfg)
                         c["score"] = score(c, cfg, now)
@@ -4201,6 +4274,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                     stats["published_markets"][market] = stats["published_markets"].get(market, 0) + 1
                     record_market_outcome(stats, market, "published")
                     known.append({"id": post["id"], "lang": post["lang"], "title": post["title"]})
+                    if post["lang"] == "en":
+                        recent_events.append(post["title"])
                 except Exception as e:  # isolate failures to this one topic
                     stats["errors"] += 1
                     record_market_outcome(stats, c.get("market", "IN"), "errors")
@@ -4336,9 +4411,51 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             write_json(root / "review.json", {"version": 1, "items": kept + fresh})
         stats["queued_for_review"] = len(fresh)
     stats["published"] = [p["id"] for p in new_posts]
+    en_new = [p for p in new_posts if p.get("lang") == "en"]
+    stats["india_coverage"] = {"english_published": len(en_new),
+                               "english_direct_india": sum(1 for p in en_new if india_coverage.is_india_relevant(p)),
+                               "hindi_published": sum(1 for p in new_posts if p.get("lang") == "hi")}
     log.info("market outcomes: %s", json.dumps(stats["market_outcomes"], sort_keys=True))
+    if live_fetcher and not dry_run:
+        try:
+            record_ingest_history(root, cfg, stats, now)
+        except Exception as exc:  # observability must never break publishing
+            log.warning("ingest history not recorded: %s", exc)
     log.info("run complete: %d new post(s), %d feed(s) ok, %d failed", len(new_posts), stats["feeds_ok"], stats["feeds_failed"])
     return stats
+
+
+INGEST_HISTORY = "en/ingest-stats.json"  # under en/ so the existing workflow commits it
+
+
+def record_ingest_history(root, cfg, stats, now) -> None:
+    """Append a compact record of this run (funnel per market with rejection reasons) to a rolling public history."""
+    path = Path(root) / INGEST_HISTORY
+    doc = load_json(path, {"version": 1, "runs": []}, lambda d: isinstance(d, dict) and isinstance(d.get("runs"), list))
+    entry = {"at": now.replace(microsecond=0).isoformat(), "feeds_ok": stats.get("feeds_ok", 0), "feeds_failed": stats.get("feeds_failed", 0),
+             "candidates": stats.get("candidates", 0), "published": len(stats.get("published", [])), "duplicates": stats.get("duplicates", 0),
+             "same_event_duplicates": stats.get("same_event_duplicates", 0), "queued_for_review": stats.get("queued_for_review", 0),
+             "market_outcomes": stats.get("market_outcomes", {}), "india_coverage": stats.get("india_coverage", {})}
+    doc["runs"] = (doc["runs"] + [entry])[-int(cfg.get("ingest_history_runs", 60)):]
+    write_json(path, doc)
+
+
+def ingest_report(root) -> dict:
+    """Funnel per market over the recorded runs: why candidates did or did not become stories."""
+    doc = load_json(Path(root) / INGEST_HISTORY, {"version": 1, "runs": []}, lambda d: isinstance(d, dict) and isinstance(d.get("runs"), list))
+    totals = {}
+    for run_entry in doc["runs"]:
+        for market, outcome in (run_entry.get("market_outcomes") or {}).items():
+            t = totals.setdefault(market, {})
+            for key, value in outcome.items():
+                if isinstance(value, dict):
+                    bucket = t.setdefault(key, {})
+                    for reason, n in value.items():
+                        bucket[reason] = bucket.get(reason, 0) + n
+                elif isinstance(value, (int, float)):
+                    t[key] = t.get(key, 0) + value
+    return {"runs_recorded": len(doc["runs"]), "first": doc["runs"][0]["at"] if doc["runs"] else None,
+            "last": doc["runs"][-1]["at"] if doc["runs"] else None, "by_market": totals}
 
 
 def main(argv=None) -> int:
@@ -4348,6 +4465,8 @@ def main(argv=None) -> int:
     ap.add_argument("--refresh-only", action="store_true", help="refresh thin stored articles without collecting or publishing new stories")
     ap.add_argument("--dry-run", action="store_true", help="fetch and evaluate, write nothing")
     ap.add_argument("--check", action="store_true", help="verify generated files are up to date")
+    ap.add_argument("--ingest-report", action="store_true", help="print the recorded per-market ingestion funnel and rejection reasons and exit")
+    ap.add_argument("--india-report", action="store_true", help="print measurable India-coverage metrics from stored posts and exit")
     ap.add_argument("--build-site", metavar="DIR", help="copy deployable files to DIR")
     ap.add_argument("--list-review", action="store_true", help="show items waiting for manual review")
     ap.add_argument("--approve", metavar="ID", help="publish one item from review.json after you checked its sources")
@@ -4378,6 +4497,16 @@ def main(argv=None) -> int:
                 log.error("cannot approve: %s", e); return 4
         if a.check:
             return 0 if check_generated(a.root) else 1
+        if a.ingest_report:
+            print(json.dumps(ingest_report(a.root), indent=2, ensure_ascii=False)); return 0
+        if a.india_report:
+            report = india_coverage.metrics(load_posts(Path(a.root) / "posts.json")["posts"], datetime.now(timezone.utc),
+                                            load_config(Path(a.root) / "config.json"),
+                                            category_of=lambda p: editorial_category_post(p)["category"],
+                                            pulse_picker=lambda items: sorted(
+                                                [p for p in items if story_kind.kind(p.get("title", ""), p.get("sources")) == "news"],
+                                                key=lambda p: (homepage_india_priority(p), p.get("score", 0), p.get("published_at", "")), reverse=True)[:3])
+            print(json.dumps(report, indent=2, ensure_ascii=False)); return 0
         stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only)
         write_feed_health_summary(stats)
     except ConfigError as e:
