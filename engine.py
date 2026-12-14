@@ -236,6 +236,33 @@ def indexable(p, cfg) -> bool:
     return True
 
 
+
+def balanced_language_order(items, priority):
+    """Interleave refresh candidates by language so English volume cannot starve Hindi.
+
+    Each language keeps its own quality/recency priority order. Hindi gets the
+    first slot, then languages alternate; if one queue is empty, the others
+    continue filling the available refresh budget.
+    """
+    buckets = {}
+    for item in items:
+        buckets.setdefault(item.get("lang", "en"), []).append(item)
+    for bucket in buckets.values():
+        bucket.sort(key=priority)
+    languages = sorted(buckets, key=lambda lang: (lang != "hi", lang))
+    ordered = []
+    positions = {lang: 0 for lang in languages}
+    remaining = sum(len(bucket) for bucket in buckets.values())
+    while remaining:
+        for lang in languages:
+            pos = positions[lang]
+            if pos < len(buckets[lang]):
+                ordered.append(buckets[lang][pos])
+                positions[lang] = pos + 1
+                remaining -= 1
+    return ordered
+
+
 def seo_description(text, max_chars=155) -> str:
     """Create a concise, non-stuffed search/social description from source text."""
     parts = [tidy(part) for part in re.split(r"\n\s*\n", text or "") if tidy(part)]
@@ -4295,7 +4322,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                 item.get("published_at", ""),
             )
 
-        for p in sorted(posts_doc["posts"], key=refresh_priority):
+        for p in balanced_language_order(posts_doc["posts"], refresh_priority):
             current_raw = p.get("source_summary") or ""
             current = tidy(current_raw)
             # A summary can pass the word-count gate but still lack the full reader-facing article.
