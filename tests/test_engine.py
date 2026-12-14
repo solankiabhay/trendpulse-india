@@ -637,6 +637,21 @@ class FetchTests(unittest.TestCase):
             with self.assertRaises(engine.FetchError): engine.fetch_url("https://a.example/", retries=2, sleep=lambda s: None)
         self.assertEqual(m.call_count, 3)
 
+    def test_rate_limit_respects_retry_after_header(self):
+        limited = urllib.error.HTTPError(
+            "https://a.example/", 429, "rate limited", {"Retry-After": "7"}, None
+        )
+        resp = mock.MagicMock()
+        resp.__enter__.return_value.read.return_value = b"<rss/>"
+        delays = []
+        with mock.patch("urllib.request.urlopen", side_effect=[limited, resp]) as m:
+            self.assertEqual(
+                engine.fetch_url("https://a.example/", retries=1, sleep=delays.append),
+                b"<rss/>",
+            )
+        self.assertEqual(m.call_count, 2)
+        self.assertEqual(delays, [7.0])
+
     def test_unsafe_scheme_and_oversize(self):
         with self.assertRaises(engine.FetchError): engine.fetch_url("file:///etc/passwd")
         resp = mock.MagicMock(); resp.__enter__.return_value.read.return_value = b"x" * (engine.MAX_FEED_BYTES + 1)
@@ -815,6 +830,29 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(len(self.run_(fx)["published"]), 1)
         after = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
         self.assertEqual(after[: len(first)], first); self.assertEqual(len(after), len(first) + 1)
+
+    def test_rate_limited_host_skips_sibling_feeds_but_other_publishers_continue(self):
+        feeds = [
+            {"name": "Google News India", "url": "https://news.google.com/rss/india", "lang": "en", "category": "india"},
+            {"name": "Google News Hindi", "url": "https://news.google.com/rss/hindi", "lang": "hi", "category": "india"},
+            {"name": "Direct Hindi Publisher", "url": "https://publisher.example/rss", "lang": "hi", "category": "india"},
+        ]
+        calls = []
+
+        def fetch(url):
+            calls.append(url)
+            if "news.google.com" in url:
+                raise engine.FetchError(f"{url}: HTTP Error 503: Service Unavailable")
+            return rss([])
+
+        stats = {"feeds_ok": 0, "feeds_failed": 0}
+        self.assertEqual(engine.collect({"feeds": feeds}, fetch, stats), [])
+        google_calls = [url for url in calls if "news.google.com" in url]
+        self.assertEqual(len(google_calls), 1)
+        self.assertIn("https://publisher.example/rss", calls)
+        self.assertEqual(stats["feeds_ok"], 1)
+        self.assertEqual(stats["feeds_failed"], 2)
+        self.assertEqual(stats["feed_health"][2]["status"], "empty")
 
     def test_feed_health_reports_parsed_items_and_failures(self):
         fx = fetcher_for({FEED_EN["url"]: rss([GOOD_EN]), FEED_HI["url"]: engine.FetchError("offline")})
