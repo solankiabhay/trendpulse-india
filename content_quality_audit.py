@@ -15,6 +15,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import engine
+
 
 class ArticleParser(HTMLParser):
     def __init__(self):
@@ -78,7 +80,7 @@ class ArticleParser(HTMLParser):
             self._paragraph.append(data)
 
 
-def audit_article(path: Path, now=None):
+def audit_article(path: Path, now=None, post=None, cfg=None, sitemap_urls=None):
     now = now or datetime.now(timezone.utc)
     parser = ArticleParser()
     parser.feed(path.read_text(encoding="utf-8", errors="replace"))
@@ -127,6 +129,7 @@ def audit_article(path: Path, now=None):
     if age_days is not None and age_days > 7:
         flags.append("published_over_7_days_ago")
 
+    index_reasons = engine.indexability_reasons(post, cfg) if post is not None and cfg is not None else []
     return {
         "path": path.as_posix(),
         "language": path.parent.parent.name if path.parent.parent.name in {"en", "hi"} else "unknown",
@@ -138,26 +141,52 @@ def audit_article(path: Path, now=None):
         "distinct_source_domains": domains,
         "published_age_days": age_days,
         "robots": robots,
+        "is_indexable_by_pipeline": (not index_reasons) if post is not None and cfg is not None else None,
+        "indexability_reasons": index_reasons,
+        "in_sitemap": (path.as_posix() in (sitemap_urls or set())) if sitemap_urls is not None else None,
         "flags": flags,
     }
 
 
 def build_report(root: Path, now=None):
     articles = []
+    posts_path = root / "posts.json"
+    posts_doc = json.loads(posts_path.read_text(encoding="utf-8")) if posts_path.exists() else {}
+    posts = posts_doc.get("posts", []) if isinstance(posts_doc, dict) else []
+    post_by_url = {str(item.get("url")): item for item in posts if isinstance(item, dict) and item.get("url")}
+    config_path = root / "config.json"
+    cfg = engine.load_config(config_path) if config_path.exists() else dict(engine.DEFAULTS)
+    sitemap_path = root / "sitemap.xml"
+    sitemap_urls = set()
+    if sitemap_path.exists():
+        try:
+            sitemap_root = __import__("xml.etree.ElementTree", fromlist=["ElementTree"]).parse(sitemap_path).getroot()
+            sitemap_urls = {node.text or "" for node in sitemap_root.iter()
+                            if node.tag.rsplit("}", 1)[-1] == "loc"}
+        except (ValueError, OSError):
+            sitemap_urls = set()
     for language in ("en", "hi"):
         directory = root / language / "posts"
         if directory.exists():
             for path in sorted(directory.glob("*.html")):
-                articles.append(audit_article(path, now=now))
+                rel_path = path.relative_to(root).as_posix()
+                post = post_by_url.get(rel_path)
+                articles.append(audit_article(path, now=now, post=post, cfg=cfg,
+                                              sitemap_urls=sitemap_urls if sitemap_path.exists() else None))
     by_language = {}
     for language in ("en", "hi"):
         rows = [item for item in articles if item["language"] == language]
+        reasons = Counter(reason for item in rows for reason in item["indexability_reasons"])
         by_language[language] = {
             "articles": len(rows),
             "average_quality_score": round(sum(x["quality_score"] for x in rows) / len(rows), 1) if rows else None,
             "thin_context": sum("thin_context_under_60_words" in x["flags"] for x in rows),
             "single_or_zero_source_domain": sum("fewer_than_2_distinct_source_domains" in x["flags"] for x in rows),
             "noindex": sum("page_is_noindex" in x["flags"] for x in rows),
+            "pipeline_indexable": sum(x["is_indexable_by_pipeline"] is True for x in rows),
+            "pipeline_blocked": sum(x["is_indexable_by_pipeline"] is False for x in rows),
+            "in_sitemap": sum(x["in_sitemap"] is True for x in rows),
+            "indexability_reasons": dict(sorted(reasons.items())),
         }
     flag_counts = Counter(flag for item in articles for flag in item["flags"])
     return {
