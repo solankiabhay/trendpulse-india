@@ -1928,6 +1928,48 @@ class RefreshOnlyTests(unittest.TestCase):
             engine.run(root, now=NOW, refresh_only=True)
         self.assertEqual(attempted[0], target["title"])
 
+    def test_refresh_passes_original_source_title_for_hindi_translation(self):
+        root = make_root()
+        post = engine.build_post(engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0], NOW)
+        post["source_title"] = "Government announces a new public transport policy"
+        post["source_summary"] = ""
+        post["summary"] = "सरकार ने नई नीति की घोषणा की।"
+        engine.write_json(root / "posts.json", {"version": 1, "posts": [post]})
+        engine.write_json(root / "published.json", {"version": 1, "items": []})
+        captured = {}
+
+        def fake_enrich(candidate, cfg, max_sources=5):
+            captured.update(candidate)
+
+        with mock.patch.object(engine, "collect", side_effect=AssertionError("refresh-only must not collect feeds")), \
+             mock.patch.object(engine, "enrich_candidate_summary", side_effect=fake_enrich):
+            engine.run(root, now=NOW, refresh_only=True)
+
+        self.assertEqual(captured["source_title"], post["source_title"])
+        self.assertEqual(captured["lang"], "hi")
+
+    def test_refresh_persists_evidence_body_even_when_summary_is_too_short(self):
+        root = make_root()
+        post = engine.build_post(engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0], NOW)
+        post["source_summary"] = ""
+        post["summary"] = "सरकार ने नई नीति की घोषणा की।"
+        engine.write_json(root / "posts.json", {"version": 1, "posts": [post]})
+        engine.write_json(root / "published.json", {"version": 1, "items": []})
+        evidence_body = (
+            "Publisher One: “अधिकारियों ने नई योजना की घोषणा की और इसकी समयसीमा बताई।”\n\n"
+            "Publisher Two: “योजना के तहत नागरिकों को नई सुविधाएं मिलेंगी।”"
+        )
+
+        def fake_enrich(candidate, cfg, max_sources=5):
+            candidate["article_body"] = evidence_body
+
+        with mock.patch.object(engine, "collect", side_effect=AssertionError("refresh-only must not collect feeds")), \
+             mock.patch.object(engine, "enrich_candidate_summary", side_effect=fake_enrich):
+            engine.run(root, now=NOW, refresh_only=True)
+
+        stored = engine.load_posts(root / "posts.json")["posts"][0]
+        self.assertEqual(stored["article_body"], evidence_body)
+
     def test_refresh_only_updates_stored_posts_without_collecting_new_stories(self):
         root = make_root()
         post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
