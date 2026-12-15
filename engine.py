@@ -3794,6 +3794,21 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
                              for rel, content in files.items() if rel != BUILD_INFO)
         if stored and not visible_change:
             files[BUILD_INFO] = _build_info(stored)  # nothing visible changed: keep the stamp so idle runs make no commit
+        # Category archives are generated from the current indexable story set.
+        # When a story loses indexability (for example, its digest is flagged for
+        # refresh), an old archive can otherwise survive on disk and keep linking
+        # to that noindex article even though category_pages() no longer emits it.
+        category_archive = re.compile(r"^(?:en|hi)/category/[a-z]+(?:-\\d+)?\\.html$")
+        expected_category_archives = {
+            rel for rel in files if category_archive.fullmatch(rel)
+        }
+        for lang in LANGS:
+            category_dir = root_path / lang / "category"
+            if category_dir.is_dir():
+                for stale in category_dir.glob("*.html"):
+                    rel = stale.relative_to(root_path).as_posix()
+                    if category_archive.fullmatch(rel) and rel not in expected_category_archives:
+                        stale.unlink()
         for rel, content in files.items():
             f = root_path / rel
             if not f.exists() or f.read_text(encoding="utf-8") != content:
