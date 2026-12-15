@@ -245,7 +245,7 @@ class CountryPages(unittest.TestCase):
         posts.append(mk("Sydney heatwave breaks records", hours_ago=2, pubs=(("ABC News Australia", "https://www.abc.net.au/a"), ("The Guardian", "https://www.theguardian.com/b"))))
         posts.append(mk("दिल्ली में ठंड बढ़ी, कोहरे से उड़ानें प्रभावित", lang="hi", pubs=(("NDTV", "https://www.ndtv.com/h"), ("Jagran", "https://www.jagran.com/h")), hours_ago=2))
         edition_story = mk("नई सरकारी नीति पर संसद में चर्चा", lang="hi",
-                           pubs=(("NDTV", "https://www.ndtv.in/hindi/story"),), hours_ago=1,
+                           pubs=(("NDTV", "https://www.ndtv.in/hindi/story"), ("Jagran", "https://www.jagran.com/hindi/story")), hours_ago=1,
                            summary="संसद की समिति ने प्रस्तावित नीति के विभिन्न पहलुओं पर चर्चा की। अधिकारियों ने बताया कि संबंधित विभागों से सुझाव मांगे गए हैं और विस्तृत रिपोर्ट अगले सप्ताह सार्वजनिक की जाएगी। बैठक में आगे की प्रक्रिया और समयसीमा पर भी विचार किया गया।")
         edition_story["feed_country"] = "US"
         posts.append(edition_story)
