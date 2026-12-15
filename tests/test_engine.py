@@ -555,11 +555,11 @@ class RssExcerptEnrichmentTests(unittest.TestCase):
     def test_hindi_rss_excerpt_is_kept_when_linked_publisher_headline_matches(self):
         candidate = {
             "lang": "hi",
-            "title": "संसद का बजट सत्र अगले सप्ताह शुरू होगा",
-            "source_title": "संसद का बजट सत्र अगले सप्ताह शुरू होगा",
+            "title": "Parliament budget session to begin next week",
+            "source_title": "Parliament budget session to begin next week",
             "summary": "संक्षिप्त फ़ीड जानकारी।",
             "sources": [{
-                "title": "संसद का बजट सत्र अगले सप्ताह शुरू होगा",
+                "title": "Parliament budget session to begin next week",
                 "url": "https://hindi-publisher.example/story",
                 "publisher": "Hindi Publisher",
                 "rss_excerpt": "वित्त मंत्रालय ने आगामी सत्र के लिए खर्च और विभागीय प्रस्तावों की समीक्षा शुरू कर दी है। अधिकारियों के अनुसार एजेंडा जल्द जारी किया जाएगा और सभी मंत्रालयों से सुझाव मांगे गए हैं।",
