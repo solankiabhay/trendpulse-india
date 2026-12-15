@@ -244,6 +244,9 @@ class CountryPages(unittest.TestCase):
                      pubs=(("NPR", "https://www.npr.org/a"), ("CNN", "https://www.cnn.com/b"))) for i in range(4)]
         posts.append(mk("Sydney heatwave breaks records", hours_ago=2, pubs=(("ABC News Australia", "https://www.abc.net.au/a"), ("The Guardian", "https://www.theguardian.com/b"))))
         posts.append(mk("दिल्ली में ठंड बढ़ी, कोहरे से उड़ानें प्रभावित", lang="hi", pubs=(("NDTV", "https://www.ndtv.com/h"), ("Jagran", "https://www.jagran.com/h")), hours_ago=2))
+        edition_story = mk("नई सरकारी नीति पर संसद में चर्चा", lang="hi", pubs=(("NDTV", "https://www.ndtv.in/hindi/story"),), hours_ago=1)
+        edition_story["feed_country"] = "US"
+        posts.append(edition_story)
         cls.posts = posts
         cls.files = engine.render_site(tmp_root(), CFG, posts, write=False, now=NOW)
 
@@ -270,10 +273,17 @@ class CountryPages(unittest.TestCase):
             vals = [re.search(rx, self.files[k], re.S).group(1) for k in keys]
             self.assertEqual(len(vals), len(set(vals)), tag)
 
-    def test_sections_keep_trending_event_and_source_separate(self):
+    def test_sections_keep_trending_event_source_and_feed_edition_separate(self):
         usa = self.files["en/country/usa.html"]
-        for sec in ("sec-trending", "sec-event", "sec-source"):
+        for sec in ("sec-trending", "sec-event", "sec-source", "sec-edition"):
             self.assertIn(sec, usa)
+        hi_usa = self.files["hi/country/usa.html"]
+        edition = re.search(r'id="sec-edition">.*?</section>', hi_usa, re.S).group(0)
+        event_hi = re.search(r'id="sec-event">.*?</section>', hi_usa, re.S).group(0)
+        source_hi = re.search(r'id="sec-source">.*?</section>', hi_usa, re.S).group(0)
+        self.assertIn("नई सरकारी नीति", edition)
+        self.assertNotIn("नई सरकारी नीति", event_hi)
+        self.assertNotIn("नई सरकारी नीति", source_hi)
         trending = re.search(r'id="sec-trending">.*?</section>', usa, re.S).group(0)
         source = re.search(r'id="sec-source">.*?</section>', usa, re.S).group(0)
         self.assertIn("wildfire", trending)
@@ -293,6 +303,7 @@ class CountryPages(unittest.TestCase):
         self.assertIn('class="geo-line"', home)
         self.assertIn("Event country", home)
         self.assertIn("Source country", home)
+        self.assertIn("Feed edition", home)
 
     def test_home_has_country_strip_with_links(self):
         home = self.files["en/index.html"]
