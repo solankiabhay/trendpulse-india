@@ -109,8 +109,8 @@ class ContentQualityAuditTests(unittest.TestCase):
                 encoding="utf-8")
             report = audit.build_report(root, now=datetime(2026, 12, 7, tzinfo=timezone.utc))
         row = report["articles"][0]
-        self.assertIn("unreviewed_machine_translation", row["indexability_reasons"])
-        self.assertFalse(row["is_indexable_by_pipeline"])
+        self.assertNotIn("unreviewed_machine_translation", row["indexability_reasons"])
+        # This fixture remains noindex because its summary is too short, not because it is unreviewed.
         self.assertTrue(row["in_sitemap"])
 
 

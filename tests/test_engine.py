@@ -872,7 +872,7 @@ class PipelineTests(unittest.TestCase):
 
     def run_(self, fx=None, **kw): return engine.run(self.root, fetcher=fx or self.fx, now=NOW, **kw)
 
-    def test_machine_translated_hindi_candidate_requires_human_review(self):
+    def test_machine_translated_hindi_candidate_publishes_without_human_review(self):
         cfg = json.loads((self.root / "config.json").read_text(encoding="utf-8"))
         cfg["translate_english_to_hindi"] = True
         cfg["feeds"] = [FEED_EN]
@@ -894,20 +894,17 @@ class PipelineTests(unittest.TestCase):
             stats = self.run_(fx)
 
         posts = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
-        review = json.loads((self.root / "review.json").read_text(encoding="utf-8"))["items"]
-        self.assertEqual([p["lang"] for p in posts], ["en"])
-        self.assertEqual(len(stats["published"]), 1)
-        self.assertTrue(any(i["lang"] == "hi" and i["machine_translated"] for i in review))
-        hindi_item = next(i for i in review if i["lang"] == "hi")
-        self.assertIn("machine_translation_review", hindi_item["reasons"])
-        original_title = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]["title"]
-        self.assertEqual(hindi_item["source_title"], original_title)
-
-        approved = engine.approve(self.root, hindi_item["id"], now=NOW)
-        self.assertTrue(approved["machine_translated"])
-        self.assertTrue(approved["translation_reviewed"])
-        self.assertEqual(approved["market"], "IN")
-        self.assertEqual(approved["source_title"], original_title)
+        review_path = self.root / "review.json"
+        review = json.loads(review_path.read_text(encoding="utf-8"))["items"] if review_path.exists() else []
+        hindi_posts = [post for post in posts if post["lang"] == "hi"]
+        self.assertEqual({post["lang"] for post in posts}, {"en", "hi"})
+        self.assertEqual(len(stats["published"]), 2)
+        self.assertEqual(len(hindi_posts), 1)
+        self.assertTrue(hindi_posts[0]["machine_translated"])
+        self.assertEqual(hindi_posts[0]["source_title"], engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]["title"])
+        self.assertFalse(any(item.get("lang") == "hi" and item.get("machine_translated") for item in review))
+        self.assertTrue(engine.indexable(hindi_posts[0], engine.load_config(self.root / "config.json")))
+        self.assertTrue((self.root / hindi_posts[0]["url"]).exists())
 
     def test_end_to_end_pipeline(self):
         s = self.run_()
@@ -1518,8 +1515,6 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertFalse(engine.indexable({"lang": "en", "source_summary": hindi}, cfg))
         self.assertTrue(engine.indexable({"lang": "hi", "source_summary": hindi}, cfg))
         machine_translation = {"lang": "hi", "source_summary": hindi, "machine_translated": True}
-        self.assertFalse(engine.indexable(machine_translation, cfg))
-        machine_translation["translation_reviewed"] = True
         self.assertTrue(engine.indexable(machine_translation, cfg))
 
     def test_only_substantive_pages_are_indexable(self):

@@ -6,16 +6,15 @@ class IndexabilityReasonTests(unittest.TestCase):
     def setUp(self):
         self.cfg = {**engine.DEFAULTS, "min_summary_chars": 80}
 
-    def test_unreviewed_machine_translation_has_explicit_reason(self):
+    def test_unreviewed_machine_translation_is_not_blocked_by_review_gate(self):
         post = {
             "lang": "hi", "machine_translated": True, "translated_from": "en",
             "translation_reviewed": False, "source_summary": "यह एक पर्याप्त लंबा हिंदी सारांश है। " * 8,
             "title": "हिंदी समाचार की पूरी जानकारी", "sources": [],
         }
-        self.assertIn("unreviewed_machine_translation", engine.indexability_reasons(post, self.cfg))
-        self.assertFalse(engine.indexable(post, self.cfg))
+        self.assertNotIn("unreviewed_machine_translation", engine.indexability_reasons(post, self.cfg))
 
-    def test_reviewed_translation_is_not_blocked_by_translation_gate(self):
+    def test_reviewed_translation_is_also_not_blocked_by_translation_gate(self):
         post = {
             "lang": "hi", "machine_translated": True, "translated_from": "en",
             "translation_reviewed": True, "source_summary": "यह एक पर्याप्त लंबा हिंदी सारांश है। " * 8,

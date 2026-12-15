@@ -212,11 +212,6 @@ def headline_rollup_needs_refresh(text, title="", sources=()) -> bool:
 def indexability_reasons(p, cfg) -> list[str]:
     """Return the exact quality gates keeping an article out of search indexes."""
     reasons = []
-    # Machine-translated Hindi pages stay out of search indexes until a person
-    # approves the translation against its original English headline and sources.
-    if ((p.get("machine_translated") or p.get("translated_from") == "en")
-            and not p.get("translation_reviewed")):
-        reasons.append("unreviewed_machine_translation")
     raw_summary = p.get("source_summary", "") or ""
     summary = tidy(raw_summary)
     if len(summary) < cfg["min_summary_chars"]:
@@ -4356,15 +4351,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         by_market = stats["enriched_candidates_by_market"]
                         by_market[market] = by_market.get(market, 0) + 1
                     reasons = check_quality(c, cfg, now)
-                    if c.get("machine_translated"):
-                        # Local MT quality is not reliable enough for automatic publication.
-                        # Keep a human-review copy instead of risking a misleading Hindi headline.
-                        review_reasons = sorted(set(reasons + ["machine_translation_review"]))
-                        if len(queue) < cfg.get("max_review_items_per_run", 20) and not duplicate:
-                            queue.append(review_item(c, now, review_reasons))
-                        stats["rejected"].append({"title": c["title"], "reasons": review_reasons})
-                        record_market_outcome(stats, c.get("market", "IN"), "review_only", review_reasons)
-                        continue
+                    # Hindi machine translations may publish automatically after the
+                    # same freshness, source, language, duplicate and substance checks as native posts.
                     if requires_hindi_editorial_review(c, cfg):
                         # Google News can localize English headlines into Hindi without
                         # marking the item as machine-translated. Require a human check.
