@@ -37,7 +37,7 @@ def classify(record):
 
 def rank(record, category_score):
     text = " ".join(str(record.get(k, "")) for k in ("title", "description")).lower()
-    intent_score = sum(bool(re.search(r"\\b" + re.escape(term) + r"\\b", text)) for term in BUYER_INTENT)
+    intent_score = sum(bool(re.search(r"\b" + re.escape(term) + r"\b", text)) for term in BUYER_INTENT)
     rate = record.get("commission_rate")
     commission_score = min(20, max(0, int(float(rate) * 2))) if isinstance(rate, (int, float)) else 0
     return min(100, category_score * 15 + min(intent_score, 4) * 10 + commission_score)
@@ -91,7 +91,7 @@ def main():
     payload = {"schema_version": 1, "queue_status": "review_required",
                "generated_at": datetime.now(timezone.utc).isoformat(),
                "candidate_count": len(queue), "candidates": queue}
-    Path(args.output).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    Path(args.output).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Created {len(queue)} review candidates; none are approved or published.")
 
 
