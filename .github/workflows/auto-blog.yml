@@ -91,6 +91,7 @@ jobs:
         env:
           APPROVE_IDS: ${{ github.event.inputs.approve_ids }}
           UNPUBLISH_IDS: ${{ github.event.inputs.unpublish_ids }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           git config user.name "trendpulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
