@@ -723,6 +723,56 @@
       "category": "world",
       "weight": 3,
       "market": "AE"
+    },
+    {
+      "name": "Business Standard Hindi India News",
+      "url": "https://hindi.business-standard.com/rss/india-news.xml",
+      "lang": "hi",
+      "category": "india",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "Business Standard Hindi",
+      "country": "IN"
+    },
+    {
+      "name": "Business Standard Hindi Markets",
+      "url": "https://hindi.business-standard.com/rss/markets.xml",
+      "lang": "hi",
+      "category": "business",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "Business Standard Hindi",
+      "country": "IN"
+    },
+    {
+      "name": "Business Standard Hindi Economy",
+      "url": "https://hindi.business-standard.com/rss/economy.xml",
+      "lang": "hi",
+      "category": "business",
+      "weight": 3,
+      "market": "IN",
+      "publisher": "Business Standard Hindi",
+      "country": "IN"
+    },
+    {
+      "name": "Business Standard Hindi Cricket",
+      "url": "https://hindi.business-standard.com/rss/cricket.xml",
+      "lang": "hi",
+      "category": "sports",
+      "weight": 2,
+      "market": "IN",
+      "publisher": "Business Standard Hindi",
+      "country": "IN"
+    },
+    {
+      "name": "Business Standard Hindi International",
+      "url": "https://hindi.business-standard.com/rss/economy/international.xml",
+      "lang": "hi",
+      "category": "world",
+      "weight": 2,
+      "market": "IN",
+      "publisher": "Business Standard Hindi",
+      "country": "IN"
     }
   ],
   "max_review_items_per_run": 20,

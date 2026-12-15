@@ -136,6 +136,26 @@ class HindiPipelineTests(unittest.TestCase):
                     {"review_hindi_aggregator_candidates": True}
                 ))
 
+    def test_business_standard_hindi_category_feeds_are_configured(self):
+        import json
+        config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        feeds = {feed["url"]: feed for feed in config["feeds"]}
+        expected = {
+            "https://hindi.business-standard.com/rss/india-news.xml": "india",
+            "https://hindi.business-standard.com/rss/markets.xml": "business",
+            "https://hindi.business-standard.com/rss/economy.xml": "business",
+            "https://hindi.business-standard.com/rss/cricket.xml": "sports",
+            "https://hindi.business-standard.com/rss/economy/international.xml": "world",
+        }
+        for url, category in expected.items():
+            with self.subTest(url=url):
+                feed = feeds[url]
+                self.assertEqual(feed["lang"], "hi")
+                self.assertEqual(feed["category"], category)
+                self.assertEqual(feed["market"], "IN")
+                self.assertEqual(feed["country"], "IN")
+                self.assertEqual(feed["publisher"], "Business Standard Hindi")
+
     def test_review_item_preserves_feed_provenance(self):
         candidate = {
             "lang": "hi", "title": "सरकार ने नई नीति की घोषणा की", "category": "india",
