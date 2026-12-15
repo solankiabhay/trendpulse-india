@@ -1599,15 +1599,21 @@ class TeaserAndIndexingTests(unittest.TestCase):
             with mock.patch.dict(os.environ, {"OPENAI_API_KEY": "test-key"}):
                 self.assertEqual(engine.generate_ai_article("Headline", "en", evidence), "")
 
-    def test_paid_ai_article_generation_is_disabled(self):
+    def test_gemini_article_generation_uses_grounded_evidence(self):
         evidence = [{"publisher": "Example", "title": "A sourced headline",
                      "url": "https://example.test/story",
                      "paragraphs": ["This is source evidence. " * 30]}]
-        with mock.patch.dict(os.environ, {"OPENAI_API_KEY": "test-key"}), \
-             mock.patch.object(engine.urllib.request, "urlopen") as mocked:
+        response = {"candidates": [{"content": {"parts": [
+            {"text": "This is a sufficiently detailed sourced article. " * 8}
+        ]}}]}
+        with mock.patch.dict(os.environ, {"GEMINI_API_KEY": "test-key"}), \
+             mock.patch.object(engine.urllib.request, "urlopen",
+                               return_value=mock.Mock(__enter__=lambda self: self,
+                                                      __exit__=lambda *args: None,
+                                                      read=lambda: json.dumps(response).encode())) as mocked:
             result = engine.generate_ai_article("A sourced headline", "en", evidence)
-        self.assertEqual(result, "")
-        mocked.assert_not_called()
+        self.assertTrue(result)
+        mocked.assert_called_once()
 
     def test_attributed_excerpt_cap_allows_more_context_and_repairs_joined_location(self):
         excerpt = engine._short_attributed_text(
