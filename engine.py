@@ -940,6 +940,11 @@ def _parse_item(it, feed):
             text = text.replace(s, " ")
     text = tidy(normalize_text(text).strip(" -–—|:·,"))
     boilerplate_summary = is_boilerplate_summary(text)
+    # Preserve the publisher-supplied RSS excerpt with its primary source link.
+    # Publisher pages are frequently JS-rendered or bot-blocked; the feed excerpt
+    # is still first-party, source-attributed evidence and must not be discarded.
+    if sources and text and len(text) >= 40 and not boilerplate_summary:
+        sources[0]["rss_excerpt"] = text[:1200]
     image_url = ""
     for child in it:
         if _local(child.tag).casefold() == "enclosure" and (child.get("type") or "").casefold().startswith("image/"):
@@ -1369,7 +1374,31 @@ def enrich_candidate_summary(c, cfg, max_sources=5, diagnostics=None):
                     if not any(short.casefold() in old.casefold() or old.casefold() in short.casefold() for old in additions):
                         additions.append(f"{publisher}: {short}")
             else:
-                diagnostics["sources_without_relevant_content"] += 1
+                # Fall back to the excerpt supplied in this source's own RSS item.
+                # Do not invent or expand facts: keep it only when it matches this
+                # story/source headline, is not boilerplate, and contains readable text.
+                rss_excerpt = tidy(source.get("rss_excerpt", ""))
+                if (len(rss_excerpt) >= 40
+                        and _snippet_matches_story(rss_excerpt, story_title, source_title)
+                        and not is_boilerplate_summary(rss_excerpt)
+                        and not is_generic_sports_boilerplate(rss_excerpt)):
+                    diagnostics["sources_with_evidence"] += 1
+                    source_evidence.append({
+                        "publisher": publisher,
+                        "title": source_title,
+                        "url": url,
+                        "paragraphs": [rss_excerpt[:1200]],
+                    })
+                    short = _short_attributed_text(rss_excerpt, max_words=45)
+                    if c.get("lang") == "hi":
+                        short = clean_hindi_excerpt(translate_to_hindi(short))
+                    if short and not any(
+                        short.casefold() in old.casefold() or old.casefold() in short.casefold()
+                        for old in additions
+                    ):
+                        additions.append(f"{publisher}: {short}")
+                else:
+                    diagnostics["sources_without_relevant_content"] += 1
         except (FetchError, ValueError, UnicodeError) as e:
             diagnostics["source_fetch_failures"] += 1
             log.debug("source content unavailable for %s: %s", url, e)
