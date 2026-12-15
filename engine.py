@@ -1758,15 +1758,34 @@ def stored_source(source: dict) -> dict:
 
 def build_post(c, now) -> dict:
     lang = c["lang"]
+    sources = [stored_source(s) for s in c["sources"]]
+    trend_markets = [dict(t) for t in c.get("trend_markets", [])]
+    # Keep the three geography dimensions explicit in the stored record:
+    # event country is inferred from the story itself; source country is based
+    # on publisher identity; market is the feed/attention market. Never use a
+    # publisher's country as a substitute for the event location.
+    geography = geo.attribute({
+        "id": make_id(lang, c["title"]), "title": c["title"],
+        "source_summary": c.get("summary", ""), "summary": c.get("summary", ""),
+        "sources": sources, "trend_markets": trend_markets,
+    })
+    event_countries = geography["event_countries"]
+    event_confidence = geography["event_confidence"]
+    event_country = (event_countries[0] if event_countries
+                     and event_confidence in ("high", "medium") else "")
     return {
         "id": make_id(lang, c["title"]), "lang": lang, "slug": make_slug(lang, c["title"]),
         "url": f"{lang}/posts/{make_slug(lang, c['title'])}.html", "title": c["title"],
         "summary": short_summary(c), "source_summary": c["summary"][:2400], "article_body": c.get("article_body", ""), "category": c["category"],
         "published_at": c["published"].isoformat(), "generated_at": now.isoformat(), "kind": "digest",
         "keyword": c["keyword"], "score": c.get("score", 0),
-        "market": c.get("market", "IN"),
-        "trend_markets": [dict(t) for t in c.get("trend_markets", [])],
-        "sources": [stored_source(s) for s in c["sources"]],
+        "market": c.get("market", "IN"), "feed_country": c.get("feed_country", ""),
+        "country": event_country, "event_countries": event_countries,
+        "event_country_confidence": event_confidence,
+        "source_countries": geography["source_countries"],
+        "trending_in": geography["trending_in"],
+        "trend_markets": trend_markets,
+        "sources": sources,
         "image_url": safe_url(c.get("image_url", "")) or "",
         "image_search_title": c.get("image_search_title", ""),
         "source_title": c.get("source_title", ""),

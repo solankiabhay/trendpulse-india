@@ -65,6 +65,43 @@ class SourceCountry(unittest.TestCase):
             self.assertIn(f["market"], geo.FOCUS, f["name"])
 
 
+class PersistedHindiCountryAttribution(unittest.TestCase):
+    def test_hindi_post_persists_event_country_separately_from_market_and_publisher(self):
+        title = "दुबई में नई आर्थिक नीति की घोषणा"
+        candidate = {
+            "lang": "hi", "title": title, "keyword": title,
+            "summary": "दुबई में अधिकारियों ने नई आर्थिक नीति की घोषणा की है। " * 5,
+            "category": "world", "published": NOW, "market": "IN",
+            "feed_country": "IN", "score": 1,
+            "sources": [{"title": title, "url": "https://www.bbc.com/news/example",
+                         "publisher": "BBC News"}],
+            "trend_markets": [{"country": "AE", "feed": "Google Trends AE"}],
+        }
+        post = engine.build_post(candidate, NOW)
+        self.assertEqual(post["market"], "IN")
+        self.assertEqual(post["feed_country"], "IN")
+        self.assertEqual(post["country"], "AE")
+        self.assertEqual(post["event_countries"], ["AE"])
+        self.assertEqual(post["event_country_confidence"], "high")
+        self.assertEqual(post["source_countries"], {"GB": ["BBC News"]})
+        self.assertEqual(post["trending_in"], ["AE"])
+
+    def test_hindi_post_does_not_guess_event_country_from_publisher(self):
+        title = "समुद्र के नीचे नई प्रजाति की खोज"
+        candidate = {
+            "lang": "hi", "title": title, "keyword": title,
+            "summary": "वैज्ञानिकों ने समुद्र के नीचे नई प्रजाति की खोज की है। " * 5,
+            "category": "science", "published": NOW, "market": "IN",
+            "score": 1, "sources": [{"title": title, "url": "https://www.bbc.com/news/example",
+                                     "publisher": "BBC News"}],
+            "trend_markets": [],
+        }
+        post = engine.build_post(candidate, NOW)
+        self.assertEqual(post["country"], "")
+        self.assertEqual(post["event_countries"], [])
+        self.assertEqual(post["source_countries"], {"GB": ["BBC News"]})
+
+
 class EventCountry(unittest.TestCase):
     def test_places_in_headline(self):
         self.assertEqual(geo.infer_event_countries("Floods hit Mumbai as rain continues")["countries"], ["IN"])
