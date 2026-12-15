@@ -62,7 +62,7 @@ _PUBLISHERS = {
         republic world|the quint|news9live|sportstar|khel now|sportskeeda|sportsdunia|inshorts|the goan|nagaland post|
         kashmir news service|gaadiwaadi.com|rushlane|cartoq|jansatta|patrika|zee business|the financial express|
         financial express|the hans india|the week|bharat express|thehawk.in|www.thehawk.in|aajtak|hindustan|jagran|
-        moneycontrol.com|bcci|india tv hindi|rediff|abp news|news18 hindi|ap7am|91mobiles|prabhat khabar""",
+        moneycontrol.com|bcci|india tv hindi|rediff|abp news|news18 hindi|the lallantop|theprint hindi|navbharat times|navbharat live|onlymyhealth|ap7am|91mobiles|prabhat khabar""",
     "US": """cnn|cnbc|nbc news|npr hindi|cnn hindi|cbs news|fox news|npr|associated press|ap news|bloomberg|the wall street journal|wsj|
         the new york times|new york times|the washington post|washington post|usa today|yahoo|yahoo news|yahoo finance|
         yahoo sports|yahoo entertainment|forbes|techcrunch|the verge|wired|variety|deadline|the hollywood reporter|espn|
@@ -71,7 +71,7 @@ _PUBLISHERS = {
         pbs newshour|pbs|msnbc|cbssports.com|sporting news|bleacher report|the athletic|mma fighting|clutchpoints|
         simply wall st|the motley fool|marketwatch|barron's|investopedia|san gabriel valley tribune|
         central oregon daily|oregonlive.com|audacy|fantasypros|world soccer talk|mashable|tennis world usa|npr news""",
-    "GB": """bbc|bbc news|bbc sport|bbc hindi|dw.com|dw|deutsche welle hindi|the lallantop|theprint hindi|navbharat times|navbharat live|onlymyhealth|india tv hindi|abp news|news18 hindi|bbc hindi|the guardian|sky news|sky sports|the telegraph|the independent|daily mail|
+    "GB": """bbc|bbc news|bbc sport|bbc hindi|the guardian|sky news|sky sports|the telegraph|the independent|daily mail|
         mail online|the mirror|mirror|the sun|evening standard|financial times|the times|the sunday times|
         daily express|express.co.uk|lbc|itv news|channel 4 news|the economist|the spectator|talksport|hitc|givemesport|
         squawka|bbc world service|sky news uk""",
@@ -89,7 +89,7 @@ _PUBLISHERS = {
     "JP": "the japan times|nhk|kyodo news|nikkei asia",
     "KR": "the korea herald|yonhap news agency|the korea times",
     "CN": "xinhua|china daily|cgtn|global times",
-    "DE": "deutsche welle|dw|der spiegel|bild|tagesschau|onefootball",
+    "DE": "deutsche welle|dw|dw.com|deutsche welle hindi|der spiegel|bild|tagesschau|onefootball",
     "FR": "france 24|le monde|rfi|l'équipe|euronews|afp",
     "ES": "el país|marca|mundo deportivo",
     "IT": "ansa|la gazzetta dello sport|corriere della sera|la repubblica|tuttosport|spaziocalcio.it",
@@ -167,11 +167,11 @@ _PLACES = {
            "Westminster", "Downing Street", "Edinburgh", "Glasgow", "Liverpool", "Leeds",
            "ब्रिटेन", "यूनाइटेड किंगडम", "इंग्लैंड", "स्कॉटलैंड", "लंदन"],
     "CA": ["Canada", "Ottawa", "Toronto", "Vancouver", "Montreal", "Alberta", "Ontario", "Quebec", "British Columbia",
-           "Calgary", "Edmonton", "Winnipeg", "कनाडा", "कॅनडा", "ओटावा", "टोरंटो", "वैंकूवर"],
+           "Calgary", "Edmonton", "Winnipeg", "कनाडा", "कॅनडा", "कनाडा", "ओटावा", "टोरंटो", "वैंकूवर"],
     "AU": ["Australia", "Sydney", "Melbourne", "Canberra", "Brisbane", "Adelaide", "Queensland", "New South Wales",
            "Tasmania", "ऑस्ट्रेलिया", "आस्ट्रेलिया", "सिडनी", "मेलबर्न", "कैनबरा"],
     "AE": ["UAE", "United Arab Emirates", "Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "दुबई", "अबू धाबी", "शारजाह",
-           "यूएई", "यूएई", "संयुक्त अरब अमीरात"],
+           "यूएई", "संयुक्त अरब अमीरात"],
     "CN": ["China", "Beijing", "Shanghai", "चीन", "बीजिंग"], "RU": ["Russia", "Moscow", "रूस", "मॉस्को"],
     "UA": ["Ukraine", "Kyiv", "यूक्रेन"], "IR": ["Iran", "Tehran", "ईरान", "तेहरान"],
     "IL": ["Israel", "Tel Aviv", "Jerusalem", "इज़राइल", "इजरायल"], "PK": ["Pakistan", "Islamabad", "Karachi", "Lahore", "पाकिस्तान"],
