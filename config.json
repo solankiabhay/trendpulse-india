@@ -74,56 +74,64 @@
       "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "india",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News WORLD (hi)",
       "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "world",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News BUSINESS (hi)",
       "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "business",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News TECHNOLOGY (hi)",
       "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "technology",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News ENTERTAINMENT (hi)",
       "url": "https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "entertainment",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News SPORTS (hi)",
       "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "sports",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News SCIENCE (hi)",
       "url": "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "science",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News HEALTH (hi)",
       "url": "https://news.google.com/rss/headlines/section/topic/HEALTH?hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "health",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google Trends India (daily)",
@@ -152,14 +160,16 @@
       "url": "https://news.google.com/rss/search?q=politics+India&hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "politics",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News GAMING (hi)",
       "url": "https://news.google.com/rss/search?q=gaming+India&hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "gaming",
-      "weight": 0
+      "weight": 0,
+      "country": "IN"
     },
     {
       "name": "Google News Bollywood & Indian cinema (en)",
@@ -180,14 +190,16 @@
       "url": "https://news.google.com/rss/search?q=%E0%A4%AC%E0%A5%89%E0%A4%B2%E0%A5%80%E0%A4%B5%E0%A5%81%E0%A4%A1%20OR%20%E0%A4%AB%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AE%20OR%20%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%B8%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%AE%E0%A4%BE&hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "entertainment",
-      "weight": 4
+      "weight": 4,
+      "country": "IN"
     },
     {
       "name": "Google News OTT, कलाकार & संगीत (hi)",
       "url": "https://news.google.com/rss/search?q=%E0%A4%93%E0%A4%9F%E0%A5%80%E0%A4%9F%E0%A5%80%20OR%20%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A4%BE%20OR%20%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80%20OR%20%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4%20OR%20%E0%A4%B5%E0%A5%87%E0%A4%AC%20%E0%A4%B8%E0%A5%80%E0%A4%B0%E0%A5%80%E0%A4%9C&hl=hi&gl=IN&ceid=IN:hi",
       "lang": "hi",
       "category": "entertainment",
-      "weight": 3
+      "weight": 3,
+      "country": "IN"
     },
     {
       "name": "Google Trends United States",
@@ -245,7 +257,8 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3",
       "lang": "hi",
       "category": "india",
-      "weight": 2
+      "weight": 2,
+      "country": "IN"
     },
     {
       "name": "BBC News World",
@@ -598,7 +611,8 @@
       "lang": "hi",
       "category": "technology",
       "weight": 3,
-      "market": "IN"
+      "market": "IN",
+      "country": "IN"
     },
     {
       "name": "Google News India smartphones & gadgets (hi)",
@@ -606,7 +620,8 @@
       "lang": "hi",
       "category": "technology",
       "weight": 3,
-      "market": "IN"
+      "market": "IN",
+      "country": "IN"
     },
     {
       "name": "Google News India AI & emerging technology (en)",
@@ -622,7 +637,8 @@
       "lang": "hi",
       "category": "technology",
       "weight": 2,
-      "market": "IN"
+      "market": "IN",
+      "country": "IN"
     },
     {
       "name": "Oneindia Hindi India (direct publisher feed)",
@@ -690,7 +706,8 @@
       "lang": "hi",
       "category": "world",
       "weight": 3,
-      "market": "US"
+      "market": "US",
+      "country": "US"
     },
     {
       "name": "Google News Hindi United Kingdom coverage",
@@ -698,7 +715,8 @@
       "lang": "hi",
       "category": "world",
       "weight": 3,
-      "market": "GB"
+      "market": "GB",
+      "country": "GB"
     },
     {
       "name": "Google News Hindi Canada coverage",
@@ -706,7 +724,8 @@
       "lang": "hi",
       "category": "world",
       "weight": 3,
-      "market": "CA"
+      "market": "CA",
+      "country": "CA"
     },
     {
       "name": "Google News Hindi Australia coverage",
@@ -714,7 +733,8 @@
       "lang": "hi",
       "category": "world",
       "weight": 3,
-      "market": "AU"
+      "market": "AU",
+      "country": "AU"
     },
     {
       "name": "Google News Hindi UAE coverage",
@@ -722,7 +742,8 @@
       "lang": "hi",
       "category": "world",
       "weight": 3,
-      "market": "AE"
+      "market": "AE",
+      "country": "AE"
     },
     {
       "name": "Business Standard Hindi India News",
