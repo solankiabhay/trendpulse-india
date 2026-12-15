@@ -2415,7 +2415,7 @@ T["en"].update({
     "countries_title": "News and Trends by Country: India, USA, UK, Canada, Australia, UAE",
     "countries_h1": "News and trends by country",
     "countries_lead": "Every story is placed on three separate maps: where it is trending, where it happened, and where the reporting publishers are based. They are not the same thing.",
-    "geo_trending": "Trending in", "geo_event": "Event country", "geo_source": "Source country",
+    "geo_trending": "Trending in", "geo_event": "Event country", "geo_source": "Source country", "geo_edition": "Feed edition", "geo_edition_help": "The country this feed was configured to cover; it does not claim the event happened there or the publisher is based there.",
     "geo_trending_help": "Where attention is measurable: the story appears in that country's Google Trends feed, or at least two publishers based there reported it.",
     "geo_event_help": "Where the events appear to have happened, inferred from place names in the headline and summary. It can be wrong or unknown.",
     "geo_source_help": "Where the reporting publishers are based. Publishers we cannot place are not counted.",
@@ -2426,9 +2426,9 @@ T["en"].update({
     "country_h1": "{name}: trends and news",
     "country_desc": "Source-linked digests about {name}: what is trending there, what happened there and what {name}-based publishers report, with links to every original article.",
     "country_lenses": "Three lenses, kept separate: trending (where attention is measurable), event (where it happened) and source (where the publisher is based).",
-    "sec_trending": "Trending in {name}", "sec_event": "Happening in {name}", "sec_source": "Reported by publishers based in {name}",
+    "sec_trending": "Trending in {name}", "sec_event": "Happening in {name}", "sec_source": "Reported by publishers based in {name}", "sec_edition": "Stories collected from {name}-focused feeds",
     "sec_empty": "No stories in the current window.", "country_thin": "Few stories are available for {name} right now. This page fills as more coverage is collected.",
-    "hub_counts": "{t} trending · {e} events · {s} from local publishers", "hub_all": "All countries", "hub_none": "No fresh stories yet",
+    "hub_counts": "{t} trending · {e} events · {s} from local publishers · {f} feed-edition stories", "hub_all": "All countries", "hub_none": "No fresh stories yet",
     "strip_title": "Explore by country", "strip_multi": "Trending in several countries",
     "intel": "Story intelligence", "intel_note": "Built only from the sources collected for this digest. It adds no facts, quotes or analysis of its own.",
     "intel_reach": "Cross-border reach", "intel_reach_multi": "Publishers in {n} countries covered this story: {names}.",
@@ -2445,7 +2445,7 @@ T["hi"].update({
     "countries_title": "देश के अनुसार समाचार और ट्रेंड: भारत, अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया, यूएई",
     "countries_h1": "देश के अनुसार समाचार और ट्रेंड",
     "countries_lead": "हर ख़बर तीन अलग नक्शों पर रखी जाती है: कहाँ ट्रेंड हो रही है, कहाँ घटी और रिपोर्ट करने वाले प्रकाशक कहाँ के हैं। ये तीनों एक चीज़ नहीं हैं।",
-    "geo_trending": "ट्रेंडिंग", "geo_event": "घटना का देश", "geo_source": "स्रोत का देश",
+    "geo_trending": "ट्रेंडिंग", "geo_event": "घटना का देश", "geo_source": "स्रोत का देश", "geo_edition": "फ़ीड संस्करण", "geo_edition_help": "यह उस देश को बताता है जिसके लिए फ़ीड कॉन्फ़िगर की गई है; यह घटना या प्रकाशक का देश नहीं बताता।",
     "geo_trending_help": "जहाँ ध्यान मापा जा सकता है: ख़बर उस देश के Google Trends फ़ीड में है, या वहाँ के कम से कम दो प्रकाशकों ने उसे रिपोर्ट किया।",
     "geo_event_help": "घटना कहाँ हुई, यह शीर्षक और सार में आए स्थान-नामों से अनुमानित है। यह ग़लत या अज्ञात हो सकता है।",
     "geo_source_help": "रिपोर्ट करने वाले प्रकाशक कहाँ के हैं। जिन प्रकाशकों का देश तय नहीं हो सका, उन्हें गिना नहीं जाता।",
@@ -2456,9 +2456,9 @@ T["hi"].update({
     "country_h1": "{name}: ट्रेंड और समाचार",
     "country_desc": "{name} से जुड़े स्रोत-लिंक वाले डाइजेस्ट: वहाँ क्या ट्रेंड कर रहा है, क्या हुआ और {name} के प्रकाशक क्या रिपोर्ट कर रहे हैं, हर मूल लेख के लिंक के साथ।",
     "country_lenses": "तीन अलग नज़रिए: ट्रेंडिंग (जहाँ ध्यान मापा जा सकता है), घटना (जहाँ हुई) और स्रोत (प्रकाशक कहाँ का है)।",
-    "sec_trending": "{name} में ट्रेंडिंग", "sec_event": "{name} में घटनाएँ", "sec_source": "{name} के प्रकाशकों की रिपोर्ट",
+    "sec_trending": "{name} में ट्रेंडिंग", "sec_event": "{name} में घटनाएँ", "sec_source": "{name} के प्रकाशकों की रिपोर्ट", "sec_edition": "{name} पर केंद्रित फ़ीड से जुटाई गई खबरें",
     "sec_empty": "इस समय कोई ख़बर नहीं।", "country_thin": "{name} के लिए अभी कम ख़बरें उपलब्ध हैं। अधिक कवरेज जुड़ने पर यह पन्ना भरेगा।",
-    "hub_counts": "{t} ट्रेंडिंग · {e} घटनाएँ · {s} स्थानीय प्रकाशकों से", "hub_all": "सभी देश", "hub_none": "अभी कोई ताज़ा ख़बर नहीं",
+    "hub_counts": "{t} ट्रेंडिंग · {e} घटनाएँ · {s} स्थानीय प्रकाशकों से · {f} देश-केंद्रित फ़ीड से", "hub_all": "सभी देश", "hub_none": "अभी कोई ताज़ा ख़बर नहीं",
     "strip_title": "देश के अनुसार देखें", "strip_multi": "कई देशों में ट्रेंडिंग",
     "intel": "ख़बर का विश्लेषण-सार", "intel_note": "यह केवल इस डाइजेस्ट के लिए एकत्र स्रोतों से बना है। इसमें अपने तथ्य, उद्धरण या विश्लेषण नहीं जोड़े गए।",
     "intel_reach": "सीमा-पार पहुँच", "intel_reach_multi": "{n} देशों के प्रकाशकों ने यह ख़बर कवर की: {names}।",
@@ -2585,7 +2585,7 @@ def story_intel_panel(p, lang, attributed):
 def _country_membership(cfg, posts, lang, now):
     """{code: {'trending': [...], 'event': [...], 'source': [...], 'archive': [...]}} for one language."""
     cutoff = now - timedelta(hours=cfg.get("max_age_hours", 72))
-    out = {c: {"trending": [], "event": [], "source": [], "archive": []} for c in geo.FOCUS}
+    out = {c: {"trending": [], "event": [], "source": [], "edition": [], "archive": []} for c in geo.FOCUS}
     for p in sorted((q for q in posts if q["lang"] == lang), key=lambda q: q["published_at"], reverse=True):
         dt = parse_date(p["published_at"])
         if not dt:
@@ -2601,6 +2601,12 @@ def _country_membership(cfg, posts, lang, now):
                     touched.add(code)
                     if fresh:
                         out[code][key].append(p)
+        # Feed edition is the configured regional feed, not event or publisher country.
+        edition = str(p.get("feed_country") or "").upper()
+        if edition in out:
+            touched.add(edition)
+            if fresh:
+                out[edition]["edition"].append(p)
         if not fresh:
             for code in touched:
                 out[code]["archive"].append(p)
@@ -2618,8 +2624,8 @@ def country_pages(cfg, posts, now=None) -> dict:
         for code in geo.FOCUS:
             info, name, slug = members[code], geo.country_name(code, lang), geo.COUNTRIES[code]["slug"]
             path = f"{lang}/country/{slug}.html"
-            distinct = {p["id"] for key in ("trending", "event", "source", "archive") for p in info[key]}
-            fresh_ids = {p["id"] for key in ("trending", "event", "source") for p in info[key]}
+            distinct = {p["id"] for key in ("trending", "event", "source", "edition", "archive") for p in info[key]}
+            fresh_ids = {p["id"] for key in ("trending", "event", "source", "edition") for p in info[key]}
             thin = len(distinct) < min_items or len(fresh_ids) < 2  # an archive-only page is not worth indexing
             indexable_pages += 0 if thin else 1
 
@@ -2635,10 +2641,10 @@ def country_pages(cfg, posts, now=None) -> dict:
             notice = f'<p class="notice">{esc(L["country_thin"].format(name=name))}</p>' if thin else ""
             body = (f'<article class="country-page"><nav aria-label="breadcrumb"><a href="../countries.html">{esc(L["hub_all"])}</a></nav>'
                     f'<h1>{esc(L["country_h1"].format(name=name))}</h1><p>{esc(L["country_lenses"])}</p>{notice}'
-                    f'{section("trending", "sec_trending")}{section("event", "sec_event")}{section("source", "sec_source")}{archive}</article>')
+                    f'{section("trending", "sec_trending")}{section("event", "sec_event")}{section("source", "sec_source")}{section("edition", "sec_edition")}{archive}</article>')
             title = L["country_page_title"].format(name=name)
             desc = trim_text(L["country_desc"].format(name=name), 158)
-            listed = (info["trending"] + info["event"] + info["source"])[:10]
+            listed = (info["trending"] + info["event"] + info["source"] + info["edition"])[:10]
             graph = [org_node(cfg), website_node(cfg),
                      {"@type": "CollectionPage", "name": title, "url": f"{base}/{canon_path(path)}", "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
                       "isPartOf": {"@id": f"{base}/#website"},
@@ -2650,14 +2656,15 @@ def country_pages(cfg, posts, now=None) -> dict:
                          {"@type": "ListItem", "position": 3, "name": name, "item": f"{base}/{canon_path(path)}"}]}]
             files[path] = page(cfg, lang, path, title, desc, body, [(l, f"{l}/country/{slug}.html") for l in LANGS],
                                jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=thin, active="countries")
-            top = (info["trending"] or info["event"] or info["source"] or [None])[0]
-            counts = L["hub_counts"].format(t=len(info["trending"]), e=len(info["event"]), s=len(info["source"])) if top else L["hub_none"]
+            top = (info["trending"] or info["event"] or info["source"] or info["edition"] or [None])[0]
+            counts = L["hub_counts"].format(t=len(info["trending"]), e=len(info["event"]), s=len(info["source"]), f=len(info["edition"])) if top else L["hub_none"]
             lead = f'<p><a href="../{esc(top["url"])}">{esc(top["title"])}</a></p>' if top else ""
             hub_cards.append(f'<article class="card country-card"><h3><a href="country/{slug}.html">{esc(name)}</a></h3><p class="src">{esc(counts)}</p>{lead}</article>')
         hub_path = f"{lang}/countries.html"
         hub_body = (f'<article class="country-page"><h1>{esc(L["countries_h1"])}</h1><p>{esc(L["countries_lead"])}</p>'
                     f'<dl class="geo-defs"><dt>{esc(L["geo_trending"])}</dt><dd>{esc(L["geo_trending_help"])}</dd>'
-                    f'<dt>{esc(L["geo_event"])}</dt><dd>{esc(L["geo_event_help"])}</dd><dt>{esc(L["geo_source"])}</dt><dd>{esc(L["geo_source_help"])}</dd></dl>'
+                    f'<dt>{esc(L["geo_event"])}</dt><dd>{esc(L["geo_event_help"])}</dd><dt>{esc(L["geo_source"])}</dt><dd>{esc(L["geo_source_help"])}</dd>'
+                    f'<dt>{esc(L["geo_edition"])}</dt><dd>{esc(L["geo_edition_help"])}</dd></dl>'
                     f'<div class="grid">{"".join(hub_cards)}</div></article>')
         hub_desc = trim_text(L["countries_lead"], 158)
         files[hub_path] = page(cfg, lang, hub_path, L["countries_title"], hub_desc, hub_body, [(l, f"{l}/countries.html") for l in LANGS],
