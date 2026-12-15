@@ -543,6 +543,56 @@ class ImageLookupTests(unittest.TestCase):
         self.assertIn("Publisher:", candidate["summary"])
 
 
+class RssExcerptEnrichmentTests(unittest.TestCase):
+    def test_parser_keeps_feed_excerpt_only_with_primary_source(self):
+        parsed = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
+        primary = next(source for source in parsed["sources"] if source["url"] == "https://news.example/a1")
+        related = next(source for source in parsed["sources"] if source["url"] == "https://other.example/b2")
+        self.assertIn("rss_excerpt", primary)
+        self.assertIn("Test-only fixture detail", primary["rss_excerpt"])
+        self.assertNotIn("rss_excerpt", related)
+
+    def test_rss_excerpt_is_used_when_publisher_page_has_no_relevant_text(self):
+        candidate = {
+            "lang": "en",
+            "title": "Parliament budget session to begin next week",
+            "source_title": "Parliament budget session to begin next week",
+            "summary": "A short feed teaser.",
+            "sources": [
+                {
+                    "title": "Parliament budget session timetable confirmed",
+                    "url": "https://publisher-a.example/story",
+                    "publisher": "Publisher A",
+                    "rss_excerpt": "Officials confirmed lawmakers will return next week after cabinet members reviewed the proposed timetable for the parliamentary budget session.",
+                },
+                {
+                    "title": "Ministry prepares Parliament budget session agenda",
+                    "url": "https://publisher-b.example/story",
+                    "publisher": "Publisher B",
+                    "rss_excerpt": "The finance ministry plans to publish the session agenda before opening day and outline spending priorities for the coming fiscal year.",
+                },
+                {
+                    "title": "Parliament committee outlines budget session priorities",
+                    "url": "https://publisher-c.example/story",
+                    "publisher": "Publisher C",
+                    "rss_excerpt": "Committee meetings are expected to cover ministry allocations, public expenditure plans and questions submitted by elected representatives.",
+                },
+            ],
+        }
+        unrelated_page = b"<html><body><p>Welcome to our website. Read the latest updates and other stories.</p></body></html>"
+        diagnostics = {}
+        with mock.patch.object(engine, "fetch_source_page",
+                               side_effect=lambda url, timeout=5: (url, unrelated_page)):
+            engine.enrich_candidate_summary(
+                candidate, {**engine.DEFAULTS, "timeout_seconds": 5}, diagnostics=diagnostics
+            )
+        self.assertEqual(diagnostics["sources_with_evidence"], 3)
+        self.assertEqual(diagnostics["sources_without_relevant_content"], 0)
+        self.assertIn("Publisher A:", candidate["summary"])
+        self.assertIn("Publisher B:", candidate["article_body"])
+        self.assertIn("Publisher C:", candidate["article_body"])
+
+
 class ParsingTests(unittest.TestCase):
     def test_valid_rss_with_related_sources(self):
         c = engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0]
