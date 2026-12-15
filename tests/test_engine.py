@@ -1008,17 +1008,25 @@ class StructureAndReviewTests(unittest.TestCase):
         candidate = {
             "title": title,
             "summary": "",
-            "sources": [{"title": title, "url": "https://publisher.example/story", "publisher": "Publisher"}],
+            "sources": [
+                {"title": title, "url": "https://publisher.example/story", "publisher": "Publisher"},
+                {"title": title, "url": "javascript:alert(1)", "publisher": "Invalid URL source"},
+            ],
         }
         cfg = {**engine.DEFAULTS, "timeout_seconds": 5}
         unrelated = (
             b'<html><head><meta name="description" content="Weather update predicts heavy rainfall '
             b'across coastal districts this weekend and authorities issued a public advisory."/></head></html>'
         )
+        diagnostics = {}
         with mock.patch.object(engine, "fetch_source_page",
                                return_value=("https://publisher.example/story", unrelated)):
-            engine.enrich_candidate_summary(candidate, cfg)
+            engine.enrich_candidate_summary(candidate, cfg, diagnostics=diagnostics)
         self.assertEqual(candidate["summary"], "")
+        self.assertEqual(diagnostics["sources_considered"], 2)
+        self.assertEqual(diagnostics["invalid_source_urls"], 1)
+        self.assertEqual(diagnostics["sources_with_evidence"], 0)
+        self.assertEqual(diagnostics["sources_without_relevant_content"], 1)
 
     def test_enrichment_collects_multiple_relevant_details_but_skips_unrelated_paragraphs(self):
         candidate = {
