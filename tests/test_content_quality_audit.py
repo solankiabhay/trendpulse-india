@@ -70,6 +70,25 @@ class ContentQualityAuditTests(unittest.TestCase):
         self.assertEqual(report["summary"]["by_language"]["hi"]["articles"], 1)
         self.assertIn("not a fact-check", report["methodology"]["purpose"])
 
+    def test_report_matches_sitemap_urls_with_github_pages_base_path(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            folder = root / "hi" / "posts"
+            folder.mkdir(parents=True)
+            (folder / "story.html").write_text(
+                '<html><head><meta name="robots" content="index,follow"></head>'
+                '<body><h1>हिंदी समाचार</h1><h2>क्या हुआ</h2><p>सारांश</p></body></html>',
+                encoding="utf-8")
+            (root / "config.json").write_text(
+                '{"site_url":"https://example.test/trendpulse-india","feeds":[]}',
+                encoding="utf-8")
+            (root / "posts.json").write_text('{"posts":[]}', encoding="utf-8")
+            (root / "sitemap.xml").write_text(
+                '<urlset><url><loc>https://example.test/trendpulse-india/hi/posts/story.html</loc></url></urlset>',
+                encoding="utf-8")
+            report = audit.build_report(root, now=datetime(2026, 12, 7, tzinfo=timezone.utc))
+        self.assertTrue(report["articles"][0]["in_sitemap"])
+
     def test_report_exposes_pipeline_indexability_reason_and_sitemap_membership(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

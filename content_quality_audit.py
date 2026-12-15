@@ -161,9 +161,15 @@ def build_report(root: Path, now=None):
     if sitemap_path.exists():
         try:
             sitemap_root = __import__("xml.etree.ElementTree", fromlist=["ElementTree"]).parse(sitemap_path).getroot()
-            sitemap_urls = {(root / urlsplit(node.text or "").path.lstrip("/")).as_posix()
-                            for node in sitemap_root.iter()
-                            if node.tag.rsplit("}", 1)[-1] == "loc"}
+            site_base_path = urlsplit(str(cfg.get("site_url", ""))).path.strip("/")
+            for node in sitemap_root.iter():
+                if node.tag.rsplit("}", 1)[-1] != "loc":
+                    continue
+                url_path = urlsplit(node.text or "").path.strip("/")
+                if site_base_path and (url_path == site_base_path or url_path.startswith(site_base_path + "/")):
+                    url_path = url_path[len(site_base_path):].lstrip("/")
+                if url_path:
+                    sitemap_urls.add((root / url_path).as_posix())
         except (ValueError, OSError):
             sitemap_urls = set()
     for language in ("en", "hi"):
