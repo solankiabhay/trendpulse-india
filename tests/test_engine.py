@@ -205,6 +205,38 @@ class HindiAggregatorNativePublisherTests(unittest.TestCase):
         self.assertFalse(engine.requires_hindi_editorial_review(
             candidate, {"review_hindi_aggregator_candidates": True}))
 
+    def test_google_news_redirect_with_registered_hindi_publisher_name_bypasses_hold(self):
+        # Google News wraps the original publisher URL, so hostname-only
+        # detection misses authentic Hindi reporting even though publisher
+        # metadata and the source headline identify the newsroom and language.
+        candidate = {
+            "lang": "hi",
+            "feed": "Google News NATION (hi)",
+            "merged_feeds": [],
+            "sources": [{
+                "publisher": "Aaj Tak",
+                "title": "भारत सरकार ने नई योजना की घोषणा की",
+                "url": "https://news.google.com/rss/articles/example",
+            }],
+        }
+        self.assertTrue(engine.has_native_hindi_publisher_evidence(candidate))
+        self.assertFalse(engine.requires_hindi_editorial_review(
+            candidate, {"review_hindi_aggregator_candidates": True}))
+
+    def test_registered_hindi_international_publisher_is_valid_evidence(self):
+        candidate = {
+            "lang": "hi",
+            "feed": "Google News WORLD (hi)",
+            "merged_feeds": [],
+            "sources": [{
+                "publisher": "BBC Hindi",
+                "title": "ब्रिटेन में नई नीति को लेकर संसद में बहस",
+                "url": "https://news.google.com/rss/articles/example",
+            }],
+        }
+        self.assertFalse(engine.requires_hindi_editorial_review(
+            candidate, {"review_hindi_aggregator_candidates": True}))
+
     def test_google_news_localized_story_without_native_hindi_evidence_stays_held(self):
         candidate = {
             "lang": "hi",
