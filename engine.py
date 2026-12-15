@@ -3271,6 +3271,22 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
             f'<a href="https://snapdata.dev/docs/" target="_blank" rel="noopener noreferrer">{esc(market_source)}</a>.</p>'
             f'<script src="{market_script}" defer></script>'
         )
+    discovery_section = ""
+    if scope in ("all", "en"):
+        discovery_section = f"""
+<section class="india-pulse" aria-labelledby="india-pulse-title">
+  <div class="india-pulse-heading">
+    <div><p class="india-pulse-kicker">TRENDPULSE DISCOVERY</p>
+    <h2 id="india-pulse-title">India Pulse: Discover what matters today</h2>
+    <p>Go beyond headlines with trends, market context and useful product research.</p></div>
+    <a class="india-pulse-all" href="{up}en/trends.html">Explore trend intelligence <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="india-pulse-grid">
+    <a class="india-pulse-card india-pulse-trends" href="{up}en/trends.html"><span class="india-pulse-icon" aria-hidden="true">↗</span><span class="india-pulse-label">TREND RADAR</span><strong>What is gaining attention?</strong><span>Explore current topics and source-linked trend coverage.</span><b>Explore trends →</b></a>
+    <a class="india-pulse-card india-pulse-markets" href="{up}en/markets.html"><span class="india-pulse-icon" aria-hidden="true">₹</span><span class="india-pulse-label">MARKET INTELLIGENCE</span><strong>Understand the market moves</strong><span>Follow Indian indices, commodities and business developments.</span><b>View market coverage →</b></a>
+    <a class="india-pulse-card india-pulse-products" href="{up}en/affiliate/"><span class="india-pulse-icon" aria-hidden="true">✦</span><span class="india-pulse-label">SMART DISCOVERY</span><strong>Find useful tools and products</strong><span>Explore research-led technology, AI software and buying guides. Catalogue is being prepared.</span><b>Explore product discovery →</b></a>
+  </div>
+</section>"""
     body = f"""{market_snapshot}{hero}
 {multi_country}
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
