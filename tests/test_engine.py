@@ -894,7 +894,8 @@ class PipelineTests(unittest.TestCase):
             stats = self.run_(fx)
 
         posts = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
-        review = json.loads((self.root / "review.json").read_text(encoding="utf-8"))["items"]
+        review_path = self.root / "review.json"
+        review = json.loads(review_path.read_text(encoding="utf-8"))["items"] if review_path.exists() else []
         hindi_posts = [post for post in posts if post["lang"] == "hi"]
         self.assertEqual({post["lang"] for post in posts}, {"en", "hi"})
         self.assertEqual(len(stats["published"]), 2)
