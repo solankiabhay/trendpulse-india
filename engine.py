@@ -1259,13 +1259,77 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en
 
 
 def generate_ai_article(title, lang, source_evidence):
-    """Paid hosted text-generation is intentionally disabled.
+    """Generate a source-grounded article with Gemini when GEMINI_API_KEY is configured.
 
-    TrendPulse uses source-backed extractive summaries and the optional local
-    Argos English-to-Hindi model. No API key, subscription, or paid endpoint is
-    needed for the publishing workflow.
+    The model receives only extracted publisher evidence. It must not add facts,
+    dates, figures, quotes, or context absent from that evidence. If Gemini is
+    unavailable or returns invalid output, the caller uses the extractive digest.
     """
-    return ""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key or not source_evidence:
+        return ""
+    evidence = []
+    for item in source_evidence[:5]:
+        paragraphs = [tidy(p)[:1200] for p in item.get("paragraphs", [])[:4] if tidy(p)]
+        if paragraphs:
+            evidence.append({
+                "publisher": normalize_text(item.get("publisher", ""))[:100],
+                "headline": normalize_text(item.get("title", ""))[:240],
+                "url": safe_url(item.get("url", "")) or "",
+                "evidence": paragraphs,
+            })
+    if not evidence:
+        return ""
+    language = "Hindi (natural, fluent Devanagari)" if lang == "hi" else "English"
+    prompt = (
+        "Write a concise news article in " + language + " using ONLY the source evidence JSON below. "
+        "Do not infer or invent any fact, date, number, quote, cause, impact, or background. "
+        "If sources disagree, omit the disputed detail. Do not claim original reporting. "
+        "Use a neutral news tone, a short lead and 3-5 informative paragraphs. "
+        "Do not include a headline, sources list, markdown, or editorial opinion. "
+        "Return only the article body. The article must be specific to the supplied story.\\n"
+        "STORY TITLE: " + normalize_text(title)[:300] + "\\n"
+        "SOURCE EVIDENCE JSON: " + json.dumps(evidence, ensure_ascii=False)
+    )
+    payload = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.15, "maxOutputTokens": 900},
+        "safetySettings": [
+            {"category": "HARM_CATEGORY_HARASSMENT", "threshold": "BLOCK_MEDIUM_AND_ABOVE"},
+            {"category": "HARM_CATEGORY_HATE_SPEECH", "threshold": "BLOCK_MEDIUM_AND_ABOVE"},
+            {"category": "HARM_CATEGORY_SEXUALLY_EXPLICIT", "threshold": "BLOCK_MEDIUM_AND_ABOVE"},
+            {"category": "HARM_CATEGORY_DANGEROUS_CONTENT", "threshold": "BLOCK_MEDIUM_AND_ABOVE"},
+        ],
+    }).encode("utf-8")
+    url = ("https://generativelanguage.googleapis.com/v1beta/models/"
+           "gemini-2.5-flash:generateContent?key=" + urllib.parse.quote(api_key))
+    request = urllib.request.Request(url, data=payload, headers={
+        "Content-Type": "application/json", "User-Agent": "TrendPulseIndia/1.0",
+    }, method="POST")
+    try:
+        with urllib.request.urlopen(request, timeout=20) as response:
+            result = json.loads(response.read().decode("utf-8"))
+        parts = result.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+        article = normalize_text(" ".join(part.get("text", "") for part in parts))
+        if len(article) < 240 or len(article) > 6000:
+            return ""
+        if lang == "hi" and deva_ratio(article) < 0.45:
+            return ""
+        if lang == "en" and latin_ratio(article) < 0.65:
+            return ""
+        # Reject obvious unsupported numbers that the model may hallucinate.
+        evidence_text = " ".join(
+            [title] + [p for item in evidence for p in item["evidence"]]
+        )
+        evidence_numbers = set(re.findall(r"\\b\\d+(?:[,.]\\d+)*%?\\b", evidence_text))
+        article_numbers = set(re.findall(r"\\b\\d+(?:[,.]\\d+)*%?\\b", article))
+        if article_numbers - evidence_numbers:
+            log.warning("Gemini article rejected: it introduced unsupported numeric claims")
+            return ""
+        return article
+    except Exception as exc:
+        log.warning("Gemini article generation unavailable: %s", exc)
+        return ""
 
 def enrich_candidate_summary(c, cfg, max_sources=5, diagnostics=None):
     """Enrich a thin digest from multiple source pages without inventing facts.
