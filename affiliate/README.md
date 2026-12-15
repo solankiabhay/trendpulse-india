@@ -87,3 +87,13 @@ network's own reporting; do not infer sales from outbound clicks.
 6. Editorial review and disclosure completed.
 7. Analytics event tested in the live tag manager with consent settings.
 8. Remove page-level `noindex` only after substantial original content and verified offers exist.
+
+## Product discovery engine (initial offline stage)
+Run `python affiliate/discovery.py --input permitted_feed_export.json --output affiliate/review_queue.json`.
+The input must be a JSON array exported from a programme-approved feed/API or manually
+verified source. The tool classifies products into the six supported categories, removes
+duplicate canonical URLs, applies a transparent heuristic discovery score, and writes
+an unapproved human-review queue. It never fetches merchant pages, invents tracked URLs,
+approves products, generates AI copy, or publishes content. The score is a triage aid, not
+a prediction of sales or earnings. Commission rates are used only when explicitly present
+in the source record.
