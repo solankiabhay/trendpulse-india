@@ -1254,7 +1254,7 @@ def generate_ai_article(title, lang, source_evidence):
     """
     return ""
 
-def enrich_candidate_summary(c, cfg, max_sources=5):
+def enrich_candidate_summary(c, cfg, max_sources=5, diagnostics=None):
     """Enrich a thin digest from multiple source pages without inventing facts.
 
     Scan beyond the first few page paragraphs because publisher pages often put
@@ -1263,6 +1263,14 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
     """
     additions = []
     source_evidence = []
+    diagnostics = diagnostics if diagnostics is not None else {}
+    diagnostics.setdefault("sources_considered", 0)
+    diagnostics.setdefault("conflicting_source_titles", 0)
+    diagnostics.setdefault("unanchored_source_titles", 0)
+    diagnostics.setdefault("invalid_source_urls", 0)
+    diagnostics.setdefault("source_fetch_failures", 0)
+    diagnostics.setdefault("sources_without_relevant_content", 0)
+    diagnostics.setdefault("sources_with_evidence", 0)
     sources = c.get("sources", [])[:max_sources]
     conflicting_titles = set()
     for i, left in enumerate(sources):
@@ -1276,11 +1284,14 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
     story_is_preview = source_is_preview(story_title)
     source_has_result = any(source_title_reports_result(s.get("title", "")) for s in sources)
     for source in sources:
+        diagnostics["sources_considered"] += 1
         source_title = normalize_text(source.get("title", ""))
         if source_title.casefold() in conflicting_titles:
+            diagnostics["conflicting_source_titles"] += 1
             continue
         source_preview = source_is_preview(source_title)
         if source_is_unanchored_result_for_highlights(story_title, source_title):
+            diagnostics["unanchored_source_titles"] += 1
             log.info("Excluding outcome report without a matching event identifier from generic highlights story: %s", source_title[:100])
             continue
         if source_preview and source_has_result and not story_is_preview:
@@ -1288,6 +1299,7 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
             continue
         url = safe_url(source.get("url", ""))
         if not url:
+            diagnostics["invalid_source_urls"] += 1
             continue
         try:
             original_url = url
@@ -1349,13 +1361,17 @@ def enrich_candidate_summary(c, cfg, max_sources=5):
                     evidence_paragraphs.append(cleaned[:1000])
                     if len(evidence_paragraphs) >= 4: break
                 if evidence_paragraphs:
+                    diagnostics["sources_with_evidence"] += 1
                     source_evidence.append({"publisher": publisher, "title": source.get("title", ""), "url": final_url, "paragraphs": evidence_paragraphs})
                     short = _short_attributed_text(evidence_paragraphs[0], max_words=45)
                     if c.get("lang") == "hi":
                         short = clean_hindi_excerpt(translate_to_hindi(short))
                     if not any(short.casefold() in old.casefold() or old.casefold() in short.casefold() for old in additions):
                         additions.append(f"{publisher}: {short}")
+            else:
+                diagnostics["sources_without_relevant_content"] += 1
         except (FetchError, ValueError, UnicodeError) as e:
+            diagnostics["source_fetch_failures"] += 1
             log.debug("source content unavailable for %s: %s", url, e)
 
     # Five publishers can contribute distinct, attributed details; unavailable source
@@ -4214,7 +4230,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
              "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "market_outcomes": {}, "feed_health": [], "feeds_empty": 0,
              "geo_signals_added": 0, "clustered_candidates": 0,
-             "enriched_candidates": 0, "enriched_candidates_by_market": {}}
+             "enriched_candidates": 0, "enriched_candidates_by_market": {}, "enrichment_diagnostics_by_language": {}}
     new_posts, queue = [], []
     if not render_only and not refresh_only:
         cands = collect(cfg, fetcher, stats)
@@ -4257,7 +4273,12 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                 try:
                     duplicate = is_duplicate(c, known, cfg["duplicate_similarity"])
                     if live_fetcher and id(c) in enrichment_ids and not duplicate:
-                        enrich_candidate_summary(c, cfg)
+                        enrichment_diagnostics = {}
+                        enrich_candidate_summary(c, cfg, diagnostics=enrichment_diagnostics)
+                        language = c.get("lang", "en")
+                        language_diagnostics = stats["enrichment_diagnostics_by_language"].setdefault(language, {})
+                        for key, value in enrichment_diagnostics.items():
+                            language_diagnostics[key] = language_diagnostics.get(key, 0) + value
                         c["score"] = score(c, cfg, now)
                         stats["enriched_candidates"] += 1
                         market = c.get("market", "IN")
@@ -4383,7 +4404,12 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                 "sources": p.get("sources", []), "lang": p.get("lang", "en"),
             }
             try:
-                enrich_candidate_summary(candidate, cfg, max_sources=5)
+                refresh_diagnostics = {}
+                enrich_candidate_summary(candidate, cfg, max_sources=5, diagnostics=refresh_diagnostics)
+                language = p.get("lang", "en")
+                language_diagnostics = stats["enrichment_diagnostics_by_language"].setdefault(language, {})
+                for key, value in refresh_diagnostics.items():
+                    language_diagnostics[key] = language_diagnostics.get(key, 0) + value
                 if candidate.get("image_url") and not p.get("image_url"):
                     p["image_url"] = safe_url(candidate["image_url"]) or ""
                 detail_raw = candidate.get("summary", "")
