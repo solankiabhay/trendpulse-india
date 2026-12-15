@@ -3798,7 +3798,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
         # When a story loses indexability (for example, its digest is flagged for
         # refresh), an old archive can otherwise survive on disk and keep linking
         # to that noindex article even though category_pages() no longer emits it.
-        category_archive = re.compile(r"^(?:en|hi)/category/[a-z]+(?:-\\d+)?\\.html$")
+        category_archive = re.compile(r"^(?:en|hi)/category/[a-z]+(?:-\d+)?\.html$")
         expected_category_archives = {
             rel for rel in files if category_archive.fullmatch(rel)
         }
