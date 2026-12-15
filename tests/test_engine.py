@@ -552,6 +552,32 @@ class RssExcerptEnrichmentTests(unittest.TestCase):
         self.assertIn("Test-only fixture detail", primary["rss_excerpt"])
         self.assertNotIn("rss_excerpt", related)
 
+    def test_hindi_rss_excerpt_is_kept_when_linked_publisher_headline_matches(self):
+        candidate = {
+            "lang": "hi",
+            "title": "Parliament budget session to begin next week",
+            "source_title": "Parliament budget session to begin next week",
+            "summary": "संक्षिप्त फ़ीड जानकारी।",
+            "sources": [{
+                "title": "Parliament budget session to begin next week",
+                "url": "https://hindi-publisher.example/story",
+                "publisher": "Hindi Publisher",
+                "rss_excerpt": "वित्त मंत्रालय ने आगामी सत्र के लिए खर्च और विभागीय प्रस्तावों की समीक्षा शुरू कर दी है। अधिकारियों के अनुसार एजेंडा जल्द जारी किया जाएगा और सभी मंत्रालयों से सुझाव मांगे गए हैं।",
+            }],
+        }
+        unrelated_page = b"<html><body><p>Welcome to our website. Read the latest updates.</p></body></html>"
+        diagnostics = {}
+        with mock.patch.object(engine, "fetch_source_page",
+                               side_effect=lambda url, timeout=5: (url, unrelated_page)):
+            engine.enrich_candidate_summary(
+                candidate, {**engine.DEFAULTS, "timeout_seconds": 5}, diagnostics=diagnostics
+            )
+        self.assertEqual(diagnostics["sources_with_evidence"], 1)
+        self.assertEqual(diagnostics["rss_excerpt_title_match_fallbacks"], 1)
+        self.assertIn("Hindi Publisher:", candidate["summary"])
+        self.assertIn("article_body", candidate)
+        self.assertTrue(candidate["article_body"])
+
     def test_rss_excerpt_is_used_when_publisher_page_has_no_relevant_text(self):
         candidate = {
             "lang": "en",
