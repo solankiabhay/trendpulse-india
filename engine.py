@@ -3153,6 +3153,31 @@ def homepage_india_priority(post) -> int:
     return 0
 
 
+def opportunity_radar_section(lang: str, path: str) -> str:
+    """Render useful homepage discovery routes without inventing live trend or product data."""
+    if lang != "en":
+        return ""
+    base = "" if path.startswith("en/") else "en/"
+    cards = [
+        ("01", "INDIA TREND RADAR", "Explore Google Trends in India and discover the topics attracting attention.", "trends.html", "Explore trends"),
+        ("02", "MARKET & ECONOMY WATCH", "Follow Indian market reference data and the business developments behind the numbers.", "markets.html", "Open market watch"),
+        ("03", "INDIA STORY TRACKER", "Browse source-linked coverage of stories connected to India.", "country/india.html", "Explore India coverage"),
+    ]
+    items = "".join(
+        f'<article class="radar-card"><span class="radar-index">{number}</span>'
+        f'<p class="radar-kicker">{esc(kicker)}</p><h3>{esc(title)}</h3>'
+        f'<p>{esc(description)}</p><a href="{base}{href}">{esc(action)} <span aria-hidden="true">→</span></a></article>'
+        for number, kicker, title, description, href, action in cards
+    )
+    return (
+        '<section class="opportunity-radar" aria-labelledby="opportunity-radar-title">'
+        '<div class="radar-heading"><div><p class="radar-eyebrow">BEYOND THE HEADLINES</p>'
+        '<h2 id="opportunity-radar-title">India Opportunity Radar</h2>'
+        '<p>Useful places to explore what is changing across India — without leaving the news behind.</p>'
+        '</div></div><div class="radar-grid">' + items + '</div></section>'
+    )
+
+
 def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     """Render a fresh 72-hour news list plus a clearly labelled older archive."""
     lang = scope if scope in LANGS else "en"
@@ -3280,6 +3305,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
   <p id="search-status" class="category-hint" role="status" aria-live="polite"></p>
 </section>
 {pulse}
+{opportunity_radar_section(lang, path)}
 {latest_section}
 {archive}"""
     title = L["home_all_title"] if scope == "all" else L["home_lang_title"]
