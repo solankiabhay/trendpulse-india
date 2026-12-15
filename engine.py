@@ -3288,6 +3288,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
   </div>
 </section>"""
     body = f"""{market_snapshot}{hero}
+{discovery_section}
 {multi_country}
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
   <div class="category-heading"><span class="category-kicker">TRENDPULSE</span><strong>{esc(L['categories'])}</strong><span class="category-hint">{esc(L['cats_label'])}</span></div>
