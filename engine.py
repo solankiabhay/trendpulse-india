@@ -1131,6 +1131,19 @@ def _snippet_matches_story(snippet, title, source_title=""):
     story_terms = meaningful_terms(title) | meaningful_terms(source_title)
     return bool(story_terms & snippet_terms)
 
+def rss_excerpt_matches_story(excerpt, story_title, source_title):
+    """Trust a first-party RSS excerpt when its linked publisher headline matches the story.
+
+    RSS excerpts are attached only to the primary item URL. Some Hindi publishers
+    use different wording in the excerpt and headline, so requiring body/headline
+    token overlap discards valid first-party evidence. In that case, strong
+    headline-to-headline overlap is sufficient to anchor the excerpt to the story.
+    """
+    if _snippet_matches_story(excerpt, story_title, source_title):
+        return True
+    story_terms, source_terms = tokens(story_title), tokens(source_title)
+    return len(source_terms) >= 3 and jaccard(story_terms, source_terms) >= 0.45
+
 
 def source_is_preview(title: str) -> bool:
     """Whether a source headline is explicitly a preview or prediction."""
@@ -1276,6 +1289,7 @@ def enrich_candidate_summary(c, cfg, max_sources=5, diagnostics=None):
     diagnostics.setdefault("source_fetch_failures", 0)
     diagnostics.setdefault("sources_without_relevant_content", 0)
     diagnostics.setdefault("sources_with_evidence", 0)
+    diagnostics.setdefault("rss_excerpt_title_match_fallbacks", 0)
     sources = c.get("sources", [])[:max_sources]
     conflicting_titles = set()
     for i, left in enumerate(sources):
@@ -1379,9 +1393,11 @@ def enrich_candidate_summary(c, cfg, max_sources=5, diagnostics=None):
                 # story/source headline, is not boilerplate, and contains readable text.
                 rss_excerpt = tidy(source.get("rss_excerpt", ""))
                 if (len(rss_excerpt) >= 40
-                        and _snippet_matches_story(rss_excerpt, story_title, source_title)
+                        and rss_excerpt_matches_story(rss_excerpt, story_title, source_title)
                         and not is_boilerplate_summary(rss_excerpt)
                         and not is_generic_sports_boilerplate(rss_excerpt)):
+                    if not _snippet_matches_story(rss_excerpt, story_title, source_title):
+                        diagnostics["rss_excerpt_title_match_fallbacks"] += 1
                     diagnostics["sources_with_evidence"] += 1
                     source_evidence.append({
                         "publisher": publisher,
