@@ -1321,8 +1321,8 @@ def generate_ai_article(title, lang, source_evidence):
         evidence_text = " ".join(
             [title] + [p for item in evidence for p in item["evidence"]]
         )
-        evidence_numbers = set(re.findall(r"\\b\\d+(?:[,.]\\d+)*%?\\b", evidence_text))
-        article_numbers = set(re.findall(r"\\b\\d+(?:[,.]\\d+)*%?\\b", article))
+        evidence_numbers = set(re.findall(r"\b\d+(?:[,.]\d+)*%?\b", evidence_text))
+        article_numbers = set(re.findall(r"\b\d+(?:[,.]\d+)*%?\b", article))
         if article_numbers - evidence_numbers:
             log.warning("Gemini article rejected: it introduced unsupported numeric claims")
             return ""
