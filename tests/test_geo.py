@@ -67,6 +67,19 @@ class EventCountry(unittest.TestCase):
         self.assertEqual(geo.infer_event_countries("Wildfire spreads across California")["countries"], ["US"])
         self.assertEqual(geo.infer_event_countries("दिल्ली में प्रदूषण बढ़ा")["countries"], ["IN"])
 
+    def test_hindi_country_and_city_names_map_to_the_correct_country(self):
+        cases = {
+            "दुबई में नई नीति की घोषणा": "AE",
+            "लंदन में संसद की बैठक": "GB",
+            "टोरंटो में बर्फबारी": "CA",
+            "सिडनी में मौसम का अलर्ट": "AU",
+            "न्यूयॉर्क में चुनावी रैली": "US",
+            "दिल्ली में कैबिनेट की बैठक": "IN",
+        }
+        for headline, expected in cases.items():
+            with self.subTest(headline=headline):
+                self.assertIn(expected, geo.infer_event_countries(headline)["countries"])
+
     def test_venue_cue_prefers_the_host_country(self):
         r = geo.infer_event_countries("Australia vs England LIVE: Second ODI at Adelaide Oval")
         self.assertEqual(r["countries"], ["AU"])
