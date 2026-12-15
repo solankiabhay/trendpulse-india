@@ -108,6 +108,7 @@ for _code, _names in _PUBLISHERS.items():
             PUBLISHER_COUNTRY[_n] = _code
 # "emirates 24|7" contains the separator; register it explicitly.
 PUBLISHER_COUNTRY["emirates 24|7"] = "AE"
+PUBLISHER_COUNTRY["dw.com"] = "DE"
 PUBLISHER_COUNTRY.pop("emirates 24", None)
 PUBLISHER_COUNTRY.pop("7", None)
 
