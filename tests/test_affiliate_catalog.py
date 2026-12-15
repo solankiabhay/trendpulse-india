@@ -1,0 +1,35 @@
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+class AffiliateFoundationTests(unittest.TestCase):
+    def test_catalogue_has_all_launch_categories_and_is_not_live(self):
+        catalogue = json.loads((ROOT / "affiliate" / "products.json").read_text(encoding="utf-8"))
+        self.assertEqual(catalogue["schema_version"], 1)
+        self.assertEqual(catalogue["catalog_status"], "not_live")
+        self.assertEqual(catalogue["products"], [])
+        ids = {item["id"] for item in catalogue["categories"]}
+        self.assertEqual(
+            ids,
+            {"technology", "software", "finance", "home", "education", "travel"},
+        )
+
+    def test_preview_page_is_noindex_and_discloses_affiliate_relationship(self):
+        page = (ROOT / "en" / "affiliate" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('name="robots" content="noindex,follow"', page)
+        self.assertIn("Affiliate disclosure", page)
+        self.assertIn("No affiliate offers are live", page)
+
+    def test_renderer_requires_approved_https_affiliate_url(self):
+        script = (ROOT / "assets" / "affiliate.js").read_text(encoding="utf-8")
+        self.assertIn('product.approved === true', script)
+        self.assertIn('url.protocol === "https:"', script)
+        self.assertIn('rel = "sponsored nofollow noopener"', script)
+        self.assertIn('affiliate_outbound_click', script)
+
+
+if __name__ == "__main__":
+    unittest.main()
