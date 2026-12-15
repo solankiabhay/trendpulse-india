@@ -1798,7 +1798,7 @@ class RefreshOnlyTests(unittest.TestCase):
         self.assertGreater(len(post["source_summary"]), engine.DEFAULTS["min_summary_chars"])
         self.assertTrue(engine.summary_needs_refresh(post["source_summary"]))
 
-        def fake_enrich(candidate, cfg, max_sources=5):
+        def fake_enrich(candidate, cfg, max_sources=5, diagnostics=None):
             candidate["summary"] = (
                 "ISL Official: Inter Kashi and Odisha FC are looking for their first points "
                 "after losing their opening matches. Sportstar: Odisha FC have previously "
@@ -1824,7 +1824,7 @@ class RefreshOnlyTests(unittest.TestCase):
         engine.write_json(root / "published.json", {"version": 1, "items": []})
         refreshed = "The Hindu: Updated confirmed details from the latest source report. " * 12
 
-        def fake_enrich(candidate, cfg, max_sources=5):
+        def fake_enrich(candidate, cfg, max_sources=5, diagnostics=None):
             candidate["summary"] = refreshed
 
         with mock.patch.object(engine, "collect", side_effect=AssertionError("refresh-only must not collect feeds")), \
@@ -1846,7 +1846,7 @@ class RefreshOnlyTests(unittest.TestCase):
             for i in range(1, 6)
         )
 
-        def fake_enrich(candidate, cfg, max_sources=5):
+        def fake_enrich(candidate, cfg, max_sources=5, diagnostics=None):
             candidate["summary"] = detail
 
         with mock.patch.object(engine, "collect", side_effect=AssertionError("refresh-only must not collect feeds")), \
@@ -1880,7 +1880,7 @@ class RefreshOnlyTests(unittest.TestCase):
         engine.write_json(root / "published.json", {"version": 1, "items": []})
         attempted = []
 
-        def fake_enrich(candidate, cfg, max_sources=5):
+        def fake_enrich(candidate, cfg, max_sources=5, diagnostics=None):
             attempted.append(candidate["title"])
             candidate["summary"] = "Publisher: Officials shared a detailed update and explained the next steps for the project timeline. " * 2
 
@@ -1916,7 +1916,7 @@ class RefreshOnlyTests(unittest.TestCase):
         engine.write_json(root / "published.json", {"version": 1, "items": []})
         attempted = []
 
-        def fake_enrich(candidate, cfg, max_sources=5):
+        def fake_enrich(candidate, cfg, max_sources=5, diagnostics=None):
             attempted.append(candidate["title"])
             candidate["summary"] = (
                 "Indian Super League: Coaches described the planned improvements and preparation. "
@@ -1938,7 +1938,7 @@ class RefreshOnlyTests(unittest.TestCase):
         engine.write_json(root / "published.json", {"version": 1, "items": []})
         captured = {}
 
-        def fake_enrich(candidate, cfg, max_sources=5):
+        def fake_enrich(candidate, cfg, max_sources=5, diagnostics=None):
             captured.update(candidate)
 
         with mock.patch.object(engine, "collect", side_effect=AssertionError("refresh-only must not collect feeds")), \
@@ -1960,7 +1960,7 @@ class RefreshOnlyTests(unittest.TestCase):
             "Publisher Two: “योजना के तहत नागरिकों को नई सुविधाएं मिलेंगी।”"
         )
 
-        def fake_enrich(candidate, cfg, max_sources=5):
+        def fake_enrich(candidate, cfg, max_sources=5, diagnostics=None):
             candidate["article_body"] = evidence_body
 
         with mock.patch.object(engine, "collect", side_effect=AssertionError("refresh-only must not collect feeds")), \
@@ -1978,7 +1978,7 @@ class RefreshOnlyTests(unittest.TestCase):
         engine.write_json(root / "posts.json", {"version": 1, "posts": [post]})
         engine.write_json(root / "published.json", {"version": 1, "items": []})
 
-        def fake_enrich(candidate, cfg, max_sources=3):
+        def fake_enrich(candidate, cfg, max_sources=3, diagnostics=None):
             candidate["summary"] = "The Hindu: Officials published a detailed update about the session and confirmed the next meeting date."
 
         with mock.patch.object(engine, "collect", side_effect=AssertionError("refresh-only must not collect feeds")), \
