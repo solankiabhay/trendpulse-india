@@ -62,8 +62,8 @@ _PUBLISHERS = {
         republic world|the quint|news9live|sportstar|khel now|sportskeeda|sportsdunia|inshorts|the goan|nagaland post|
         kashmir news service|gaadiwaadi.com|rushlane|cartoq|jansatta|patrika|zee business|the financial express|
         financial express|the hans india|the week|bharat express|thehawk.in|www.thehawk.in|aajtak|hindustan|jagran|
-        moneycontrol.com|bcci|india tv hindi|rediff|abp news|news18 hindi|ap7am|91mobiles|prabhat khabar""",
-    "US": """cnn|cnbc|nbc news|cbs news|fox news|npr|associated press|ap news|bloomberg|the wall street journal|wsj|
+        moneycontrol.com|bcci|india tv hindi|rediff|abp news|news18 hindi|the lallantop|theprint hindi|navbharat times|navbharat live|onlymyhealth|ap7am|91mobiles|prabhat khabar""",
+    "US": """cnn|cnbc|nbc news|npr hindi|cnn hindi|cbs news|fox news|npr|associated press|ap news|bloomberg|the wall street journal|wsj|
         the new york times|new york times|the washington post|washington post|usa today|yahoo|yahoo news|yahoo finance|
         yahoo sports|yahoo entertainment|forbes|techcrunch|the verge|wired|variety|deadline|the hollywood reporter|espn|
         sports illustrated|los angeles times|politico|axios|the hill|newsweek|business insider|time|rolling stone|
@@ -75,12 +75,12 @@ _PUBLISHERS = {
         mail online|the mirror|mirror|the sun|evening standard|financial times|the times|the sunday times|
         daily express|express.co.uk|lbc|itv news|channel 4 news|the economist|the spectator|talksport|hitc|givemesport|
         squawka|bbc world service|sky news uk""",
-    "CA": """cbc|cbc news|global news|ctv news|toronto star|the globe and mail|national post|citynews|financial post|
+    "CA": """cbc|cbc news|global news|ctv news|toronto star hindi|canada hindi|toronto star|the globe and mail|national post|citynews|financial post|
         maclean's|the canadian press|cp24|bnn bloomberg|sportsnet|tsn""",
-    "AU": """the sydney morning herald|sydney morning herald|the age|9news|nine.com.au|7news|news.com.au|the australian|
+    "AU": """the sydney morning herald|sydney morning herald|the age|abc news australia|sbs hindi|9news|nine.com.au|7news|news.com.au|the australian|
         herald sun|sbs news|sbs|the new daily|cricket.com.au|brisbane times|the courier-mail|the canberra times|
         australian financial review|sky news australia|abc.net.au|australian broadcasting corporation|abc news australia""",
-    "AE": """gulf news|khaleej times|gulf today|arabian business|emirates 24|7|emirates247|zawya|emirates news agency|wam""",
+    "AE": """gulf news|khaleej times|gulf today|gulf news hindi|khaleej times hindi|arabian business|emirates 24|7|emirates247|zawya|emirates news agency|wam""",
     "QA": "al jazeera|al jazeera english",
     "IL": "the times of israel|times of israel|haaretz|the jerusalem post|ynet|ynetnews",
     "PK": "dawn|the express tribune|geo news|ary news|the news international",
@@ -89,7 +89,7 @@ _PUBLISHERS = {
     "JP": "the japan times|nhk|kyodo news|nikkei asia",
     "KR": "the korea herald|yonhap news agency|the korea times",
     "CN": "xinhua|china daily|cgtn|global times",
-    "DE": "deutsche welle|dw|der spiegel|bild|tagesschau|onefootball",
+    "DE": "deutsche welle|dw|deutsche welle hindi|der spiegel|bild|tagesschau|onefootball",
     "FR": "france 24|le monde|rfi|l'équipe|euronews|afp",
     "ES": "el país|marca|mundo deportivo",
     "IT": "ansa|la gazzetta dello sport|corriere della sera|la repubblica|tuttosport|spaziocalcio.it",
@@ -108,6 +108,7 @@ for _code, _names in _PUBLISHERS.items():
             PUBLISHER_COUNTRY[_n] = _code
 # "emirates 24|7" contains the separator; register it explicitly.
 PUBLISHER_COUNTRY["emirates 24|7"] = "AE"
+PUBLISHER_COUNTRY["dw.com"] = "DE"
 PUBLISHER_COUNTRY.pop("emirates 24", None)
 PUBLISHER_COUNTRY.pop("7", None)
 
@@ -162,15 +163,15 @@ _PLACES = {
     "US": ["United States", "U.S.", "US", "USA", "America", "Washington, D.C.", "White House", "Pentagon", "Capitol Hill",
            "Wall Street", "Federal Reserve", "New York", "Los Angeles", "Chicago", "Houston", "California", "Texas",
            "Florida", "Pennsylvania", "Ohio", "Illinois", "Michigan", "Arizona", "Nevada", "Massachusetts", "Oregon",
-           "अमेरिका", "वाशिंगटन", "न्यूयॉर्क", "कैलिफ़ोर्निया", "टेक्सास", "व्हाइट हाउस"],
+           "अमेरिका", "संयुक्त राज्य अमेरिका", "यूएसए", "यूएस", "वाशिंगटन", "न्यूयॉर्क", "कैलिफ़ोर्निया", "टेक्सास", "व्हाइट हाउस"],
     "GB": ["United Kingdom", "UK", "U.K.", "Britain", "England", "Scotland", "Wales", "Northern Ireland", "London",
            "Westminster", "Downing Street", "Edinburgh", "Glasgow", "Liverpool", "Leeds",
-           "ब्रिटेन", "इंग्लैंड", "स्कॉटलैंड", "लंदन"],
+           "ब्रिटेन", "यूनाइटेड किंगडम", "इंग्लैंड", "स्कॉटलैंड", "लंदन"],
     "CA": ["Canada", "Ottawa", "Toronto", "Vancouver", "Montreal", "Alberta", "Ontario", "Quebec", "British Columbia",
-           "Calgary", "Edmonton", "Winnipeg", "कनाडा", "ओटावा", "टोरंटो", "वैंकूवर"],
+           "Calgary", "Edmonton", "Winnipeg", "कनाडा", "कॅनडा", "कनाडा", "ओटावा", "टोरंटो", "वैंकूवर"],
     "AU": ["Australia", "Sydney", "Melbourne", "Canberra", "Brisbane", "Adelaide", "Queensland", "New South Wales",
-           "Tasmania", "ऑस्ट्रेलिया", "सिडनी", "मेलबर्न", "कैनबरा"],
-    "AE": ["UAE", "United Arab Emirates", "Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "दुबई", "अबू धाबी",
+           "Tasmania", "ऑस्ट्रेलिया", "आस्ट्रेलिया", "सिडनी", "मेलबर्न", "कैनबरा"],
+    "AE": ["UAE", "United Arab Emirates", "Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah", "दुबई", "अबू धाबी", "शारजाह",
            "यूएई", "संयुक्त अरब अमीरात"],
     "CN": ["China", "Beijing", "Shanghai", "चीन", "बीजिंग"], "RU": ["Russia", "Moscow", "रूस", "मॉस्को"],
     "UA": ["Ukraine", "Kyiv", "यूक्रेन"], "IR": ["Iran", "Tehran", "ईरान", "तेहरान"],

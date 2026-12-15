@@ -43,6 +43,10 @@ class SourceCountry(unittest.TestCase):
         self.assertEqual(geo.publisher_country("BBC News"), "GB")
         self.assertEqual(geo.publisher_country("The Hindu"), "IN")
         self.assertEqual(geo.publisher_country("CBC News"), "CA")
+        self.assertEqual(geo.publisher_country("DW.com"), "DE")
+        self.assertEqual(geo.publisher_country("News18 Hindi"), "IN")
+        self.assertEqual(geo.publisher_country("Navbharat Times"), "IN")
+        self.assertEqual(geo.publisher_country("ABC News Australia"), "AU")
         self.assertEqual(geo.publisher_country("Unknown Blog", "https://example.com.au/story"), "AU")
         self.assertEqual(geo.publisher_country("", "https://www.thenationalnews.com/x"), "AE")
 
@@ -74,6 +78,11 @@ class EventCountry(unittest.TestCase):
             "टोरंटो में बर्फबारी": "CA",
             "सिडनी में मौसम का अलर्ट": "AU",
             "न्यूयॉर्क में चुनावी रैली": "US",
+            "संयुक्त राज्य अमेरिका में नई नीति": "US",
+            "ब्रिटेन में आम चुनाव की तैयारी": "GB",
+            "कॅनडा में नई आव्रजन नीति": "CA",
+            "ऑस्ट्रेलिया में चुनाव की घोषणा": "AU",
+            "यूएई में नई आर्थिक नीति": "AE",
             "दिल्ली में कैबिनेट की बैठक": "IN",
         }
         for headline, expected in cases.items():

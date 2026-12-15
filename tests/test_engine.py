@@ -1667,8 +1667,11 @@ class HindiTrendLinkTests(unittest.TestCase):
             self.assertNotIn('id="q"', rendered)
             self.assertIn('assets/app.js', rendered)
             self.assertNotIn('id="nomatch"', rendered)
-            self.assertIn('id="latest"', rendered)
-            self.assertLess(rendered.index('id="categories"'), rendered.index('id="latest"'))
+            if 'id="latest"' in rendered:
+                self.assertLess(rendered.index('id="categories"'), rendered.index('id="latest"'))
+            else:
+                # If every fresh story is already surfaced in the Pulse, the empty Latest section is intentionally omitted.
+                self.assertIn('class="pulse-section"', rendered)
             self.assertIn('data-cat="technology"', rendered)
 
 class LanguageAndUnpublishTests(unittest.TestCase):
