@@ -3159,9 +3159,9 @@ def opportunity_radar_section(lang: str, path: str) -> str:
         return ""
     base = "" if path.startswith("en/") else "en/"
     cards = [
-        ("01", "INDIA TREND RADAR", "Explore Google Trends in India and discover the topics attracting attention.", "trends.html", "Explore trends"),
-        ("02", "MARKET & ECONOMY WATCH", "Follow Indian market reference data and the business developments behind the numbers.", "markets.html", "Open market watch"),
-        ("03", "INDIA STORY TRACKER", "Browse source-linked coverage of stories connected to India.", "country/india.html", "Explore India coverage"),
+        ("01", "INDIA TREND RADAR", "India’s emerging topics", "Explore Google Trends in India and discover the topics attracting attention.", "trends.html", "Explore trends"),
+        ("02", "MARKET & ECONOMY WATCH", "What is moving Indian markets?", "Follow Indian market reference data and the business developments behind the numbers.", "markets.html", "Open market watch"),
+        ("03", "INDIA STORY TRACKER", "India-linked coverage in one place", "Browse source-linked coverage of stories connected to India.", "country/india.html", "Explore India coverage"),
     ]
     items = "".join(
         f'<article class="radar-card"><span class="radar-index">{number}</span>'
