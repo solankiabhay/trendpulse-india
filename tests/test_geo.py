@@ -303,7 +303,7 @@ class CountryPages(unittest.TestCase):
         self.assertIn('class="geo-line"', home)
         self.assertIn("Event country", home)
         self.assertIn("Source country", home)
-        self.assertIn("Feed edition", home)
+        self.assertIn("Feed edition", self.files["en/countries.html"])
 
     def test_home_has_country_strip_with_links(self):
         home = self.files["en/index.html"]
