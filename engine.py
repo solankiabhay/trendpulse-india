@@ -1772,10 +1772,19 @@ def has_native_hindi_publisher_evidence(candidate: dict) -> bool:
         if not isinstance(source, dict):
             continue
         host = (urllib.parse.urlsplit(str(source.get("url") or "")).hostname or "").casefold()
-        if not any(host == domain or host.endswith("." + domain)
-                   for domain in NATIVE_HINDI_PUBLISHER_DOMAINS):
-            continue
-        if deva_ratio(source.get("title", "")) >= 0.20:
+        known_native_domain = any(
+            host == domain or host.endswith("." + domain)
+            for domain in NATIVE_HINDI_PUBLISHER_DOMAINS
+        )
+        # Google News often wraps the original publisher URL. In that case the
+        # source URL is news.google.com, but its publisher field still identifies
+        # the Indian newsroom. Accept only a registered Indian publisher with a
+        # genuinely Devanagari source headline; English/localised aggregator
+        # headlines remain held for editorial review.
+        known_indian_publisher = geo.publisher_country(
+            source.get("publisher", ""), source.get("url", "")
+        ) == "IN"
+        if (known_native_domain or known_indian_publisher) and deva_ratio(source.get("title", "")) >= 0.20:
             return True
     return False
 
