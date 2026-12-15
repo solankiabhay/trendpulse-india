@@ -4353,6 +4353,9 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             retried += 1
             candidate = {
                 "title": p.get("title", ""), "summary": "",
+                # Preserve the original-language headline when refreshing a translated
+                # Hindi edition. Source-page relevance matching must use the source title.
+                "source_title": p.get("source_title") or p.get("title", ""),
                 "sources": p.get("sources", []), "lang": p.get("lang", "en"),
             }
             try:
@@ -4380,9 +4383,15 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                     preserved = "\n\n".join(detail_parts)
                     p["source_summary"] = preserved[:2400].rsplit(" ", 1)[0] if len(preserved) > 2400 else preserved
                     p["summary"] = short_summary({"summary": preserved, "lang": p.get("lang", "en"), "sources": p.get("sources", [])})
-                    if candidate.get("article_body"):
-                        p["article_body"] = candidate["article_body"]
                     p["generated_at"] = now.isoformat()
+                # Persist an evidence-backed body independently from the summary.
+                # This lets a useful body survive when the summary is too short to replace.
+                if (candidate.get("article_body") and not detail_is_unusable
+                        and not stale_match_digest
+                        and candidate["article_body"] != p.get("article_body")):
+                    p["article_body"] = candidate["article_body"]
+                    p["generated_at"] = now.isoformat()
+                    updated_existing = True
                 elif stale_match_digest:
                     # Do not keep publishing known-unreliable text if source pages no longer
                     # provide event-specific evidence. A transparent limitation is better
