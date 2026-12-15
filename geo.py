@@ -89,7 +89,7 @@ _PUBLISHERS = {
     "JP": "the japan times|nhk|kyodo news|nikkei asia",
     "KR": "the korea herald|yonhap news agency|the korea times",
     "CN": "xinhua|china daily|cgtn|global times",
-    "DE": "deutsche welle|dw|dw.com|deutsche welle hindi|der spiegel|bild|tagesschau|onefootball",
+    "DE": "deutsche welle|dw|deutsche welle hindi|der spiegel|bild|tagesschau|onefootball",
     "FR": "france 24|le monde|rfi|l'équipe|euronews|afp",
     "ES": "el país|marca|mundo deportivo",
     "IT": "ansa|la gazzetta dello sport|corriere della sera|la repubblica|tuttosport|spaziocalcio.it",
