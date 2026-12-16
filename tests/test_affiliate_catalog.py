@@ -29,6 +29,11 @@ class AffiliateFoundationTests(unittest.TestCase):
         self.assertIn("Laptop buying checklist", page)
         self.assertIn("There is no universal best laptop", page)
         self.assertIn("data-product-search", page)
+        self.assertIn("data-workload-filter", page)
+        self.assertIn("data-processor-filter", page)
+        self.assertIn("data-ram-filter", page)
+        self.assertIn("data-ssd-filter", page)
+        self.assertIn("data-shortlist-summary", page)
 
     def test_renderer_requires_approved_https_affiliate_url(self):
         script = (ROOT / "assets" / "affiliate.js").read_text(encoding="utf-8")
@@ -42,6 +47,10 @@ class AffiliateFoundationTests(unittest.TestCase):
         self.assertIn('data-product-search', script)
         self.assertIn('searchable.includes(searchQuery)', script)
         self.assertIn("No products match", script)
+        self.assertIn("renderShortlist", script)
+        self.assertIn("gpuVerified(product)", script)
+        self.assertIn("Showing ", script)
+        self.assertIn("data-reset-filters", page)
 
 
 if __name__ == "__main__":
