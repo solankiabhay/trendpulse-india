@@ -10,7 +10,9 @@ class AffiliateFoundationTests(unittest.TestCase):
         catalogue = json.loads((ROOT / "affiliate" / "products.json").read_text(encoding="utf-8"))
         self.assertEqual(catalogue["schema_version"], 1)
         self.assertEqual(catalogue["catalog_status"], "not_live")
-        self.assertEqual(catalogue["products"], [])
+        self.assertTrue(catalogue["products"])
+        self.assertTrue(all(item.get("approved") is False for item in catalogue["products"]))
+        self.assertTrue(all(not item.get("affiliate_url") for item in catalogue["products"]))
         ids = {item["id"] for item in catalogue["categories"]}
         self.assertEqual(
             ids,
