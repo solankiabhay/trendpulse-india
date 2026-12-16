@@ -24,6 +24,8 @@ class AffiliateFoundationTests(unittest.TestCase):
         self.assertIn('name="robots" content="noindex,follow"', page)
         self.assertIn("Affiliate disclosure", page)
         self.assertIn("No affiliate offers are live", page)
+        self.assertIn("data-compare-bar", page)
+        self.assertIn("data-comparison-table", page)
 
     def test_renderer_requires_approved_https_affiliate_url(self):
         script = (ROOT / "assets" / "affiliate.js").read_text(encoding="utf-8")
