@@ -307,7 +307,7 @@
           "publisher": "ThePrint Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-15T05:16:00.505328+00:00",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -867,7 +867,7 @@
           "publisher": "ABP News"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-15T05:16:00.505328+00:00",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -1142,7 +1142,7 @@
           "publisher": "India TV Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-15T04:59:24.424443+00:00",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -3223,7 +3223,7 @@
           "publisher": "Vietnam.vn"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-15T05:16:00.505328+00:00",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -3402,14 +3402,13 @@
           "publisher": "Amar Ujala"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-15T04:59:24.424443+00:00",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
-      "image_lookup_version": 2,
+      "image_lookup_version": 1,
       "image_source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYUVNVTFBRUFrb2lkWTJyZXpDR0ZJU2RmOU9YWFhqOHFxaERLUW0wUThfQ0hRVDdFWVBJdjNIVGF1a2g2Q19LZkp3ZmlGYXdXNXdfaGdXTGxhUUxjbFh3WGxYNVNHU2VHR3NCckQxbVdIN2gyajg1VUhvQkg2VzJFMkhHaF9OVEFyVm5BVVZuREtUTExDZm9EVk9LdjDSAaIBQVVfeXFMT2FJV3NlMlVXLVJYRjZwZk85dDFscEduNHYzRUNvVDc1SENOVGViZXhZblphZWIxVVNsTmg0T3lpU2F0NkZpRzRpZjRtWElOT0ZhbmlJUDFQdktWRmlKY3ZaQm0xSXZ2YUY1cElRRDVFdjNzX0pqczdLMXU2Vi12dWlBTHM1ZXlmdk90enFvc1RacjNKcWgxRG8tNUxlTlhYbmFn?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "ABP News",
       "image_kind": "generated-fallback",
-      "image_lookup_attempted_at": "2026-12-15T05:00:16.474919+00:00",
       "image_path": "assets/news-images/abb20a3f493588e1258b.svg"
     },
     {
@@ -33569,7 +33568,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-09T03:46:40.035278+00:00",
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
       "image_lookup_version": 2
     },
     {
@@ -33752,7 +33751,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-09T03:46:40.035278+00:00",
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-12-09T12:52:40.403628+00:00",
       "summary_refresh_version": 21
@@ -42187,11 +42186,11 @@
       "machine_translated": false,
       "translation_reviewed": false,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-14T06:26:31.574581+00:00",
-      "image_path": "assets/news-images/427d3d8236e3463c1a34.svg",
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-15T06:01:51.528639+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_path": "assets/news-images/427d3d8236e3463c1a34.svg"
     },
     {
       "id": "en-1fe32245dd",
@@ -42365,12 +42364,11 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-14T06:26:31.574581+00:00",
-      "image_path": "assets/news-images/01cef90b5bef0631ad16.svg",
+      "image_lookup_version": 1,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-15T06:01:51.528639+00:00",
-      "summary_refresh_version": 21
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
+      "summary_refresh_version": 21,
+      "image_path": "assets/news-images/01cef90b5bef0631ad16.svg"
     },
     {
       "id": "en-da87000f04",
@@ -47919,12 +47917,12 @@
       "slug": "ipl-pbks-5e7a9da199",
       "url": "hi/posts/ipl-pbks-5e7a9da199.html",
       "title": "IPL ऑक्शन से ठीक पहले पंजाब किंग्स की बढ़ी टेंशन! दिग्गज खिलाड़ी हुआ चोटिल, क्या बिगड़ जाएगा PBKS का गणित?",
-      "summary": "पंजाब किंग्स के धाकड़ ऑलराउंडर मार्कस स्टोइनिस बिग बैश लीग से बाहर हो गए हैं. चोटिल होने के कारण वह बिग बैश लीग के मुकाबलों में हिस्सा नहीं ले सकेंगे. ऐसे में वह आईपीएल खेल पाएंगे या नहीं? इसकी…",
-      "source_summary": "पंजाब किंग्स के धाकड़ ऑलराउंडर मार्कस स्टोइनिस बिग बैश लीग से बाहर हो गए हैं. चोटिल होने के कारण वह बिग बैश लीग के मुकाबलों में हिस्सा नहीं ले सकेंगे. ऐसे में वह आईपीएल खेल पाएंगे या नहीं? इसकी चर्चाएं भी तेज हो गई है.\n\nAaj Tak: आईपीएल 2027 के मिनी ऑक्शन से ठीक एक दिन पहले प्रीति जिंटा की सह – मालिकाना हक वाली पंजाब किंग्स (PBKS) की मुश्किलें बढ़ती दिख रही हैं. ऑस्ट्रेलियाई स्टार ऑलराउंडर मार्कस स्टोइनिस हैमस्ट्रिंग की चोट के चलते बिग बैश लीग (BBL16) के पूरे सीजन से बाहर हो...",
+      "summary": "Aaj Tak: आईपीएल 2027 के मिनी ऑक्शन से ठीक एक दिन पहले प्रीति जिंटा की सह – मालिकाना हक वाली पंजाब किंग्स (PBKS) की मुश्किलें बढ़ती दिख रही हैं. ऑस्ट्रेलियाई स्टार ऑलराउंडर मार्कस स्टोइनिस हैमस्ट्रिंग…",
+      "source_summary": "Aaj Tak: आईपीएल 2027 के मिनी ऑक्शन से ठीक एक दिन पहले प्रीति जिंटा की सह – मालिकाना हक वाली पंजाब किंग्स (PBKS) की मुश्किलें बढ़ती दिख रही हैं. ऑस्ट्रेलियाई स्टार ऑलराउंडर मार्कस स्टोइनिस हैमस्ट्रिंग की चोट के चलते बिग बैश लीग (BBL16) के पूरे सीजन से बाहर…",
       "article_body": "Aaj Tak: “आईपीएल 2027 के मिनी ऑक्शन से ठीक एक दिन पहले प्रीति जिंटा की सह – मालिकाना हक वाली पंजाब किंग्स (PBKS) की मुश्किलें बढ़ती दिख रही हैं.”\n\nAaj Tak (additional detail): “ऑस्ट्रेलियाई स्टार ऑलराउंडर मार्कस स्टोइनिस हैमस्ट्रिंग की चोट के चलते बिग बैश लीग (BBL16) के पूरे सीजन से बाहर हो गए हैं.”\n\nAaj Tak (additional detail): “और पढ़ेंआईपीएल का नया सीजन शुरू होने में अब करीब तीन महीने का ही समय बचा है.”",
       "category": "sports",
       "published_at": "2026-12-15T14:30:58+00:00",
-      "generated_at": "2026-12-16T02:15:49.558731+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 86.47,
@@ -47981,9 +47979,11 @@
       "machine_translated": false,
       "translation_reviewed": false,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-16T02:17:15.977537+00:00",
-      "image_path": "assets/news-images/09f96b74f0234670721a.svg",
-      "image_kind": "generated-fallback"
+      "image_kind": "generated-fallback",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
+      "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_path": "assets/news-images/09f96b74f0234670721a.svg"
     },
     {
       "id": "hi-2817a2f44c",
@@ -47991,12 +47991,12 @@
       "slug": "bsp-2817a2f44c",
       "url": "hi/posts/bsp-2817a2f44c.html",
       "title": "यूपी चुनाव के लिए BSP की पहली लिस्ट जारी, बीकापुर से जितेंद्र सिंह बबलू और नोएडा से सतवीर नागर को टिकट",
-      "summary": "बहुजन समाज पार्टी ने 16 दिसंबर को उत्तर प्रदेश विधानसभा चुनाव के लिए अपनी पहली सूची जारी की है. इसमें 25 विधानसभा सीटों के उम्मीदवारों/प्रभारियों के नाम शामिल हैं. पार्टी ने कहा है कि अगली सूची भी…",
-      "source_summary": "बहुजन समाज पार्टी ने 16 दिसंबर को उत्तर प्रदेश विधानसभा चुनाव के लिए अपनी पहली सूची जारी की है. इसमें 25 विधानसभा सीटों के उम्मीदवारों/प्रभारियों के नाम शामिल हैं. पार्टी ने कहा है कि अगली सूची भी जल्द जारी की जाएगी.\n\nAaj Tak: उत्तर प्रदेश विधानसभा चुनाव को लेकर बहुजन समाज पार्टी (BSP) ने उम्मीदवारों की अपनी पहली आधिकारिक सूची जारी कर दी है. पार्टी की ओर से जारी इस सूची में 25 विधानसभा सीटों के लिए उम्मीदवारों के नाम घोषित किए गए हैं. इस लिस्ट में पश्चिमी...",
+      "summary": "Aaj Tak: उत्तर प्रदेश विधानसभा चुनाव को लेकर बहुजन समाज पार्टी (BSP) ने उम्मीदवारों की अपनी पहली आधिकारिक सूची जारी कर दी है. पार्टी की ओर से जारी इस सूची में 25 विधानसभा सीटों के लिए उम्मीदवारों के…",
+      "source_summary": "Aaj Tak: उत्तर प्रदेश विधानसभा चुनाव को लेकर बहुजन समाज पार्टी (BSP) ने उम्मीदवारों की अपनी पहली आधिकारिक सूची जारी कर दी है. पार्टी की ओर से जारी इस सूची में 25 विधानसभा सीटों के लिए उम्मीदवारों के नाम घोषित किए गए हैं. इस लिस्ट में…",
       "article_body": "Aaj Tak: “उत्तर प्रदेश विधानसभा चुनाव को लेकर बहुजन समाज पार्टी (BSP) ने उम्मीदवारों की अपनी पहली आधिकारिक सूची जारी कर दी है.”\n\nAaj Tak (additional detail): “पार्टी की ओर से जारी इस सूची में 25 विधानसभा सीटों के लिए उम्मीदवारों के नाम घोषित किए गए हैं.”\n\nAaj Tak (additional detail): “इस लिस्ट में पश्चिमी यूपी से लेकर पूर्वांचल तक की सीटें शामिल हैं.”",
       "category": "india",
       "published_at": "2026-12-16T05:55:04+00:00",
-      "generated_at": "2026-12-16T06:01:37.830943+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 62.94,
@@ -48030,140 +48030,9 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-16T06:02:36.263979+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/1e38cb9ffe9fbe396b96.jpg"
-    },
-    {
-      "id": "hi-24bfdf13b8",
-      "lang": "hi",
-      "slug": "350-24bfdf13b8",
-      "url": "hi/posts/350-24bfdf13b8.html",
-      "title": "न्यूयॉर्क गवर्नर ने जैकी जी कै लिआंग हत्या के बाद मेट्रो फाटकों के लिए $ 350 मीटर की छूट दी",
-      "summary": "अतिरिक्त फाटकों में निवेश की घोषणा करने के बाद तीन किशोरों ने अवैध रूप से हमला करने से पहले अवैध रूप से सबवे में प्रवेश करने के बाद पिछले महीने के क्रूर हत्या के बाद न्यूयॉर्क शहर के सबवे स्टेशनों…",
-      "source_summary": "अतिरिक्त फाटकों में निवेश की घोषणा करने के बाद तीन किशोरों ने अवैध रूप से हमला करने से पहले अवैध रूप से सबवे में प्रवेश करने के बाद पिछले महीने के क्रूर हत्या के बाद न्यूयॉर्क शहर के सबवे स्टेशनों में अतिरिक्त किराया फाटकों की ओर 350 मीटर की छूट दी। मंगलवार को, न्यूयॉर्क गवर्नर ने मैनहट्टन के ब्रॉडवे-लेफायेट स्ट्रीट स्टेशन में मेट्रोपॉलिटन ट्रांसपोर्ट प्राधिकरण के अधिकारियों के साथ घोषणा की, कहा: \"मैं एमटीए योजना में इन फाटकों के लिए $ 350 मीटर की घोषणा कर रहा हूं। यह इन आधुनिक फाटकों को अभी तक एक और 50 स्टेशनों में लाएगी। इसका मतलब यह है कि केवल कुछ वर्षों तक, और हम इसे तेजी से बढ़ा रहे हैं, 200 स्टेशनों में इन आधुनिक गेट्स होंगे जो हमारे सवारों के 80% से अधिक थे।",
-      "article_body": "",
-      "category": "world",
-      "published_at": "2026-12-15T21:58:49+00:00",
-      "generated_at": "2026-12-16T06:01:37.830943+00:00",
-      "kind": "digest",
-      "keyword": "",
-      "score": 79.53,
-      "market": "US",
-      "feed_country": "GB",
-      "country": "US",
-      "event_countries": [
-        "US"
-      ],
-      "event_country_confidence": "high",
-      "source_countries": {
-        "GB": [
-          "The Guardian"
-        ]
-      },
-      "trending_in": [],
-      "trend_markets": [],
-      "sources": [
-        {
-          "title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-15T21:58:49+00:00"
-        },
-        {
-          "title": "pledged",
-          "url": "https://www.governor.ny.gov/news/safer-more-accessible-subways-governor-hochul-announces-50-additional-stations-receive-modern",
-          "publisher": "governor.ny.gov"
-        },
-        {
-          "title": "growing public safety concerns",
-          "url": "https://pix11.com/news/local-news/public-safety-protests-erupt-in-nyc-following-chef-jacky-liangs-brutal-death/",
-          "publisher": "pix11.com"
-        }
-      ],
-      "image_url": "https://i.guim.co.uk/img/media/c4337bbba3a10bdc16c7ed64db43c7f79e1091c6/333_0_3333_2667/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=515f759241bff41bd6e36d3b3b5a71de",
-      "image_search_title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
-      "source_title": "New York governor pledges $350m for subway gates after Jacky Jie Cai Liang killing",
-      "translated_from": "en",
-      "machine_translated": true,
-      "translation_reviewed": false,
-      "image_source": "https://www.theguardian.com/us-news/2026/dec/15/new-york-subway-gates-jacky-jie-cai-liang",
-      "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T06:02:36.263979+00:00",
-      "image_lookup_version": 2,
-      "image_path": "assets/news-images/afe37eee7dd7ece273b1.svg",
-      "image_kind": "generated-fallback"
-    },
-    {
-      "id": "hi-66e471a15e",
-      "lang": "hi",
-      "slug": "10-66e471a15e",
-      "url": "hi/posts/10-66e471a15e.html",
-      "title": "एंडी बर्नहम की 10 साल की योजना पर गार्जियन दृश्य: जीने की लागत का नियंत्रण वापस लेना",
-      "summary": "चूंकि, और लगभग दो बार मजदूरी के रूप में तेजी से बढ़ी है। इसाबेला वेबर बताते हैं कि सरकारों को शक्तिहीन क्यों नहीं होना चाहिए इस सप्ताह के पहले एंडी बर्नहैम की 10 साल की योजना के प्रकाशन के बाद बीबीसी…",
-      "source_summary": "चूंकि, और लगभग दो बार मजदूरी के रूप में तेजी से बढ़ी है। इसाबेला वेबर बताते हैं कि सरकारों को शक्तिहीन क्यों नहीं होना चाहिए इस सप्ताह के पहले एंडी बर्नहैम की 10 साल की योजना के प्रकाशन के बाद बीबीसी ने उन्हें सार्वजनिक रूप से नियंत्रित करने की आवश्यकता थी। ऊर्जा, आवास, देखभाल, बसों और रेल, उन्होंने जवाब दिया। यह खुलासा किया गया था। चूंकि, की पूर्व संध्या 39% तक बढ़ी है। लेकिन आधे से अधिक की वृद्धि हुई है, जैसा कि शुल्क है, जबकि और लगभग 70% तक चला गया है। इन सेवाओं में क्या आम है? सभी आवश्यकताएं हैं। सभी को काफी हद तक निजीकरण किया गया है। सभी ने स्पष्ट रूप से मजदूरी की तुलना में तेजी से मूल्य में वृद्धि की है। तब क्या हो सकता है Mr Burnham का मतलब सार्वजनिक नियंत्रण से है? Isabella Weber द्वारा नवीनतम पुस्तक, एक जवाब प्रदान करता है। प्रो वेबर ने उस ब्याज दर में वृद्धि के दौरान तर्क दिया कि आपूर्ति की बाधाओं और लाभप्रदता द्वारा संचालित मुद्रास्फीति को ठीक नहीं किया जाएगा। इसके बजाय उन्होंने लक्षित, अस्थायी मूल्य नियंत्रण का प्रस्ताव किया। क्या लग रहा था? विशेष रूप से, ब्याज दर उपचार ने आवास dearer बनाया। 2022 के बाद से, ब्रिटेन ने मजदूरी को पीछे छोड़ दिया।",
-      "article_body": "",
-      "category": "business",
-      "published_at": "2026-12-15T18:30:09+00:00",
-      "generated_at": "2026-12-16T06:01:37.830943+00:00",
-      "kind": "digest",
-      "keyword": "",
-      "score": 87.6,
-      "market": "GB",
-      "feed_country": "GB",
-      "country": "",
-      "event_countries": [],
-      "event_country_confidence": "none",
-      "source_countries": {
-        "GB": [
-          "The Guardian",
-          "BBC News",
-          "ons.gov.uk",
-          "penguin.co.uk"
-        ]
-      },
-      "trending_in": [
-        "GB"
-      ],
-      "trend_markets": [],
-      "sources": [
-        {
-          "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-15T18:30:09+00:00"
-        },
-        {
-          "title": "asked",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m0035xwg/political-thinking-with-nick-robinson-series-3-andy-burnham",
-          "publisher": "BBC News"
-        },
-        {
-          "title": "average wages",
-          "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kai7/lms",
-          "publisher": "ons.gov.uk"
-        },
-        {
-          "title": "Anti-Fascist Economics",
-          "url": "https://www.penguin.co.uk/books/476377/anti-fascist-economics-by-weber-isabella/9780241796757",
-          "publisher": "penguin.co.uk"
-        },
-        {
-          "title": "heretical",
-          "url": "https://www.newyorker.com/news/persons-of-interest/what-if-were-thinking-about-inflation-all-wrong",
-          "publisher": "newyorker.com"
-        }
-      ],
-      "image_url": "https://i.guim.co.uk/img/media/a0c341b6885db98f21de735c4544233c88778090/1004_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=fc12f0c2d9c66917009cbe0b156a1430",
-      "image_search_title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-      "source_title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
-      "translated_from": "en",
-      "machine_translated": true,
-      "translation_reviewed": false,
-      "image_source": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
-      "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T06:02:36.263979+00:00",
-      "image_lookup_version": 2,
-      "image_path": "assets/news-images/ad2dd07d8a2d1df65479.svg",
-      "image_kind": "generated-fallback"
+      "image_path": "assets/news-images/1e38cb9ffe9fbe396b96.jpg",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
+      "summary_refresh_version": 21
     },
     {
       "id": "en-3b92f89d50",
@@ -48351,88 +48220,17 @@
       "image_path": "assets/news-images/a0acd38d20b95cfac98f.jpg"
     },
     {
-      "id": "hi-0a07f11d48",
-      "lang": "hi",
-      "slug": "probability-julia-carrie-wong-0a07f11d48",
-      "url": "hi/posts/probability-julia-carrie-wong-0a07f11d48.html",
-      "title": "Probability एक खतरा बन गया है - लेकिन मैं भविष्यवाणी करने से इनकार कर दिया Julia Carrie Wong",
-      "summary": "भविष्यवाणी बाजारों और LLM से Spotify और p(doom) तक, probabilistic सोच हर जगह है - और मैं यह सुनिश्चित नहीं कर रहा हूँ कि यह कब हुआ है, लेकिन इस साल कुछ बिंदु पर, मैं ऐसा महसूस करना शुरू कर दिया जैसे…",
-      "source_summary": "भविष्यवाणी बाजारों और LLM से Spotify और p(doom) तक, probabilistic सोच हर जगह है - और मैं यह सुनिश्चित नहीं कर रहा हूँ कि यह कब हुआ है, लेकिन इस साल कुछ बिंदु पर, मैं ऐसा महसूस करना शुरू कर दिया जैसे कि हर जगह बस बहुत संभावना थी। शायद यह गोल्डन ग्लोब था, जहां सीबीएस और पॉलीमार्केट \"unlock[ed] एक ग्राउंडब्रेकिंग न्यू फ्रंटियर\" सीधे पुरस्कार शो प्रसारण में। या फॉक्स पर वर्ल्ड कप कवरेज, जहां \"एक अवलोकन के लिए ग्राफिक lent गणितीय आयात (जो टीम अधिक खतरनाक लग रहा है) कि केवल अन्यथा खेल देख द्वारा माना जा सकता है। या अमेरिकी मध्यकालीन चुनाव, जहां राजनीतिक प्रवचन तेजी से Moneyball-esque बेसबॉल सांख्यिकी जैसे चर्चा से बोला गया था, जो द्विवार्षिक चुनाव चक्रों के लिए असाधारण रूप से दोहराए जाने वाले खेल के सबक को लागू करने की कोशिश करता है; और जहां वर्ष की एक रात को वोटर वरीयता के बारे में वास्तविक दुनिया के डेटा का उत्पादन करती है, न्यूयॉर्क टाइम्स का कवरेज \"\" पर दिया जाता है, जो समान-अकाउंटेड वोटों के संभावित परिणाम को पेश करती है।",
-      "article_body": "",
-      "category": "technology",
-      "published_at": "2026-12-15T13:00:09+00:00",
-      "generated_at": "2026-12-16T06:01:37.830943+00:00",
-      "kind": "digest",
-      "keyword": "",
-      "score": 84.54,
-      "market": "GB",
-      "feed_country": "GB",
-      "country": "",
-      "event_countries": [],
-      "event_country_confidence": "medium",
-      "source_countries": {
-        "GB": [
-          "The Guardian"
-        ],
-        "US": [
-          "nytimes.com"
-        ]
-      },
-      "trending_in": [],
-      "trend_markets": [],
-      "sources": [
-        {
-          "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-          "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-15T13:00:09+00:00"
-        },
-        {
-          "title": "incorporating prediction market odds",
-          "url": "https://futurism.com/future-society/golden-globes-polymarket",
-          "publisher": "futurism.com"
-        },
-        {
-          "title": "Match Momentum",
-          "url": "https://defector.com/what-on-earth-is-match-momentum",
-          "publisher": "defector.com"
-        },
-        {
-          "title": "“wins above replacement”",
-          "url": "https://www.theargumentmag.com/p/the-best-and-worst-midterm-candidates",
-          "publisher": "theargumentmag.com"
-        },
-        {
-          "title": "the Needle",
-          "url": "https://www.nytimes.com/live/2026/us/times-election-results-explained",
-          "publisher": "nytimes.com"
-        }
-      ],
-      "image_url": "https://i.guim.co.uk/img/media/e94fbefdd2ad2005631b43759e4a6b0a1db4bd5a/0_239_2400_1919/master/2400.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b96f6f43ceeba3908b20c072e7daba76",
-      "image_search_title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-      "source_title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-      "translated_from": "en",
-      "machine_translated": true,
-      "translation_reviewed": false,
-      "image_source": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-      "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T06:02:36.263979+00:00",
-      "image_lookup_version": 2,
-      "image_path": "assets/news-images/811d9eeb45239d0bb9bd.svg",
-      "image_kind": "generated-fallback"
-    },
-    {
       "id": "hi-943865aeb6",
       "lang": "hi",
       "slug": "943865aeb6",
       "url": "hi/posts/943865aeb6.html",
       "title": "कुमार विश्वास की छोटी बेटी संग दिखा खास दोस्त, फोटो वायरल",
-      "summary": "अपनी शायरी से दुनिया को दीवाना बनाने वाले कुमार विश्वास अब 'रामायण' के गानों से बॉलीवुड में भी छाए हुए हैं. बड़े पर्दे पर अपने शब्दों का जादू चलाने वाले कुमार विश्वास असल जिंदगी में एक बेहद कूल और…",
-      "source_summary": "अपनी शायरी से दुनिया को दीवाना बनाने वाले कुमार विश्वास अब 'रामायण' के गानों से बॉलीवुड में भी छाए हुए हैं. बड़े पर्दे पर अपने शब्दों का जादू चलाने वाले कुमार विश्वास असल जिंदगी में एक बेहद कूल और केयरिंग पिता हैं.\n\nAaj Tak: अब कुमार विश्वास की छोटी बेटी कुहू शर्मा ने अपनी इंस्टाग्राम स्टोरी पर अपने खास दोस्त के साथ एक बेहद ही क्यूट और एडोरेबल फोटो शेयर की है, जिसे देखकर आपका दिल भी खुशी से गदगद हो जाएगा.",
+      "summary": "Aaj Tak: अब कुमार विश्वास की छोटी बेटी कुहू शर्मा ने अपनी इंस्टाग्राम स्टोरी पर अपने खास दोस्त के साथ एक बेहद ही क्यूट और एडोरेबल फोटो शेयर की है, जिसे देखकर आपका दिल भी खुशी से गदगद हो जाएगा.",
+      "source_summary": "Aaj Tak: अब कुमार विश्वास की छोटी बेटी कुहू शर्मा ने अपनी इंस्टाग्राम स्टोरी पर अपने खास दोस्त के साथ एक बेहद ही क्यूट और एडोरेबल फोटो शेयर की है, जिसे देखकर आपका दिल भी खुशी से गदगद हो जाएगा.",
       "article_body": "Aaj Tak: “अब कुमार विश्वास की छोटी बेटी कुहू शर्मा ने अपनी इंस्टाग्राम स्टोरी पर अपने खास दोस्त के साथ एक बेहद ही क्यूट और एडोरेबल फोटो शेयर की है, जिसे देखकर...”\n\nAaj Tak (additional detail): “बड़ी बेटी का नाम अग्रता शर्मा है और छोटी बेटी का नाम कुहू शर्मा है.”\n\nAaj Tak (additional detail): “कुमार विश्वास की दोनों ही बेटियां बेहद काबिल और टैलेंटेड हैं.”",
       "category": "india",
       "published_at": "2026-12-16T05:53:47+00:00",
-      "generated_at": "2026-12-16T06:01:37.830943+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 62.93,
@@ -48464,7 +48262,592 @@
       "translation_reviewed": false,
       "image_lookup_attempted_at": "2026-12-16T06:02:36.263979+00:00",
       "image_lookup_version": 2,
-      "image_path": "assets/news-images/26da8080e88de0b66d0b.jpg"
+      "image_path": "assets/news-images/26da8080e88de0b66d0b.jpg",
+      "summary_refresh_attempted_at": "2026-12-16T06:27:57.675828+00:00",
+      "summary_refresh_version": 21
+    },
+    {
+      "id": "en-74d3245d6c",
+      "lang": "en",
+      "slug": "two-laguardia-airport-controllers-fired-for-leaving-work-ear-74d3245d6c",
+      "url": "en/posts/two-laguardia-airport-controllers-fired-for-leaving-work-ear-74d3245d6c.html",
+      "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+      "summary": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia airport an…",
+      "source_summary": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, .The firings were announced in a memo on Tuesday by the US transportation department’s inspector general’s office, which said the two controllers “departed the facility before the end of their assigned shifts and were not present during the accident” on 22 March. The controllers have not been identified.",
+      "article_body": "The Guardian: “Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia airport an hour early on the night that an Air Canada jet smashed into a…”\n\nThe Guardian (additional detail): “Because the two controllers left work early that night, there were only two people left in the tower to direct an unusual flurry of flights while dealing with an emergency…”\n\nThe Guardian (additional detail): “The Air Canada plane, a CRJ900 regional jet from Montreal, was carrying 76 people.”\n\nABC7 New York: “NEW YORK (WABC) -- The Department of Transportation says two LaGuardia Airport air traffic controllers and four other Federal Aviation Administration employees were fired for timecard fraud following a review…”\n\nABC7 New York (additional detail): “Six workers were fired for timecard fraud, including two air traffic controllers who were due in the LaGuardia tower the night of the crash.”\n\nABC7 New York (additional detail): “The Department of Transportation has fired six workers for timecard fraud, including two air traffic controllers.”",
+      "category": "world",
+      "published_at": "2026-12-16T05:50:00+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": "air traffic controller",
+      "score": 96.65,
+      "market": "US",
+      "feed_country": "",
+      "country": "US",
+      "event_countries": [
+        "US",
+        "CA"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "The New York Times"
+        ]
+      },
+      "trending_in": [
+        "US"
+      ],
+      "trend_markets": [
+        {
+          "country": "US",
+          "feed": "Google Trends United States"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "LaGuardia crash probe: 6 workers fired for timecard fraud",
+          "url": "https://abc7ny.com/post/laguardia-airport-crash-probe-6-workers-fired-timecard-fraud/20166885/",
+          "publisher": "ABC7 New York"
+        },
+        {
+          "title": "Six air traffic controllers fired after deadly LaGuardia collision",
+          "url": "https://pix11.com/news/local-news/six-air-traffic-controllers-fired-after-deadly-laguardia-collision/",
+          "publisher": "PIX11"
+        },
+        {
+          "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOE1CX2ZwMXI2OWo2S3VtWUdDRWxMSUN5SHBFZVV6dmR3dU9QaEwwZ0VFUFdGeUZObzQxcmd1cXFyRlJYXzNZTnpyQUVoSjdhc25oTFMwZXgtaktUNUs3S3NMRkg5MmU2dGhFR0NaUDMyNlpYWHE4Wml6UWJ1TzBVblVkNE1WR2JaVGhTb1RUQmlXbFlvRGZjVGpiS3NHb210WG5EdTJLMWpDNE1CMHJGdFdWN0pORWtBTmtyWU1BeGlnRUYy?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-16T04:16:00+00:00"
+        },
+        {
+          "title": "LaGuardia crash probe: 6 workers fired for timecard fraud",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanVrMmRIMXJIT183WjNCM0VWUnFGakdnMmdUR20wcFRPNXA0SExMS1cxTUhpWG8yTFkyMlBQZld4REhQYnFEcmJBMmw3Q2tWTC0ta0JEM0tTWlFYNGVteDR6bnJ1UWxNamVTOGVrVFAzeWhReElPLUJPbzlKYUdwanFxbEZjeXRWamh1MlpHQ0w4d2RCT2wxT2530gGfAUFVX3lxTE5zSFZVcXFBQUtQcEt3cFRwTVJjTll6aWtyWGtsc1l4ZmdLZkVtOHVRM1ZBenVteVI1cFdpRXp6akJ4RVFBVFJKaE1fQ0pmV28wNXRhOEl2ZHRVMF9YSVZhdUVQZk9lMDFLcXJWNzdGSkJabWdweDU2R0FtcDN4VHFvenRfNUsydmNaWldUTHFqNHlaX0trOWlQdUk3OU5qMA?oc=5",
+          "publisher": "ABC7 New York"
+        },
+        {
+          "title": "Six air traffic controllers fired after deadly LaGuardia collision",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXcwMlhDQTRsaFUzNG5uUUpRUUxJS2VveFJqZVVGOG51TDQ1Ynd4aTBkLWpKdzhFcGlCQ3o5dE8xd2l5UTlDTEJzanRXNElqaVExTENWd3hDWEw1d2ktOFg3SllvOWFwMXpfRHlPUzFVV2xEcEp3aWtfeTRFc3pYQ0FuV1pYOGNsczRiNjJfOWk5TEFsYVhTem1ZSkJQYXl0WnNj0gGoAUFVX3lxTE93NTlrQmE0akVvZFNHLTBvV0VDZks5aGZ0NHBmampmV25fT2dQaEMtZmlLQUdOYnFpWW1VVERKZWFxNm0waHI5a1hhTGhtTHNLQkdQWHR6UUU3ckFIbGgtV1dULUNCX25UaHNvYXVDUHNvTjlzNWFqazlvUFVhOVpIVFJDQU5KLTBjZWtXcDZWZTZRWi1lclA0UUNKSS1kNWFESzRWZjBBSQ?oc=5",
+          "publisher": "PIX11"
+        },
+        {
+          "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUC04QWRCSG5DakhqMTctV1BLbWRSQzBtdE1OamNYQzJmWnpqWmp4MlVLRHR4Z1VqNVc4VEp4VFlfbWhSdnhuc2RjcEV6a2RodXU0aTV3c21sQmg2Smw1OExGWFRaUHhoN3h2MGRqVGg5WlRzUjhQeTU1dUcyLVZlTlhXdDFZUjJLWm9pYUhaNTJCeTJNOF9uTk9ieEJlU0d3?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUUwzZUdYMEpsMXllRnpxTXptYXoyelJrZXFySWc1RGU4aXo0ck13WVR1VC1fQ2UwSmpOQS1KaFJnbjNiX2NXOWlDZ2xEdUwtaXNwSlV2c3RObFhaaXZFM0xZVUt4MDZzQzRjU2RLWmFJQ25DQUJtTDYxckVQRTFDQjdjSEkyaVIxLV9UbFFyZE5xMHB6SmpBUHd3?oc=5",
+          "publisher": "The New York Times"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/ba089087ccb7686b635b095b074eca21960f96dd/0_0_1929_1544/master/1929.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e29df2dbda3c7d50601f40dab1df4b70",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-c861d2c73a",
+      "lang": "en",
+      "slug": "china-sees-its-chance-as-trump-disrupts-the-world-order-c861d2c73a",
+      "url": "en/posts/china-sees-its-chance-as-trump-disrupts-the-world-order-c861d2c73a.html",
+      "title": "China sees its chance as Trump disrupts the world order",
+      "summary": "This week's G20 meeting reveals the stark differences between US President Donald Trump and Chinese President Xi Jinping's visions for the future, writes Americas editor John Lyons.\n\nABC News…",
+      "source_summary": "This week's G20 meeting reveals the stark differences between US President Donald Trump and Chinese President Xi Jinping's visions for the future, writes Americas editor John Lyons.\n\nABC News Australia: These two men could not have represented a greater contrast — the brazenness of one president who has personally made billions since he returned to office two years ago versus a leader who clearly sees, amid the chaos of the Trump years, an opportunity for…",
+      "article_body": "ABC News Australia: “These two men could not have represented a greater contrast — the brazenness of one president who has personally made billions since he returned to office two years ago versus…”\n\nABC News Australia (additional detail): “This would, of course, be of benefit to China, but Xi sought to win support from other world leaders in the room by saying that such a free flow of…”\n\nABC News Australia (additional detail): “For Xi, the central theme of his appearance at the G20 was about trying to project China as the new world leader, a country he said could help provide economic…”",
+      "category": "world",
+      "published_at": "2026-12-16T04:06:44+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.69,
+      "market": "AU",
+      "feed_country": "AU",
+      "country": "CN",
+      "event_countries": [
+        "CN"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "AU": [
+          "ABC News Australia"
+        ],
+        "US": [
+          "The Atlantic",
+          "Politico"
+        ]
+      },
+      "trending_in": [
+        "US"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "China sees its chance as Trump disrupts the world order",
+          "url": "https://www.abc.net.au/news/2026-12-16/stark-contrasts-emerge-among-trump-xi-at-g20-summit/107506056",
+          "publisher": "ABC News Australia",
+          "feed_timestamp": "2026-12-16T04:03:51+00:00"
+        },
+        {
+          "title": "As Trump disrupts the world order, China sees its chance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTFiRkY3MEQtZk55ZXVwUnRyMHJ5QnNuSGxTTGNfRVJuMU5JUzlidG1Walc0NlpoSWJWa01peG8tOFVKQzh6TVJhdnk5aFNZVnFxeVk0cWFzZF9HVnVjTGN5VmFWLW5Da3FNbF9fV0l3NUVSZlA1a01VZVRrajNZUHhLVHdxQnEyNDhMVVF2VGxJSGFWWnJibzVrN09BYkgyM3c?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "feed_timestamp": "2026-12-16T04:06:44+00:00"
+        },
+        {
+          "title": "Trump’s Weakness Is a Problem for China",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNVd0WG9panQ0R1VJUTc0MXhGVHdCZE1heEhuYUZwcGJyWm53OUVGZGptUDNZTzRYeWxqbzhqMXZMOTFMbWJQX0lRUGJJVDctOGdGcjFxalJaRUktTGtyLU1qY0V6NDZpS3I4MXd1ZmdmMFVEbnZtQnRVdmt1UXVCamd5TjlGTjVpMFZrWG9pSWVvYVU?oc=5",
+          "publisher": "The Atlantic"
+        },
+        {
+          "title": "G20 winners: Xi, Putin and ... Armenia",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVlUxWkZ5a19VR2dvREZlc2FpOGRXZ2czMG44U1UzSV85QTdPOXd1MDBIUlZ1Y2VqeVNDZEZoTlYwVmJsVGw1QnpjWFpRckpKZkREMUFEN3VvdFdqYlAyN21Vc2JNcWhkeGlMYlBzOW5yT1cxMllZQkxvTGJRNUpXOTRzVE44WTItV0MyLWtyd0FQMFJjZDQ2SjloT3R3MmkxZ2FzbWZMSVBWbGxVQngtRlZJcw?oc=5",
+          "publisher": "Politico"
+        }
+      ],
+      "image_url": "https://live-production.wcms.abc-cdn.net.au/c4548fa13e39551909525e10addade9d?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/64f41dec435c898cc4a6.jpg"
+    },
+    {
+      "id": "en-0b09e67fe6",
+      "lang": "en",
+      "slug": "liam-livingstone-set-to-give-up-ipl-contract-for-lucrative-p-0b09e67fe6",
+      "url": "en/posts/liam-livingstone-set-to-give-up-ipl-contract-for-lucrative-p-0b09e67fe6.html",
+      "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
+      "summary": "news.google.com: See the latest updates, context and perspectives about this story.\n\nCricbuzz: Liam Livingstone has announced his retirement from the IPL just a few hours ahead of the 2027 IPL…",
+      "source_summary": "news.google.com: See the latest updates, context and perspectives about this story.\n\nCricbuzz: Liam Livingstone has announced his retirement from the IPL just a few hours ahead of the 2027 IPL Auction in Kochi. Livingstone, who is expected to sign a lucrative PSL contract, is the latest overseas name to retire from the IPL. Marco Jansen and Mitchell…\n\nThe Times: Former England batsman could quit £495k deal with Chennai Super Kings as shorter, more lucrative tournament attracts latest big name",
+      "article_body": "news.google.com: “See the latest updates, context and perspectives about this story.”\n\nCricbuzz: “Liam Livingstone has announced his retirement from the IPL just a few hours ahead of the 2027 IPL Auction in Kochi.”\n\nCricbuzz (additional detail): “Livingstone, who is expected to sign a lucrative PSL contract, is the latest overseas name to retire from the IPL.”\n\nCricbuzz (additional detail): “Marco Jansen and Mitchell Marsh had also earlier retired from the tournament, and a few more overseas players recently backed out of the auction in order to sign PSL deals.”",
+      "category": "sports",
+      "published_at": "2026-12-16T06:10:00+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 95.83,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IN": [
+          "Cricbuzz"
+        ],
+        "GB": [
+          "The Times"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [
+        {
+          "country": "GB",
+          "feed": "Google Trends United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVV4LWhoVWxqVmozY3dkeG5uOS1YR1RSUzgzbzhRYy14WGxSVlE3U0xsR3o3VGdIREFROVF6aFgyODZybFlDMW0tdVhYcV9udG5RQWVJSEh0X2VackxKdHRJcXRZMWk5bDRacXRfZGZ1SXVkWWpROV9ER0daRUZES0g2YWFORENSbXZ5dW1Jc1UtcnBta2NsdFBwWDZvczNxV1hXRGhsNUU4cUp1aEhqWmdXcmh0U0xheXYxWlpVcWtvbG9UWmszcmZUeGFZekJj0gHiAUFVX3lxTE8tVDRabWo0TDZERl9WX29wVVoxb2FRaXRfT2lnUlJWRmhMWXJPOGJZZjh3a2Uwa2stQTFfaWN0aG9GaDNOMjIzdENrU2V6R0QzYlhzV1RhNlZtcUg1ZlhNUnFlTmtlazQzdnpXWW5XcHNRems2UnVack94aE5MT1R2VFNSQnFHaHo0SUI4U09uLUZvcmc2cDZNWmFvbEl4NGY5TDRQYk8zVkZub3hRQW1KejVWTGd6Skl1Mll5ajJSWFlfVjQydlBBQ1h3Z2czOXEzTXZpZk42MHlwekt4TTBwYlE?oc=5",
+          "publisher": "Cricinfo",
+          "feed_timestamp": "2026-12-15T21:00:12+00:00"
+        },
+        {
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lxa0luU0VoR3A4d1FqNDRtWV9pZ0FQAQ?hl=en-IN&gl=IN&ceid=IN%3Aen&oc=5",
+          "publisher": "news.google.com"
+        },
+        {
+          "title": "Liam Livingstone set to give up IPL contract for lucrative PSL offer",
+          "url": "https://www.cricinfo.com/story/ipl-2027-auction-liam-livingstone-on-the-verge-of-leaving-ipl-contract-after-karachi-kings-offer-1567151",
+          "publisher": "Cricinfo"
+        },
+        {
+          "title": "Liam Livingstone announces IPL retirement, 6 crore added to CSK's purse ahead of 2027 auction",
+          "url": "https://www.cricbuzz.com/cricket-news/141303/livingstone-announces-ipl-retirement",
+          "publisher": "Cricbuzz"
+        },
+        {
+          "title": "Liam Livingstone may become latest to snub IPL in favour of Pakistan",
+          "url": "https://www.thetimes.com/sport/cricket/article/liam-livingstone-indian-premier-league-pakistan-super-league-kkzc8078r",
+          "publisher": "The Times"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00"
+    },
+    {
+      "id": "hi-67788c2db3",
+      "lang": "hi",
+      "slug": "67788c2db3",
+      "url": "hi/posts/67788c2db3.html",
+      "title": "'ट्रंप प्रशासन में कोई पावर क्लैश नहीं', रुबियो के इस्तीफे की अटकलों का सर्जियो गोर ने किया खंडन",
+      "summary": "विदेश मंत्री मार्को रुबियो के इस्तीफे की अटकलों पर भारत में अमेरिकी राजदूत सर्जियो गोर ने सफाई दी है. उन्होंने कहा कि ट्रंप प्रशासन में कोई पावर क्लैश नहीं है और रुबियो के पद छोड़ने की खबरें पूरी तरह…",
+      "source_summary": "विदेश मंत्री मार्को रुबियो के इस्तीफे की अटकलों पर भारत में अमेरिकी राजदूत सर्जियो गोर ने सफाई दी है. उन्होंने कहा कि ट्रंप प्रशासन में कोई पावर क्लैश नहीं है और रुबियो के पद छोड़ने की खबरें पूरी तरह फर्जी हैं. दरअसल, एक रिपोर्ट में दावा किया गया था कि रुबियो 2028 के राष्ट्रपति चुनाव की तैयारी के लिए विदेश मंत्री का पद छोड़ सकते हैं.",
+      "article_body": "Aaj Tak: “विदेश मंत्री मार्को रुबियो के इस्तीफे की अटकलों पर भारत में अमेरिकी राजदूत सर्जियो गोर ने सफाई दी है.”\n\nAaj Tak (additional detail): “उन्होंने कहा कि ट्रंप प्रशासन में कोई पावर क्लैश नहीं है और रुबियो के पद छोड़ने की खबरें पूरी तरह फर्जी हैं.”\n\nAaj Tak (additional detail): “दरअसल, एक रिपोर्ट में दावा किया गया था कि रुबियो 2028 के राष्ट्रपति चुनाव की तैयारी के लिए विदेश मंत्री का पद छोड़ सकते हैं.”",
+      "category": "world",
+      "published_at": "2026-12-16T02:25:26+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 90.75,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IN": [
+          "AajTak",
+          "Navbharat Times",
+          "Aaj Tak"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "'ट्रंप प्रशासन में कोई पावर क्लैश नहीं', रुबियो के इस्तीफे की अटकलों का सर्जियो गोर ने किया खंडन",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTWdXUm9laWRfZG5GUVk3WGhyNlZ2OGphZmRFeTVHdENMeHY0N3FEb1VNZ1owNHZ3SGZaZXhqcVRlVFJwWnF4RFFyc0tnbFZpMEpyak5iUHR0V0tDdExGYkhiSGYzcFhGVkZxNjdudWR1NDdUX0NpZGFNaEtWZVBGOS1WOXB3UWY1Sl9LWHVIRTh1SmhsZ1pNbFkxREtKS3AwX1BRUWlyckdSeURyNEwtQkduUUNRNmQwaUwyRm9LNkpLME1tak9wOWFaQzFvTjJwVzM1N1RrMmjSAd4BQVVfeXFMTnNaNFFvSTN2ZzFOMDRZQXhZRUJQV3J3U0l2RzN5WFMtc2VvYlJ2R2xMYS05aWpicDloR0MxYUNSSG5Sb3licDdLb0xnanZlcWR2QS1VcURSUFE3Y1pOMnBQUzgtazBIZm1TQW11aEJFTGJMbjFMSTNvaWV1dnRYNDBzbHNvRThSRTVIZWhTdzg2ZWF2NXRaendiVTJoRXFtbVRsc1dsOGRhaXZMb2JUS1VXTm1ZUEpwMzlWcXJTYUVGaGdaTkp3WVUtSVFjZk1vUDdVWDU1SHB3clBmUk5R?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-16T02:25:26+00:00"
+        },
+        {
+          "title": "अमेरिकी विदेश मंत्री रूबियो ने लंबे सत्र में कूटनीति के साथ हास्य का भी लगाया तड़का",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFZhaUhxR19mVHZwQ3Vndi1mbmp4eUtkbDZTaklYd2lleWRQZk05Z3lkX1BoT2ZVRk5oVFhfa3FQM3ZLazBZanZzRG9keWRGSVNoVmY2NlVlLWRwSmxFcVVpUmVGcHVjNXRoVllqcS1PY3U5Q19qZUFfcVQwdlZDakRyWnNmdzVSQ2FrVk5USEtWUl9YbFBjMkVPWi1la3FYeDNtcWMyWkY2NDlSMFVtcG4tMHNHTHNVZS1maUFaQQ?oc=5",
+          "publisher": "देशबन्धु MP, देशबन्धु, मध्य प्रदेश, भारत लाइव updates"
+        },
+        {
+          "title": "भारत में काम करना मेरा सौभाग्य; जिगरी यार मार्को रुबियो की जगह लेने की अटकलों पर बोले ट्रंप के दूत सर्जियो गोर",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZTV4eFU2Qi1XNjhJRU96T1pGZkhrd29VUGhLbjlXX1QxZUpzUTVpQ2FQWmRBOC0zUUJDLXlmZEFJbEdKa3AwZnNmc2RqcVhxb2hIV0tHTDJTWTZBcUVDNlpaUmo0bWN4bGpKaWpuSko1cVlXWHVSQUFBUjJmNURyQ3FqUUJsSXlVRTVpZ3NMZU4xeWF0eERDend4SS1ERWwyQWY2dFRYaHNhWmtUZG9oQ1NsMXBXV3FrQy0wUTFkamYydEUzQjg2WURPNFJpczYwYjROSHE0d1U5cndJNUptQ2xvaVFSampjRV93?oc=5",
+          "publisher": "Navbharat Times"
+        },
+        {
+          "title": "'कोई पावर क्लैश नहीं', रुबियो के इस्तीफे की अटकलों का सर्जियो ने किया खंडन",
+          "url": "https://www.aajtak.in/world/story/sergio-gor-denies-marco-rubio-resignation-power-clash-trump-administration-ntc-aktw-dskc-2722776-2026-12-16",
+          "publisher": "Aaj Tak",
+          "feed_timestamp": "2026-12-16T02:25:26+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_path": "assets/news-images/dfdb3ad5ba3703b53581.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "hi-b100a5d995",
+      "lang": "hi",
+      "slug": "b100a5d995",
+      "url": "hi/posts/b100a5d995.html",
+      "title": "छत्तीसगढ़ विधानसभा में तोड़फोड़, लोकतंत्र पर भारी पड़ता भीड़तंत्र",
+      "summary": "छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों के सुरक्षा घेरा तोड़कर परिसर में घुसने और तोड़फोड़ करने से संवैधानिक संस्थाओं की सुरक्षा पर सवाल उठे हैं. यह घटना विरोध के अधिकार, कानून के पालन तथा…",
+      "source_summary": "छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों के सुरक्षा घेरा तोड़कर परिसर में घुसने और तोड़फोड़ करने से संवैधानिक संस्थाओं की सुरक्षा पर सवाल उठे हैं. यह घटना विरोध के अधिकार, कानून के पालन तथा सरकार – प्रशासन की जवाबदेही पर गंभीर बहस छेड़ती है.\n\nAaj Tak: छत्तीसगढ़ विधानसभा में मंगलवार को जो हुआ, वह भारतीय लोकतंत्र और उसकी संवैधानिक संस्थाओं की सुरक्षा को लेकर गंभीर चिंता पैदा करता है. यह घटना केवल एक विधानसभा परिसर में हुई तोड़फोड़ या सुरक्षा व्यवस्था की विफलता का मामला नहीं है, बल्कि उस खतरनाक प्रवृत्ति...",
+      "article_body": "Aaj Tak: “छत्तीसगढ़ विधानसभा में मंगलवार को जो हुआ, वह भारतीय लोकतंत्र और उसकी संवैधानिक संस्थाओं की सुरक्षा को लेकर गंभीर चिंता पैदा करता है.”\n\nAaj Tak (additional detail): “यह घटना केवल एक विधानसभा परिसर में हुई तोड़फोड़ या सुरक्षा व्यवस्था की विफलता का मामला नहीं है, बल्कि उस खतरनाक प्रवृत्ति का संकेत है जिसमें अपनी मांगों को मनवाने...”\n\nAaj Tak (additional detail): “लोकतंत्र में विरोध का अधिकार है, आंदोलन का अधिकार है, सरकार से जवाब मांगने का अधिकार है, लेकिन इन अधिकारों का अर्थ यह कतई नहीं हो सकता कि भीड़ किसी...”",
+      "category": "india",
+      "published_at": "2026-12-16T01:17:06+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 90.12,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "IN": [
+          "AajTak",
+          "ThePrint Hindi",
+          "Aaj Tak"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "छत्तीसगढ़ विधानसभा में तोड़फोड़, लोकतंत्र पर भारी पड़ता भीड़तंत्र",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaUZKU1JDRGJFMEtRZnhoaHNOaTAtaXFnbnM4bzNoQ0RXSGVfQldjYnBsdjk3NVBDWjFrZ3Nla25qc3FuWlNpeTBpNzlyZjJjRTRTdGwtdzlaakJyVmFmOEptSUdra2pxR05GVnlidnM3cEsteXUzaWFNangyVWtpRk5fM2ljUkh0QmIyZkZiNXBhVEVsOXNWZkdaamdjNjRZM0RlSW9sRGxicmdxSG56TGtuaHpHd0NKSnExSFUyMlY5OUQ5QjlBcDBta21vUDRBRTduTGszeXBjWFM3MFFhUl9MM3NFX0HSAewBQVVfeXFMUDlROFpKYk00cHdmRXF2amU0RWhTLURqclBUNmtpUGRCV0tZZnR4VTFjVWY5M2NjWkNsSmFhLXJQa0MtRjR2MXdlVkJoYlVDZVNqN2dDem43bVdxT1UtMVNtY2gyRWVNYWhQNGtDV0RBcGZXMDZYMGh4NXRjX3Z2UUhHMXRKM2RSdzVTMGxqaDhFX21hRUs2cTFDbmVGQXFYRmlIcld3ZHdwWWlzdXhyZWhyMzBxVk5MZHRac044UEU5dmlnajc5ejltcmF2X2FWbjdxWnNxMTFZTWprdU5GbWZmVDJMUnZNcG9ldGs?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-16T01:17:06+00:00"
+        },
+        {
+          "title": "जब धन्ना सेठों की तिजोरी में आदिवासियों के ‘जल, जंगल, ज़मीन’ के अधिकारों को तालाबंद कर दिया जाएगा तो न्याय की उम्मीद खोया हुआ आदिवासी क्या करेगा। छत्तीसगढ़ की वो भाजपा सरकार इस विप्",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JdldWdUJWV1NxU3dKbXpqYzJMbzhBbVFOVnYwdlA4TzROSk53SG9tWG5Ha2FpZmppcWNpdWxmeE9OMlpjWjhmdWVoTjNMRldkSXplbFZXS2c5XzRSZG9rQnNJUGI?oc=5",
+          "publisher": "X"
+        },
+        {
+          "title": "‘दिमागी नक्सलियों’ के मंसूबे कभी कामयाब नहीं होंगे – छत्तीसगढ़ के मुख्यमंत्री साय",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY0tkaUlaMkRJU3Zwdmh4cE1JWnBzUVhtbHZzX3pBMmVGdlVFbDJpenhScW8xNXNMNElvM2U4NXhoZ2hKejBqYVdfU0JXc1d6VE1WU2ZLNXplMzcxRWhaN1Z0UVVVSWJCSWVhdy1ZRnZwTDZUb1RKOWZ3dUhTbEZWejRaQ3RiUVJlZlgycnZublVXd21QVDVYZFNJaDZ3V1o5dWpIemtpY28zcEpsRlAwdVh6QUp6ellkcHBQcHVjWGQzUdIBxwFBVV95cUxPZVZYQVhHQU1kVkpvMWowSHZQWUpBbUEyMC1QT0x2WktNUEk0RmJMTTRKWjNOOVpiR1NfcmJlYTNjYnE2Q0NHeDZzWVlZYmhMYXBmVW5NRmtYdUZ6UFVnZHdGWlNvcHdYQjNNcmZHQ2FqUXhTczhYaFpCU3NYQ3VoRmt6RHZsQk9aWFVSVmwtR0RQd3k2bVJzbDlaZnBVY3hNMFhvUUQzZGhxc0ZDN0loZm9TSFZJQ0k0WjZ3dWlsU2xEbEZHVGpR?oc=5",
+          "publisher": "ThePrint Hindi"
+        },
+        {
+          "title": "आदिवासी आंदोलन ने खोली व्यवस्था की पोल, खुफिया इनपुट के बावजूद क्यों बेकाबू हुए हालात",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLWhNX3g1TUhjdGxTR2RlSHc0UVQ2SXBiWlNCTVFuYTRKT21ER1Q5TTJZS3FteHBUMGUyakZ3NkI2dXBFUzRvdlFHaXdUeGZoVTM1cGtUelZPWWpVemo0Sl9IN3BfTzN4WTBQRnBEWU9TQWxqYWdXNnJyY2FSSU51azhZWmpVbnpHcVc0UjBQbDdzUVhFdFFVUG1WU09PVzdMS2VGcDVrcUtiMDhUWldONV9TVnRWMm5ya3ZZdktTZlJoOG1WSER5RlF2Q20yb1BZOHFucVBUaFFlYURiaE82X0VEUmFaQ1pyaW5WNHJOV18?oc=5",
+          "publisher": "Nai Dunia"
+        },
+        {
+          "title": "छत्तीसगढ़ विधानसभा में तोड़फोड़, लोकतंत्र पर भारी पड़ता भीड़तंत्र",
+          "url": "https://www.aajtak.in/opinion-analysis-/story/chhattisgarh-assembly-violence-protesters-breach-security-damage-property-ntc-dhrj-dskc-2722748-2026-12-16",
+          "publisher": "Aaj Tak",
+          "feed_timestamp": "2026-12-16T01:17:06+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_path": "assets/news-images/81a916e572ea39bfe1ff.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "en-eada225bb8",
+      "lang": "en",
+      "slug": "how-simi-garewals-chatshow-changed-celebrity-interviews-in-i-eada225bb8",
+      "url": "en/posts/how-simi-garewals-chatshow-changed-celebrity-interviews-in-i-eada225bb8.html",
+      "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
+      "summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t• Simi Garewal asked questions most…",
+      "source_summary": "Long before social media gave fans access to celebrities’ lives, Garewal asked the biggest stars, from Rekha to Ratan Tata, questions that most wouldn’t• Simi Garewal asked questions most interviewers would hesitate to put to India’s biggest names. On Rendezvous with Simi Garewal, which first aired in 1997, the intimate conversations with her celebrity guests, along with the show’s all-white set and Garewal’s signature white ensembles, led news outlets to dub her India’s Oprah Winfrey.It is hard to overstate the show’s cultural impact in the pre-Instagram era, when television offered one of the few windows into the lives of celebrities. For a generation of viewers, Rendezvous became part of how they saw and understood the stars they admired. The very nature of the celebrity interview has changed fundamentally since Rendezvous was on air. If the show’s premise was about getting to know the real person behind the headlines, today’s celebrity sit-downs seem increasingly like clickbait.",
+      "article_body": "",
+      "category": "entertainment",
+      "published_at": "2026-12-15T10:24:00+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 82.85,
+      "market": "IN",
+      "feed_country": "",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "IN": [
+          "NDTV"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbENySUx2bUZxWWljb3N4VlFtTUJYbi1BcEMxSTh1eEItQW02M1J4dXRXa0xtY044bHhJZWdrU2g0dTMzSVBvZWZ1eEJpa3QxT2FNTUdOT2pmaUFsY0FKQTd2N2NGd1RjNzdndW51bEpxT2lOZG9BZU5YT09oSzAtX2YtU1dIQk5iV1dncEJLMTlLSTV5YzVzOHgzeDBObnozVWRFWG5IclRQbTlIU0Vz?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-15T10:24:00+00:00"
+        },
+        {
+          "title": "'Should I Go As Silently As I Lived?' Simi Garewal On Why She Wrote Her Autobiography",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNenRTZ0RhMkgxb21CY1JuMUNVU1hYUnljWmdNajR6M2t5N3RIbF91WjQwaUFzbGdqeUNDRmVtX0FmbDljQkNJSklsNG9Mak8xOG1HRS05Z2tuTTlOUm9fNkEzMFpvOXR6WklXbkdMQkhucm03clNjZV9XRncwcEl4aVBrd3VjSTAxREZZcmJvTVltQ1E3YTNnYWF6RFBLV1NGRGhFSXhrakNKWDBoMkZPbUtSOF9WOFEzUkFyOTZUbUVoTHZh0gHMAUFVX3lxTE1NMmtNMmZ4cHByS2JBelNibHItV2RrZWFlT0hRbm4tT0VJUlNHdkVjQTFGUkxTcEwxVWFiUjdMclBFdWI4RW9OTW80cm5FQjgwZVU5YnUxS2hWVFJ4MVhJbVc4aXlvU1dJNDYwWjkxU1B6UUJOUlJIaVdzU2tMTnZ0MGJEQzNCUzFsai01T0sxZF83ZG1RUjAydC1yZ2dhTVhNZ0trSGQ4MWg4bXBsMjZuY3NKQnc0OE5rN0dPNXNJcEhVc2lfNnRLcGxocg?oc=5",
+          "publisher": "NDTV"
+        },
+        {
+          "title": "Simi Garewal Breaks a Lifetime of Silence: Diaries She Kept Since Age 11 Become Her Autobiography 'Of Tales Untold'",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdlN4X3B1cmNZSkxNcDZKclJna1k2T2dZWEdZcHBaT0E0VVFCWUprN2tncTZ6X19RYUFSZmNJZ1gxMzNLcHIzeFVmTFhDdHN0Nl9Ud1BpOHNEZks4eEE3Q2NmaW01YkdpQXQ2QldaaTY4U1RQa3VTcVQxOWNHYVBkeHREOEF3MDlRT0ZsMno4eUZ4VTNhZ1JCVUJvMTRURC1xSTRvODJFOWUtSjdmN2xWMWlON0VMYTdSMTVBT0JZV1NDVDl1QkVPWDBOTjFNVlljc3JFcnMxNWhZb3JYYmhiVktNV015VXhjaVhoTTBBUkFJaXpCNnp2RVBXY1hybE5fc3BkNUxPYk1XMG8?oc=5",
+          "publisher": "Gujarat Samachar"
+        },
+        {
+          "title": "Simi Garewal Releases Autobiography ‘Of Tales Untold,’ Shares First Glimpse",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWtZMVd4NEg5b0ZxcFQ2N3lNejZLMlZrdzc0bnhGVVRsSTlSM0VxMXRFcDgyQkhCcERUbEJRVWJyY2lZamp4cXJYQUJhRHRYSjNZdDFiYVBTVXAyWkhQaVB6UU83WEdTWW9VNjZFUHRCMi1ES3Y2ZVBmd2t3SXhNUXFPWmdVMkNMRDFqNUZKOEE1RzNzN0V6NW5zT2hSeTg?oc=5",
+          "publisher": "Variety India"
+        },
+        {
+          "title": "Inside ‘Rendezvous with Simi Garewal' and its candid interviews",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zbUp1M1J4SG45SEszZUJQb3BvWkxDRl9lMzM4VFpONjhaTmtLS3ZQaEQ4OG91cXQ2TjkwVzFnSFVLWlgyeGRvUEUzZENfMnZJTEhoVVE2eEw?oc=5",
+          "publisher": "bdnews24.com"
+        },
+        {
+          "title": "How Simi Garewal’s chatshow changed celebrity interviews in India",
+          "url": "https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-15T07:30:14+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00"
+    },
+    {
+      "id": "hi-2064f86f03",
+      "lang": "hi",
+      "slug": "5-2-2064f86f03",
+      "url": "hi/posts/5-2-2064f86f03.html",
+      "title": "देश में वैक्सीन की क्वालिटी पर बड़ा सवाल, रेबीज के 5 और बच्चों के 2 टीके जांच में फेल",
+      "summary": "हिमाचल प्रदेश के कसौली स्थित सेंट्रल ड्रग्स लैबोरेटरी की जांच में सात वैक्सीन सैंपल गुणवत्ता मानकों पर खरे नहीं उतरे. इनमें पांच रेबीज वैक्सीन और दो बच्चों के टीकाकरण में इस्तेमाल होने वाली वैक्सीन…",
+      "source_summary": "हिमाचल प्रदेश के कसौली स्थित सेंट्रल ड्रग्स लैबोरेटरी की जांच में सात वैक्सीन सैंपल गुणवत्ता मानकों पर खरे नहीं उतरे. इनमें पांच रेबीज वैक्सीन और दो बच्चों के टीकाकरण में इस्तेमाल होने वाली वैक्सीन शामिल हैं.\n\nAaj Tak: खास बात यह है कि गुणवत्ता में कमी के मामले सिर्फ एक तरह की वैक्सीन तक सीमित नहीं हैं. रेबीज जैसी जानलेवा बीमारी से बचाने वाली वैक्सीन के साथ बच्चों के नियमित टीकाकरण में इस्तेमाल होने वाली वैक्सीन के सैंपल भी जांच में फेल हुए...",
+      "article_body": "Aaj Tak: “खास बात यह है कि गुणवत्ता में कमी के मामले सिर्फ एक तरह की वैक्सीन तक सीमित नहीं हैं.”\n\nAaj Tak (additional detail): “रेबीज जैसी जानलेवा बीमारी से बचाने वाली वैक्सीन के साथ बच्चों के नियमित टीकाकरण में इस्तेमाल होने वाली वैक्सीन के सैंपल भी जांच में फेल हुए हैं.”\n\nAaj Tak (additional detail): “ऐसे में वैक्सीन की गुणवत्ता जांच के साथ – साथ उनके भंडारण और सप्लाई पर निगरानी को लेकर भी सवाल उठ रहे हैं.”",
+      "category": "health",
+      "published_at": "2026-12-15T12:14:36+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 82.88,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "IN": [
+          "AajTak",
+          "Amar Ujala",
+          "Aaj Tak"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "देश में वैक्सीन की क्वालिटी पर बड़ा सवाल, रेबीज के 5 और बच्चों के 2 टीके जांच में फेल",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdGZvT1k4Q1hORDY0OFBzbHMxUVBkMWxKYzVUU1dTb3V6ZnlWdkM5VEM3eF9heWoxQl9IRjZPNVZiaGVwUW8wa1pKT2JGUnF6YUhXNjBLQXJPNF9TVWpMMTVrMlJUdWZuRkEtY00yT0tQcWFyZE9lMEpUcU13ajEzemNuTU12OW1pZzBUMWwtRWVNU01JS2VSLTRHVUFZYWltQUFJZzdmeEJ6cGZUQ3RjZy1sdUo1WW0ya20wVE4zWUxHREpMa2h4dW50RkowWnFRdFNqdVNaaUwwU29namlGZTlaRi0tT2dFS3k0cFJUQVFqd9IB9wFBVV95cUxQVlB4WDFrWUU0Sm9zSXhJaXRVRkZZQ0l0amluZUJoWG1vNmFJSWw0dWlWRXNUTVl3bnNkMC1ibU0zVlhXbkF5cXE1R2xyX3hTRFYzLVdTc3Y5U0w4SmNuRjZPU2R0Y1czcU8tUVhXZzNsVlA5LXp6VDFKRVVYSGFqcDlOWWRtczFtM3NFOVFBSEwxWGNhM3V2R2NiZTl2S2JlT1BORFZsUXBJYjRoTkl3RWdTWWxDcXFzVGV6Yml1MHFPSzctOVpUWjR4Ul92ai1kdF9uYWZOQThLbW0xREtTR0VHZmF1Z3pITGNabzBTYjdaMjE5NTc4?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-15T12:14:36+00:00"
+        },
+        {
+          "title": "हिमाचल में रैबीज समेत सात वैक्सीन सैंपल फेल",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVJfREpCVkhudFpvclcxY2V3VXI1NlA1N3hDblo5ZVJBZmZpT0NGRGd4WDFJTklGSS1yYndPTXNiYUtiZlh1cVVMLU1PSzdwT3V2N1JHRFItQXluNW1sVVZLUDRYRDlCZFphaDhQT09UbE5SZE41cHppdUtfNFV1eTNicUNvOGpLMkVaRzhyaDdHSmM?oc=5",
+          "publisher": "jeevanutsahnews.in"
+        },
+        {
+          "title": "हिमाचल: रैबीज वैक्सीन के पांच सैंपल फेल, बच्चों के तीन टीकों में भी खामियां, सीडीएल कसौली में हुआ खुलासा",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUnNNVXh0Mkk2U0V6RHBCRGNsM051X21rb0h1U0xyT1BJLW5oUjVqZVRCb1A5U2twX20yQWQwQnp5bnlWVFFKMi1qQmR3dkZ0OG5ZLUhqdExkemJVX0tlQktMLUFYcWZHYTlXYVJnZDcxZ2JaUjZaZW1iRnVDNkxYemJSejAtTlg5Smg5ampWTEdpZGQ4NDlGRTNIQld0Zmw1OFluY3FpdTRsSS1ZeHQwbENqY2RvT2hzOHlfeGUxWlRpd2xYMHNFRXRycWVjYUZ4dVR30gHYAUFVX3lxTE0tbnNWYzlzYUhIT3Y2V0E1cnFjS1FqQTJhLWhjTU0ycGtRQkVPRkNTcGljc0NZX2lJNWlkWDdaT2JyVzFxNHM0S2JTbEdWN0dQejktU1h0aUZJaFkzZTBWUFRrSjYtMWJqYThLWmtjZHkzdUJBU2xWeW5KdTdGUEVBZ0J6MGhoNjRkSWxxT3dwRmNpbmthSGtQOE8zOWFSMExZWTF0YlVlSm9Pd2w0d0psckVuSmJON25vQWZSMENaM1p3dWFOVGh0SHg0SVN1SThBZ2VQVE9vUA?oc=5",
+          "publisher": "Amar Ujala"
+        },
+        {
+          "title": "वैक्सीन की क्वालिटी पर सवाल, रेबीज के 5 और बच्चों के 2 टीके जांच में फेल",
+          "url": "https://www.aajtak.in/india/himachal-pradesh/story/vaccine-quality-failure-seven-samples-fail-himachal-central-drugs-laboratory-ntc-acwi-rptc-2722518-2026-12-15",
+          "publisher": "Aaj Tak",
+          "feed_timestamp": "2026-12-15T12:14:36+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_path": "assets/news-images/77196a80de95dd03240e.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "hi-da1a042a27",
+      "lang": "hi",
+      "slug": "27-3-18-da1a042a27",
+      "url": "hi/posts/27-3-18-da1a042a27.html",
+      "title": "खबर हटके-27 साल से बस स्टॉप पर प्रेमिका का इंतजार: 3 साल के बच्चे की पेंटिंग ₹18 लाख में बिकी; जर्मनी में र...",
+      "summary": "जर्मनी में लोगों ने राक्षसों की वेशभूषा में परेड निकाली। किसी के सिर पर सींग थे, तो किसी के चेहरे पर खौफनाक मुखौटा। वहीं, तुर्किये में एक शख्स 27 साल से बस स्टॉप पर अपनी प्रेमिका का इंतजार कर रहा है।…",
+      "source_summary": "जर्मनी में लोगों ने राक्षसों की वेशभूषा में परेड निकाली। किसी के सिर पर सींग थे, तो किसी के चेहरे पर खौफनाक मुखौटा। वहीं, तुर्किये में एक शख्स 27 साल से बस स्टॉप पर अपनी प्रेमिका का इंतजार कर रहा है। उधर, स्पेन में 3 साल के बच्चे की पेंटिंग्स करीब ₹18 लाख में बिकीं। बिहार में एक कंपनी ने अपने 35 स्टाफ को कारें गिफ्ट कीं। वहीं, ब्रिटेन में 120 लोगों ने एक फर्नीचर स्टोर के अंदर 42 किलोमीटर की मैराथन दौड़ी। आज खबर हटके में जानेंगे ऐसी ही 5 रोचक खबरें... तो ये थी आज की रोचक खबरें, कल फिर मिलेंगे कुछ और दिलचस्प और हटकर खबरों के…",
+      "article_body": "Dainik Bhaskar: “जर्मनी में लोगों ने राक्षसों की वेशभूषा में परेड निकाली।”\n\nDainik Bhaskar (additional detail): “किसी के सिर पर सींग थे, तो किसी के चेहरे पर खौफनाक मुखौटा।”\n\nDainik Bhaskar (additional detail): “वहीं, तुर्किये में एक शख्स 27 साल से बस स्टॉप पर अपनी प्रेमिका का इंतजार कर रहा है।”",
+      "category": "world",
+      "published_at": "2026-12-16T01:21:18+00:00",
+      "generated_at": "2026-12-16T06:27:57.675828+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 80.16,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "DE",
+      "event_countries": [
+        "DE"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar",
+          "AajTak",
+          "News18 Hindi"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "खबर हटके-27 साल से बस स्टॉप पर प्रेमिका का इंतजार: 3 साल के बच्चे की पेंटिंग ₹18 लाख में बिकी; जर्मनी में र...",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNS3lhVVBrRE9HaktqaU8yc0lTMWhaelR2MGVhOUFJM3cwVVZHNlFpajdweUUtekhHRF92dHNuOGFhc0hMNzVUWldWWENNR1hpSEgwdDl3TndscHhVVGFvU1NyaWhBNC0yVlU5eUJfRWd3TzNBWk0ta3dWZW9XR190WllYOGl6TFJ0TjktZ1pacGd1UUhqSDBUTE1iYTlNcTQzZk5SVkhRdG9YZWpDOFdvNWJBR2RyWUQ5Qm9lOURVQUdVTGt4YXJVNnZVUFVLcm5QVk9QRVNvMElzRFZlSVFCSDRnQ2tFNlVSQ3d5LUVuV1hEUWfSAfgBQVVfeXFMTjh3NGhOQldVQTd0RFM3TEx5Rm1aWG50V1RDVGZ5V01scEZaeEk3SktBMjJLeGJHOUs5bmZ2d3VUeEc4bUVrUWdrV0luN01uQ2xxNFNFSlhoNVdzV1FkMjJ4dUJHLUk3X2VRcVZSekVtbnh2dElFSk1xX2gwVkNpM0laV2w5cVY0RDhmNndPVnUyUzIxVVJnRXNEbmNldGV4TUh6R0J0dnp1a2VvOXhuUDlLWnBvZGFpRklGLTNUUi13MGVIUzdIUUp4NFJqOW5VZFZteHlHd0FZMGRDc3o4LXhwS2lMRGZndU5WcWlxR09hTGZsR2FxRjA?oc=5",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-16T01:21:18+00:00"
+        },
+        {
+          "title": "27 साल से उसी जगह बैठा है ये शख्स... एक दिन टैक्सी में गई थी वो, फिर नहीं लौटी",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN0Zxend0Ymo1bHpXcXQ4ZnpkX1BDLWwtcWNkWWRpWHRWMU9LNmIxUEFkV2xieVhGTm81RnNkaWU3ajhxRXFXS2xjdkVXbmowSkhKekRRbFFRWWhiQm5EWXhvcXdTSWV5WElxS1Rrb05GUVQ5aXRBT19qS0ViWEZLUTI4NWV4aTIzSFVMOHV1eDJTYkNBa1RTT0JmOW0zWjFtelQyZDFhRG5LYXRPT1J6R29vQVA1dUQwd1HSAb8BQVVfeXFMT3NxVmdWMlpiMHRjS0tSMTV0ZjVSNHdySGVoUXpyd2pMYkxoS3d5MXJnY2p4THM2MUJ4cTd6dmtZQ2RDQi0tS0hibnRPWDB3LVNCSzgxTXU4aWY2YWZvNm1GWUg3WmtpcDdMWXE5bHZ0WTY4VlcwVmFlaFRVajZDZkt1dzV0SGdOaDRZUU5VcFNYZnVqOUtsVmwzdjBzbWExeV9fSmVxM1JuU2Q3eXh6eWFVVXVxbEdSQ3Z0NnA3UWM?oc=5",
+          "publisher": "AajTak"
+        },
+        {
+          "title": "27 साल से बस स्टॉप पर प्रेमिका की राह देख रहा शख्स, गर्मी हो या ठंड नहीं तोड़ पाई हौसला, आज भी लौटने का इंतजार!",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDdrWlBsZmRXVXhqTDBDNWlPVThCRlpETDFZNGc0ODhLZ3BlNkVCcmhKbHRzSDM1WnVNVmJSbmZ3T0R5SjhCWUY3N3BIOUZveGRKRHhTSTRobDFYMEtNeFRHZmZqOWZEUGJhcThOdFVTN3lTNjJXZTFLbGlRc2tIeGRLWlVLblBmX0psdzBuQnljNGNyQVBpeUVQWVZqYkZBc0xTVFN3QTRhUjdySC1NVG1IQ21ta0ZYVXY4QUlVNHQ2djh6MkxfZlJCSDFFSTFWMk54eA?oc=5",
+          "publisher": "News18 Hindi"
+        },
+        {
+          "title": "खबर हटके-27 साल से बस स्टॉप पर प्रेमिका का इंतजार:3 साल के बच्चे की पेंटिंग ₹18 लाख में बिकी; जर्मनी में राक्षसों की परेड",
+          "url": "https://www.bhaskar.com/national/news/khabar-hatke-khabar-hatke-germany-krampus-demons-parade-man-waits-for-love-child-artist-paintings-viral-news-139987487.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-14T23:35:00+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-16T06:29:11.779654+00:00",
+      "image_path": "assets/news-images/496f058c359ee1ace5a7.svg",
+      "image_kind": "generated-fallback"
     }
   ]
 }
