@@ -65,9 +65,12 @@
         link.href = href;
         link.rel = "sponsored nofollow noopener";
         link.target = "_blank";
+        const linkDisclosure = document.createElement("span");
+        linkDisclosure.className = "affiliate-link-disclosure";
+        linkDisclosure.textContent = "(paid link)";
         link.textContent = "View offer";
         link.addEventListener("click", function () { trackClick(product); });
-        card.appendChild(link);
+        card.append(linkDisclosure, link);
       }
       list.appendChild(card);
     });

@@ -1,10 +1,12 @@
 # TrendPulse Multi-Category Affiliate Foundation
 
 ## Current status
-This is a foundation/preview only. The catalogue and programme registry are intentionally empty.
-No affiliate account is connected, no merchant link is live, and no automatic publishing is enabled.
-Do not add merchant links until the publisher account is approved, the destination is verified,
-the applicable programme terms are checked, and the disclosure is visible.
+The affiliate catalogue is still a preview and contains no live product offers. Amazon Associates India
+has been registered with Associate ID `trendpulseind-21`; Associates Central access is available, but
+Amazon says the application will be reviewed after qualified referred sales. The programme is therefore
+recorded as `pending_review`, not approved, and Amazon product links remain disabled. No automatic
+publishing is enabled. Do not publish Amazon Special Links until Amazon accepts the account, each link
+is generated in Associates Central, the destination is verified, and the applicable terms are checked.
 
 ## Supported categories
 - Technology and gadgets
