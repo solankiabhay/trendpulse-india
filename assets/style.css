@@ -1464,7 +1464,7 @@ article > nav[aria-label="breadcrumb"] { margin-bottom: .6rem; color: var(--mute
 .radar-eyebrow { margin:0 0 .35rem; color:#e56f20; font-size:.7rem; font-weight:850; letter-spacing:.13em; }
 .radar-heading h2 { margin:0 0 .35rem; color:#102b4d; font-size:clamp(1.45rem,2.4vw,1.9rem); letter-spacing:-.035em; }
 .radar-heading > div > p:last-child { margin:0; max-width:62ch; color:#5c6f86; line-height:1.55; font-size:.9rem; }
-.radar-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.85rem; }
+.radar-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:.85rem; }
 .radar-card { position:relative; min-width:0; display:flex; flex-direction:column; padding:1.05rem; border:1px solid #e0e8f2; border-radius:.95rem; background:#fff; box-shadow:0 5px 18px rgba(12,35,64,.045); }
 .radar-index { color:#9aabc0; font-size:.72rem; font-weight:850; letter-spacing:.08em; }
 .radar-kicker { margin:.65rem 0 .3rem; color:#1769c9; font-size:.67rem; font-weight:850; letter-spacing:.08em; }
