@@ -11,6 +11,8 @@
   const list = root.querySelector("[data-product-list]");
   const status = root.querySelector("[data-catalog-status]");
   const filters = Array.from(root.querySelectorAll("[data-category-filter]"));
+  const searchInput = root.querySelector("[data-product-search]");
+  let searchQuery = "";
   let activeCategory = "all";
   let products = [];
   const compareBar = root.querySelector("[data-compare-bar]");
@@ -95,14 +97,19 @@
 
   function render() {
     const visible = products.filter(function (product) {
-      return activeCategory === "all" || product.category === activeCategory;
+      const categoryMatches = activeCategory === "all" || product.category === activeCategory;
+      const searchable = [product.name, product.summary, product.category, product.merchant]
+        .concat(Object.values(product.comparison || {})).join(" ").toLocaleLowerCase();
+      return categoryMatches && (!searchQuery || searchable.includes(searchQuery));
     });
     list.replaceChildren();
 
     if (!visible.length) {
       const empty = document.createElement("p");
       empty.className = "affiliate-empty";
-      empty.textContent = "Products are being independently researched and verified. No offers are live yet.";
+      empty.textContent = searchQuery
+        ? "No products match “" + searchQuery + "”. Try another product name or specification."
+        : "Products are being independently researched and verified. No offers are live yet.";
       list.appendChild(empty);
       return;
     }
@@ -153,6 +160,13 @@
         card.append(linkDisclosure, link);
       }
       list.appendChild(card);
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener("input", function () {
+      searchQuery = searchInput.value.trim().toLocaleLowerCase();
+      render();
     });
   }
 
