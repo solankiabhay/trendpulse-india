@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "catalog_status": "not_live",
+  "last_reviewed": null,
+  "currency": "INR",
+  "categories": [
+    {"id":"technology","label":"Technology & Gadgets"},
+    {"id":"software","label":"Software & AI Tools"},
+    {"id":"finance","label":"Finance & Business Tools"},
+    {"id":"home","label":"Home & Appliances"},
+    {"id":"education","label":"Education & Career"},
+    {"id":"travel","label":"Travel & Lifestyle"}
+  ],
+  "products": []
+}
