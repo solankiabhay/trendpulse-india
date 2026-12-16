@@ -13,6 +13,14 @@
   const filters = Array.from(root.querySelectorAll("[data-category-filter]"));
   let activeCategory = "all";
   let products = [];
+  const compareBar = root.querySelector("[data-compare-bar]");
+  const compareCount = root.querySelector("[data-compare-count]");
+  const compareOpen = root.querySelector("[data-compare-open]");
+  const compareClear = root.querySelector("[data-compare-clear]");
+  const comparison = root.querySelector("[data-comparison]");
+  const comparisonTable = root.querySelector("[data-comparison-table]");
+  const selected = new Set();
+  const compareFields = [["processor","Processor"],["memory","Memory"],["storage","Storage"],["display","Display"]];
 
   function safeHttpsUrl(value) {
     try {
@@ -31,6 +39,58 @@
       affiliate_category: product.category,
       affiliate_merchant: product.merchant
     });
+  }
+
+
+  function updateCompareControls() {
+    compareBar.hidden = selected.size === 0;
+    compareCount.textContent = selected.size + " of 3 products selected";
+    compareOpen.disabled = selected.size < 2;
+  }
+
+  function renderComparison() {
+    const chosen = products.filter(function (p) { return selected.has(p.id); });
+    if (chosen.length < 2) {
+      comparison.hidden = true;
+      comparisonTable.replaceChildren();
+      return;
+    }
+    const table = document.createElement("table");
+    const caption = document.createElement("caption");
+    caption.textContent = "Compare " + chosen.length + " selected laptops";
+    table.appendChild(caption);
+    const head = document.createElement("thead");
+    const header = document.createElement("tr");
+    const first = document.createElement("th");
+    first.scope = "col";
+    first.textContent = "Specification";
+    header.appendChild(first);
+    chosen.forEach(function (p) {
+      const th = document.createElement("th");
+      th.scope = "col";
+      th.textContent = p.name;
+      header.appendChild(th);
+    });
+    head.appendChild(header);
+    table.appendChild(head);
+    const body = document.createElement("tbody");
+    compareFields.forEach(function (field) {
+      const row = document.createElement("tr");
+      const label = document.createElement("th");
+      label.scope = "row";
+      label.textContent = field[1];
+      row.appendChild(label);
+      chosen.forEach(function (p) {
+        const cell = document.createElement("td");
+        const value = p.comparison && p.comparison[field[0]];
+        cell.textContent = typeof value === "string" && value.trim() ? value : "Not verified";
+        row.appendChild(cell);
+      });
+      body.appendChild(row);
+    });
+    table.appendChild(body);
+    comparisonTable.replaceChildren(table);
+    comparison.hidden = false;
   }
 
   function render() {
@@ -59,6 +119,26 @@
       meta.textContent = product.merchant + " · " + (product.status || "Preview only");
       card.append(title, detail, meta);
 
+      const compareLabel = document.createElement("label");
+      compareLabel.className = "affiliate-compare-toggle";
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.checked = selected.has(product.id);
+      checkbox.setAttribute("aria-label", "Compare " + product.name);
+      checkbox.addEventListener("change", function () {
+        if (checkbox.checked && selected.size >= 3) {
+          checkbox.checked = false;
+          compareCount.textContent = "Choose up to 3 products at a time.";
+          return;
+        }
+        if (checkbox.checked) selected.add(product.id);
+        else selected.delete(product.id);
+        updateCompareControls();
+        renderComparison();
+      });
+      compareLabel.append(checkbox, document.createTextNode("Select to compare"));
+      card.appendChild(compareLabel);
+
       const href = product.approved === true ? safeHttpsUrl(product.affiliate_url) : null;
       if (href) {
         const link = document.createElement("a");
@@ -83,7 +163,19 @@
         item.setAttribute("aria-pressed", String(item === button));
       });
       render();
+      updateCompareControls();
     });
+  });
+
+  compareOpen.addEventListener("click", function () {
+    renderComparison();
+    comparison.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  compareClear.addEventListener("click", function () {
+    selected.clear();
+    updateCompareControls();
+    render();
+    renderComparison();
   });
 
   fetch("../../affiliate/products.json", { cache: "no-store" })
