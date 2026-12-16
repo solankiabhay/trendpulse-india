@@ -4,50 +4,44 @@
   "last_reviewed": null,
   "currency": "INR",
   "categories": [
-    {
-      "id": "technology",
-      "label": "Technology & Gadgets"
-    },
-    {
-      "id": "software",
-      "label": "Software & AI Tools"
-    },
-    {
-      "id": "finance",
-      "label": "Finance & Business Tools"
-    },
-    {
-      "id": "home",
-      "label": "Home & Appliances"
-    },
-    {
-      "id": "education",
-      "label": "Education & Career"
-    },
-    {
-      "id": "travel",
-      "label": "Travel & Lifestyle"
-    }
+    {"id": "technology", "label": "Technology & Gadgets"},
+    {"id": "software", "label": "Software & AI Tools"},
+    {"id": "finance", "label": "Finance & Business Tools"},
+    {"id": "home", "label": "Home & Appliances"},
+    {"id": "education", "label": "Education & Career"},
+    {"id": "travel", "label": "Travel & Lifestyle"}
   ],
   "products": [
     {
       "id": "amazon-lenovo-b0h93gysmw",
-      "name": "Lenovo Laptop — Intel Core i5-13420H",
+      "name": "Lenovo Laptop — ASIN B0H93GYSMW",
       "merchant": "Amazon.in",
       "category": "technology",
-      "summary": "Product submitted for TrendPulse catalogue preview. Check the Amazon listing for current specifications, price and availability.",
+      "summary": "Preview candidate. Confirm the exact variant, specifications, price and availability on the Amazon listing before publication.",
       "asin": "B0H93GYSMW",
-      "status": "Preview only — Amazon account approval pending.",
+      "status": "Preview only — Amazon Associates account review pending.",
       "approved": false
     },
     {
       "id": "amazon-hp-b0fftlyryv",
-      "name": "HP Laptop — Model FD0640TU",
+      "name": "HP Laptop — FD0640TU",
       "merchant": "Amazon.in",
       "category": "technology",
-      "summary": "Product submitted for TrendPulse catalogue preview. Check the Amazon listing for current specifications, price and availability.",
+      "summary": "Preview candidate. Confirm the exact variant, specifications, price and availability on the Amazon listing before publication.",
       "asin": "B0FFTLRYRV",
-      "status": "Preview only — Amazon account approval pending.",
+      "status": "Preview only — Amazon Associates account review pending.",
+      "approved": false
+    },
+    {
+      "id": "amazon-acer-aspire-lite-b0fcxz85yx",
+      "name": "Acer Aspire Lite AL15-41 — Ryzen 7 7730U, 16GB RAM, 512GB SSD",
+      "merchant": "Amazon.in",
+      "category": "technology",
+      "summary": "Research-verified listing candidate: 15.6-inch Full HD display, Ryzen 7 7730U, 16GB RAM and 512GB SSD. Check the live listing for current price, seller, availability and exact variant before buying.",
+      "asin": "B0FCXZ85YX",
+      "source_url": "https://www.amazon.in/Aspire-7-7730U-Windows-Office-AL15-41/dp/B0FCXZ85YX",
+      "research_checked_at": "2026-12-16",
+      "status": "Preview only — no affiliate link; Amazon Associates account review pending.",
       "approved": false
     }
   ]
