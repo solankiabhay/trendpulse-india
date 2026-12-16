@@ -1,15 +1,54 @@
 {
   "schema_version": 1,
-  "catalog_status": "not_live",
+  "catalog_status": "preview",
   "last_reviewed": null,
   "currency": "INR",
   "categories": [
-    {"id":"technology","label":"Technology & Gadgets"},
-    {"id":"software","label":"Software & AI Tools"},
-    {"id":"finance","label":"Finance & Business Tools"},
-    {"id":"home","label":"Home & Appliances"},
-    {"id":"education","label":"Education & Career"},
-    {"id":"travel","label":"Travel & Lifestyle"}
+    {
+      "id": "technology",
+      "label": "Technology & Gadgets"
+    },
+    {
+      "id": "software",
+      "label": "Software & AI Tools"
+    },
+    {
+      "id": "finance",
+      "label": "Finance & Business Tools"
+    },
+    {
+      "id": "home",
+      "label": "Home & Appliances"
+    },
+    {
+      "id": "education",
+      "label": "Education & Career"
+    },
+    {
+      "id": "travel",
+      "label": "Travel & Lifestyle"
+    }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "amazon-lenovo-b0h93gysmw",
+      "name": "Lenovo Laptop — Intel Core i5-13420H",
+      "merchant": "Amazon.in",
+      "category": "technology",
+      "summary": "Product submitted for TrendPulse catalogue preview. Check the Amazon listing for current specifications, price and availability.",
+      "asin": "B0H93GYSMW",
+      "status": "Preview only — Amazon account approval pending.",
+      "approved": false
+    },
+    {
+      "id": "amazon-hp-b0fftlyryv",
+      "name": "HP Laptop — Model FD0640TU",
+      "merchant": "Amazon.in",
+      "category": "technology",
+      "summary": "Product submitted for TrendPulse catalogue preview. Check the Amazon listing for current specifications, price and availability.",
+      "asin": "B0FFTLRYRV",
+      "status": "Preview only — Amazon account approval pending.",
+      "approved": false
+    }
+  ]
 }

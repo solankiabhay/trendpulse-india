@@ -56,7 +56,7 @@
       detail.textContent = product.summary || "";
       const meta = document.createElement("p");
       meta.className = "affiliate-meta";
-      meta.textContent = product.merchant + " · Price checked: " + product.price_checked_at;
+      meta.textContent = product.merchant + " · " + (product.status || "Preview only");
       card.append(title, detail, meta);
 
       const href = product.approved === true ? safeHttpsUrl(product.affiliate_url) : null;
@@ -102,6 +102,8 @@
       });
       if (catalogue.catalog_status === "live" && products.length) {
         status.textContent = "Offers are listed with merchant and price-check details.";
+      } else if (products.length) {
+        status.textContent = "Product preview · " + products.length + " products submitted · affiliate offers are not live.";
       } else {
         status.textContent = "Affiliate catalogue preview — offers are not live yet.";
       }
