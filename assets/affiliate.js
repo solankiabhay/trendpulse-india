@@ -172,9 +172,7 @@
     if (!visible.length) {
       const empty = document.createElement("p");
       empty.className = "affiliate-empty";
-      empty.textContent = searchQuery
-        ? "No products match “" + searchQuery + "”. Try another product name or specification."
-        : "Products are being independently researched and verified. No offers are live yet.";
+      empty.textContent = "No products match the current search and filters. Try changing a filter or use Reset filters.";
       list.appendChild(empty);
       return;
     }
