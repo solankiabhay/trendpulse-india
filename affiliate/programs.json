@@ -1,14 +1,29 @@
 {
   "schema_version": 1,
-  "registry_status": "not_connected",
-  "programmes": [],
+  "registry_status": "pending_review",
+  "programmes": [
+    {
+      "id": "amazon_associates_india",
+      "name": "Amazon Associates India",
+      "marketplace": "amazon.in",
+      "associate_id": "trendpulseind-21",
+      "status": "pending_review",
+      "integration_type": "manual_verified",
+      "categories": ["technology", "software", "home", "education", "travel"],
+      "product_links_enabled": false,
+      "notes": [
+        "Publisher has Associates Central access; Amazon says the application will be reviewed after qualified referred sales.",
+        "Do not publish Amazon Special Links until the account is accepted and the specific product links are generated in Associates Central.",
+        "Never construct, guess, or append the Associate ID to arbitrary product URLs."
+      ]
+    }
+  ],
   "integration_types": [
     "affiliate_feed",
     "official_api",
     "manual_verified"
   ],
   "notes": [
-    "Add a programme only after publisher approval and terms review.",
     "Never store credentials, publisher secrets, PAN, bank details, or private account data here.",
     "Programme approval does not approve individual products or content."
   ]

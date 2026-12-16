@@ -4,12 +4,98 @@
   "last_reviewed": null,
   "currency": "INR",
   "categories": [
-    {"id":"technology","label":"Technology & Gadgets"},
-    {"id":"software","label":"Software & AI Tools"},
-    {"id":"finance","label":"Finance & Business Tools"},
-    {"id":"home","label":"Home & Appliances"},
-    {"id":"education","label":"Education & Career"},
-    {"id":"travel","label":"Travel & Lifestyle"}
+    {
+      "id": "technology",
+      "label": "Technology & Gadgets"
+    },
+    {
+      "id": "software",
+      "label": "Software & AI Tools"
+    },
+    {
+      "id": "finance",
+      "label": "Finance & Business Tools"
+    },
+    {
+      "id": "home",
+      "label": "Home & Appliances"
+    },
+    {
+      "id": "education",
+      "label": "Education & Career"
+    },
+    {
+      "id": "travel",
+      "label": "Travel & Lifestyle"
+    }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "amazon-lenovo-b0h93gysmw",
+      "name": "Lenovo V14 — Core i5-13420H, 8GB RAM, 1TB SSD",
+      "merchant": "Amazon.in",
+      "category": "technology",
+      "summary": "Listing research identifies a Lenovo V14 with 13th Gen Intel Core i5-13420H, 8GB RAM and 1TB SSD. Verify the exact configuration, display, seller, current price and availability on Amazon before publication.",
+      "asin": "B0H93GYSMW",
+      "status": "Preview only — Amazon Associates account review pending.",
+      "approved": false,
+      "comparison": {
+        "processor": "Intel Core i5-13420H",
+        "memory": "8GB",
+        "storage": "1TB SSD"
+      }
+    },
+    {
+      "id": "amazon-hp-b0fftlyryv",
+      "name": "HP 15 FD0640TU — Core 5 120U, 16GB RAM, 512GB SSD",
+      "merchant": "Amazon.in",
+      "category": "technology",
+      "summary": "Listing research identifies an Intel Core 5 120U, 16GB DDR4 RAM, 512GB SSD and 15.6-inch Full HD anti-glare display. Verify exact configuration, seller, current price and availability on Amazon before publication.",
+      "asin": "B0FFTLRYRV",
+      "status": "Preview only — Amazon Associates account review pending.",
+      "approved": false,
+      "comparison": {
+        "processor": "Intel Core 5 120U",
+        "memory": "16GB DDR4",
+        "storage": "512GB SSD",
+        "display": "15.6-inch Full HD anti-glare"
+      }
+    },
+    {
+      "id": "amazon-acer-aspire-lite-b0fcxz85yx",
+      "name": "Acer Aspire Lite AL15-41 — Ryzen 7 7730U, 16GB RAM, 512GB SSD",
+      "merchant": "Amazon.in",
+      "category": "technology",
+      "summary": "Research-verified listing candidate: 15.6-inch Full HD display, Ryzen 7 7730U, 16GB RAM and 512GB SSD. Check the live listing for current price, seller, availability and exact variant before buying.",
+      "asin": "B0FCXZ85YX",
+      "source_url": "https://www.amazon.in/Aspire-7-7730U-Windows-Office-AL15-41/dp/B0FCXZ85YX",
+      "research_checked_at": "2026-12-16",
+      "status": "Preview only — no affiliate link; Amazon Associates account review pending.",
+      "approved": false,
+      "comparison": {
+        "processor": "AMD Ryzen 7 7730U",
+        "memory": "16GB",
+        "storage": "512GB SSD",
+        "display": "15.6-inch Full HD"
+      }
+    },
+    {
+      "id": "amazon-dell-15-b0fzkztxsn",
+      "name": "Dell 15 (Previously Inspiron) — Core 3 100U, 8GB RAM, 512GB SSD",
+      "merchant": "Amazon.in",
+      "category": "technology",
+      "summary": "Listing details indicate a 14th Gen Intel Core 3 100U processor, 8GB DDR4 RAM, 512GB SSD and 15.6-inch Full HD 120Hz display. Verify the exact variant, seller, current price and availability on Amazon before purchase.",
+      "asin": "B0FZKZTXSN",
+      "source_url": "https://www.amazon.in/Dell-Previously-Inspiron-Processor-Display/dp/B0FZKZTXSN",
+      "research_checked_at": "2026-12-16",
+      "status": "Preview only — Associates link received; not enabled while account review is pending.",
+      "approved": false,
+      "comparison": {
+        "processor": "Intel Core 3 100U",
+        "memory": "8GB DDR4",
+        "storage": "512GB SSD",
+        "display": "15.6-inch Full HD, 120Hz"
+      }
+    }
+  ]
 }

@@ -30,16 +30,40 @@
     .affiliate-hero{padding:28px;border-radius:16px;background:#0b1f3a;color:#fff}
     .affiliate-hero p{max-width:720px;line-height:1.65}
     .affiliate-disclosure{margin:20px 0;padding:14px 16px;border:1px solid #d9a441;border-radius:10px;background:#fff9e9;color:#47350d;line-height:1.55}
-    .affiliate-filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+    .affiliate-search{display:block;width:100%;max-width:520px;margin:16px 0 10px;padding:12px 14px;border:1px solid #aab6c5;border-radius:9px;font:inherit}
+    .affiliate-filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
     .affiliate-filters button{border:1px solid #cbd5e1;border-radius:999px;padding:9px 14px;background:#fff;color:#172033;cursor:pointer}
     .affiliate-filters button[aria-pressed="true"]{background:#0b1f3a;color:#fff;border-color:#0b1f3a}
     .affiliate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
     .affiliate-product{border:1px solid #dbe2ea;border-radius:12px;padding:18px;background:#fff}
     .affiliate-product h3{margin-top:0}
     .affiliate-product a{display:inline-block;margin-top:8px;font-weight:700}
+    .affiliate-link-disclosure{display:block;margin-top:8px;font-size:.8rem;color:#526174}
     .affiliate-meta{font-size:.88rem;color:#526174}
     .affiliate-empty{padding:22px;border:1px dashed #aab6c5;border-radius:12px;color:#425166}
     .affiliate-back{display:inline-block;margin:20px 0}
+    .affiliate-compare-toggle{display:flex;align-items:center;gap:8px;margin-top:14px;font-weight:600}
+    .affiliate-compare-toggle input{width:18px;height:18px}
+    .affiliate-compare-bar{position:sticky;bottom:12px;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0;padding:14px 16px;border:1px solid #9aaec5;border-radius:12px;background:#f8fbff}
+    .affiliate-compare-bar[hidden],.affiliate-comparison[hidden]{display:none}
+    .affiliate-compare-bar button{border:0;border-radius:8px;padding:10px 14px;background:#0b1f3a;color:#fff;font-weight:700;cursor:pointer}
+    .affiliate-compare-bar button:disabled{opacity:.45;cursor:not-allowed}
+    .affiliate-comparison{margin:24px 0;padding:18px;border:1px solid #dbe2ea;border-radius:14px;background:#fff}
+    .affiliate-table-wrap{overflow-x:auto}
+    .affiliate-comparison table{width:100%;min-width:620px;border-collapse:collapse}
+    .affiliate-comparison th,.affiliate-comparison td{padding:12px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+    .affiliate-comparison th:first-child{width:150px;background:#f8fafc}
+    .affiliate-comparison caption{text-align:left;font-weight:700;padding:10px 0}
+    .affiliate-compare-note{color:#526174;font-size:.9rem}
+    .affiliate-finder{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0;padding:16px;border:1px solid #dbe2ea;border-radius:12px;background:#f8fafc}
+    .affiliate-finder label{display:grid;gap:6px;font-weight:600}
+    .affiliate-finder select{min-width:0;padding:10px;border:1px solid #aab6c5;border-radius:8px;background:#fff;font:inherit}
+    .affiliate-result-count{margin:8px 0;color:#526174;font-size:.92rem}
+    .affiliate-shortlist{margin-top:18px;padding:16px;border:1px solid #dbe2ea;border-radius:12px;background:#fff}
+    .affiliate-shortlist ul{padding-left:20px}
+    .affiliate-filter-actions{display:flex;align-items:end}
+    .affiliate-filter-actions button{padding:10px 14px;border:1px solid #9aaec5;border-radius:8px;background:#fff;font:inherit;font-weight:700;cursor:pointer}
+    @media(max-width:560px){.affiliate-compare-bar{align-items:stretch;flex-direction:column}.affiliate-compare-bar button{margin-top:6px}}
   </style>
 </head>
 <body>
@@ -52,11 +76,13 @@
     </section>
 
     <aside class="affiliate-disclosure" aria-label="Affiliate disclosure">
-      <strong>Affiliate disclosure:</strong> Some future links on this page may be affiliate links. If you buy through them, TrendPulse may earn a commission at no extra cost to you. Commercial relationships do not determine our editorial conclusions. No affiliate offers are live on this preview page.
+      <strong>Affiliate disclosure:</strong> Amazon Associates application review is pending. If approved, TrendPulse may earn from qualifying purchases through clearly identified affiliate links, at no extra cost to you. Commercial relationships will not determine our editorial conclusions. No affiliate offers are live on this preview page.
     </aside>
 
     <h2>Explore categories</h2>
     <p id="catalog-status" data-catalog-status role="status">Loading product catalogue…</p>
+    <label for="affiliate-search">Search products and specifications</label>
+    <input id="affiliate-search" class="affiliate-search" type="search" data-product-search placeholder="Try: Lenovo, Ryzen 7, 16GB RAM…" autocomplete="off">
     <nav class="affiliate-filters" aria-label="Filter products">
       <button type="button" data-category-filter="all" aria-pressed="true">All</button>
       <button type="button" data-category-filter="technology" aria-pressed="false">Technology</button>
@@ -66,8 +92,61 @@
       <button type="button" data-category-filter="education" aria-pressed="false">Education & Career</button>
       <button type="button" data-category-filter="travel" aria-pressed="false">Travel & Lifestyle</button>
     </nav>
+    <section class="affiliate-finder" aria-label="Laptop finder filters">
+      <label for="workload-filter">Workload
+        <select id="workload-filter" data-workload-filter>
+          <option value="all">Any workload</option>
+          <option value="coding">Coding configuration (16GB+ RAM)</option>
+          <option value="everyday">Everyday use (8GB+ RAM)</option>
+          <option value="gaming">Gaming (verified dedicated GPU)</option>
+        </select>
+      </label>
+      <label for="processor-filter">Processor
+        <select id="processor-filter" data-processor-filter>
+          <option value="all">Any processor</option>
+          <option value="intel">Intel</option>
+          <option value="amd">AMD Ryzen</option>
+        </select>
+      </label>
+      <label for="ram-filter">Minimum RAM
+        <select id="ram-filter" data-ram-filter>
+          <option value="0">Any</option><option value="8">8GB+</option><option value="16">16GB+</option>
+        </select>
+      </label>
+      <label for="ssd-filter">Minimum SSD
+        <select id="ssd-filter" data-ssd-filter>
+          <option value="0">Any</option><option value="512">512GB+</option><option value="1000">1TB+</option>
+        </select>
+      </label>
+      <div class="affiliate-filter-actions"><button type="button" data-reset-filters>Reset filters</button></div>
+    </section>
+    <p class="affiliate-result-count" data-result-count role="status" aria-live="polite">Showing 0 products</p>
     <section class="affiliate-grid" data-product-list aria-live="polite">
       <p class="affiliate-empty">Loading verified products…</p>
+    </section>
+
+    <aside class="affiliate-compare-bar" data-compare-bar hidden aria-label="Product comparison controls">
+      <span data-compare-count aria-live="polite">0 of 3 products selected</span>
+      <div><button type="button" data-compare-clear>Clear</button> <button type="button" data-compare-open disabled>Compare selected</button></div>
+    </aside>
+    <section class="affiliate-comparison" data-comparison hidden aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Side-by-side comparison</h2>
+      <p class="affiliate-compare-note">Only researched specifications are shown. “Not verified” means we have not confirmed that detail; check the exact seller listing before purchase.</p>
+      <div class="affiliate-table-wrap" data-comparison-table></div>
+      <div class="affiliate-shortlist" data-shortlist-summary aria-live="polite"></div>
+    </section>
+    <section class="affiliate-buying-guide" aria-labelledby="laptop-guide-title">
+      <h2 id="laptop-guide-title">Laptop buying checklist</h2>
+      <p>Before choosing a laptop, compare the complete configuration—not just the processor name or headline discount.</p>
+      <ul>
+        <li><strong>Your workload:</strong> list the apps you use for office work, study, coding, creative work or gaming.</li>
+        <li><strong>Memory:</strong> check installed RAM, upgrade options and whether it is soldered or replaceable.</li>
+        <li><strong>Storage:</strong> confirm SSD capacity and whether an additional storage slot is available.</li>
+        <li><strong>Display:</strong> verify resolution, panel type, brightness and refresh rate from the exact model listing.</li>
+        <li><strong>Daily use:</strong> compare battery capacity, weight, ports, keyboard and webcam using manufacturer specifications.</li>
+        <li><strong>Before checkout:</strong> confirm the exact model number, seller, warranty, return terms and final price.</li>
+      </ul>
+      <p>There is no universal best laptop. Match verified specifications and ownership costs to your actual workload.</p>
     </section>
 
     <section>
