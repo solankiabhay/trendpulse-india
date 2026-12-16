@@ -41,6 +41,19 @@
     .affiliate-meta{font-size:.88rem;color:#526174}
     .affiliate-empty{padding:22px;border:1px dashed #aab6c5;border-radius:12px;color:#425166}
     .affiliate-back{display:inline-block;margin:20px 0}
+    .affiliate-compare-toggle{display:flex;align-items:center;gap:8px;margin-top:14px;font-weight:600}
+    .affiliate-compare-toggle input{width:18px;height:18px}
+    .affiliate-compare-bar{position:sticky;bottom:12px;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0;padding:14px 16px;border:1px solid #9aaec5;border-radius:12px;background:#f8fbff}
+    .affiliate-compare-bar[hidden],.affiliate-comparison[hidden]{display:none}
+    .affiliate-compare-bar button{border:0;border-radius:8px;padding:10px 14px;background:#0b1f3a;color:#fff;font-weight:700;cursor:pointer}
+    .affiliate-compare-bar button:disabled{opacity:.45;cursor:not-allowed}
+    .affiliate-comparison{margin:24px 0;padding:18px;border:1px solid #dbe2ea;border-radius:14px;background:#fff}
+    .affiliate-table-wrap{overflow-x:auto}
+    .affiliate-comparison table{width:100%;min-width:620px;border-collapse:collapse}
+    .affiliate-comparison th,.affiliate-comparison td{padding:12px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+    .affiliate-comparison th:first-child{width:150px;background:#f8fafc}
+    .affiliate-comparison caption{text-align:left;font-weight:700;padding:10px 0}
+    .affiliate-compare-note{color:#526174;font-size:.9rem}
   </style>
 </head>
 <body>
@@ -71,6 +84,15 @@
       <p class="affiliate-empty">Loading verified products…</p>
     </section>
 
+    <aside class="affiliate-compare-bar" data-compare-bar hidden aria-label="Product comparison controls">
+      <span data-compare-count aria-live="polite">0 of 3 products selected</span>
+      <div><button type="button" data-compare-clear>Clear</button> <button type="button" data-compare-open disabled>Compare selected</button></div>
+    </aside>
+    <section class="affiliate-comparison" data-comparison hidden aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Side-by-side comparison</h2>
+      <p class="affiliate-compare-note">Only researched specifications are shown. “Not verified” means we have not confirmed that detail; check the exact seller listing before purchase.</p>
+      <div class="affiliate-table-wrap" data-comparison-table></div>
+    </section>
     <section>
       <h2>How we evaluate products</h2>
       <ul>
