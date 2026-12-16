@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "registry_status": "not_connected",
+  "programmes": [],
+  "integration_types": [
+    "affiliate_feed",
+    "official_api",
+    "manual_verified"
+  ],
+  "notes": [
+    "Add a programme only after publisher approval and terms review.",
+    "Never store credentials, publisher secrets, PAN, bank details, or private account data here.",
+    "Programme approval does not approve individual products or content."
+  ]
+}

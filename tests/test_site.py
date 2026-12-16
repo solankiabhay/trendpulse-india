@@ -13,6 +13,18 @@ REQUIRED = ["index.html", "en/index.html", "hi/index.html", "assets/style.css", 
 
 class ProjectFiles(unittest.TestCase):
 
+    def test_opportunity_radar_links_to_real_english_pages_and_skips_hindi(self):
+        root = engine.opportunity_radar_section("en", "")
+        english = engine.opportunity_radar_section("en", "en/")
+        hindi = engine.opportunity_radar_section("hi", "hi/")
+        self.assertIn('href="en/trends.html"', root)
+        self.assertIn('href="en/markets.html"', root)
+        self.assertIn('href="en/country/india.html"', root)
+        self.assertIn('href="trends.html"', english)
+        self.assertIn('href="markets.html"', english)
+        self.assertEqual("", hindi)
+
+
     def test_source_preview_detection(self):
         self.assertTrue(engine.source_is_preview("Oman vs Nepal match predictions for October 19"))
         self.assertFalse(engine.source_is_preview("Nepal beat Oman by 113 runs"))
