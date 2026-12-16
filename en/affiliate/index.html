@@ -55,6 +55,15 @@
     .affiliate-comparison th:first-child{width:150px;background:#f8fafc}
     .affiliate-comparison caption{text-align:left;font-weight:700;padding:10px 0}
     .affiliate-compare-note{color:#526174;font-size:.9rem}
+    .affiliate-finder{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:16px 0;padding:16px;border:1px solid #dbe2ea;border-radius:12px;background:#f8fafc}
+    .affiliate-finder label{display:grid;gap:6px;font-weight:600}
+    .affiliate-finder select{min-width:0;padding:10px;border:1px solid #aab6c5;border-radius:8px;background:#fff;font:inherit}
+    .affiliate-result-count{margin:8px 0;color:#526174;font-size:.92rem}
+    .affiliate-shortlist{margin-top:18px;padding:16px;border:1px solid #dbe2ea;border-radius:12px;background:#fff}
+    .affiliate-shortlist ul{padding-left:20px}
+    .affiliate-filter-actions{display:flex;align-items:end}
+    .affiliate-filter-actions button{padding:10px 14px;border:1px solid #9aaec5;border-radius:8px;background:#fff;font:inherit;font-weight:700;cursor:pointer}
+    @media(max-width:560px){.affiliate-compare-bar{align-items:stretch;flex-direction:column}.affiliate-compare-bar button{margin-top:6px}}
   </style>
 </head>
 <body>
@@ -83,6 +92,35 @@
       <button type="button" data-category-filter="education" aria-pressed="false">Education & Career</button>
       <button type="button" data-category-filter="travel" aria-pressed="false">Travel & Lifestyle</button>
     </nav>
+    <section class="affiliate-finder" aria-label="Laptop finder filters">
+      <label for="workload-filter">Workload
+        <select id="workload-filter" data-workload-filter>
+          <option value="all">Any workload</option>
+          <option value="coding">Coding configuration (16GB+ RAM)</option>
+          <option value="everyday">Everyday use (8GB+ RAM)</option>
+          <option value="gaming">Gaming (verified dedicated GPU)</option>
+        </select>
+      </label>
+      <label for="processor-filter">Processor
+        <select id="processor-filter" data-processor-filter>
+          <option value="all">Any processor</option>
+          <option value="intel">Intel</option>
+          <option value="amd">AMD Ryzen</option>
+        </select>
+      </label>
+      <label for="ram-filter">Minimum RAM
+        <select id="ram-filter" data-ram-filter>
+          <option value="0">Any</option><option value="8">8GB+</option><option value="16">16GB+</option>
+        </select>
+      </label>
+      <label for="ssd-filter">Minimum SSD
+        <select id="ssd-filter" data-ssd-filter>
+          <option value="0">Any</option><option value="512">512GB+</option><option value="1000">1TB+</option>
+        </select>
+      </label>
+      <div class="affiliate-filter-actions"><button type="button" data-reset-filters>Reset filters</button></div>
+    </section>
+    <p class="affiliate-result-count" data-result-count role="status" aria-live="polite">Showing 0 products</p>
     <section class="affiliate-grid" data-product-list aria-live="polite">
       <p class="affiliate-empty">Loading verified products…</p>
     </section>
@@ -95,6 +133,7 @@
       <h2 id="comparison-title">Side-by-side comparison</h2>
       <p class="affiliate-compare-note">Only researched specifications are shown. “Not verified” means we have not confirmed that detail; check the exact seller listing before purchase.</p>
       <div class="affiliate-table-wrap" data-comparison-table></div>
+      <div class="affiliate-shortlist" data-shortlist-summary aria-live="polite"></div>
     </section>
     <section class="affiliate-buying-guide" aria-labelledby="laptop-guide-title">
       <h2 id="laptop-guide-title">Laptop buying checklist</h2>
