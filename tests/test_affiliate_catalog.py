@@ -28,6 +28,7 @@ class AffiliateFoundationTests(unittest.TestCase):
         self.assertIn("data-comparison-table", page)
         self.assertIn("Laptop buying checklist", page)
         self.assertIn("There is no universal best laptop", page)
+        self.assertIn("data-product-search", page)
 
     def test_renderer_requires_approved_https_affiliate_url(self):
         script = (ROOT / "assets" / "affiliate.js").read_text(encoding="utf-8")
@@ -38,6 +39,9 @@ class AffiliateFoundationTests(unittest.TestCase):
         self.assertIn('Select to compare', script)
         self.assertIn('Not verified', script)
         self.assertIn('selected.size >= 3', script)
+        self.assertIn('data-product-search', script)
+        self.assertIn('searchable.includes(searchQuery)', script)
+        self.assertIn("No products match", script)
 
 
 if __name__ == "__main__":
