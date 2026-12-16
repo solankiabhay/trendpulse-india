@@ -30,7 +30,8 @@
     .affiliate-hero{padding:28px;border-radius:16px;background:#0b1f3a;color:#fff}
     .affiliate-hero p{max-width:720px;line-height:1.65}
     .affiliate-disclosure{margin:20px 0;padding:14px 16px;border:1px solid #d9a441;border-radius:10px;background:#fff9e9;color:#47350d;line-height:1.55}
-    .affiliate-filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+    .affiliate-search{display:block;width:100%;max-width:520px;margin:16px 0 10px;padding:12px 14px;border:1px solid #aab6c5;border-radius:9px;font:inherit}
+    .affiliate-filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
     .affiliate-filters button{border:1px solid #cbd5e1;border-radius:999px;padding:9px 14px;background:#fff;color:#172033;cursor:pointer}
     .affiliate-filters button[aria-pressed="true"]{background:#0b1f3a;color:#fff;border-color:#0b1f3a}
     .affiliate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
@@ -71,6 +72,8 @@
 
     <h2>Explore categories</h2>
     <p id="catalog-status" data-catalog-status role="status">Loading product catalogue…</p>
+    <label for="affiliate-search">Search products and specifications</label>
+    <input id="affiliate-search" class="affiliate-search" type="search" data-product-search placeholder="Try: Lenovo, Ryzen 7, 16GB RAM…" autocomplete="off">
     <nav class="affiliate-filters" aria-label="Filter products">
       <button type="button" data-category-filter="all" aria-pressed="true">All</button>
       <button type="button" data-category-filter="technology" aria-pressed="false">Technology</button>
