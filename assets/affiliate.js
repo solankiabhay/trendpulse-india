@@ -12,6 +12,13 @@
   const status = root.querySelector("[data-catalog-status]");
   const filters = Array.from(root.querySelectorAll("[data-category-filter]"));
   const searchInput = root.querySelector("[data-product-search]");
+  const workloadFilter = root.querySelector("[data-workload-filter]");
+  const processorFilter = root.querySelector("[data-processor-filter]");
+  const ramFilter = root.querySelector("[data-ram-filter]");
+  const ssdFilter = root.querySelector("[data-ssd-filter]");
+  const resetFilters = root.querySelector("[data-reset-filters]");
+  const resultCount = root.querySelector("[data-result-count]");
+  const shortlistSummary = root.querySelector("[data-shortlist-summary]");
   let searchQuery = "";
   let activeCategory = "all";
   let products = [];
@@ -23,6 +30,18 @@
   const comparisonTable = root.querySelector("[data-comparison-table]");
   const selected = new Set();
   const compareFields = [["processor","Processor"],["memory","Memory"],["storage","Storage"],["display","Display"]];
+  const numericSpec = function (value, pattern) {
+    const match = String(value || "").match(pattern);
+    return match ? Number(match[1]) : 0;
+  };
+  const ramGb = function (p) { return numericSpec(p.comparison && p.comparison.memory, /(\\d+(?:\\.\\d+)?)\\s*GB/i); };
+  const ssdGb = function (p) {
+    const value = String(p.comparison && p.comparison.storage || "");
+    const tb = value.match(/(\\d+(?:\\.\\d+)?)\\s*TB/i);
+    return tb ? Number(tb[1]) * 1000 : numericSpec(value, /(\\d+(?:\\.\\d+)?)\\s*GB/i);
+  };
+  const processorText = function (p) { return String(p.comparison && p.comparison.processor || "").toLowerCase(); };
+  const gpuVerified = function (p) { return Boolean(p.comparison && p.comparison.gpu && p.comparison.gpu_verified === true); };
 
   function safeHttpsUrl(value) {
     try {
@@ -92,7 +111,36 @@
     });
     table.appendChild(body);
     comparisonTable.replaceChildren(table);
+    renderShortlist(chosen);
     comparison.hidden = false;
+  }
+
+  function renderShortlist(chosen) {
+    if (!shortlistSummary) return;
+    const heading = document.createElement("h3");
+    heading.textContent = "Shortlist insights";
+    const intro = document.createElement("p");
+    intro.textContent = "Quick observations from the specifications currently recorded—not a product ranking or a guarantee of workload suitability.";
+    const list = document.createElement("ul");
+    chosen.forEach(function (product) {
+      const item = document.createElement("li");
+      const known = [];
+      const gaps = [];
+      const specs = product.comparison || {};
+      if (specs.processor) known.push(specs.processor);
+      else gaps.push("processor");
+      if (specs.memory) known.push(specs.memory);
+      else gaps.push("RAM");
+      if (specs.storage) known.push(specs.storage);
+      else gaps.push("storage");
+      ["display", "gpu", "battery", "weight", "warranty", "price"].forEach(function (key) {
+        if (!specs[key]) gaps.push(key);
+      });
+      item.textContent = product.name + " — known: " + (known.join(", ") || "no verified specs") +
+        "; still verify: " + (gaps.join(", ") || "no listed gaps");
+      list.appendChild(item);
+    });
+    shortlistSummary.replaceChildren(heading, intro, list);
   }
 
   function render() {
@@ -100,9 +148,26 @@
       const categoryMatches = activeCategory === "all" || product.category === activeCategory;
       const searchable = [product.name, product.summary, product.category, product.merchant]
         .concat(Object.values(product.comparison || {})).join(" ").toLocaleLowerCase();
-      return categoryMatches && (!searchQuery || searchable.includes(searchQuery));
+      const processor = processorText(product);
+      const ram = ramGb(product);
+      const storage = ssdGb(product);
+      const workload = workloadFilter ? workloadFilter.value : "all";
+      const processorChoice = processorFilter ? processorFilter.value : "all";
+      const minRam = ramFilter ? Number(ramFilter.value) : 0;
+      const minSsd = ssdFilter ? Number(ssdFilter.value) : 0;
+      const workloadMatches = workload === "all" ||
+        (workload === "coding" && ram >= 16) ||
+        (workload === "everyday" && ram >= 8) ||
+        (workload === "gaming" && gpuVerified(product));
+      const processorMatches = processorChoice === "all" ||
+        (processorChoice === "intel" && processor.includes("intel")) ||
+        (processorChoice === "amd" && processor.includes("ryzen"));
+      return categoryMatches && workloadMatches && processorMatches &&
+        ram >= minRam && storage >= minSsd && (!searchQuery || searchable.includes(searchQuery));
     });
     list.replaceChildren();
+
+    if (resultCount) resultCount.textContent = "Showing " + visible.length + " of " + products.length + " products";
 
     if (!visible.length) {
       const empty = document.createElement("p");
@@ -166,6 +231,25 @@
   if (searchInput) {
     searchInput.addEventListener("input", function () {
       searchQuery = searchInput.value.trim().toLocaleLowerCase();
+      render();
+    });
+  }
+
+  [workloadFilter, processorFilter, ramFilter, ssdFilter].filter(Boolean).forEach(function (control) {
+    control.addEventListener("change", render);
+  });
+  if (resetFilters) {
+    resetFilters.addEventListener("click", function () {
+      if (searchInput) searchInput.value = "";
+      if (workloadFilter) workloadFilter.value = "all";
+      if (processorFilter) processorFilter.value = "all";
+      if (ramFilter) ramFilter.value = "0";
+      if (ssdFilter) ssdFilter.value = "0";
+      searchQuery = "";
+      activeCategory = "all";
+      filters.forEach(function (item) {
+        item.setAttribute("aria-pressed", String(item.getAttribute("data-category-filter") === "all"));
+      });
       render();
     });
   }
