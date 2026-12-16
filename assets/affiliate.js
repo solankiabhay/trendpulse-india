@@ -34,11 +34,11 @@
     const match = String(value || "").match(pattern);
     return match ? Number(match[1]) : 0;
   };
-  const ramGb = function (p) { return numericSpec(p.comparison && p.comparison.memory, /(\\d+(?:\\.\\d+)?)\\s*GB/i); };
+  const ramGb = function (p) { return numericSpec(p.comparison && p.comparison.memory, /(\d+(?:\.\d+)?)\s*GB/i); };
   const ssdGb = function (p) {
     const value = String(p.comparison && p.comparison.storage || "");
-    const tb = value.match(/(\\d+(?:\\.\\d+)?)\\s*TB/i);
-    return tb ? Number(tb[1]) * 1000 : numericSpec(value, /(\\d+(?:\\.\\d+)?)\\s*GB/i);
+    const tb = value.match(/(\d+(?:\.\d+)?)\s*TB/i);
+    return tb ? Number(tb[1]) * 1000 : numericSpec(value, /(\d+(?:\.\d+)?)\s*GB/i);
   };
   const processorText = function (p) { return String(p.comparison && p.comparison.processor || "").toLowerCase(); };
   const gpuVerified = function (p) { return Boolean(p.comparison && p.comparison.gpu && p.comparison.gpu_verified === true); };
