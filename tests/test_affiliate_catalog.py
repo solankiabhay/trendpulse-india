@@ -33,6 +33,9 @@ class AffiliateFoundationTests(unittest.TestCase):
         self.assertIn('url.protocol === "https:"', script)
         self.assertIn('rel = "sponsored nofollow noopener"', script)
         self.assertIn('affiliate_outbound_click', script)
+        self.assertIn('Select to compare', script)
+        self.assertIn('Not verified', script)
+        self.assertIn('selected.size >= 3', script)
 
 
 if __name__ == "__main__":
