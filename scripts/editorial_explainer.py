@@ -74,7 +74,7 @@ def validate(record: object, for_publish: bool = False) -> list[str]:
     else:
         if status in {"reviewed", "published"} and not editor.get("reviewer"):
             errors.append("editor.reviewer is required for reviewed/published explainers")
-        if status in {"reviewed", "published"}:
+        if isinstance(status, str) and status in {"reviewed", "published"}:
             _timestamp(editor.get("reviewed_at"), "editor.reviewed_at", errors)
     if status == "published":
         _timestamp(record.get("published_at"), "published_at", errors)
