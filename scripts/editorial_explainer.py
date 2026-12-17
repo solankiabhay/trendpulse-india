@@ -58,7 +58,7 @@ def validate(record: object, for_publish: bool = False) -> list[str]:
     if record.get("content_type") != "original_explainer":
         errors.append("content_type must be original_explainer")
     status = record.get("editorial_status")
-    if status not in STATUSES:
+    if not isinstance(status, str) or status not in STATUSES:
         errors.append("editorial_status must be draft, reviewed or published")
 
     for field, limit in (("title", 180), ("meta_description", 160)):
@@ -132,7 +132,7 @@ def validate(record: object, for_publish: bool = False) -> list[str]:
                 errors.append(f"{c_label} must cite one or more source_ids")
             else:
                 for ref in refs:
-                    if ref not in source_ids:
+                    if not isinstance(ref, str) or ref not in source_ids:
                         errors.append(f"{c_label} references unknown source id: {ref}")
 
     checklist = record.get("review_checklist")
