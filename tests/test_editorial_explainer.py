@@ -53,6 +53,12 @@ class EditorialExplainerTests(unittest.TestCase):
         self.assertTrue(any("editor.reviewer" in error for error in errors))
         self.assertTrue(any("claims_source_checked" in error for error in errors))
 
+    def test_malformed_status_returns_validation_error_not_exception(self):
+        record = valid_record()
+        record["editorial_status"] = {"unexpected": "object"}
+        errors = MODULE.validate(record)
+        self.assertTrue(any("editorial_status must be" in error for error in errors))
+
     def test_hindi_is_not_accepted_by_english_only_workflow(self):
         record = valid_record()
         record["language"] = "hi"
