@@ -32,6 +32,9 @@ def item(title, pub="Sat, 17 Oct 2026 04:00:00 GMT", publisher="The Hindu", rela
                          "यह अतिरिक्त विवरण केवल परीक्षण के लिए है। " * 2)
     has_devanagari = any(0x0900 <= ord(ch) <= 0x097f for ch in title)
     fixture_detail = (fixture_detail_hi if has_devanagari else fixture_detail_en) if include_detail and related else ""
+    # Synthetic test-only evidence keeps normal fixtures above the new length gate.
+    if fixture_detail:
+        fixture_detail += (fixture_detail_hi if has_devanagari else fixture_detail_en) * 2
     d = f"<description><![CDATA[<ol>{li}</ol>{fixture_detail}]]></description>" if related else ""
     dt = f"<pubDate>{pub}</pubDate>" if pub else ""
     return f'<item><title>{title} - {publisher}</title><link>{link}</link>{dt}{d}<source url="https://x.example">{publisher}</source>{extra}</item>'
@@ -781,6 +784,19 @@ class QualityTests(unittest.TestCase):
     def test_good_candidates_pass(self):
         self.assertEqual(engine.check_quality(self.cand(), self.cfg, NOW), [])
         self.assertEqual(engine.check_quality(self.cand(GOOD_HI, FEED_HI), self.cfg, NOW), [])
+
+    def test_article_below_1500_characters_is_held_for_review(self):
+        c = self.cand()
+        c["summary"] = "A short source-backed summary."
+        c["article_body"] = "A short source-backed body."
+        self.assertIn("article_below_minimum_length", engine.check_quality(c, self.cfg, NOW))
+
+    def test_article_length_counts_summary_and_body(self):
+        c = self.cand()
+        c["summary"] = "स्रोत-आधारित जानकारी " * 50
+        c["article_body"] = "अतिरिक्त संदर्भ " * 50
+        self.assertGreaterEqual(len(engine.tidy(c["summary"] + "\\n\\n" + c["article_body"])), 1500)
+        self.assertNotIn("article_below_minimum_length", engine.check_quality(c, self.cfg, NOW))
 
     def test_long_but_thin_summary_is_rejected_before_publication(self):
         c = self.cand()
