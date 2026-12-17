@@ -1,60 +1,40 @@
 # Original editorial workflow
 
-This document defines a safe editorial path for adding original value alongside TrendPulse's automated source-linked digests. It does not change or authorize changes to the Hindi publishing pipeline.
+This is a separately controlled workflow for original explainers. It does not modify RSS digest generation, existing articles, affiliate drafts, or the Hindi publishing pipeline.
 
-## Two distinct content types
+## Create a draft
 
-### Source-linked digest
-- Summarizes what linked publishers report.
-- Clearly labels publisher excerpts and links each source.
-- Does not claim independent reporting, verification or original analysis.
-- Must not be presented as an original explainer merely because an HTML body or structured-data block exists.
+1. Copy `editorials/templates/explainer.example.json` to `editorials/drafts/<slug>.json`.
+2. Replace every sample value with editor-written content and real source records.
+3. Add source IDs to each factual claim in the section's `claims` array.
+4. Keep `editorial_status` set to `draft` while writing.
 
-### Original explainer
-A separately commissioned and human-reviewed article that adds useful context beyond the source excerpts.
+## Validate and review
 
-Required editorial sections:
-1. **What happened:** concise, fact-checked account with source attribution.
-2. **What is established:** specific facts supported by cited sources.
-3. **Context:** background written by the editor and supported by reliable sources.
-4. **Why it matters in India:** explain a concrete implication only where evidence supports it; otherwise say the impact is unclear.
-5. **What remains uncertain:** distinguish confirmed information from claims, forecasts and unknowns.
-6. **Sources and further reading:** direct links, publisher names and publication dates.
+```bash
+python scripts/editorial_explainer.py validate --file editorials/drafts/<slug>.json
+```
 
-## Required metadata
+A human editor must complete the factual checks, image-rights check and final rendered-page review. Add the reviewer's name and timestamp, mark every checklist item true, then set `editorial_status` to `reviewed`.
 
-Each explainer record should identify:
-- content type: `original_explainer`
-- responsible human editor/reviewer
-- original publication and last-reviewed timestamps
-- language
-- source records supporting factual claims
-- editorial status: draft, reviewed, published, withdrawn
+## Publish
 
-Do not infer an editor's identity or approval from an automated workflow run.
+Set `editorial_status` to `published`, fill `published_at` and `last_reviewed_at`, then run:
 
-## Editorial review checklist
+```bash
+python scripts/editorial_explainer.py validate --file editorials/drafts/<slug>.json --for-publish
+python scripts/editorial_explainer.py render --file editorials/drafts/<slug>.json --output editorials/<slug>.html
+```
 
-- [ ] Headline accurately represents the article.
-- [ ] Every factual claim has a traceable source.
-- [ ] No source excerpt is presented as original prose.
-- [ ] Repeated or near-identical excerpts have been removed or clearly consolidated.
-- [ ] Numbers, dates, names and quotes have been checked against the source.
-- [ ] Context adds meaningful reader value and is itself sourced.
-- [ ] India relevance is evidence-based, not boilerplate.
-- [ ] Uncertainty and conflicting accounts are clearly stated.
-- [ ] Images are licensed/authorized and have accurate alt text.
-- [ ] The editor has reviewed the final rendered page.
+The renderer defaults to `noindex,follow`. Search indexing requires a separate SEO review, `search_index_approved: true`, and the explicit `--allow-index` flag. Rendering never edits the sitemap; sitemap inclusion is a separate release decision.
 
-## Publication rules
+## Safeguards
 
-- Automated RSS digests remain labelled as digests.
-- An explainer must not be published unless all mandatory fields and human review are complete.
-- A long word count alone does not establish quality.
-- Do not use AI to invent missing context, citations, quotes or facts.
-- Do not translate English explainers into Hindi for automatic publication. Hindi publication requires its own language review and explicit approval.
-- Do not bulk-convert existing digests. An editor must create a new explainer from independently checked source material.
-
-## Search indexing
-
-Search indexing is a separate decision from publication. A published page may remain `noindex` until editorial completeness and technical checks pass. Sitemap inclusion must follow the page's actual indexability state, not merely its publication status.
+- Scripts never generate claims, sources, facts, reviewer identities or approval checkmarks.
+- Every structured factual claim must reference one or more known source IDs.
+- Source URLs must be public HTTPS URLs.
+- Never invent reporting, quotes, statistics, expert opinions or India impact.
+- Do not paste publisher excerpts as original context.
+- The first release accepts English explainers only. Hindi feed selection, translation, review and publishing remain unchanged.
+- Existing RSS digests are never relabelled, rewritten, migrated or bulk-converted.
+- A successful structural validation is not proof of accuracy, originality, usefulness or AdSense approval.
