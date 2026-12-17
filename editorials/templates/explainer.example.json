@@ -1,0 +1,82 @@
+{
+  "slug": "example-india-policy-explainer",
+  "language": "en",
+  "content_type": "original_explainer",
+  "editorial_status": "draft",
+  "title": "Replace with a fact-checked headline",
+  "meta_description": "Write a concise, accurate description of the explainer.",
+  "editor": {
+    "name": "EDITOR NAME"
+  },
+  "published_at": "",
+  "last_reviewed_at": "",
+  "search_index_approved": false,
+  "sections": {
+    "what_happened": {
+      "heading": "What happened",
+      "body": "Write a concise account in your own words. Attribute each factual statement below.",
+      "claims": [
+        {
+          "text": "Replace with a checkable factual claim.",
+          "source_ids": [
+            "source-1"
+          ]
+        }
+      ]
+    },
+    "established_facts": {
+      "heading": "What is established",
+      "body": "Separate confirmed facts from claims and allegations.",
+      "claims": [
+        {
+          "text": "Replace with a confirmed fact.",
+          "source_ids": [
+            "source-1"
+          ]
+        }
+      ]
+    },
+    "context": {
+      "heading": "Context",
+      "body": "Add original background and explain why it matters. Do not paraphrase a source excerpt as independent reporting.",
+      "claims": []
+    },
+    "india_relevance": {
+      "heading": "Why it matters in India",
+      "body": "Explain a concrete India implication only when the evidence supports it. Otherwise state that the impact is unclear.",
+      "claims": []
+    },
+    "uncertainty": {
+      "heading": "What remains uncertain",
+      "body": "List open questions, disputed accounts and information not yet confirmed.",
+      "claims": []
+    },
+    "sources_and_further_reading": {
+      "heading": "Sources and further reading",
+      "body": "Explain briefly what each source supports; full source links are rendered below.",
+      "claims": []
+    }
+  },
+  "sources": [
+    {
+      "id": "source-1",
+      "publisher": "Publisher name",
+      "title": "Exact source headline",
+      "url": "https://example.com/source",
+      "published_at": "2026-12-17",
+      "accessed_at": "2026-12-17"
+    }
+  ],
+  "review_checklist": {
+    "headline_accurate": false,
+    "claims_source_checked": false,
+    "no_excerpt_repackaging": false,
+    "duplicates_removed": false,
+    "names_dates_numbers_checked": false,
+    "context_adds_value": false,
+    "india_relevance_evidence_based": false,
+    "uncertainty_disclosed": false,
+    "image_rights_checked": false,
+    "final_page_reviewed": false
+  }
+}
