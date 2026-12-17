@@ -38,3 +38,8 @@ The renderer defaults to `noindex,follow`. Search indexing requires a separate S
 - The first release accepts English explainers only. Hindi feed selection, translation, review and publishing remain unchanged.
 - Existing RSS digests are never relabelled, rewritten, migrated or bulk-converted.
 - A successful structural validation is not proof of accuracy, originality, usefulness or AdSense approval.
+
+
+## Minimum article length
+
+All newly published English and Hindi news articles must contain at least 1,500 readable characters across the source-backed summary and article body (plain text, excluding HTML markup). The same threshold applies to RSS candidates and manually approved review items. If the available source material cannot support that length, keep the item in editorial review; never pad it with repetition, generic filler, invented facts or unverified specifications. Existing published articles are not bulk-rewritten or automatically unpublished by this rule.
