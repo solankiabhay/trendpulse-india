@@ -72,7 +72,7 @@ def validate(record: object, for_publish: bool = False) -> list[str]:
     if not isinstance(editor, dict) or not editor.get("name"):
         errors.append("editor.name is required; automated systems cannot approve an article")
     else:
-        if status in {"reviewed", "published"} and not editor.get("reviewer"):
+        if isinstance(status, str) and status in {"reviewed", "published"} and not editor.get("reviewer"):
             errors.append("editor.reviewer is required for reviewed/published explainers")
         if isinstance(status, str) and status in {"reviewed", "published"}:
             _timestamp(editor.get("reviewed_at"), "editor.reviewed_at", errors)
