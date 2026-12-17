@@ -1559,10 +1559,25 @@ def check_quality(c, cfg, now) -> list:
 
 
 def is_duplicate(c, known: list, threshold: float) -> bool:
-    """known: [{id, lang, title}] from posts, publication history and this batch."""
+    """Detect same-language duplicates by ID, headline, or substantial text overlap.
+
+    Content matching is deliberately conservative: it requires at least 25 distinct
+    tokens on both sides and a high Jaccard score to avoid blocking related coverage.
+    """
     cid, tk = make_id(c["lang"], c["title"]), tokens(c["title"])
-    return any(k.get("id") == cid or (k.get("lang") == c["lang"] and jaccard(tk, tokens(k.get("title", ""))) >= threshold)
-               for k in known)
+    candidate_text = tokens(tidy((c.get("summary") or "") + " " + (c.get("article_body") or "")))
+    for item in known:
+        if item.get("id") == cid:
+            return True
+        if item.get("lang") != c["lang"]:
+            continue
+        if jaccard(tk, tokens(item.get("title", ""))) >= threshold:
+            return True
+        known_text = tokens(item.get("content", ""))
+        if len(candidate_text) >= 25 and len(known_text) >= 25:
+            if jaccard(candidate_text, known_text) >= max(0.82, threshold):
+                return True
+    return False
 
 
 # ---------------------------------------------------------------- post model
@@ -1918,7 +1933,11 @@ def attach_geo_signals(posts_doc, c, threshold) -> bool:
 
 
 def known_entries(posts_doc, pub_doc) -> list:
-    k = [{"id": p.get("id"), "lang": p.get("lang"), "title": p.get("title", "")} for p in posts_doc["posts"]]
+    k = [{
+        "id": p.get("id"), "lang": p.get("lang"), "title": p.get("title", ""),
+        "content": tidy((p.get("source_summary") or p.get("summary") or "") + " " + (p.get("article_body") or "")),
+    } for p in posts_doc["posts"]]
+    # Historical IDs retain headline-level protection; archived content is not stored.
     return k + [{"id": i.get("id"), "lang": i.get("id", "")[:2], "title": i.get("title", "")} for i in pub_doc["items"]]
 
 
@@ -4421,7 +4440,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                     market = post.get("market", "IN")
                     stats["published_markets"][market] = stats["published_markets"].get(market, 0) + 1
                     record_market_outcome(stats, market, "published")
-                    known.append({"id": post["id"], "lang": post["lang"], "title": post["title"]})
+                    known.append({"id": post["id"], "lang": post["lang"], "title": post["title"], "content": tidy((post.get("source_summary") or post.get("summary") or "") + " " + (post.get("article_body") or ""))})
                 except Exception as e:  # isolate failures to this one topic
                     stats["errors"] += 1
                     record_market_outcome(stats, c.get("market", "IN"), "errors")
