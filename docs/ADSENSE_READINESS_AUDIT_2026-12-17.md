@@ -35,9 +35,9 @@ Counts are a point-in-time repository snapshot, not a guarantee that all listed 
 
 ## Work required before applying
 
-- Introduce a separately authored explainer/editorial format, distinct from RSS digests.
+- [x] Introduce a separately authored explainer/editorial format, distinct from RSS digests (workflow, template and validation/render gate added in PR #172).
 - Require each explainer to contain editor-written context, what is known, what remains uncertain, why it matters to the Indian reader, and source links. Never generate missing facts or analysis from headlines alone.
-- Add a content-quality audit that detects excerpt duplication and distinguishes “source digest” from “original editorial” without automatically relabelling digests.
+- [x] Add a read-only structural content audit and a distinct original-explainer record contract. The audit is a warning tool, not an originality verdict.
 - Keep low-value digests out of search listings/sitemaps unless they pass explicit quality rules; do not mass-delete historic pages.
 - Review representative English and Hindi pages for originality, language quality, accuracy, attribution and reader usefulness. Hindi workflow remains unchanged until separately authorized.
 - Reconcile Privacy Policy with the actual analytics/ad vendors before enabling either.
@@ -55,7 +55,7 @@ Counts are a point-in-time repository snapshot, not a guarantee that all listed 
 
 - A digest and an original explainer have visibly different page labels and content contracts.
 - An explainer cannot be published without human-authored original context and traceable sources.
-- Automated tests prove that repeated excerpts do not qualify as original analysis.
+- [ ] Expand tests and editorial review to ensure repeated excerpts cannot be treated as original analysis. The workflow requires human review and claim-to-source references; it cannot prove originality automatically.
 - Thin/duplicate pages are handled conservatively, with no destructive bulk cleanup.
 - Privacy disclosures accurately describe the live configuration.
 - CI and generated-file checks pass before a PR is considered ready to merge.
