@@ -1558,7 +1558,7 @@ def check_quality(c, cfg, now) -> list:
             or (headline_rollup_needs_refresh(raw_summary, t, c.get("sources", []))
                 and not c.get("article_body"))):
         r.append("insufficient_value")
-    article_text = tidy(summary + "\\n\\n" + c.get("article_body", ""))
+    article_text = tidy(summary + "\n\n" + c.get("article_body", ""))
     if len(article_text) < cfg.get("min_article_chars", 1500):
         r.append("article_below_minimum_length")
     return r
@@ -1794,7 +1794,7 @@ def build_post(c, now) -> dict:
         "id": make_id(lang, c["title"]), "lang": lang, "slug": make_slug(lang, c["title"]),
         "url": f"{lang}/posts/{make_slug(lang, c['title'])}.html", "title": c["title"],
         "summary": short_summary(c), "source_summary": c["summary"][:2400], "article_body": c.get("article_body", ""),
-        "article_length_chars": len(tidy(c.get("summary", "") + "\\n\\n" + c.get("article_body", ""))),
+        "article_length_chars": len(tidy(c.get("summary", "") + "\n\n" + c.get("article_body", ""))),
         "category": c["category"],
         "published_at": c["published"].isoformat(), "generated_at": now.isoformat(), "kind": "digest",
         "keyword": c["keyword"], "score": c.get("score", 0),
@@ -2000,7 +2000,7 @@ def approve(root, item_id, now=None) -> dict:
          "translated_from": it.get("translated_from", ""), "source_title": it.get("source_title", ""),
          "image_search_title": it.get("image_search_title", ""),
          "article_body": it.get("article_body", "")}
-    if len(tidy(c.get("summary", "") + "\\n\\n" + c.get("article_body", ""))) < cfg.get("min_article_chars", 1500):
+    if len(tidy(c.get("summary", "") + "\n\n" + c.get("article_body", ""))) < cfg.get("min_article_chars", 1500):
         raise ValueError("article is below the 1,500-character minimum; add source-backed detail before approval")
     if is_duplicate(c, known_entries(posts_doc, pub_doc), cfg["duplicate_similarity"]):
         raise ValueError("already published or near-duplicate of a published topic")
