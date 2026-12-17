@@ -2062,17 +2062,23 @@ def trim_text(text: str, max_chars: int) -> str:
 
 
 def digest_description(cfg, p) -> str:
-    """Unique, honest meta description built from our own wording (not a copied publisher teaser)."""
-    lang = p["lang"]
-    pubs = list(dict.fromkeys(normalize_text(s["publisher"]) for s in p["sources"] if s.get("publisher"))) or [cfg["site_name"]]
-    template, day = T[lang]["digest_desc"], ist_date(p["published_at"])
-    title = normalize_text(p["title"])
-    for shown in (3, 2, 1):          # keep the whole headline; drop publisher names first
-        pubs_text = ", ".join(pubs[:shown]) + (f" +{len(pubs) - shown}" if len(pubs) > shown else "")
-        budget = 160 - len(template.format(title="", pubs=pubs_text, date=day))
-        if budget >= len(title):
-            break
-    return template.format(title=trim_text(title, max(20, budget)), pubs=pubs_text, date=day)
+    """Build a useful, language-matched description from the story, not its publisher list."""
+    lang = p.get("lang", "en")
+    title = normalize_text(p.get("title", ""))
+    # Prefer the reader-facing article body; fall back to the source-backed summary
+    # for older posts that predate article_body.
+    for candidate in (p.get("article_body"), p.get("summary"), p.get("source_summary")):
+        candidate = tidy(candidate or "")
+        if len(candidate) < 50:
+            continue
+        description = seo_description(candidate, 155)
+        if len(description) >= 50 and description.casefold() != title.casefold():
+            return description
+    if lang == "hi":
+        fallback = f"{title} से जुड़ी अहम जानकारी, संदर्भ और मूल स्रोतों की रिपोर्ट पढ़ें।"
+    else:
+        fallback = f"Read the key details, context and original source reports about {title}."
+    return trim_text(fallback, 155)
 
 
 def org_node(cfg) -> dict:
@@ -3812,7 +3818,7 @@ def article_page(cfg, p, posts, cat_index=None):
         "@context": "https://schema.org",
         "@graph": [
             org_node(cfg),
-            {"@type": "Article", "headline": p["title"][:110], "description": description, "url": canonical,
+            {"@type": "NewsArticle", "headline": p["title"][:110], "description": description, "url": canonical,
              "datePublished": published_iso, "dateModified": modified,
              "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
              "articleSection": section,
@@ -3821,7 +3827,7 @@ def article_page(cfg, p, posts, cat_index=None):
              "publisher": {"@id": f"{base}/#organization"},
              "isBasedOn": [source["url"] for source in sources],
              "isAccessibleForFree": True,
-             **({"image": [f"{base}/{hero_path}"]} if has_hero else {})},
+             "image": [f"{base}/{hero_path}" if has_hero else f"{base}/{DEFAULT_SOCIAL_IMAGE}"]},
             {"@type": "BreadcrumbList", "itemListElement": (
                 [{"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"}]
                 + ([{"@type": "ListItem", "position": 2, "name": cat_label(crumb_cat, lang), "item": f"{base}/{canon_path(category_path(lang, crumb_cat))}"}] if crumb_link else [])
