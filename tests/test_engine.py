@@ -829,6 +829,41 @@ class QualityTests(unittest.TestCase):
         self.assertFalse(engine.is_duplicate(c, [{"id": "y", "lang": "en", "title": "Cricket final in Mumbai"}], 0.6))
         self.assertFalse(engine.is_duplicate(c, [{"id": "z", "lang": "hi", "title": c["title"]}], 0.6))  # other language: not a duplicate
 
+    def test_duplicate_detection_uses_strong_same_language_content_overlap(self):
+        candidate = self.cand()
+        candidate["summary"] = (
+            "alpha bravo charlie delta echo foxtrot golf hotel india juliet kilo lima "
+            "mango november oscar papa quebec romeo sierra tango uniform victor whiskey "
+            "xray yankee zulu amber birch cedar daisy elm forest garden harbor island."
+        )
+        known = [{
+            "id": "older", "lang": "en", "title": "Different headline about transport",
+            "content": candidate["summary"],
+        }]
+        self.assertTrue(engine.is_duplicate(candidate, known, 0.72))
+
+    def test_content_duplicate_detection_ignores_related_but_distinct_and_cross_language_items(self):
+        candidate = self.cand()
+        candidate["summary"] = (
+            "alpha bravo charlie delta echo foxtrot golf hotel india juliet kilo lima "
+            "mango november oscar papa quebec romeo sierra tango uniform victor whiskey "
+            "xray yankee zulu amber birch cedar daisy elm forest garden harbor island."
+        )
+        related = [{
+            "id": "older", "lang": "en", "title": "Different headline about transport",
+            "content": (
+                "acorn basket candle dragon engine feather glacier hammer ivory jungle "
+                "kernel lantern meadow needle orange planet quartz river stone timber "
+                "umbrella valley window yellow zephyr artist bridge castle diamond emerald."
+            ),
+        }]
+        translated = [{
+            "id": "older-hi", "lang": "hi", "title": candidate["title"],
+            "content": candidate["summary"],
+        }]
+        self.assertFalse(engine.is_duplicate(candidate, related, 0.72))
+        self.assertFalse(engine.is_duplicate(candidate, translated, 0.72))
+
 
 class JsonSafetyTests(unittest.TestCase):
     def setUp(self):
@@ -931,6 +966,16 @@ class PipelineTests(unittest.TestCase):
         self.run_()
         first = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
         other = item("Chandrayaan team shares new lunar images", related=[("Chandrayaan team shares new lunar images", "https://n.example/1", "NDTV"), ("New lunar images from Chandrayaan", "https://n2.example/2", "WION")], link="https://n.example/1", publisher="NDTV")
+        # Distinct story-specific vocabulary prevents shared synthetic fixture prose
+        # from making unrelated articles look like near-identical content.
+        curation_detail = ("lunar orbiter payload spectroscopy crater regolith south-pole illumination "
+                           "spacecraft telemetry propulsion navigation imaging instrument calibration "
+                           "scientific observation mineral composition mission control trajectory "
+                           "surface mapping thermal readings polar terrain landing analysis "
+                           "research laboratory planetary geology orbital photography data release "
+                           "scientist briefing exploration programme discovery dataset engineering "
+                           "radiation measurement communication antenna solar array experiment.")
+        other = other.replace("</ol>", "</ol> " + curation_detail)
         fx = fetcher_for({FEED_EN["url"]: rss([other]), FEED_HI["url"]: rss([])})
         self.assertEqual(len(self.run_(fx)["published"]), 1)
         after = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
