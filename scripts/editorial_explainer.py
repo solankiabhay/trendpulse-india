@@ -139,7 +139,7 @@ def validate(record: object, for_publish: bool = False) -> list[str]:
     if not isinstance(checklist, dict):
         errors.append("review_checklist must be an object")
         checklist = {}
-    if status in {"reviewed", "published"} or for_publish:
+    if (isinstance(status, str) and status in {"reviewed", "published"}) or for_publish:
         for item in CHECKLIST:
             if checklist.get(item) is not True:
                 errors.append(f"review_checklist.{item} must be true before publication")
