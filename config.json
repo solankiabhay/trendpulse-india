@@ -11,6 +11,7 @@
   "min_title_chars": 12,
   "min_sources": 2,
   "min_summary_chars": 160,
+  "min_article_chars": 1500,
   "max_list_items": 60,
   "feeds": [
     {
