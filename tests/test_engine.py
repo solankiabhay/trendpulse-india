@@ -831,7 +831,11 @@ class QualityTests(unittest.TestCase):
 
     def test_duplicate_detection_uses_strong_same_language_content_overlap(self):
         candidate = self.cand()
-        candidate["summary"] = "Officials confirmed the new transport policy will change regional routes and funding priorities. " * 4
+        candidate["summary"] = (
+            "alpha bravo charlie delta echo foxtrot golf hotel india juliet kilo lima "
+            "mango november oscar papa quebec romeo sierra tango uniform victor whiskey "
+            "xray yankee zulu amber birch cedar daisy elm forest garden harbor island."
+        )
         known = [{
             "id": "older", "lang": "en", "title": "Different headline about transport",
             "content": candidate["summary"],
@@ -840,10 +844,18 @@ class QualityTests(unittest.TestCase):
 
     def test_content_duplicate_detection_ignores_related_but_distinct_and_cross_language_items(self):
         candidate = self.cand()
-        candidate["summary"] = "Officials confirmed the new transport policy will change regional routes and funding priorities. " * 4
+        candidate["summary"] = (
+            "alpha bravo charlie delta echo foxtrot golf hotel india juliet kilo lima "
+            "mango november oscar papa quebec romeo sierra tango uniform victor whiskey "
+            "xray yankee zulu amber birch cedar daisy elm forest garden harbor island."
+        )
         related = [{
             "id": "older", "lang": "en", "title": "Different headline about transport",
-            "content": "Officials discussed regional transport plans, road repairs, public buses, funding proposals and a future review by local authorities. " * 4,
+            "content": (
+                "acorn basket candle dragon engine feather glacier hammer ivory jungle "
+                "kernel lantern meadow needle orange planet quartz river stone timber "
+                "umbrella valley window yellow zephyr artist bridge castle diamond emerald."
+            ),
         }]
         translated = [{
             "id": "older-hi", "lang": "hi", "title": candidate["title"],
