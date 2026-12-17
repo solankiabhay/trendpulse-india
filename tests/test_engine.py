@@ -966,6 +966,16 @@ class PipelineTests(unittest.TestCase):
         self.run_()
         first = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
         other = item("Chandrayaan team shares new lunar images", related=[("Chandrayaan team shares new lunar images", "https://n.example/1", "NDTV"), ("New lunar images from Chandrayaan", "https://n2.example/2", "WION")], link="https://n.example/1", publisher="NDTV")
+        # Distinct story-specific vocabulary prevents shared synthetic fixture prose
+        # from making unrelated articles look like near-identical content.
+        curation_detail = ("lunar orbiter payload spectroscopy crater regolith south-pole illumination "
+                           "spacecraft telemetry propulsion navigation imaging instrument calibration "
+                           "scientific observation mineral composition mission control trajectory "
+                           "surface mapping thermal readings polar terrain landing analysis "
+                           "research laboratory planetary geology orbital photography data release "
+                           "scientist briefing exploration programme discovery dataset engineering "
+                           "radiation measurement communication antenna solar array experiment.")
+        other = other.replace("</ol>", "</ol> " + curation_detail)
         fx = fetcher_for({FEED_EN["url"]: rss([other]), FEED_HI["url"]: rss([])})
         self.assertEqual(len(self.run_(fx)["published"]), 1)
         after = json.loads((self.root / "posts.json").read_text(encoding="utf-8"))["posts"]
