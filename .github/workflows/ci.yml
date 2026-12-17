@@ -28,3 +28,5 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Generated files are up to date
         run: python engine.py --check
+      - name: Editorial structure audit (report only)
+        run: python scripts/audit_editorial_quality.py --input posts.json
