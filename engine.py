@@ -221,6 +221,9 @@ def indexability_reasons(p, cfg) -> list[str]:
     if (headline_rollup_needs_refresh(raw_summary, p.get("title", ""), p.get("sources", []))
             and not p.get("article_body")):
         reasons.append("headline_rollup_without_article_body")
+    measured_length = p.get("article_length_chars")
+    if measured_length is not None and measured_length < cfg.get("min_article_chars", 1500):
+        reasons.append("article_below_minimum_length")
     # Avoid indexing a page in the wrong language when its digest is clearly dominated by another script.
     lang = p.get("lang")
     if lang == "hi" and latin_ratio(summary) >= 0.40 and deva_ratio(summary) < 0.40:
@@ -1555,6 +1558,9 @@ def check_quality(c, cfg, now) -> list:
             or (headline_rollup_needs_refresh(raw_summary, t, c.get("sources", []))
                 and not c.get("article_body"))):
         r.append("insufficient_value")
+    article_text = tidy(summary + "\\n\\n" + c.get("article_body", ""))
+    if len(article_text) < cfg.get("min_article_chars", 1500):
+        r.append("article_below_minimum_length")
     return r
 
 
@@ -1787,7 +1793,9 @@ def build_post(c, now) -> dict:
     return {
         "id": make_id(lang, c["title"]), "lang": lang, "slug": make_slug(lang, c["title"]),
         "url": f"{lang}/posts/{make_slug(lang, c['title'])}.html", "title": c["title"],
-        "summary": short_summary(c), "source_summary": c["summary"][:2400], "article_body": c.get("article_body", ""), "category": c["category"],
+        "summary": short_summary(c), "source_summary": c["summary"][:2400], "article_body": c.get("article_body", ""),
+        "article_length_chars": len(tidy(c.get("summary", "") + "\\n\\n" + c.get("article_body", ""))),
+        "category": c["category"],
         "published_at": c["published"].isoformat(), "generated_at": now.isoformat(), "kind": "digest",
         "keyword": c["keyword"], "score": c.get("score", 0),
         "market": c.get("market", "IN"), "feed_country": c.get("feed_country", ""),
@@ -1819,6 +1827,7 @@ def review_item(c, now, reasons) -> dict:
             "translated_from": c.get("translated_from", ""),
             "source_title": c.get("source_title", ""),
             "image_search_title": c.get("image_search_title", ""),
+            "article_body": c.get("article_body", ""),
             "queued_at": now.isoformat(), "reasons": reasons}
 
 
@@ -1989,7 +1998,10 @@ def approve(root, item_id, now=None) -> dict:
          "market": it.get("market", "IN"), "machine_translated": bool(it.get("machine_translated")),
          "translation_reviewed": bool(it.get("machine_translated")),
          "translated_from": it.get("translated_from", ""), "source_title": it.get("source_title", ""),
-         "image_search_title": it.get("image_search_title", "")}
+         "image_search_title": it.get("image_search_title", ""),
+         "article_body": it.get("article_body", "")}
+    if len(tidy(c.get("summary", "") + "\\n\\n" + c.get("article_body", ""))) < cfg.get("min_article_chars", 1500):
+        raise ValueError("article is below the 1,500-character minimum; add source-backed detail before approval")
     if is_duplicate(c, known_entries(posts_doc, pub_doc), cfg["duplicate_similarity"]):
         raise ValueError("already published or near-duplicate of a published topic")
     post = build_post(c, now)
@@ -4399,7 +4411,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         record_market_outcome(stats, c.get("market", "IN"), "review_only", review_reasons)
                         continue
                     if reasons:
-                        if (reasons == ["insufficient_value"]
+                        if (set(reasons).issubset({"insufficient_value", "article_below_minimum_length"})
                                 and len(queue) < cfg.get("max_review_items_per_run", 20)
                                 and not duplicate):
                             queue.append(review_item(c, now, reasons))  # bounded queue for human review
