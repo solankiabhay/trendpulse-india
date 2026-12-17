@@ -1403,6 +1403,35 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertIn('"inLanguage": "hi-IN"', rendered)
         self.assertIn('name="twitter:card"', rendered)
 
+    def test_digest_description_uses_story_text_and_keeps_language(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        english = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        english["article_body"] = (
+            "The finance ministry announced a revised timetable for the national budget. "
+            "Officials said the consultation will include state governments and industry groups."
+        )
+        description = engine.digest_description(cfg, english)
+        self.assertIn("finance ministry announced", description)
+        self.assertNotIn("The Hindu", description)
+        self.assertLessEqual(len(description), 155)
+
+        hindi = engine.build_post(engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0], NOW)
+        hindi["article_body"] = (
+            "वित्त मंत्रालय ने राष्ट्रीय बजट की नई समय-सारिणी की घोषणा की। "
+            "अधिकारियों के अनुसार राज्यों और उद्योग समूहों से सुझाव लिए जाएंगे।"
+        )
+        hindi_description = engine.digest_description(cfg, hindi)
+        self.assertIn("वित्त मंत्रालय ने राष्ट्रीय बजट", hindi_description)
+        self.assertLessEqual(len(hindi_description), 155)
+
+    def test_article_schema_uses_newsarticle_and_has_fallback_image(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        post["article_body"] = "Officials announced a new public transport plan with additional routes."
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertIn('"@type": "NewsArticle"', rendered)
+        self.assertIn('assets/og-default.png', rendered)
+
     def test_sitemap_lastmod_uses_content_modification_date(self):
         cfg = engine.load_config(ROOT / "config.json")
         post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
