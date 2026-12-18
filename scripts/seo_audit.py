@@ -145,7 +145,12 @@ def audit(root: Path, site_url: str):
                 if target is not None and not target.is_file():
                     errors.append(f"{sitemap_name}: URL points to missing file ({node.text})")
 
-    for target in sitemap_targets:\n        page_data = parsed_pages.get(target)\n        if page_data and "noindex" in page_data.meta.get("robots", "").lower():\n            errors.append(f"sitemap includes a noindex page ({target.relative_to(root)})")\n\n    robots = root / "robots.txt"
+    for target in sitemap_targets:
+        page_data = parsed_pages.get(target)
+        if page_data and "noindex" in page_data.meta.get("robots", "").lower():
+            errors.append(f"sitemap includes a noindex page ({target.relative_to(root)})")
+
+    robots = root / "robots.txt"
     if not robots.is_file():
         errors.append("missing robots.txt")
     else:
