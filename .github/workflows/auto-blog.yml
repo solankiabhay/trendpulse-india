@@ -26,7 +26,9 @@ jobs:
   generate:
     if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # The pipeline is split into visible steps; allow slow feed/translation cycles
+    # enough time while retaining a bounded job duration.
+    timeout-minutes: 45
     permissions:
       contents: write
     steps:
@@ -87,38 +89,43 @@ jobs:
               raise SystemExit("Offline Hindi translation smoke test failed")
           print("Offline English-to-Hindi translation is ready.")
           PY
-      - name: Commit changes with race-safe retry
+      - name: Apply requested moderation and prepare site
         env:
           APPROVE_IDS: ${{ github.event.inputs.approve_ids }}
           UNPUBLISH_IDS: ${{ github.event.inputs.unpublish_ids }}
         run: |
+          for id in $APPROVE_IDS; do python engine.py --approve "$id"; done
+          for id in $UNPUBLISH_IDS; do python engine.py --unpublish "$id"; done
+          python engine.py --purge-unreviewed-translations
+          python engine.py --render-only
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+      - name: Generate and translate news
+        run: python engine.py
+      - name: Remove orphaned news images
+        run: python scripts/cleanup_orphan_news_images.py --delete
+      - name: Run content quality and indexability audit
+        run: python content_quality_audit.py --output reports/content-quality-audit.json
+      - name: Commit and push generated content
+        run: |
           git config user.name "trendpulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml robots.txt assets/news-images/ reports/content-quality-audit.json
+          if git diff --cached --quiet; then
+            echo "No content changes to publish."
+            exit 0
+          fi
+          git commit -m "chore: update content [skip ci]"
           for attempt in 1 2 3; do
-            git fetch origin "$GITHUB_REF_NAME"
-            git reset --hard "origin/$GITHUB_REF_NAME"
-            for id in $APPROVE_IDS; do python engine.py --approve "$id"; done
-            for id in $UNPUBLISH_IDS; do python engine.py --unpublish "$id"; done
-            python engine.py --purge-unreviewed-translations
-            python engine.py --render-only
-            python -m unittest discover -s tests
-            python engine.py
-            # Keep only cached news images referenced by retained stories or generated pages.
-            python scripts/cleanup_orphan_news_images.py --delete
-            python content_quality_audit.py --output reports/content-quality-audit.json
-            git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml robots.txt assets/news-images/
-            if git diff --cached --quiet; then
-              echo "No content changes to publish."
-              exit 0
-            fi
-            git commit -m "chore: update content [skip ci]"
             if git push origin "HEAD:$GITHUB_REF_NAME"; then
               echo "Content published successfully on attempt $attempt."
               exit 0
             fi
-            echo "Push race on attempt $attempt; refreshing and regenerating from latest branch."
+            echo "Push race on attempt $attempt; rebasing generated changes onto latest branch."
+            git fetch origin "$GITHUB_REF_NAME"
+            git rebase "origin/$GITHUB_REF_NAME"
           done
-          echo "Unable to publish after 3 fresh-generation attempts."
+          echo "Unable to publish after 3 push attempts."
           exit 1
       - name: Upload per-cycle indexability and quality diagnostics
         if: always()
