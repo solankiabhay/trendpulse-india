@@ -3114,6 +3114,10 @@ def infer_trending_category(post):
     if existing != "trending":
         return existing
     text = normalize_text(" ".join((post.get("keyword") or "", post.get("title") or "", post.get("summary") or "")).casefold())
+    # Python regex word boundaries do not reliably treat Devanagari combining marks
+    # as word characters. Check common Hindi AI terms explicitly before English rules.
+    if re.search(r"(कृत्रिम बुद्धिमत्ता|जनरेटिव एआई|एआई एजेंट|बड़ा भाषा मॉडल|मशीन लर्निंग|डीप लर्निंग|डीपफेक|इंडियाएआई|(?:^|\\s)एआई(?:\\s|$))", text):
+        return "ai"
     rules = [
         ("ai", r"\b(artificial intelligence|generative ai|agentic ai|ai agent|ai agents|multi[- ]agent|large language model|\bllm\b|foundation model|frontier model|reasoning model|multimodal ai|rag|retrieval augmented generation|vector database|embeddings?|coding agent|ai coding|ai chip|ai accelerator|gpu|npu|tpu|ai inference|synthetic media|deepfake|robotics|humanoid robot|indiaai|indic llm|machine learning|deep learning|chatgpt|openai|gemini|claude|anthropic|copilot|mistral|llama|grok|perplexity|कृत्रिम बुद्धिमत्ता|जनरेटिव एआई|एआई एजेंट|बड़ा भाषा मॉडल|मशीन लर्निंग|डीप लर्निंग|डीपफेक|रोबोटिक्स|इंडियाएआई)\b"),
         ("markets", r"\b(stock market|share market|sensex|nifty|nifty 50|bank nifty|ipo|share price|stock price|stocks|equities|market indices|market index|bull market|bear market|intraday|ipo listing|market cap|mutual fund|etf|bond yield|rupee|inflation|gdp|repo rate|rbi policy|शेयर बाजार|स्टॉक मार्केट|सेंसेक्स|निफ्टी|बैंक निफ्टी|आईपीओ|शेयर भाव|शेयर कीमत|म्यूचुअल फंड|महंगाई|जीडीपी|रेपो रेट|रुपया)\b"),
@@ -3946,7 +3950,8 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files.update(country_files)
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day, country_urls + category_urls)
+    market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
     if write:
