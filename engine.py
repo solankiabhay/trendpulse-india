@@ -3113,7 +3113,7 @@ def infer_trending_category(post):
     existing = post.get("category", "trending")
     if existing != "trending":
         return existing
-    text = normalize_text(" ".join((post.get("keyword", ""), post.get("title", ""), post.get("summary", ""))).casefold())
+    text = normalize_text(" ".join((post.get("keyword") or "", post.get("title") or "", post.get("summary") or "")).casefold())
     rules = [
         ("ai", r"\b(artificial intelligence|generative ai|agentic ai|ai agent|ai agents|multi[- ]agent|large language model|\bllm\b|foundation model|frontier model|reasoning model|multimodal ai|rag|retrieval augmented generation|vector database|embeddings?|coding agent|ai coding|ai chip|ai accelerator|gpu|npu|tpu|ai inference|synthetic media|deepfake|robotics|humanoid robot|indiaai|indic llm|machine learning|deep learning|chatgpt|openai|gemini|claude|anthropic|copilot|mistral|llama|grok|perplexity|कृत्रिम बुद्धिमत्ता|जनरेटिव एआई|एआई एजेंट|बड़ा भाषा मॉडल|मशीन लर्निंग|डीप लर्निंग|डीपफेक|रोबोटिक्स|इंडियाएआई)\b"),
         ("markets", r"\b(stock market|share market|sensex|nifty|nifty 50|bank nifty|ipo|share price|stock price|stocks|equities|market indices|market index|bull market|bear market|intraday|ipo listing|market cap|mutual fund|etf|bond yield|rupee|inflation|gdp|repo rate|rbi policy|शेयर बाजार|स्टॉक मार्केट|सेंसेक्स|निफ्टी|बैंक निफ्टी|आईपीओ|शेयर भाव|शेयर कीमत|म्यूचुअल फंड|महंगाई|जीडीपी|रेपो रेट|रुपया)\b"),
