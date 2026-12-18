@@ -53,7 +53,7 @@ class PageParser(HTMLParser):
         return "".join(self.title_parts).strip()
 
 
-def local_target(root: Path, current: Path, raw_url: str, site_host: str):
+def local_target(root: Path, current: Path, raw_url: str, site_url: str):
     parsed = urlsplit(raw_url)
     if parsed.scheme in {"mailto", "tel", "javascript", "data"}:
         return None, parsed.fragment
@@ -113,7 +113,7 @@ def audit(root: Path, site_url: str):
         if parser.canonicals:
             canonical_owners.setdefault(parser.canonicals[0], []).append(rel.as_posix())
         for lang, href in parser.alternates:
-            target, _ = local_target(root, page, href, site_host)
+            target, _ = local_target(root, page, href, site_url)
             if target is not None and not target.is_file():
                 errors.append(f"{rel}: hreflang {lang} target missing ({href})")
         for tag, href in parser.links:
@@ -141,11 +141,11 @@ def audit(root: Path, site_url: str):
             continue
         for node in doc.getroot().iter():
             if node.tag.endswith("loc") and node.text:
-                target, _ = local_target(root, root / "index.html", node.text, site_host)
+                target, _ = local_target(root, root / "index.html", node.text, site_url)
                 if target is not None and not target.is_file():
                     errors.append(f"{sitemap_name}: URL points to missing file ({node.text})")
 
-    robots = root / "robots.txt"
+    for target in sitemap_targets:\n        page_data = parsed_pages.get(target)\n        if page_data and "noindex" in page_data.meta.get("robots", "").lower():\n            errors.append(f"sitemap includes a noindex page ({target.relative_to(root)})")\n\n    robots = root / "robots.txt"
     if not robots.is_file():
         errors.append("missing robots.txt")
     else:
