@@ -32,6 +32,9 @@ def item(title, pub="Sat, 17 Oct 2026 04:00:00 GMT", publisher="The Hindu", rela
                          "यह अतिरिक्त विवरण केवल परीक्षण के लिए है। " * 2)
     has_devanagari = any(0x0900 <= ord(ch) <= 0x097f for ch in title)
     fixture_detail = (fixture_detail_hi if has_devanagari else fixture_detail_en) if include_detail and related else ""
+    # Synthetic test-only evidence keeps normal fixtures above the new length gate.
+    if fixture_detail:
+        fixture_detail += (fixture_detail_hi if has_devanagari else fixture_detail_en) * 5
     d = f"<description><![CDATA[<ol>{li}</ol>{fixture_detail}]]></description>" if related else ""
     dt = f"<pubDate>{pub}</pubDate>" if pub else ""
     return f'<item><title>{title} - {publisher}</title><link>{link}</link>{dt}{d}<source url="https://x.example">{publisher}</source>{extra}</item>'
@@ -782,6 +785,19 @@ class QualityTests(unittest.TestCase):
         self.assertEqual(engine.check_quality(self.cand(), self.cfg, NOW), [])
         self.assertEqual(engine.check_quality(self.cand(GOOD_HI, FEED_HI), self.cfg, NOW), [])
 
+    def test_article_below_1500_characters_is_held_for_review(self):
+        c = self.cand()
+        c["summary"] = "A short source-backed summary."
+        c["article_body"] = "A short source-backed body."
+        self.assertIn("article_below_minimum_length", engine.check_quality(c, self.cfg, NOW))
+
+    def test_article_length_counts_summary_and_body(self):
+        c = self.cand()
+        c["summary"] = "स्रोत-आधारित जानकारी " * 50
+        c["article_body"] = "अतिरिक्त संदर्भ " * 50
+        self.assertGreaterEqual(len(engine.tidy(c["summary"] + "\\n\\n" + c["article_body"])), 1500)
+        self.assertNotIn("article_below_minimum_length", engine.check_quality(c, self.cfg, NOW))
+
     def test_long_but_thin_summary_is_rejected_before_publication(self):
         c = self.cand()
         c["summary"] = ("The report says officials met today and discussed a plan for the region. "
@@ -913,7 +929,7 @@ class PipelineTests(unittest.TestCase):
         cfg["feeds"] = [FEED_EN]
         (self.root / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
         hindi_title = "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा"
-        hindi_summary = "भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा और अधिकारियों ने कार्यक्रम की घोषणा की है। " * 4
+        hindi_summary = ("भारतीय संसद का बजट सत्र अगले सप्ताह शुरू होगा और अधिकारियों ने कार्यक्रम की घोषणा की है। " * 20)
 
         def translated(candidate, config):
             result = dict(candidate)
@@ -1273,7 +1289,7 @@ class StructureAndReviewTests(unittest.TestCase):
         self.assertIn("word the story differently", self.page_of("en")); self.assertIn("Mint", self.page_of("en"))
 
     def test_single_source_flagged_when_summary_carries_value(self):
-        long = "Detailed summary text from the feed about the session timetable and agenda. " * 7
+        long = "Detailed summary text from the feed about the session timetable and agenda. " * 30
         one = f'<item><title>Parliament budget session to begin next week - The Hindu</title><link>https://news.example/a1</link><pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate><description>{long}</description><source url="https://x.example">The Hindu</source></item>'
         self.assertEqual(len(self.go([one])["published"]), 1)
         self.assertIn("Only one publisher is cited", self.page_of("en"))
@@ -1283,7 +1299,7 @@ class StructureAndReviewTests(unittest.TestCase):
         s = self.go([thin])
         self.assertEqual(s["published"], []); self.assertEqual(s["queued_for_review"], 1)
         rev = json.loads((self.root / "review.json").read_text(encoding="utf-8"))["items"]
-        self.assertEqual(len(rev), 1); self.assertEqual(rev[0]["reasons"], ["insufficient_value"])
+        self.assertEqual(len(rev), 1); self.assertEqual(rev[0]["reasons"], ["insufficient_value", "article_below_minimum_length"])
         self.assertFalse((self.root / "posts.json").exists())
         self.assertEqual(self.go([thin])["queued_for_review"], 0)  # rerun does not duplicate the queue entry
         self.assertEqual(len(json.loads((self.root / "review.json").read_text())["items"]), 1)
@@ -1310,7 +1326,14 @@ class StructureAndReviewTests(unittest.TestCase):
 
     def test_approve_publishes_and_clears_queue(self):
         self.go([item("Minister inaugurates new bridge in district")])
-        rid = json.loads((self.root / "review.json").read_text(encoding="utf-8"))["items"][0]["id"]
+        review_path = self.root / "review.json"
+        review_doc = json.loads(review_path.read_text(encoding="utf-8"))
+        rid = review_doc["items"][0]["id"]
+        # Editors must add source-backed detail before an item can be approved.
+        review_doc["items"][0]["article_body"] = (
+            "Source-backed editorial detail for this test only. " * 40
+        )
+        review_path.write_text(json.dumps(review_doc, ensure_ascii=False), encoding="utf-8")
         post = engine.approve(self.root, rid, now=NOW)
         self.assertTrue((self.root / post["url"]).exists()); self.assertEqual(json.loads((self.root / "review.json").read_text())["items"], [])
         self.assertIn(rid, (self.root / "published.json").read_text())
@@ -1565,7 +1588,8 @@ class TeaserAndIndexingTests(unittest.TestCase):
     def test_only_substantive_pages_are_indexable(self):
         root = make_root(); cfg = engine.load_config(root / "config.json")
         three = item("Chandrayaan team shares new lunar images", related=[("a", "https://n.example/1", "NDTV"), ("b", "https://n2.example/2", "WION"), ("c", "https://n3.example/3", "Mint")], link="https://n.example/1", publisher="NDTV")
-        long = "Detailed summary text from the feed about the session timetable and agenda. " * 7
+        # This fixture intentionally exceeds the new 1,500-character publication threshold.
+        long = "Detailed summary text from the feed about the session timetable and agenda. " * 25
         one = f'<item><title>Parliament budget session to begin next week - The Hindu</title><link>https://news.example/a1</link><pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate><description>{long}</description><source url="https://x.example">The Hindu</source></item>'
         fx = fetcher_for({FEED_EN["url"]: rss([GOOD_EN, three, one.replace("Parliament budget session to begin next week", "Rain disrupts metro services across the city")]), FEED_HI["url"]: rss([])})
         engine.run(root, fetcher=fx, now=NOW)
