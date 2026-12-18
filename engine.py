@@ -3720,6 +3720,40 @@ def duplicate_story_signal(sources, lang):
         f'<p>{esc(note)}</p></aside>'
     )
 
+def article_alternates(post, posts):
+    """Return reciprocal hreflang links only for a confidently matched translated article pair."""
+    lang = post.get("lang")
+    if lang == "en":
+        english = post
+        matches = [
+            candidate for candidate in posts
+            if candidate.get("lang") == "hi"
+            and candidate.get("machine_translated")
+            and candidate.get("translated_from") == "en"
+            and normalize_text(candidate.get("source_title", "")).casefold()
+                == normalize_text(english.get("title", "")).casefold()
+            and {s.get("url") for s in candidate.get("sources", [])}
+                & {s.get("url") for s in english.get("sources", [])}
+        ]
+        hindi = matches[0] if len(matches) == 1 else None
+    elif lang == "hi" and post.get("machine_translated") and post.get("translated_from") == "en":
+        hindi = post
+        matches = [
+            candidate for candidate in posts
+            if candidate.get("lang") == "en"
+            and normalize_text(candidate.get("title", "")).casefold()
+                == normalize_text(hindi.get("source_title", "")).casefold()
+            and {s.get("url") for s in candidate.get("sources", [])}
+                & {s.get("url") for s in hindi.get("sources", [])}
+        ]
+        english = matches[0] if len(matches) == 1 else None
+    else:
+        return []
+    if not english or not hindi:
+        return []
+    return [("en", english["url"]), ("hi", hindi["url"])]
+
+
 def article_page(cfg, p, posts, cat_index=None):
     p = editorial_category_post(p)
     posts = [editorial_category_post(q) for q in posts]
@@ -3850,7 +3884,8 @@ def article_page(cfg, p, posts, cat_index=None):
     extra = (f'<meta property="article:published_time" content="{esc(published_iso)}">\n'
              f'<meta property="article:modified_time" content="{esc(modified)}">\n'
              f'<meta property="article:section" content="{esc(section)}">\n')
-    return page(cfg, lang, path, p["title"], description, body, jsonld=ld, og_type="article",
+    alternates = article_alternates(p, posts)
+    return page(cfg, lang, path, p["title"], description, body, alternates=alternates, jsonld=ld, og_type="article",
                 noindex=not indexable(p, cfg),
                 og_image=(f"{base}/{hero_path}" if has_hero else None),
                 og_image_alt=p["title"], extra_head=extra)
