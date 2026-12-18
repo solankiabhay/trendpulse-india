@@ -1461,6 +1461,48 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertIn('"@type": "Article"', rendered)
         self.assertIn('assets/og-default.png', rendered)
 
+    def test_news_sitemap_contains_only_indexable_multi_source_stories_from_last_48_hours(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        recent = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        recent["source_summary"] = (
+            "Officials announced a detailed public transport plan with new routes and funding. "
+            "The plan includes regional consultation, implementation dates and service changes. "
+        ) * 4
+        recent["sources"] = [
+            {"publisher": "Publisher One", "title": recent["title"], "url": "https://one.example/news/1"},
+            {"publisher": "Publisher Two", "title": recent["title"], "url": "https://two.example/news/1"},
+        ]
+        old = dict(recent)
+        old["id"] = "old-news-story"
+        old["url"] = "en/posts/old-news-story.html"
+        old["published_at"] = (NOW - timedelta(hours=49)).isoformat()
+        single_source = dict(recent)
+        single_source["id"] = "single-source-story"
+        single_source["url"] = "en/posts/single-source-story.html"
+        single_source["sources"] = recent["sources"][:1]
+        rendered = engine.news_sitemap_xml(cfg, [recent, old, single_source], now=NOW)
+        self.assertIn("<news:language>en</news:language>", rendered)
+        self.assertIn("https://solankiabhay.github.io/trendpulse-india/en/posts/", rendered)
+        self.assertNotIn("old-news-story", rendered)
+        self.assertNotIn("single-source-story", rendered)
+
+    def test_news_sitemap_excludes_unindexable_and_future_articles(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        post["source_summary"] = "Short teaser."
+        post["sources"] = [
+            {"publisher": "Publisher One", "title": post["title"], "url": "https://one.example/news/1"},
+            {"publisher": "Publisher Two", "title": post["title"], "url": "https://two.example/news/1"},
+        ]
+        future = dict(post)
+        future["id"] = "future-story"
+        future["url"] = "en/posts/future-story.html"
+        future["source_summary"] = ("Officials outlined a detailed public plan and timeline. " * 15)
+        future["published_at"] = (NOW + timedelta(hours=1)).isoformat()
+        rendered = engine.news_sitemap_xml(cfg, [post, future], now=NOW)
+        self.assertNotIn("future-story", rendered)
+        self.assertNotIn(post["url"], rendered)
+
     def test_sitemap_lastmod_uses_content_modification_date(self):
         cfg = engine.load_config(ROOT / "config.json")
         post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
