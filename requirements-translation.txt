@@ -1,2 +1,5 @@
 # Optional offline English-to-Hindi translation (installed by the Auto Blog workflow).
 argostranslate>=1.9.6,<2
+# Argos' bundled Stanza tokenizer checkpoint uses the legacy PyTorch format.
+# PyTorch 2.6+ defaults torch.load to weights_only=True and cannot load it.
+torch<2.6
