@@ -482,7 +482,7 @@ class Workflows(unittest.TestCase):
 
     def test_concurrency_permissions_and_tests(self):
         self.assertIn("cancel-in-progress: false", self.ab); self.assertIn("group: trendpulse-pipeline", self.ab)
-        self.assertIn("permissions:\\n  contents: read", self.ab); self.assertNotIn("write-all", self.ab + self.ci)
+        self.assertIn("permissions:\n  contents: read", self.ab); self.assertNotIn("write-all", self.ab + self.ci)
 
         # The workflow deliberately keeps expensive work in separate, observable steps.
         reset = self.ab.index('git reset --hard "origin/$GITHUB_REF_NAME"')
