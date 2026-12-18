@@ -98,8 +98,8 @@ class ProjectFiles(unittest.TestCase):
         cases = [
             ({"category": "trending", "title": "GTA 6 release date and PS5 early access", "keyword": "GTA 6"}, "gaming"),
             ({"category": "trending", "title": "India vs Australia T20 World Cup", "keyword": "India vs Australia"}, "sports"),
-            ({"category": "trending", "title": "Nifty rises as RBI announces policy", "keyword": "Nifty"}, "business"),
-            ({"category": "trending", "title": "OpenAI launches a new AI model", "keyword": "OpenAI"}, "technology"),
+            ({"category": "trending", "title": "Nifty rises as RBI announces policy", "keyword": "Nifty"}, "markets"),
+            ({"category": "trending", "title": "OpenAI launches a new AI model", "keyword": "OpenAI"}, "ai"),
             ({"category": "trending", "title": "Lok Sabha election campaign updates", "keyword": "Lok Sabha"}, "politics"),
             ({"category": "trending", "title": "Unclassified local topic", "keyword": "Local topic"}, "trending"),
         ]
