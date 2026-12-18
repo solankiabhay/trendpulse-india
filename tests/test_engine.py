@@ -1424,12 +1424,12 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertIn("वित्त मंत्रालय ने राष्ट्रीय बजट", hindi_description)
         self.assertLessEqual(len(hindi_description), 155)
 
-    def test_article_schema_uses_newsarticle_and_has_fallback_image(self):
+    def test_article_schema_uses_honest_article_type_and_has_fallback_image(self):
         cfg = engine.load_config(ROOT / "config.json")
         post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
         post["article_body"] = "Officials announced a new public transport plan with additional routes."
         rendered = engine.article_page(cfg, post, [post])
-        self.assertIn('"@type": "NewsArticle"', rendered)
+        self.assertIn('"@type": "Article"', rendered)
         self.assertIn('assets/og-default.png', rendered)
 
     def test_sitemap_lastmod_uses_content_modification_date(self):
