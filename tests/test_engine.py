@@ -1503,6 +1503,23 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertNotIn("future-story", rendered)
         self.assertNotIn(post["url"], rendered)
 
+    def test_render_site_registers_news_sitemap_in_robots(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        post["published_at"] = NOW.isoformat()
+        post["source_summary"] = (
+            "Officials announced a detailed public transport plan with new routes and funding. "
+            "The plan includes regional consultation, implementation dates and service changes. "
+        ) * 4
+        post["sources"] = [
+            {"publisher": "Publisher One", "title": post["title"], "url": "https://one.example/news/1"},
+            {"publisher": "Publisher Two", "title": post["title"], "url": "https://two.example/news/1"},
+        ]
+        generated = engine.render_site(ROOT, cfg, [post], write=False, now=NOW)
+        self.assertIn("news-sitemap.xml", generated)
+        self.assertIn(cfg["site_url"] + "/news-sitemap.xml", generated["robots.txt"])
+        self.assertIn(post["url"], generated["news-sitemap.xml"])
+
     def test_sitemap_lastmod_uses_content_modification_date(self):
         cfg = engine.load_config(ROOT / "config.json")
         post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
