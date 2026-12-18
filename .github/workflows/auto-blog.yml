@@ -103,6 +103,8 @@ jobs:
             python engine.py --render-only
             python -m unittest discover -s tests
             python engine.py
+            # Keep only cached news images referenced by retained stories or generated pages.
+            python scripts/cleanup_orphan_news_images.py --delete
             python content_quality_audit.py --output reports/content-quality-audit.json
             git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml robots.txt assets/news-images/
             if git diff --cached --quiet; then
