@@ -1464,6 +1464,7 @@ class TeaserAndIndexingTests(unittest.TestCase):
     def test_news_sitemap_contains_only_indexable_multi_source_stories_from_last_48_hours(self):
         cfg = engine.load_config(ROOT / "config.json")
         recent = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        recent["published_at"] = NOW.isoformat()
         recent["source_summary"] = (
             "Officials announced a detailed public transport plan with new routes and funding. "
             "The plan includes regional consultation, implementation dates and service changes. "
