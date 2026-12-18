@@ -43,7 +43,8 @@ import geo  # noqa: E402  (sibling module: country attribution)
 LANGS = ("en", "hi")
 CATEGORIES = {
     "india": ("India", "भारत"), "world": ("World", "दुनिया"),
-    "business": ("Business", "कारोबार"), "technology": ("Technology", "तकनीक"),
+    "business": ("Business", "कारोबार"), "markets": ("Stock Market & Economy", "शेयर बाजार और अर्थव्यवस्था"),
+    "technology": ("Technology", "तकनीक"), "ai": ("AI & Artificial Intelligence", "एआई और कृत्रिम बुद्धिमत्ता"),
     "entertainment": ("Entertainment", "मनोरंजन"), "sports": ("Sports", "खेल"),
     "science": ("Science", "विज्ञान"), "health": ("Health", "स्वास्थ्य"),
     "trending": ("Other trending topics", "अन्य ट्रेंडिंग विषय"),
@@ -3114,6 +3115,8 @@ def infer_trending_category(post):
         return existing
     text = normalize_text(" ".join((post.get("keyword", ""), post.get("title", ""), post.get("summary", ""))).casefold())
     rules = [
+        ("ai", r"\\b(artificial intelligence|generative ai|agentic ai|ai agent|ai agents|multi[- ]agent|large language model|\\bllm\\b|foundation model|frontier model|reasoning model|multimodal ai|rag|retrieval augmented generation|vector database|embeddings?|coding agent|ai coding|ai chip|ai accelerator|gpu|npu|tpu|ai inference|synthetic media|deepfake|robotics|humanoid robot|indiaai|indic llm|machine learning|deep learning|chatgpt|openai|gemini|claude|anthropic|copilot|mistral|llama|grok|perplexity|कृत्रिम बुद्धिमत्ता|जनरेटिव एआई|एआई एजेंट|बड़ा भाषा मॉडल|मशीन लर्निंग|डीप लर्निंग|डीपफेक|रोबोटिक्स|इंडियाएआई)\\b"),
+        ("markets", r"\\b(stock market|share market|sensex|nifty|nifty 50|bank nifty|ipo|share price|stock price|stocks|equities|market indices|market index|bull market|bear market|intraday|ipo listing|market cap|mutual fund|etf|bond yield|rupee|inflation|gdp|repo rate|rbi policy|शेयर बाजार|स्टॉक मार्केट|सेंसेक्स|निफ्टी|बैंक निफ्टी|आईपीओ|शेयर भाव|शेयर कीमत|म्यूचुअल फंड|महंगाई|जीडीपी|रेपो रेट|रुपया)\\b"),
         ("gaming", r"\b(gta\s*6|playstation|ps5|ps4|xbox|nintendo|steam|video game|gaming|esports|fortnite|minecraft|valorant|pubg|free fire|pokemon unite|वीडियो गेम|गेमिंग|प्लेस्टेशन|एक्सबॉक्स|निनटेंडो|फोर्टनाइट|माइनक्राफ्ट|पबजी|फ्री फायर)\b"),
         ("sports", r"\b(cricket|ipl|icc|fifa|football|soccer|tennis|badminton|hockey|olympics|world cup|test match|t20|odi|vs\.?\s+[a-z]|premier league|la liga|serie a|bundesliga|champions league|grand slam|masters|nba|nfl|wpl|bcci|world no\.?\s*1|zverev|djokovic|messi|ronaldo|क्रिकेट|आईपीएल|फुटबॉल|टेनिस|बैडमिंटन|हॉकी|ओलंपिक|विश्व कप|कबड्डी|गोल्फ|ओडीआई|टी20)\b"),
         ("entertainment", r"\b(movie|movies|film|films|cinema|bollywood|hollywood|actor|actress|singer|album|box office|netflix|prime video|ott|web series|streaming|music composer|celebrity|trailer|film review|फिल्म|फ़िल्म|अभिनेता|अभिनेत्री|सिनेमा|बॉलीवुड|गायक|गायिका|ओटीटी|वेब सीरीज|मनोरंजन)\b"),
@@ -3130,10 +3133,14 @@ def infer_trending_category(post):
 
 
 def editorial_category_post(post):
-    """Return a copy with the same conservative inferred category used across all page types."""
+    """Apply conservative topic routing consistently across articles and archives."""
     classified = dict(post)
-    if classified.get("category", "trending") == "trending":
-        classified["category"] = infer_trending_category(classified)
+    current = classified.get("category", "trending")
+    inferred = infer_trending_category({**classified, "category": "trending"})
+    if inferred in {"ai", "markets"} and current in {"trending", "technology", "business"}:
+        classified["category"] = inferred
+    elif current == "trending":
+        classified["category"] = inferred
     return classified
 
 
