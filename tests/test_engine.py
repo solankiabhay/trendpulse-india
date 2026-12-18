@@ -1392,6 +1392,35 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertTrue(len(long) <= 43)
         self.assertTrue(long.endswith("…"))
 
+    def test_translated_article_pages_have_reciprocal_hreflang(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        english = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        hindi = dict(english)
+        hindi.update({
+            "id": "translated-hindi-story",
+            "lang": "hi",
+            "slug": "hindi-story",
+            "url": "hi/posts/hindi-story.html",
+            "title": "हिंदी में समाचार की नई जानकारी",
+            "source_title": english["title"],
+            "translated_from": "en",
+            "machine_translated": True,
+            "translation_reviewed": True,
+        })
+        english_html = engine.article_page(cfg, english, [english, hindi])
+        hindi_html = engine.article_page(cfg, hindi, [english, hindi])
+        self.assertIn('hreflang="en" href="' + cfg["site_url"] + '/' + english["url"] + '"', english_html)
+        self.assertIn('hreflang="hi" href="' + cfg["site_url"] + '/' + hindi["url"] + '"', english_html)
+        self.assertIn('hreflang="en" href="' + cfg["site_url"] + '/' + english["url"] + '"', hindi_html)
+        self.assertIn('hreflang="hi" href="' + cfg["site_url"] + '/' + hindi["url"] + '"', hindi_html)
+
+    def test_unpaired_article_does_not_get_guessed_hreflang(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        english = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        rendered = engine.article_page(cfg, english, [english])
+        self.assertNotIn('hreflang="hi"', rendered)
+
+
     def test_article_jsonld_has_modified_date_and_breadcrumbs(self):
         cfg = engine.load_config(ROOT / "config.json")
         post = engine.build_post(engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0], NOW)
