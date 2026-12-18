@@ -2062,23 +2062,29 @@ def trim_text(text: str, max_chars: int) -> str:
 
 
 def digest_description(cfg, p) -> str:
-    """Build a useful, language-matched description from the story, not its publisher list."""
+    """Build a unique, language-matched description led by the actual story headline."""
     lang = p.get("lang", "en")
     title = normalize_text(p.get("title", ""))
-    # Prefer the reader-facing article body; fall back to the source-backed summary
-    # for older posts that predate article_body.
+    # A headline-first snippet keeps two reports about the same event distinct
+    # while adding useful, source-backed context from the article.
+    context = ""
     for candidate in (p.get("article_body"), p.get("summary"), p.get("source_summary")):
         candidate = tidy(candidate or "")
-        if len(candidate) < 50:
-            continue
-        description = seo_description(candidate, 155)
-        if len(description) >= 50 and description.casefold() != title.casefold():
-            return description
-    if lang == "hi":
-        fallback = f"{title} से जुड़ी अहम जानकारी, संदर्भ और मूल स्रोतों की रिपोर्ट पढ़ें।"
-    else:
-        fallback = f"Read the key details, context and original source reports about {title}."
-    return trim_text(fallback, 155)
+        if len(candidate) >= 50:
+            context = seo_description(candidate, 155)
+            break
+    if context.casefold().startswith(title.casefold()):
+        context = context[len(title):].lstrip(" :-—।")
+    if title and context:
+        separator = " — " if lang == "en" else "। "
+        budget = max(0, 155 - len(title) - len(separator))
+        context = trim_text(context, budget) if budget else ""
+        return trim_text(title + (separator + context if context else ""), 155)
+    if title:
+        if lang == "hi":
+            return trim_text(f"{title} से जुड़ी अहम जानकारी और मूल स्रोतों की रिपोर्ट।", 155)
+        return trim_text(f"{title}. Read the key details and original source reports.", 155)
+    return "TrendPulse India: source-linked news and updates."
 
 
 def org_node(cfg) -> dict:
@@ -3818,7 +3824,7 @@ def article_page(cfg, p, posts, cat_index=None):
         "@context": "https://schema.org",
         "@graph": [
             org_node(cfg),
-            {"@type": "NewsArticle", "headline": p["title"][:110], "description": description, "url": canonical,
+            {"@type": "Article", "headline": p["title"][:110], "description": description, "url": canonical,
              "datePublished": published_iso, "dateModified": modified,
              "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
              "articleSection": section,
