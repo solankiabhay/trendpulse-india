@@ -21,16 +21,27 @@ def referenced_images(root: Path) -> set[str]:
     references: set[str] = set()
 
     posts_file = root / "posts.json"
-    if posts_file.is_file():
-        try:
-            payload = json.loads(posts_file.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
-            raise RuntimeError(f"Cannot safely read {posts_file}: {exc}") from exc
-        for post in payload.get("posts", []) if isinstance(payload, dict) else []:
-            if isinstance(post, dict):
-                image_path = post.get("image_path")
-                if isinstance(image_path, str) and image_path.startswith("assets/news-images/"):
-                    references.add(image_path)
+    if not posts_file.is_file():
+        raise RuntimeError(f"Cannot safely clean images without {posts_file}")
+    try:
+        payload = json.loads(posts_file.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(f"Cannot safely read {posts_file}: {exc}") from exc
+    if not isinstance(payload, dict) or not isinstance(payload.get("posts"), list):
+        raise RuntimeError(f"Unexpected posts.json structure in {posts_file}")
+    for post in payload["posts"]:
+        if not isinstance(post, dict):
+            raise RuntimeError(f"Unexpected story record in {posts_file}")
+        image_path = post.get("image_path")
+        if image_path is None:
+            continue
+        if not isinstance(image_path, str):
+            raise RuntimeError(f"Invalid image_path in {posts_file}")
+        if image_path.startswith("assets/news-images/"):
+            relative = Path(image_path)
+            if relative.is_absolute() or ".." in relative.parts or len(relative.parts) != 3:
+                raise RuntimeError(f"Unsafe image_path in {posts_file}: {image_path}")
+            references.add(relative.as_posix())
 
     # Keep images referenced by any generated HTML page, including article,
     # category, homepage and country pages.
