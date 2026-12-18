@@ -38,6 +38,16 @@ class OrphanNewsImageCleanupTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 find_orphans(root)
 
+    def test_fails_safe_when_posts_json_is_missing_or_has_wrong_shape(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "assets" / "news-images").mkdir(parents=True)
+            with self.assertRaises(RuntimeError):
+                find_orphans(root)
+            (root / "posts.json").write_text(json.dumps({"unexpected": []}), encoding="utf-8")
+            with self.assertRaises(RuntimeError):
+                find_orphans(root)
+
 
 if __name__ == "__main__":
     unittest.main()
