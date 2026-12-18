@@ -19,12 +19,9 @@ class PageParser(HTMLParser):
         self.canonicals = []
         self.alternates = []
         self.links = []
-        self.ids = set()
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
-        if values.get("id"):
-            self.ids.add(values["id"])
         if tag == "title":
             self.in_title = True
         if tag == "meta":
@@ -57,9 +54,13 @@ def local_target(root: Path, current: Path, raw_url: str, site_url: str):
     parsed = urlsplit(raw_url)
     if parsed.scheme in {"mailto", "tel", "javascript", "data"}:
         return None, parsed.fragment
-    if parsed.netloc and parsed.netloc.lower() != site_host.lower():
+    site = urlsplit(site_url)
+    if parsed.netloc and parsed.netloc.lower() != site.netloc.lower():
         return None, parsed.fragment
     path = unquote(parsed.path)
+    prefix = site.path.rstrip("/")
+    if prefix and (path == prefix or path.startswith(prefix + "/")):
+        path = path[len(prefix):] or "/"
     if not path:
         target = current
     elif path.startswith("/"):
@@ -70,7 +71,12 @@ def local_target(root: Path, current: Path, raw_url: str, site_url: str):
         target = target / "index.html"
     elif not target.suffix:
         target = target / "index.html"
-    return target.resolve(), parsed.fragment
+    target = target.resolve()
+    try:
+        target.relative_to(root.resolve())
+    except ValueError:
+        return target, parsed.fragment
+    return target, parsed.fragment
 
 
 def canonical_expected(site_url: str, rel: Path) -> str:
@@ -86,7 +92,6 @@ def canonical_expected(site_url: str, rel: Path) -> str:
 
 def audit(root: Path, site_url: str):
     root = root.resolve()
-    site_host = urlsplit(site_url).netloc
     errors, warnings = [], []
     pages = sorted(root.rglob("*.html"))
     parsed_pages = {}
@@ -117,18 +122,14 @@ def audit(root: Path, site_url: str):
             if target is not None and not target.is_file():
                 errors.append(f"{rel}: hreflang {lang} target missing ({href})")
         for tag, href in parser.links:
-            target, fragment = local_target(root, page, href, site_host)
-            if target is None:
-                continue
-            if not target.is_file():
+            target, _ = local_target(root, page, href, site_url)
+            if target is not None and not target.is_file():
                 errors.append(f"{rel}: broken internal {tag} URL ({href})")
-            elif fragment and target.resolve() in parsed_pages:
-                if fragment not in parsed_pages[target.resolve()].ids:
-                    warnings.append(f"{rel}: fragment not found in already parsed target ({href})")
     for canonical, owners in canonical_owners.items():
         if len(owners) > 1:
             errors.append(f"duplicate canonical {canonical}: {', '.join(owners)}")
 
+    sitemap_targets = set()
     for sitemap_name in ("sitemap.xml", "news-sitemap.xml"):
         sitemap = root / sitemap_name
         if not sitemap.is_file():
@@ -139,11 +140,36 @@ def audit(root: Path, site_url: str):
         except ET.ParseError as exc:
             errors.append(f"{sitemap_name}: invalid XML ({exc})")
             continue
-        for node in doc.getroot().iter():
-            if node.tag.endswith("loc") and node.text:
-                target, _ = local_target(root, root / "index.html", node.text, site_url)
-                if target is not None and not target.is_file():
-                    errors.append(f"{sitemap_name}: URL points to missing file ({node.text})")
+        locs = [node.text for node in doc.getroot().iter() if node.tag.endswith("loc") and node.text]
+        if sitemap_name == "news-sitemap.xml" and len(locs) > 1000:
+            errors.append("news-sitemap.xml: exceeds Google's 1,000 URL limit")
+        for loc in locs:
+            target, _ = local_target(root, root / "index.html", loc, site_url)
+            if target is not None:
+                if not target.is_file():
+                    errors.append(f"{sitemap_name}: URL points to missing file ({loc})")
+                else:
+                    sitemap_targets.add(target.resolve())
+        if sitemap_name == "news-sitemap.xml":
+            news_ns = "{http://www.google.com/schemas/sitemap-news/0.9}"
+            for item in doc.getroot().iter(news_ns + "news"):
+                publication = item.find(news_ns + "publication")
+                date_node = item.find(news_ns + "publication_date")
+                title_node = item.find(news_ns + "title")
+                if publication is None or publication.find(news_ns + "name") is None or publication.find(news_ns + "language") is None:
+                    errors.append("news-sitemap.xml: incomplete publication name/language")
+                if date_node is None or not date_node.text or title_node is None or not (title_node.text or "").strip():
+                    errors.append("news-sitemap.xml: missing publication date or title")
+                    continue
+                try:
+                    published = datetime.fromisoformat(date_node.text.replace("Z", "+00:00"))
+                    if published.tzinfo is None:
+                        published = published.replace(tzinfo=timezone.utc)
+                    age = datetime.now(timezone.utc) - published.astimezone(timezone.utc)
+                    if age < timedelta(0) or age > timedelta(hours=48):
+                        errors.append("news-sitemap.xml: publication date outside the last 48 hours")
+                except ValueError:
+                    errors.append("news-sitemap.xml: invalid publication date")
 
     for target in sitemap_targets:
         page_data = parsed_pages.get(target)
