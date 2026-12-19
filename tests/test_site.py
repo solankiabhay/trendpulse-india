@@ -300,7 +300,8 @@ class HtmlSeo(unittest.TestCase):
             )
 
         market_rows = sitemap_builder.call_args.args[2]
-        self.assertEqual(market_rows, [("en/markets.html", None)])
+        self.assertEqual([path for path, lastmod in market_rows], ["en/markets.html"])
+        self.assertTrue(market_rows[0][1])
         self.assertTrue(all(isinstance(row, tuple) and len(row) == 2
                             for row in sitemap_builder.call_args.args[4]))
 
