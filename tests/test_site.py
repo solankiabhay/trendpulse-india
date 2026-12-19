@@ -288,8 +288,9 @@ class HtmlSeo(unittest.TestCase):
         xml = engine.sitemap_xml(self.cfg, [], [("en/markets.html", "2026-12-19")], "2026-12-19",
                                  [("en/country/india.html", "2026-12-19")])
         root = ET.fromstring(xml)
-        urls = [node.text for node in root.iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        self.assertIn(f"{self.cfg[\"site_url\"]}/en/markets.html", urls)
+        base = self.cfg["site_url"]
+        self.assertIn(f"{base}/en/markets.html", urls)
+        self.assertIn(f"{base}/en/country/india.html", urls)
         self.assertIn(f"{self.cfg[\"site_url\"]}/en/country/india.html", urls)
 
     def test_article_social_preview_and_structured_image_metadata(self):
