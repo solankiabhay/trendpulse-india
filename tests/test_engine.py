@@ -808,6 +808,21 @@ class QualityTests(unittest.TestCase):
         self.assertLess(len(c["summary"].split()), 60)
         self.assertIn("insufficient_value", engine.check_quality(c, self.cfg, NOW))
 
+    def test_short_summary_with_substantive_source_backed_body_passes_context_word_gate(self):
+        summary = "अधिकारियों ने परियोजना की घोषणा की और काम अगले महीने शुरू होगा।"
+        body = ("विभाग ने बताया कि पहले चरण में तीन जिलों को जोड़ा जाएगा। "
+                "स्थानीय प्रशासन भूमि और निर्माण की तैयारी कर रहा है। "
+                "अगली समीक्षा बैठक शुक्रवार को होगी और उसके बाद विस्तृत समय-सारणी जारी की जाएगी। "
+                "परियोजना के लिए बजट और जिम्मेदार एजेंसियों की जानकारी भी साझा की गई है। "
+                "अधिकारियों ने कहा कि प्रगति की नियमित समीक्षा की जाएगी।")
+        self.assertLess(len(summary.split()), 60)
+        self.assertGreaterEqual(len((summary + " " + body).split()), 60)
+        self.assertFalse(engine.content_context_needs_refresh(summary, body))
+
+    def test_duplicate_body_paragraphs_do_not_inflate_context_word_count(self):
+        paragraph = "Officials confirmed the committee will publish the final schedule after its review."
+        self.assertTrue(engine.content_context_needs_refresh(paragraph, paragraph))
+
 
     def test_headline_only_summary_is_rejected(self):
         c = self.cand(GOOD_HI, FEED_HI)
