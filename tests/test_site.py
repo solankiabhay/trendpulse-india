@@ -182,6 +182,22 @@ class ProjectFiles(unittest.TestCase):
         self.assertIn(".country-hub-hero", css)
         self.assertIn(".country-hub .country-grid", css)
 
+    def test_bilingual_market_hub_uses_dashboard_layout(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        inst = next(iter(engine.MARKET_IDS))
+        market = {"series": {inst: [{"date": "2026-12-18", "value": 100.0, "change_pct": 1.25}]}}
+        pages = engine.market_pages(cfg, market, [])
+        for lang in ("en", "hi"):
+            with self.subTest(lang=lang):
+                html = pages[f"{lang}/markets.html"]
+                self.assertIn('class="post market-page market-hub"', html)
+                self.assertIn('class="market-hub-hero"', html)
+                self.assertIn('class="market-data-section"', html)
+                self.assertIn('class="market-data-table"', html)
+        css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
+        self.assertIn(".market-page .market-hub-hero", css)
+        self.assertIn(".market-page .market-data-table", css)
+
     def test_required_files_exist(self):
         self.assertEqual([f for f in REQUIRED if not (ROOT / f).exists()], [])
 
