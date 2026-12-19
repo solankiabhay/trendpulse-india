@@ -190,6 +190,30 @@ def summary_needs_refresh(text, min_words=60) -> bool:
         return True
     return len(clean.split()) < min_words
 
+def content_context_needs_refresh(summary, article_body="", min_words=60) -> bool:
+    """Require 60 distinct words across the visible digest and its sourced article body.
+
+    A concise search summary should not make an otherwise substantive, source-backed
+    article noindex. Exact repeated paragraphs are counted only once; a short
+    headline roll-up without an article body still fails the context gate.
+    """
+    summary = tidy(summary)
+    body = tidy(article_body)
+    if not summary or is_boilerplate_summary(summary):
+        return True
+    if len(summary.split()) >= min_words:
+        return False
+    paragraphs = []
+    seen = set()
+    for part in re.split(r"\n\s*\n", summary + "\n\n" + body):
+        clean = tidy(part)
+        key = clean.casefold()
+        if clean and key not in seen:
+            seen.add(key)
+            paragraphs.append(clean)
+    combined = tidy(" ".join(paragraphs))
+    return len(combined.split()) < min_words
+
 def headline_rollup_needs_refresh(text, title="", sources=()) -> bool:
     """Detect a digest made almost entirely of source headlines rather than story context."""
     parts = [tidy(part) for part in re.split(r"\n\s*\n", text or "") if tidy(part)]
@@ -216,7 +240,7 @@ def indexability_reasons(p, cfg) -> list[str]:
     summary = tidy(raw_summary)
     if len(summary) < cfg["min_summary_chars"]:
         reasons.append("summary_below_minimum_length")
-    if summary_needs_refresh(summary):
+    if content_context_needs_refresh(summary, p.get("article_body", "")):
         reasons.append("summary_needs_refresh")
     if (headline_rollup_needs_refresh(raw_summary, p.get("title", ""), p.get("sources", []))
             and not p.get("article_body")):
@@ -1554,7 +1578,7 @@ def check_quality(c, cfg, now) -> list:
     summary = tidy(raw_summary)
     if (c.get("boilerplate_summary")
             or len(summary) < cfg["min_summary_chars"]
-            or summary_needs_refresh(summary)
+            or content_context_needs_refresh(summary, c.get("article_body", ""))
             or (headline_rollup_needs_refresh(raw_summary, t, c.get("sources", []))
                 and not c.get("article_body"))):
         r.append("insufficient_value")
