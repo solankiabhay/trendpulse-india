@@ -1475,3 +1475,123 @@ article > nav[aria-label="breadcrumb"] { margin-bottom: .6rem; color: var(--mute
 .radar-card:focus-within { outline:3px solid #8ab8f5; outline-offset:2px; }
 @media(max-width:760px) { .radar-grid { grid-template-columns:1fr; } .radar-card { padding:1rem; } }
 @media(prefers-reduced-motion:reduce) { .radar-card { scroll-behavior:auto; } }
+
+
+/* ---- Country hub: editorial hero, readable coverage guide and country directory ---- */
+.country-hub { max-width: 76rem; margin: clamp(1.4rem,3vw,2.5rem) auto 3rem; }
+.country-hub-hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  margin: 0 0 1.35rem; padding: clamp(1.5rem,4vw,3.1rem);
+  border: 1px solid #d6e4f5; border-radius: 1.35rem;
+  background: radial-gradient(circle at 92% 12%,rgba(255,255,255,.22) 0 5rem,transparent 5.1rem),
+              linear-gradient(118deg,#08264b 0%,#104b86 58%,#1769ed 100%);
+  box-shadow: 0 18px 42px rgba(8,38,75,.16); color: #fff;
+}
+.country-hub-hero::after { content:""; position:absolute; z-index:-1; width:17rem; height:17rem; right:-5rem; bottom:-11rem; border:1px solid rgba(255,255,255,.22); border-radius:50%; box-shadow:0 0 0 1.7rem rgba(255,255,255,.045),0 0 0 3.4rem rgba(255,255,255,.035); }
+.country-hub-kicker { margin:0 0 .8rem!important; color:#ffd28a!important; font-size:.7rem!important; font-weight:850; letter-spacing:.14em; }
+.country-hub-hero h1 { max-width:18ch; margin:0 0 .75rem; color:#fff; font-size:clamp(2rem,4.5vw,3.35rem); line-height:1.08; letter-spacing:-.045em; }
+.country-hub-hero > p:last-child { max-width:68ch; margin:0; color:#e2efff; font-size:clamp(.98rem,1.5vw,1.08rem); line-height:1.75; }
+.geo-guide { margin:1.4rem 0 2.25rem; padding:clamp(1rem,2.5vw,1.5rem); border:1px solid #dce7f4; border-radius:1.15rem; background:linear-gradient(145deg,#f5f9ff,#fff 72%); }
+.geo-guide-heading h2,.country-directory-heading h2 { margin:0 0 .85rem; color:#102b4d; font-size:clamp(1.2rem,2.3vw,1.55rem); letter-spacing:-.025em; }
+.country-hub .geo-defs { display:grid; grid-template-columns:minmax(8rem,.55fr) minmax(0,2fr); gap:.55rem .7rem; align-items:stretch; }
+.country-hub .geo-defs dt { display:flex; align-items:center; margin:0; padding:.8rem .9rem; border:1px solid #dce8f7; border-radius:.8rem; background:#eaf2ff; color:#124d91; font-weight:800; }
+.country-hub .geo-defs dd { display:flex; align-items:center; margin:0; padding:.8rem 1rem; border:1px solid #e7edf5; border-radius:.8rem; background:#fff; color:#53667f; line-height:1.6; }
+.country-directory { margin-top:1.6rem; }
+.country-directory-heading { display:flex; align-items:end; justify-content:space-between; gap:1rem; margin:0 0 1rem; }
+.country-directory-heading h2 { margin:0; }
+.country-directory-heading p { margin:0; color:#63758e; font-size:.88rem; }
+.country-hub .country-grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1rem; }
+.country-hub .country-card { position:relative; min-height:13rem; overflow:hidden; padding:1.15rem; border:1px solid #e0e8f2; border-radius:1.05rem; background:linear-gradient(160deg,#fff 0%,#f8fbff 100%); box-shadow:0 7px 22px rgba(12,35,64,.055); transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease; }
+.country-hub .country-card::before { content:""; position:absolute; inset:0 auto 0 0; width:4px; background:linear-gradient(180deg,#ff9b32,#1769ed); opacity:.85; }
+.country-hub .country-card:hover { transform:translateY(-4px); border-color:#b9d2f1; box-shadow:0 15px 30px rgba(12,49,91,.11); }
+.country-card-top { display:flex; align-items:center; justify-content:space-between; margin:0 0 .55rem; }
+.country-flag { display:inline-flex; align-items:center; justify-content:center; width:2.6rem; height:2.6rem; border:1px solid #e5edf7; border-radius:.8rem; background:#fff; font-size:1.55rem; box-shadow:0 3px 10px rgba(12,35,64,.06); }
+.country-card-arrow { color:#8da2bb; font-size:1.1rem; font-weight:800; }
+.country-hub .country-card h3 { margin:.15rem 0 .45rem; font-size:1.25rem; letter-spacing:-.02em; }
+.country-hub .country-card h3 a { color:#102b4d; text-decoration:none; }
+.country-hub .country-card h3 a:hover { color:#1769ed; }
+.country-hub .country-card .src { margin:0; padding:.45rem 0 .55rem; color:#61748c; font-size:.79rem; line-height:1.55; }
+.country-hub .country-card .country-story { margin:auto 0 0; padding-top:.55rem; color:#1769ed; font-size:.9rem; font-weight:700; line-height:1.55; }
+.country-hub .country-card .country-story a { color:inherit; text-decoration:none; }
+.country-hub .country-card .country-story a:hover { text-decoration:underline; text-underline-offset:.2em; }
+@media(max-width:700px) {
+  .country-hub-hero { border-radius:1.05rem; }
+  .country-directory-heading { display:block; }
+  .country-directory-heading p { margin-top:.25rem; }
+  .country-hub .geo-defs { grid-template-columns:minmax(0,1fr); gap:.25rem; }
+  .country-hub .geo-defs dt { margin-top:.45rem; }
+  .country-hub .geo-defs dd { margin:0 0 .3rem; }
+  .country-hub .country-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem; }
+  .country-hub .country-card { min-height:12rem; padding:.9rem; }
+  .country-hub .country-card h3 { font-size:1.05rem; }
+  .country-hub .country-card .src { font-size:.74rem; }
+}
+@media(max-width:420px) { .country-hub .country-grid { grid-template-columns:minmax(0,1fr); } .country-hub .country-card { min-height:0; } }
+@media(prefers-reduced-motion:reduce) { .country-hub .country-card { transition:none; } .country-hub .country-card:hover { transform:none; } }
+
+
+/* ---- Markets intelligence pages: bilingual editorial dashboard ---- */
+.market-page {
+  width:min(100%,78rem); max-width:78rem; margin:clamp(1.25rem,3vw,2.8rem) auto;
+  padding:0; overflow:hidden; border:1px solid #dfe8f3; border-radius:1.35rem;
+  background:#fff; box-shadow:0 20px 55px rgba(9,35,68,.09);
+}
+.market-page .market-hub-hero,.market-page .market-detail-hero {
+  position:relative; isolation:isolate; overflow:hidden; padding:clamp(1.5rem,4vw,3.2rem);
+  color:#fff; background:radial-gradient(circle at 92% 8%,rgba(255,255,255,.16) 0 5rem,transparent 5.1rem),
+  linear-gradient(120deg,#071f3d 0%,#104879 57%,#1769ed 100%);
+}
+.market-page .market-hub-hero::after,.market-page .market-detail-hero::after {
+  content:""; position:absolute; z-index:-1; width:19rem; height:19rem; right:-7rem; bottom:-13rem;
+  border:1px solid rgba(255,255,255,.2); border-radius:50%;
+  box-shadow:0 0 0 1.8rem rgba(255,255,255,.04),0 0 0 3.6rem rgba(255,255,255,.03);
+}
+.market-page .market-eyebrow { margin:0 0 .8rem; color:#ffd28a; font-size:.7rem; font-weight:850; letter-spacing:.14em; }
+.market-page .market-hub-hero h1,.market-page .market-detail-hero h1 {
+  max-width:22ch; margin:0 0 .8rem; color:#fff; font-size:clamp(2rem,4.4vw,3.35rem);
+  line-height:1.08; letter-spacing:-.045em;
+}
+.market-page .market-hub-hero > p:not(.market-eyebrow) { max-width:68ch; margin:0; color:#e2efff; font-size:1.02rem; line-height:1.75; }
+.market-hero-meta { display:flex; flex-wrap:wrap; align-items:center; gap:.7rem; margin-top:1.35rem; color:#d7e8fb; font-size:.78rem; }
+.market-data-badge { display:inline-flex; align-items:center; gap:.35rem; padding:.35rem .65rem; border:1px solid rgba(134,239,172,.35); border-radius:999px; color:#a7f3c0; background:rgba(22,101,52,.2); font-size:.7rem; font-weight:800; }
+.market-data-section,.market-about,.market-related { margin:0; padding:clamp(1.1rem,3vw,2rem); }
+.market-section-heading { display:flex; align-items:end; justify-content:space-between; gap:1rem; margin-bottom:1rem; }
+.market-section-heading h2,.market-page section h2 { margin:0; color:#102b4d; font-size:clamp(1.2rem,2.3vw,1.55rem); letter-spacing:-.025em; }
+.market-section-kicker { margin:0 0 .3rem; color:#1769c9; font-size:.67rem; font-weight:850; letter-spacing:.12em; }
+.market-section-count { padding:.35rem .65rem; border:1px solid #dce7f4; border-radius:999px; color:#526780; background:#f5f8fc; font-size:.75rem; font-weight:750; }
+.market-page .market-data-table { overflow-x:auto; margin:0; border:1px solid #e0e8f2; border-radius:1rem; background:#fff; }
+.market-page .market-data-table table { width:100%; min-width:570px; border-collapse:separate; border-spacing:0; font-variant-numeric:tabular-nums; }
+.market-page .market-data-table thead th { padding:1rem 1.1rem; color:#62758d; background:#f3f7fc; font-size:.72rem; font-weight:850; letter-spacing:.06em; text-align:left; }
+.market-page .market-data-table tbody th,.market-page .market-data-table tbody td { padding:1rem 1.1rem; border-top:1px solid #edf1f6; color:#243b58; text-align:left; white-space:nowrap; }
+.market-page .market-data-table tbody th { font-weight:750; }
+.market-page .market-data-table tbody th a { color:#145fc9; text-decoration:none; }
+.market-page .market-data-table tbody th a:hover { text-decoration:underline; text-underline-offset:.2em; }
+.market-page .market-data-table tbody td:nth-child(2) { color:#102b4d; font-weight:800; }
+.market-page .market-data-table tbody tr { transition:background .16s ease; }
+.market-page .market-data-table tbody tr:hover { background:#f7faff; }
+.market-page .market-about { border-top:1px solid #e8eef6; background:#f8faff; }
+.market-page .market-about h2,.market-page .market-related h2 { margin:0 0 .8rem; }
+.market-page .market-about .notice,.market-page .market-disclosure { margin:0 0 .8rem; padding:1rem 1.1rem; border:1px solid #dce8fb; border-radius:.85rem; background:#f0f6ff; color:#526780; line-height:1.7; }
+.market-page .market-source { margin:0; color:#60728a; font-size:.9rem; }
+.market-page .market-source a { color:#145fc9; font-weight:750; }
+.market-page .market-detail-hero nav { margin:0 0 1.2rem; }
+.market-page .market-detail-hero nav a { color:#d9eaff; font-size:.86rem; font-weight:750; text-decoration:none; }
+.market-page .market-detail-hero nav a:hover { text-decoration:underline; }
+.market-page .market-detail-updated { margin:0 0 1rem; color:#dcecff; font-size:.9rem; }
+.market-page .market-latest-list { display:flex; flex-wrap:wrap; gap:.65rem; margin:1.2rem 0 0; padding:0; list-style:none; }
+.market-page .market-latest-list li { padding:.7rem .9rem; border:1px solid rgba(255,255,255,.2); border-radius:.8rem; color:#fff; background:rgba(255,255,255,.1); }
+.market-page .market-latest-list strong { color:#fff; }
+.market-page .market-related ul { display:grid; gap:.6rem; margin:0; padding:0; list-style:none; }
+.market-page .market-related li { padding:.85rem 1rem; border:1px solid #e2eaf4; border-radius:.8rem; background:#fff; }
+.market-page .market-related a { color:#145fc9; font-weight:700; text-decoration:none; }
+.market-page .market-related a:hover { text-decoration:underline; }
+.market-page .market-empty { min-height:24rem; }
+@media(max-width:700px) {
+  .market-page { border-radius:1rem; }
+  .market-page .market-hub-hero,.market-page .market-detail-hero { padding:1.4rem 1.1rem; }
+  .market-page .market-data-table thead th,.market-page .market-data-table tbody th,.market-page .market-data-table tbody td { padding:.85rem .8rem; }
+  .market-section-heading { align-items:flex-start; }
+  .market-page .market-latest-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:420px) { .market-page .market-latest-list { grid-template-columns:1fr; } }
+@media(prefers-reduced-motion:reduce) { .market-page .market-data-table tbody tr { transition:none; } }
