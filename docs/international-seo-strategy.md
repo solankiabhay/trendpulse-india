@@ -2,9 +2,9 @@
 
 ## Audience priorities
 
-1. **United States — primary growth market.** Prioritise original English explainers and analysis that answer US search intent: AI products and agents, cybersecurity, consumer technology, global markets, US economic indicators, and India–US trade or business developments.
-2. **United Kingdom, Canada, Australia and Europe — secondary markets.** Publish only when a story has real relevance to that audience. Use local spelling, units, policy context, currencies and source references where they materially help readers.
-3. **India — core editorial identity.** Keep India news and India-relevant global coverage prominent. The Hindi edition is primarily for Hindi-reading users in India.
+1. **India — primary market and core editorial identity.** Prioritise India news, Hindi coverage, Indian technology and AI adoption, business, economy, stock markets and developments that materially affect Indian readers.
+2. **Global markets — secondary audience.** Cover international developments when they have clear relevance to India or strong independent reader value. Keep English coverage accessible to a global audience without diluting the India-first focus.
+3. **United States, United Kingdom, Canada, Australia and Europe — selective reach.** Publish and optimise for these markets only where stories have genuine audience relevance; do not treat them as primary markets or manufacture local angles.
 
 ## Language and hreflang rules
 
