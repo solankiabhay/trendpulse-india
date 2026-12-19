@@ -564,3 +564,16 @@ class DigestUpdatedTimestampTests(unittest.TestCase):
         }
         rendered = engine.article_page(engine.load_config(ROOT / "config.json"), post, [post])
         self.assertNotIn("Digest last updated", rendered)
+
+    def test_sitemap_accepts_market_and_extra_url_rows_as_path_lastmod_pairs(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        market_rows = [("en/markets.html", "2026-12-18")]
+        extra_rows = [("en/category/ai.html", "2026-12-17")]
+        xml = engine.sitemap_xml(cfg, [], market_rows, "2026-12-18", extra_rows)
+        root = ET.fromstring(xml)
+        ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        urls = [node.text for node in root.findall("sm:url/sm:loc", ns)]
+        self.assertIn(cfg["site_url"] + "/en/markets.html", urls)
+        self.assertIn(cfg["site_url"] + "/en/category/ai.html", urls)
+        self.assertEqual(len(urls), len(set(urls)))
+        self.assertEqual(root.tag, "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset")
