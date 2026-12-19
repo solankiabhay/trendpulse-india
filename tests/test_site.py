@@ -285,13 +285,23 @@ class HtmlSeo(unittest.TestCase):
         self.assertIn(f"Sitemap: {self.cfg['site_url']}/sitemap.xml", (ROOT / "robots.txt").read_text())
 
     def test_sitemap_accepts_market_and_extra_url_rows_as_path_lastmod_pairs(self):
-        xml = engine.sitemap_xml(self.cfg, [], [("en/markets.html", "2026-12-19")], "2026-12-19",
-                                 [("en/country/india.html", "2026-12-19")])
+        xml = engine.sitemap_xml(
+            self.cfg,
+            [],
+            [("en/markets.html", "2026-12-19")],
+            "2026-12-19",
+            [("en/country/india.html", "2026-12-19")],
+        )
         root = ET.fromstring(xml)
+        urls = [
+            element.text
+            for element in root.iter(
+                "{http://www.sitemaps.org/schemas/sitemap/0.9}loc"
+            )
+        ]
         base = self.cfg["site_url"]
         self.assertIn(f"{base}/en/markets.html", urls)
         self.assertIn(f"{base}/en/country/india.html", urls)
-        self.assertIn(f"{self.cfg[\"site_url\"]}/en/country/india.html", urls)
 
     def test_article_social_preview_and_structured_image_metadata(self):
         posts = json.loads((ROOT / "posts.json").read_text(encoding="utf-8"))["posts"]
