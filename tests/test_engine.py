@@ -1460,6 +1460,35 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertTrue(len(long) <= 43)
         self.assertTrue(long.endswith("…"))
 
+    def test_translated_article_pages_have_reciprocal_hreflang(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        english = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        hindi = dict(english)
+        hindi.update({
+            "id": "translated-hindi-story",
+            "lang": "hi",
+            "slug": "hindi-story",
+            "url": "hi/posts/hindi-story.html",
+            "title": "हिंदी में समाचार की नई जानकारी",
+            "source_title": english["title"],
+            "translated_from": "en",
+            "machine_translated": True,
+            "translation_reviewed": True,
+        })
+        english_html = engine.article_page(cfg, english, [english, hindi])
+        hindi_html = engine.article_page(cfg, hindi, [english, hindi])
+        self.assertIn('hreflang="en" href="' + cfg["site_url"] + '/' + english["url"] + '"', english_html)
+        self.assertIn('hreflang="hi" href="' + cfg["site_url"] + '/' + hindi["url"] + '"', english_html)
+        self.assertIn('hreflang="en" href="' + cfg["site_url"] + '/' + english["url"] + '"', hindi_html)
+        self.assertIn('hreflang="hi" href="' + cfg["site_url"] + '/' + hindi["url"] + '"', hindi_html)
+
+    def test_unpaired_article_does_not_get_guessed_hreflang(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        english = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        rendered = engine.article_page(cfg, english, [english])
+        self.assertNotIn('hreflang="hi"', rendered)
+
+
     def test_article_jsonld_has_modified_date_and_breadcrumbs(self):
         cfg = engine.load_config(ROOT / "config.json")
         post = engine.build_post(engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0], NOW)
@@ -1470,6 +1499,35 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertIn('"dateModified": "2026-10-19T10:00:00+00:00"', rendered)
         self.assertIn('"inLanguage": "hi-IN"', rendered)
         self.assertIn('name="twitter:card"', rendered)
+
+    def test_digest_description_uses_story_text_and_keeps_language(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        english = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        english["article_body"] = (
+            "The finance ministry announced a revised timetable for the national budget. "
+            "Officials said the consultation will include state governments and industry groups."
+        )
+        description = engine.digest_description(cfg, english)
+        self.assertIn("finance ministry announced", description)
+        self.assertNotIn("The Hindu", description)
+        self.assertLessEqual(len(description), 155)
+
+        hindi = engine.build_post(engine.parse_feed(rss([GOOD_HI]), FEED_HI)[0], NOW)
+        hindi["article_body"] = (
+            "वित्त मंत्रालय ने राष्ट्रीय बजट की नई समय-सारिणी की घोषणा की। "
+            "अधिकारियों के अनुसार राज्यों और उद्योग समूहों से सुझाव लिए जाएंगे।"
+        )
+        hindi_description = engine.digest_description(cfg, hindi)
+        self.assertIn("वित्त मंत्रालय ने राष्ट्रीय बजट", hindi_description)
+        self.assertLessEqual(len(hindi_description), 155)
+
+    def test_article_schema_uses_honest_article_type_and_has_fallback_image(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        post["article_body"] = "Officials announced a new public transport plan with additional routes."
+        rendered = engine.article_page(cfg, post, [post])
+        self.assertIn('"@type": "Article"', rendered)
+        self.assertIn('assets/og-default.png', rendered)
 
     def test_sitemap_lastmod_uses_content_modification_date(self):
         cfg = engine.load_config(ROOT / "config.json")
@@ -1737,13 +1795,24 @@ class TrendingCategoryInferenceTests(unittest.TestCase):
         cases = [
             ({"category": "trending", "keyword": "प्लेस्टेशन प्लस", "title": "इस सप्ताह मुफ्त मल्टीप्लेयर गेमिंग"}, "gaming"),
             ({"category": "trending", "keyword": "भारतीय क्रिकेट", "title": "महिला क्रिकेट टीम की नई जीत"}, "sports"),
-            ({"category": "trending", "keyword": "कृत्रिम बुद्धिमत्ता", "title": "नई एआई तकनीक का उपयोग"}, "technology"),
-            ({"category": "trending", "keyword": "शेयर बाजार", "title": "निवेशकों के लिए बाजार की खबर"}, "business"),
+            ({"category": "trending", "keyword": "कृत्रिम बुद्धिमत्ता", "title": "नई एआई तकनीक का उपयोग"}, "ai"),
+            ({"category": "trending", "keyword": "शेयर बाजार", "title": "निवेशकों के लिए बाजार की खबर"}, "markets"),
             ({"category": "trending", "keyword": "लोकसभा चुनाव", "title": "संसद में नया विधेयक पेश"}, "politics"),
         ]
         for post, expected in cases:
             with self.subTest(post=post):
                 self.assertEqual(engine.infer_trending_category(post), expected)
+
+    def test_ai_and_market_topics_get_dedicated_bilingual_archives(self):
+        cases = [
+            ({"category": "technology", "keyword": "agentic AI", "title": "New AI agent model launches"}, "ai"),
+            ({"category": "technology", "keyword": "large language model", "title": "New LLM reasoning benchmark"}, "ai"),
+            ({"category": "business", "keyword": "Nifty 50", "title": "Stock market closes higher"}, "markets"),
+            ({"category": "business", "keyword": "GDP inflation", "title": "India economy outlook"}, "markets"),
+        ]
+        for post, expected in cases:
+            with self.subTest(post=post):
+                self.assertEqual(engine.editorial_category_post(post)["category"], expected)
 
     def test_article_page_uses_the_inferred_editorial_category(self):
         cfg = engine.load_config(ROOT / "config.json")

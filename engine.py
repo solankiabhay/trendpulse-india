@@ -43,7 +43,8 @@ import geo  # noqa: E402  (sibling module: country attribution)
 LANGS = ("en", "hi")
 CATEGORIES = {
     "india": ("India", "भारत"), "world": ("World", "दुनिया"),
-    "business": ("Business", "कारोबार"), "technology": ("Technology", "तकनीक"),
+    "business": ("Business", "कारोबार"), "markets": ("Stock Market & Economy", "शेयर बाजार और अर्थव्यवस्था"),
+    "technology": ("Technology", "तकनीक"), "ai": ("AI & Artificial Intelligence", "एआई और कृत्रिम बुद्धिमत्ता"),
     "entertainment": ("Entertainment", "मनोरंजन"), "sports": ("Sports", "खेल"),
     "science": ("Science", "विज्ञान"), "health": ("Health", "स्वास्थ्य"),
     "trending": ("Other trending topics", "अन्य ट्रेंडिंग विषय"),
@@ -2093,17 +2094,29 @@ def trim_text(text: str, max_chars: int) -> str:
 
 
 def digest_description(cfg, p) -> str:
-    """Unique, honest meta description built from our own wording (not a copied publisher teaser)."""
-    lang = p["lang"]
-    pubs = list(dict.fromkeys(normalize_text(s["publisher"]) for s in p["sources"] if s.get("publisher"))) or [cfg["site_name"]]
-    template, day = T[lang]["digest_desc"], ist_date(p["published_at"])
-    title = normalize_text(p["title"])
-    for shown in (3, 2, 1):          # keep the whole headline; drop publisher names first
-        pubs_text = ", ".join(pubs[:shown]) + (f" +{len(pubs) - shown}" if len(pubs) > shown else "")
-        budget = 160 - len(template.format(title="", pubs=pubs_text, date=day))
-        if budget >= len(title):
+    """Build a unique, language-matched description led by the actual story headline."""
+    lang = p.get("lang", "en")
+    title = normalize_text(p.get("title", ""))
+    # A headline-first snippet keeps two reports about the same event distinct
+    # while adding useful, source-backed context from the article.
+    context = ""
+    for candidate in (p.get("article_body"), p.get("summary"), p.get("source_summary")):
+        candidate = tidy(candidate or "")
+        if len(candidate) >= 50:
+            context = seo_description(candidate, 155)
             break
-    return template.format(title=trim_text(title, max(20, budget)), pubs=pubs_text, date=day)
+    if context.casefold().startswith(title.casefold()):
+        context = context[len(title):].lstrip(" :-—।")
+    if title and context:
+        separator = " — " if lang == "en" else "। "
+        budget = max(0, 155 - len(title) - len(separator))
+        context = trim_text(context, budget) if budget else ""
+        return trim_text(title + (separator + context if context else ""), 155)
+    if title:
+        if lang == "hi":
+            return trim_text(f"{title} से जुड़ी अहम जानकारी और मूल स्रोतों की रिपोर्ट।", 155)
+        return trim_text(f"{title}. Read the key details and original source reports.", 155)
+    return "TrendPulse India: source-linked news and updates."
 
 
 def org_node(cfg) -> dict:
@@ -3131,8 +3144,14 @@ def infer_trending_category(post):
     existing = post.get("category", "trending")
     if existing != "trending":
         return existing
-    text = normalize_text(" ".join((post.get("keyword", ""), post.get("title", ""), post.get("summary", ""))).casefold())
+    text = normalize_text(" ".join((post.get("keyword") or "", post.get("title") or "", post.get("summary") or "")).casefold())
+    # Python regex word boundaries do not reliably treat Devanagari combining marks
+    # as word characters. Check common Hindi AI terms explicitly before English rules.
+    if re.search(r"(कृत्रिम बुद्धिमत्ता|जनरेटिव एआई|एआई एजेंट|बड़ा भाषा मॉडल|मशीन लर्निंग|डीप लर्निंग|डीपफेक|इंडियाएआई|(?:^|\\s)एआई(?:\\s|$))", text):
+        return "ai"
     rules = [
+        ("ai", r"\b(artificial intelligence|generative ai|agentic ai|ai agent|ai agents|multi[- ]agent|large language model|\bllm\b|foundation model|frontier model|reasoning model|multimodal ai|rag|retrieval augmented generation|vector database|embeddings?|coding agent|ai coding|ai chip|ai accelerator|gpu|npu|tpu|ai inference|synthetic media|deepfake|robotics|humanoid robot|indiaai|indic llm|machine learning|deep learning|chatgpt|openai|gemini|claude|anthropic|copilot|mistral|llama|grok|perplexity|कृत्रिम बुद्धिमत्ता|जनरेटिव एआई|एआई एजेंट|बड़ा भाषा मॉडल|मशीन लर्निंग|डीप लर्निंग|डीपफेक|रोबोटिक्स|इंडियाएआई)\b"),
+        ("markets", r"\b(stock market|share market|sensex|nifty|nifty 50|bank nifty|ipo|share price|stock price|stocks|equities|market indices|market index|bull market|bear market|intraday|ipo listing|market cap|mutual fund|etf|bond yield|rupee|inflation|gdp|repo rate|rbi policy|शेयर बाजार|स्टॉक मार्केट|सेंसेक्स|निफ्टी|बैंक निफ्टी|आईपीओ|शेयर भाव|शेयर कीमत|म्यूचुअल फंड|महंगाई|जीडीपी|रेपो रेट|रुपया)\b"),
         ("gaming", r"\b(gta\s*6|playstation|ps5|ps4|xbox|nintendo|steam|video game|gaming|esports|fortnite|minecraft|valorant|pubg|free fire|pokemon unite|वीडियो गेम|गेमिंग|प्लेस्टेशन|एक्सबॉक्स|निनटेंडो|फोर्टनाइट|माइनक्राफ्ट|पबजी|फ्री फायर)\b"),
         ("sports", r"\b(cricket|ipl|icc|fifa|football|soccer|tennis|badminton|hockey|olympics|world cup|test match|t20|odi|vs\.?\s+[a-z]|premier league|la liga|serie a|bundesliga|champions league|grand slam|masters|nba|nfl|wpl|bcci|world no\.?\s*1|zverev|djokovic|messi|ronaldo|क्रिकेट|आईपीएल|फुटबॉल|टेनिस|बैडमिंटन|हॉकी|ओलंपिक|विश्व कप|कबड्डी|गोल्फ|ओडीआई|टी20)\b"),
         ("entertainment", r"\b(movie|movies|film|films|cinema|bollywood|hollywood|actor|actress|singer|album|box office|netflix|prime video|ott|web series|streaming|music composer|celebrity|trailer|film review|फिल्म|फ़िल्म|अभिनेता|अभिनेत्री|सिनेमा|बॉलीवुड|गायक|गायिका|ओटीटी|वेब सीरीज|मनोरंजन)\b"),
@@ -3149,10 +3168,14 @@ def infer_trending_category(post):
 
 
 def editorial_category_post(post):
-    """Return a copy with the same conservative inferred category used across all page types."""
+    """Apply conservative topic routing consistently across articles and archives."""
     classified = dict(post)
-    if classified.get("category", "trending") == "trending":
-        classified["category"] = infer_trending_category(classified)
+    current = classified.get("category", "trending")
+    inferred = infer_trending_category({**classified, "category": "trending"})
+    if inferred in {"ai", "markets"} and current in {"trending", "technology", "business"}:
+        classified["category"] = inferred
+    elif current == "trending":
+        classified["category"] = inferred
     return classified
 
 
@@ -3732,6 +3755,40 @@ def duplicate_story_signal(sources, lang):
         f'<p>{esc(note)}</p></aside>'
     )
 
+def article_alternates(post, posts):
+    """Return reciprocal hreflang links only for a confidently matched translated article pair."""
+    lang = post.get("lang")
+    if lang == "en":
+        english = post
+        matches = [
+            candidate for candidate in posts
+            if candidate.get("lang") == "hi"
+            and candidate.get("machine_translated")
+            and candidate.get("translated_from") == "en"
+            and normalize_text(candidate.get("source_title", "")).casefold()
+                == normalize_text(english.get("title", "")).casefold()
+            and {s.get("url") for s in candidate.get("sources", [])}
+                & {s.get("url") for s in english.get("sources", [])}
+        ]
+        hindi = matches[0] if len(matches) == 1 else None
+    elif lang == "hi" and post.get("machine_translated") and post.get("translated_from") == "en":
+        hindi = post
+        matches = [
+            candidate for candidate in posts
+            if candidate.get("lang") == "en"
+            and normalize_text(candidate.get("title", "")).casefold()
+                == normalize_text(hindi.get("source_title", "")).casefold()
+            and {s.get("url") for s in candidate.get("sources", [])}
+                & {s.get("url") for s in hindi.get("sources", [])}
+        ]
+        english = matches[0] if len(matches) == 1 else None
+    else:
+        return []
+    if not english or not hindi:
+        return []
+    return [("en", english["url"]), ("hi", hindi["url"])]
+
+
 def article_page(cfg, p, posts, cat_index=None):
     p = editorial_category_post(p)
     posts = [editorial_category_post(q) for q in posts]
@@ -3852,7 +3909,7 @@ def article_page(cfg, p, posts, cat_index=None):
              "publisher": {"@id": f"{base}/#organization"},
              "isBasedOn": [source["url"] for source in sources],
              "isAccessibleForFree": True,
-             **({"image": [f"{base}/{hero_path}"]} if has_hero else {})},
+             "image": [f"{base}/{hero_path}" if has_hero else f"{base}/{DEFAULT_SOCIAL_IMAGE}"]},
             {"@type": "BreadcrumbList", "itemListElement": (
                 [{"@type": "ListItem", "position": 1, "name": L["home"], "item": f"{base}/{lang}/"}]
                 + ([{"@type": "ListItem", "position": 2, "name": cat_label(crumb_cat, lang), "item": f"{base}/{canon_path(category_path(lang, crumb_cat))}"}] if crumb_link else [])
@@ -3862,7 +3919,8 @@ def article_page(cfg, p, posts, cat_index=None):
     extra = (f'<meta property="article:published_time" content="{esc(published_iso)}">\n'
              f'<meta property="article:modified_time" content="{esc(modified)}">\n'
              f'<meta property="article:section" content="{esc(section)}">\n')
-    return page(cfg, lang, path, p["title"], description, body, jsonld=ld, og_type="article",
+    alternates = article_alternates(p, posts)
+    return page(cfg, lang, path, p["title"], description, body, alternates=alternates, jsonld=ld, og_type="article",
                 noindex=not indexable(p, cfg),
                 og_image=(f"{base}/{hero_path}" if has_hero else None),
                 og_image_alt=p["title"], extra_head=extra)
@@ -3872,7 +3930,9 @@ def sitemap_xml(cfg, posts, market_paths=(), market_day=None, extra_urls=()) -> 
     base = cfg["site_url"]
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     urls = [("", latest_day), ("en/", latest_day), ("hi/", latest_day)] + [(f"{l}/{pg}.html", None) for l in LANGS for pg in INFO_PAGES]
-    urls += [(path, market_day) for path in market_paths]
+    # Callers pass sitemap rows as (path, lastmod) pairs. Wrapping each
+    # pair again creates a tuple URL and crashes during URL construction.
+    urls += list(market_paths)
     urls += list(extra_urls)
     urls += [(p["url"], ist_date(p.get("generated_at") or p["published_at"])) for p in sorted(posts, key=lambda p: p["url"]) if indexable(p, cfg)]
     rows = []
@@ -3923,7 +3983,8 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files.update(country_files)
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, sorted(market_files) if has_market else (), market_day, country_urls + category_urls)
+    market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
     if write:

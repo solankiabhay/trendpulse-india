@@ -261,10 +261,17 @@ class MarketPages(unittest.TestCase):
         ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', files["en/markets.html"], re.S).group(1))
         self.assertIn("Dataset", [n["@type"] for n in ld["@graph"]])
 
-    def test_sitemap_omits_market_pages_when_there_is_no_data(self):
+    def test_sitemap_omits_market_data_pages_when_there_is_no_data(self):
         d = tmp_root()
         files = engine.render_site(d, CFG, POSTS, write=False, now=datetime(2026, 12, 3, tzinfo=timezone.utc))
-        self.assertNotIn("markets.html", files["sitemap.xml"])
+        sitemap = files["sitemap.xml"]
+        # The news category archive /category/markets.html may remain indexable
+        # when it contains eligible market news. Only the empty financial-data
+        # hub and instrument pages must be omitted from the sitemap.
+        for lang in ("en", "hi"):
+            for slug in ("markets.html", "gold-price-today.html", "silver-price-today.html",
+                         "sensex-today.html", "nifty-today.html"):
+                self.assertNotIn(f"/{lang}/{slug}", sitemap)
 
     def test_nav_links_to_markets(self):
         self.assertIn("en/markets.html", (ROOT / "index.html").read_text(encoding="utf-8"))
