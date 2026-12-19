@@ -167,6 +167,21 @@ class ProjectFiles(unittest.TestCase):
         self.assertIn('data-fallback-category="sports"', markup)
         self.assertIn('data-fallback-label="Sports"', markup)
 
+    def test_bilingual_country_hub_uses_editorial_directory_markup(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        pages = engine.country_pages(cfg, [])
+        for lang in ("en", "hi"):
+            with self.subTest(lang=lang):
+                html = pages[f"{lang}/countries.html"]
+                self.assertIn('class="country-page country-hub"', html)
+                self.assertIn('class="country-hub-hero"', html)
+                self.assertIn('class="geo-guide"', html)
+                self.assertIn('class="country-grid"', html)
+                self.assertEqual(html.count('class="country-flag"'), 6)
+        css = (ROOT / "assets/style.css").read_text(encoding="utf-8")
+        self.assertIn(".country-hub-hero", css)
+        self.assertIn(".country-hub .country-grid", css)
+
     def test_required_files_exist(self):
         self.assertEqual([f for f in REQUIRED if not (ROOT / f).exists()], [])
 
