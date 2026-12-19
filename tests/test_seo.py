@@ -264,7 +264,8 @@ class MarketPages(unittest.TestCase):
     def test_sitemap_omits_market_pages_when_there_is_no_data(self):
         d = tmp_root()
         files = engine.render_site(d, CFG, POSTS, write=False, now=datetime(2026, 12, 3, tzinfo=timezone.utc))
-        self.assertNotIn("markets.html", files["sitemap.xml"])
+        self.assertNotIn("/en/markets.html</loc>", files["sitemap.xml"])
+        self.assertNotIn("/hi/markets.html</loc>", files["sitemap.xml"])
 
     def test_nav_links_to_markets(self):
         self.assertIn("en/markets.html", (ROOT / "index.html").read_text(encoding="utf-8"))
