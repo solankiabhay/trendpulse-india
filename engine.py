@@ -3993,7 +3993,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
     market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, [path for path, _ in market_urls], market_day, country_urls + category_urls)
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls)
     files["news-sitemap.xml"] = news_sitemap_xml(cfg, posts, now=now)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\nSitemap: {cfg['site_url']}/news-sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
