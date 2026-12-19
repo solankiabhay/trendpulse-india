@@ -2713,14 +2713,32 @@ def country_pages(cfg, posts, now=None) -> dict:
                                jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=thin, active="countries")
             top = (info["trending"] or info["event"] or info["source"] or info["edition"] or [None])[0]
             counts = L["hub_counts"].format(t=len(info["trending"]), e=len(info["event"]), s=len(info["source"]), f=len(info["edition"])) if top else L["hub_none"]
-            lead = f'<p><a href="../{esc(top["url"])}">{esc(top["title"])}</a></p>' if top else ""
-            hub_cards.append(f'<article class="card country-card"><h3><a href="country/{slug}.html">{esc(name)}</a></h3><p class="src">{esc(counts)}</p>{lead}</article>')
+            lead = f'<p class="country-story"><a href="../{esc(top["url"])}">{esc(top["title"])}</a></p>' if top else ""
+            flags = {"IN": "🇮🇳", "US": "🇺🇸", "GB": "🇬🇧", "CA": "🇨🇦", "AU": "🇦🇺", "AE": "🇦🇪"}
+            hub_cards.append(
+                f'<article class="card country-card"><div class="country-card-top">'
+                f'<span class="country-flag" aria-hidden="true">{flags.get(code, "🌍")}</span>'
+                f'<span class="country-card-arrow" aria-hidden="true">↗</span></div>'
+                f'<h3><a href="country/{slug}.html">{esc(name)}</a></h3>'
+                f'<p class="src">{esc(counts)}</p>{lead}</article>')
         hub_path = f"{lang}/countries.html"
-        hub_body = (f'<article class="country-page"><h1>{esc(L["countries_h1"])}</h1><p>{esc(L["countries_lead"])}</p>'
-                    f'<dl class="geo-defs"><dt>{esc(L["geo_trending"])}</dt><dd>{esc(L["geo_trending_help"])}</dd>'
-                    f'<dt>{esc(L["geo_event"])}</dt><dd>{esc(L["geo_event_help"])}</dd><dt>{esc(L["geo_source"])}</dt><dd>{esc(L["geo_source_help"])}</dd>'
-                    f'<dt>{esc(L["geo_edition"])}</dt><dd>{esc(L["geo_edition_help"])}</dd></dl>'
-                    f'<div class="grid">{"".join(hub_cards)}</div></article>')
+        kicker = "दुनिया की खबरें • देश के नज़रिए से" if lang == "hi" else "GLOBAL NEWS • COUNTRY BY COUNTRY"
+        guide_title = "कवरेज संकेतों को समझें" if lang == "hi" else "How to read country coverage"
+        directory_title = "देश चुनें" if lang == "hi" else "Explore countries"
+        directory_note = "ताज़ा कवरेज और देश-वार खबरें देखें।" if lang == "hi" else "Browse the latest coverage and stories by country."
+        hub_body = (
+            f'<article class="country-page country-hub">'
+            f'<header class="country-hub-hero"><p class="country-hub-kicker">{esc(kicker)}</p>'
+            f'<h1>{esc(L["countries_h1"])}</h1><p>{esc(L["countries_lead"])}</p></header>'
+            f'<section class="geo-guide" aria-labelledby="geo-guide-title">'
+            f'<div class="geo-guide-heading"><h2 id="geo-guide-title">{esc(guide_title)}</h2></div>'
+            f'<dl class="geo-defs"><dt>{esc(L["geo_trending"])}</dt><dd>{esc(L["geo_trending_help"])}</dd>'
+            f'<dt>{esc(L["geo_event"])}</dt><dd>{esc(L["geo_event_help"])}</dd>'
+            f'<dt>{esc(L["geo_source"])}</dt><dd>{esc(L["geo_source_help"])}</dd>'
+            f'<dt>{esc(L["geo_edition"])}</dt><dd>{esc(L["geo_edition_help"])}</dd></dl></section>'
+            f'<section class="country-directory" aria-labelledby="country-directory-title">'
+            f'<div class="country-directory-heading"><h2 id="country-directory-title">{esc(directory_title)}</h2>'
+            f'<p>{esc(directory_note)}</p></div><div class="grid country-grid">{"".join(hub_cards)}</div></section></article>')
         hub_desc = trim_text(L["countries_lead"], 158)
         files[hub_path] = page(cfg, lang, hub_path, L["countries_title"], hub_desc, hub_body, [(l, f"{l}/countries.html") for l in LANGS],
                                jsonld={"@context": "https://schema.org", "@graph": [org_node(cfg), website_node(cfg), {
