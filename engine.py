@@ -50,6 +50,7 @@ CATEGORIES = {
     "politics": ("Politics", "राजनीति"), "gaming": ("Gaming", "गेमिंग"),
 }
 DEFAULTS = {
+    "limited_detail_languages": ["hi"],  # languages whose fresh limited-detail stories are still listed for readers (never indexed)
     "site_name": "TrendPulse India",
     "site_url": "https://example.github.io/trendpulse-india",
     "contact_email": "contact@example.com",
@@ -1592,6 +1593,8 @@ T = {
         "hero_text": "Follow the conversations, decisions and developments shaping India. Explore the global stories connected to them, compare coverage across sources, and go straight to the original reporting — in English or Hindi.",
         "empty": "No fresh articles from the last 72 hours are available right now. Check back after the next feed update.",
         "archive": "Earlier coverage",
+        "limited_title": "Latest updates with limited detail",
+        "limited_note": "These are headline-level digests from the listed sources. Open the original reports for the full story.",
         "nomatch": "No articles match your search.", "results": "{n} articles shown",
         "coverage": "Coverage from {n} sources: {names}.", "reported_by": "Reported by",
         "feed_summary": "Summary from the source feed", "published": "Published",
@@ -1639,6 +1642,9 @@ T = {
         "hero_text": "भारत को आकार देने वाली चर्चाओं, फैसलों और घटनाक्रमों को समझें। उनसे जुड़ी वैश्विक खबरें देखें, अलग-अलग स्रोतों की रिपोर्टिंग की तुलना करें और सीधे मूल खबर तक पहुँचें — हिंदी और अंग्रेज़ी में।",
         "empty": "पिछले 72 घंटों की कोई नई खबर अभी उपलब्ध नहीं है। अगली फ़ीड जाँच के बाद फिर देखें।",
         "archive": "पहले की खबरें",
+        "limited_title": "ताज़ा अपडेट (कम विवरण)",
+        "limited_note": "ये सूचीबद्ध स्रोतों की सुर्ख़ियों पर आधारित संक्षिप्त डाइजेस्ट हैं। पूरी ख़बर के लिए मूल रिपोर्ट खोलें।",
+        "country_en_link": "इस देश पर हिंदी ख़बरें अभी सीमित हैं। अंग्रेज़ी में पढ़ें:",
         "nomatch": "आपकी खोज से कोई लेख मेल नहीं खाता।", "results": "{n} लेख दिखाए जा रहे हैं",
         "coverage": "{n} स्रोतों की रिपोर्ट: {names}।", "reported_by": "रिपोर्ट करने वाले स्रोत",
         "feed_summary": "स्रोत फ़ीड का सारांश", "published": "प्रकाशित",
@@ -2622,7 +2628,7 @@ def _country_membership(cfg, posts, lang, now):
             continue
         a = geo.attribute(p)
         fresh = cutoff <= dt <= now + timedelta(hours=1)
-        if fresh and not indexable(p, cfg):
+        if fresh and not indexable(p, cfg) and lang not in set(cfg.get("limited_detail_languages", [])):
             continue
         touched = set()
         for key, codes in (("trending", a["trending_in"]), ("event", a["event_countries"]), ("source", list(a["source_countries"]))):
@@ -2654,9 +2660,11 @@ def country_pages(cfg, posts, now=None) -> dict:
         for code in geo.FOCUS:
             info, name, slug = members[code], geo.country_name(code, lang), geo.COUNTRIES[code]["slug"]
             path = f"{lang}/country/{slug}.html"
-            distinct = {p["id"] for key in ("trending", "event", "source", "edition", "archive") for p in info[key]}
-            fresh_ids = {p["id"] for key in ("trending", "event", "source", "edition") for p in info[key]}
-            thin = len(distinct) < min_items or len(fresh_ids) < 2  # an archive-only page is not worth indexing
+            # Thinness counts only stories allowed into the index, so limited-detail stories shown for readers can never make a
+            # thin country page indexable.
+            fresh_solid = {p["id"] for key in ("trending", "event", "source", "edition") for p in info[key] if indexable(p, cfg)}
+            distinct = fresh_solid | {p["id"] for p in info["archive"]}
+            thin = len(distinct) < min_items or len(fresh_solid) < 2  # an archive-only page is not worth indexing
             indexable_pages += 0 if thin else 1
 
             def section(key, title_key):
@@ -2669,6 +2677,9 @@ def country_pages(cfg, posts, now=None) -> dict:
                            + "".join(f'<li><a href="../../{esc(p["url"])}">{esc(p["title"])}</a> <time datetime="{esc(p["published_at"])}">{ist_date(p["published_at"])}</time></li>'
                                      for p in info["archive"][:24]) + "</ul></section>")
             notice = f'<p class="notice">{esc(L["country_thin"].format(name=name))}</p>' if thin else ""
+            if lang == "hi":  # Hindi world coverage is limited; always offer the English page for the same country
+                notice += (f'<p class="notice">{esc(L["country_en_link"])} <a href="../../en/country/{slug}.html" hreflang="en" lang="en">'
+                           f'{esc(geo.country_name(code, "en"))}</a></p>')
             body = (f'<article class="country-page"><nav aria-label="breadcrumb"><a href="../countries.html">{esc(L["hub_all"])}</a></nav>'
                     f'<h1>{esc(L["country_h1"].format(name=name))}</h1><p>{esc(L["country_lenses"])}</p>{notice}'
                     f'{section("trending", "sec_trending")}{section("event", "sec_event")}{section("source", "sec_source")}{section("edition", "sec_edition")}{archive}</article>')
@@ -3219,6 +3230,10 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     archive_items = [p for p, dt in dated if dt and dt < cutoff][:cfg.get("max_list_items", 60)]
     # Only genuinely recent, substantive stories enter the public homepage and its filters.
     visible_items = [p for p in items if indexable(p, cfg)]
+    # Fresh stories that fail the indexability rule (typically Hindi digests waiting for an article-body refresh) are listed for
+    # readers in their own labelled section. Listing them never changes indexing: their pages stay noindex.
+    limited_items = (sorted((p for p in items if not indexable(p, cfg)), key=lambda p: p.get("published_at", ""), reverse=True)[:cfg.get("max_list_items", 60)]
+                     if scope in set(cfg.get("limited_detail_languages", [])) else [])
     # The Pulse is an editorial ranking based on the pipeline's freshness/source-coverage
     # score. It is deliberately not described as "most read" or "most popular".
     top = sorted(
@@ -3267,6 +3282,9 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     if archive_items:
         archive = (f'<section aria-labelledby="archive"><h2 id="archive">{esc(L["archive"])}</h2>'
                    f'<div class="grid">' + "".join(card(p, up) for p in archive_items) + "</div></section>")
+    if limited_items:
+        archive = (f'<section aria-labelledby="limited"><h2 id="limited">{esc(L["limited_title"])}</h2><p class="notice">{esc(L["limited_note"])}</p>'
+                   f'<div class="grid">' + "".join(card(p, up) for p in limited_items) + "</div></section>") + archive
     country_strip, multi_country = home_country_strip(cfg, lang, posts, up, now) if scope in ("all", "en", "hi") else ("", "")
     hero = (
         f'<section class="hero hero-home" aria-labelledby="home-hero-title">'
