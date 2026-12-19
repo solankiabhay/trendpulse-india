@@ -552,6 +552,7 @@ class Workflows(unittest.TestCase):
         self.assertIn("UNPUBLISH_IDS:", self.ab)
         self.assertNotIn("python engine.py --refresh-only", self.ab)
         self.assertIn("for attempt in 1 2 3", self.ab)
+        self.assertIn("sitemap.xml news-sitemap.xml robots.txt", self.ab)
         self.assertIn("regenerating from latest branch", self.ab)
         self.assertNotIn('if [ "$EVENT" = "push" ]', self.ab)
         self.assertNotIn("actions/deploy-pages", self.ab)
