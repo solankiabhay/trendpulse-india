@@ -24,27 +24,7 @@ jobs:
           node --check assets/app.js
       - name: Regenerate generated pages before validation
         run: python engine.py --render-only
-      - name: Targeted regression tests for news-sitemap SEO branch
-        if: github.head_ref == 'feature/news-sitemap-seo-audit' || github.ref_name == 'feature/news-sitemap-seo-audit'
-        run: |
-          python - <<'PY'
-          import sys
-          import unittest
-          sys.path.insert(0, "tests")
-          from test_seo import MarketPages
-          from test_site import HtmlSeo, ProjectFiles, Workflows
-          suite = unittest.TestSuite([
-              MarketPages("test_sitemap_omits_market_pages_when_there_is_no_data"),
-              HtmlSeo("test_render_site_passes_market_sitemap_rows_with_lastmod_pairs"),
-              ProjectFiles("test_required_files_exist"),
-              ProjectFiles("test_build_site_includes_google_news_sitemap"),
-              Workflows("test_concurrency_permissions_and_tests"),
-          ])
-          result = unittest.TextTestRunner(verbosity=2).run(suite)
-          raise SystemExit(not result.wasSuccessful())
-          PY
       - name: Unit, integration and site tests
-        if: github.head_ref != 'feature/news-sitemap-seo-audit' && github.ref_name != 'feature/news-sitemap-seo-audit'
         run: python -m unittest discover -s tests -v
       - name: Generated files are up to date
         run: python engine.py --check
