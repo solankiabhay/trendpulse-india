@@ -191,6 +191,30 @@ def summary_needs_refresh(text, min_words=60) -> bool:
         return True
     return len(clean.split()) < min_words
 
+def content_context_needs_refresh(summary, article_body="", min_words=60) -> bool:
+    """Require 60 distinct words across the visible digest and its sourced article body.
+
+    A concise search summary should not make an otherwise substantive, source-backed
+    article noindex. Exact repeated paragraphs are counted only once; a short
+    headline roll-up without an article body still fails the context gate.
+    """
+    summary = tidy(summary)
+    body = tidy(article_body)
+    if not summary or is_boilerplate_summary(summary):
+        return True
+    if len(summary.split()) >= min_words:
+        return False
+    paragraphs = []
+    seen = set()
+    for part in re.split(r"\n\s*\n", summary + "\n\n" + body):
+        clean = tidy(part)
+        key = clean.casefold()
+        if clean and key not in seen:
+            seen.add(key)
+            paragraphs.append(clean)
+    combined = tidy(" ".join(paragraphs))
+    return len(combined.split()) < min_words
+
 def headline_rollup_needs_refresh(text, title="", sources=()) -> bool:
     """Detect a digest made almost entirely of source headlines rather than story context."""
     parts = [tidy(part) for part in re.split(r"\n\s*\n", text or "") if tidy(part)]
@@ -217,7 +241,7 @@ def indexability_reasons(p, cfg) -> list[str]:
     summary = tidy(raw_summary)
     if len(summary) < cfg["min_summary_chars"]:
         reasons.append("summary_below_minimum_length")
-    if summary_needs_refresh(summary):
+    if content_context_needs_refresh(summary, p.get("article_body", "")):
         reasons.append("summary_needs_refresh")
     if (headline_rollup_needs_refresh(raw_summary, p.get("title", ""), p.get("sources", []))
             and not p.get("article_body")):
@@ -1555,7 +1579,7 @@ def check_quality(c, cfg, now) -> list:
     summary = tidy(raw_summary)
     if (c.get("boilerplate_summary")
             or len(summary) < cfg["min_summary_chars"]
-            or summary_needs_refresh(summary)
+            or content_context_needs_refresh(summary, c.get("article_body", ""))
             or (headline_rollup_needs_refresh(raw_summary, t, c.get("sources", []))
                 and not c.get("article_body"))):
         r.append("insufficient_value")
@@ -2946,18 +2970,15 @@ def _pagination(lang, cat, current, total):
     L = T[lang]
     if total <= 1:
         return ""
-    shown = set(range(1, total + 1)) if total <= 7 else {1, 2, total - 1, total, current - 1, current, current + 1}
-    shown = sorted(n for n in shown if 1 <= n <= total)
-    parts, last = [], 0
-    for n in shown:
-        if n - last > 1:
-            parts.append('<span aria-hidden="true">…</span>')
+    # Link every archive page so crawlers can discover older stories without
+    # traversing a long chain of sparse pagination links.
+    parts = []
+    for n in range(1, total + 1):
         name = category_path(lang, cat, n).rsplit("/", 1)[1]
         if n == current:
             parts.append(f'<span class="page-current" aria-current="page">{n}</span>')
         else:
             parts.append(f'<a href="{name}" aria-label="{esc(L["cat_page"].format(n=n))}">{n}</a>')
-        last = n
     prev_link = (f'<a rel="prev" href="{category_path(lang, cat, current - 1).rsplit("/", 1)[1]}">{esc(L["cat_prev"])}</a>' if current > 1 else "")
     next_link = (f'<a rel="next" href="{category_path(lang, cat, current + 1).rsplit("/", 1)[1]}">{esc(L["cat_next"])}</a>' if current < total else "")
     return f'<nav class="pagination" aria-label="{esc(L["cat_pages_nav"])}">{prev_link}{"".join(parts)}{next_link}</nav>'
