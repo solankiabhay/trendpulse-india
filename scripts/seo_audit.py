@@ -15,6 +15,7 @@ class PageParser(HTMLParser):
         super().__init__()
         self.title_parts = []
         self.in_title = False
+        self.html_lang = ""
         self.meta = {}
         self.canonicals = []
         self.alternates = []
@@ -22,6 +23,8 @@ class PageParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        if tag == "html":
+            self.html_lang = values.get("lang", "")
         if tag == "title":
             self.in_title = True
         if tag == "meta":
@@ -93,9 +96,17 @@ def canonical_expected(site_url: str, rel: Path) -> str:
 def audit(root: Path, site_url: str):
     root = root.resolve()
     errors, warnings = [], []
-    pages = sorted(root.rglob("*.html"))
+    # Google Search Console verification files are not site content pages and
+    # intentionally contain no SEO head metadata.
+    pages = sorted(
+        page for page in root.rglob("*.html")
+        if not {"tests", "assets", "_site"} & set(page.relative_to(root).parts)
+        and not page.name.startswith("google")
+    )
     parsed_pages = {}
     canonical_owners = {}
+    unique_titles = {}
+    unique_descriptions = {}
     for page in pages:
         rel = page.relative_to(root)
         parser = PageParser()
@@ -105,10 +116,40 @@ def audit(root: Path, site_url: str):
             errors.append(f"{rel}: cannot read HTML ({exc})")
             continue
         parsed_pages[page.resolve()] = parser
+        if parser.html_lang not in {"en", "hi"}:
+            errors.append(f"{rel}: missing or invalid html lang ({parser.html_lang!r})")
         if not parser.title:
             errors.append(f"{rel}: missing title")
         if not parser.meta.get("description"):
             errors.append(f"{rel}: missing meta description")
+        robots_value = parser.meta.get("robots", "").lower()
+        if "noindex" not in robots_value:
+            if parser.title:
+                unique_titles.setdefault(parser.title, []).append(rel.as_posix())
+            description = parser.meta.get("description", "")
+            if description:
+                unique_descriptions.setdefault(description, []).append(rel.as_posix())
+        required_social = (
+            "og:site_name", "og:type", "og:title", "og:description", "og:url",
+            "og:image", "twitter:card", "twitter:title", "twitter:description", "twitter:image",
+        )
+        for key in required_social:
+            if not parser.meta.get(key):
+                errors.append(f"{rel}: missing social metadata {key}")
+        if parser.meta.get("og:title") != parser.title:
+            errors.append(f"{rel}: og:title does not match the page title")
+        if parser.meta.get("og:description") != parser.meta.get("description"):
+            errors.append(f"{rel}: og:description does not match the meta description")
+        if parser.meta.get("twitter:title") != parser.title:
+            errors.append(f"{rel}: twitter:title does not match the page title")
+        if parser.meta.get("twitter:description") != parser.meta.get("description"):
+            errors.append(f"{rel}: twitter:description does not match the meta description")
+        if parser.meta.get("og:url") and parser.canonicals and parser.meta["og:url"] != parser.canonicals[0]:
+            errors.append(f"{rel}: og:url does not match canonical")
+        if parser.meta.get("og:image") and parser.meta.get("twitter:image") != parser.meta["og:image"]:
+            errors.append(f"{rel}: Twitter image does not match Open Graph image")
+        if parser.meta.get("twitter:card") != "summary_large_image":
+            errors.append(f"{rel}: twitter:card must be summary_large_image")
         if not parser.meta.get("viewport"):
             errors.append(f"{rel}: missing mobile viewport")
         if len(parser.canonicals) != 1:
@@ -128,6 +169,12 @@ def audit(root: Path, site_url: str):
     for canonical, owners in canonical_owners.items():
         if len(owners) > 1:
             errors.append(f"duplicate canonical {canonical}: {', '.join(owners)}")
+    for title, owners in unique_titles.items():
+        if len(owners) > 1:
+            errors.append(f"duplicate indexable title {title!r}: {', '.join(owners)}")
+    for description, owners in unique_descriptions.items():
+        if len(owners) > 1:
+            errors.append(f"duplicate indexable meta description {description!r}: {', '.join(owners)}")
 
     sitemap_targets = set()
     for sitemap_name in ("sitemap.xml", "news-sitemap.xml"):
