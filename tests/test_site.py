@@ -284,6 +284,26 @@ class HtmlSeo(unittest.TestCase):
         self.assertTrue(urls and all(u.startswith(self.cfg["site_url"]) for u in urls)); self.assertEqual(len(urls), len(set(urls)))
         self.assertIn(f"Sitemap: {self.cfg['site_url']}/sitemap.xml", (ROOT / "robots.txt").read_text())
 
+    def test_render_site_passes_market_sitemap_rows_with_lastmod_pairs(self):
+        from datetime import datetime, timezone
+        from unittest import mock
+
+        market_file = {"en/markets.html": "<html><head></head><body></body></html>"}
+        with mock.patch.object(engine, "market_pages", return_value=market_file), \
+             mock.patch.object(engine, "sitemap_xml", wraps=engine.sitemap_xml) as sitemap_builder:
+            engine.render_site(
+                ROOT,
+                self.cfg,
+                [],
+                write=False,
+                now=datetime(2026, 12, 19, 6, 0, tzinfo=timezone.utc),
+            )
+
+        market_rows = sitemap_builder.call_args.args[2]
+        self.assertEqual(market_rows, [("en/markets.html", None)])
+        self.assertTrue(all(isinstance(row, tuple) and len(row) == 2
+                            for row in sitemap_builder.call_args.args[4]))
+
     def test_sitemap_accepts_market_and_extra_url_rows_as_path_lastmod_pairs(self):
         xml = engine.sitemap_xml(
             self.cfg,
