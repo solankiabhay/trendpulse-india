@@ -823,6 +823,20 @@ class QualityTests(unittest.TestCase):
         paragraph = "Officials confirmed the committee will publish the final schedule after its review."
         self.assertTrue(engine.content_context_needs_refresh(paragraph, paragraph))
 
+    def test_indexability_uses_substantive_article_body_with_concise_summary(self):
+        summary = ("सरकार ने परियोजना की घोषणा की और विभाग ने इसकी रूपरेखा साझा की। "
+                   "पहले चरण में तीन जिलों को जोड़ा जाएगा और स्थानीय प्रशासन तैयारी करेगा। "
+                   "अधिकारियों ने बताया कि काम अगले महीने शुरू होने की उम्मीद है। "
+                   "बजट और जिम्मेदार एजेंसियों की जानकारी भी जारी की गई है।")
+        body = ("निर्माण की प्रगति की समीक्षा हर महीने होगी। "
+                "अगली बैठक में समय-सारणी और कार्यान्वयन की स्थिति पर चर्चा की जाएगी।")
+        post = {"source_summary": summary, "article_body": body, "title": "परियोजना की घोषणा"}
+        self.assertGreaterEqual(len(summary), engine.DEFAULTS["min_summary_chars"])
+        self.assertLess(len(summary.split()), 60)
+        self.assertNotIn("summary_needs_refresh", engine.indexability_reasons(
+            post, {**engine.DEFAULTS}
+        ))
+
 
     def test_headline_only_summary_is_rejected(self):
         c = self.cand(GOOD_HI, FEED_HI)
