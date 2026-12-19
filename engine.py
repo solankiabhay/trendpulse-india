@@ -2390,7 +2390,9 @@ def market_pages(cfg, market, posts, now=None) -> dict:
         alternates_hub = [("en", "en/markets.html"), ("hi", "hi/markets.html")]
         source_html = f'{esc(M["source"])}: <a href="https://snapdata.dev/docs/" rel="noopener noreferrer">snapdata.dev</a>'
         if not has_data:
-            body = f'<article class="post"><h1>{esc(M["hub_h1"])}</h1><p>{esc(M["empty"])}</p><p class="notice">{esc(M["disclaimer"])}</p></article>'
+            body = (f'<article class="post market-page market-empty"><header class="market-hub-hero"><p class="market-eyebrow">MARKET INTELLIGENCE</p>'
+                         f'<h1>{esc(M["hub_h1"])}</h1><p>{esc(M["empty"])}</p></header>'
+                         f'<p class="notice">{esc(M["disclaimer"])}</p></article>')
             files[hub_path] = page(cfg, lang, hub_path, M["hub_title"], M["hub_lead"], body, alternates_hub, noindex=True, active="markets")
             continue
         newest = max(r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[-1:])
@@ -2400,10 +2402,18 @@ def market_pages(cfg, market, posts, now=None) -> dict:
             if last:
                 rows += (f'<tr><th scope="row"><a href="{slug}.html">{esc((en_l, hi_l)[li])}</a></th><td>{esc(_fmt_value(inst, last, lang))}</td>'
                          f'<td>{esc(_fmt_change(last))}</td><td><time datetime="{esc(last["date"])}">{esc(last["date"])}</time></td></tr>')
-        body = (f'<article class="post"><h1>{esc(M["hub_h1"])}</h1><p>{esc(M["hub_lead"])}</p>'
-                f'<div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(M["instrument"])}</th><th scope="col">{esc(M["latest"])}</th>'
-                f'<th scope="col">{esc(M["change"])}</th><th scope="col">{esc(M["date"])}</th></tr></thead><tbody>{rows}</tbody></table></div>'
-                f'<h2>{esc(M["about"])}</h2><p class="notice">{esc(M["disclaimer"])}</p><p>{source_html}</p></article>')
+        market_kicker = "बाज़ार की नब्ज़ • भारत" if lang == "hi" else "INDIA MARKET INTELLIGENCE"
+        market_updated = f'{esc(M["as_of"])} {esc(newest)}'
+        body = (f'<article class="post market-page market-hub">'
+                f'<header class="market-hub-hero"><p class="market-eyebrow">{esc(market_kicker)}</p>'
+                f'<h1>{esc(M["hub_h1"])}</h1><p>{esc(M["hub_lead"])}</p>'
+                f'<div class="market-hero-meta"><span>{esc(M["as_of"])} · {esc(newest)}</span><span class="market-data-badge">● {esc(M["latest"])}</span></div></header>'
+                f'<section class="market-data-section" aria-label="{esc(M["instrument"])}">'
+                f'<div class="market-section-heading"><div><p class="market-section-kicker">MARKET WATCH</p><h2>{esc(M["latest"])}</h2></div>'
+                f'<span class="market-section-count">{len(rows.split("<tr>")) - 1} {("assets" if lang == "en" else "एसेट")}</span></div>'
+                f'<div class="table-wrap market-data-table"><table><thead><tr><th scope="col">{esc(M["instrument"])}</th><th scope="col">{esc(M["latest"])}</th>'
+                f'<th scope="col">{esc(M["change"])}</th><th scope="col">{esc(M["date"])}</th></tr></thead><tbody>{rows}</tbody></table></div></section>'
+                f'<section class="market-about"><h2>{esc(M["about"])}</h2><p class="notice">{esc(M["disclaimer"])}</p><p class="market-source">{source_html}</p></section></article>')
         series_names = [(en_l, hi_l)[li] for _i, (en_l, hi_l, _u, _s) in MARKET_IDS.items() if market["series"].get(_i)]
         first_day = min(r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[:1])
         graph = [org_node(cfg), website_node(cfg),
@@ -2437,11 +2447,15 @@ def market_pages(cfg, market, posts, now=None) -> dict:
             rel = [p for p in sorted(posts, key=lambda p: p["published_at"], reverse=True)
                    if p["lang"] == lang and indexable(p, cfg) and kw.search(p["title"] + " " + (p.get("source_summary") or ""))][:5]
             rel_html = ("<ul>" + "".join(f'<li><a href="{esc(p["url"].split("/", 1)[1])}">{esc(p["title"])}</a></li>' for p in rel) + "</ul>") if rel else f'<p>{esc(M["none"])}</p>'
-            body = (f'<article class="post"><nav aria-label="breadcrumb"><a href="markets.html">{esc(M["all_markets"])}</a></nav><h1>{esc(h1)}</h1>'
-                    f'<p>{esc(M["latest"])} ({esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time>):</p><ul>{latest_html}</ul>'
-                    f'<p class="notice">{esc(M["disclaimer"])}</p><h2>{esc(M["recent"])}</h2>'
-                    f'<div class="table-wrap" style="overflow-x:auto"><table><thead><tr><th scope="col">{esc(M["date"])}</th>{head}</tr></thead><tbody>{trs}</tbody></table></div>'
-                    f'<h2>{esc(M["related"])}</h2>{rel_html}<h2>{esc(M["about"])}</h2><p>{source_html}</p></article>')
+            body = (f'<article class="post market-page market-detail"><header class="market-detail-hero">'
+                    f'<nav aria-label="breadcrumb"><a href="markets.html">← {esc(M["all_markets"])}</a></nav>'
+                    f'<p class="market-eyebrow">MARKET INTELLIGENCE</p><h1>{esc(h1)}</h1>'
+                    f'<p class="market-detail-updated">{esc(M["latest"])} · {esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time></p>'
+                    f'<ul class="market-latest-list">{latest_html}</ul></header>'
+                    f'<p class="notice market-disclosure">{esc(M["disclaimer"])}</p><section class="market-data-section"><h2>{esc(M["recent"])}</h2>'
+                    f'<div class="table-wrap market-data-table"><table><thead><tr><th scope="col">{esc(M["date"])}</th>{head}</tr></thead><tbody>{trs}</tbody></table></div></section>'
+                    f'<section class="market-related"><h2>{esc(M["related"])}</h2>{rel_html}</section>'
+                    f'<section class="market-about"><h2>{esc(M["about"])}</h2><p class="market-source">{source_html}</p></section></article>')
             graph = [org_node(cfg), website_node(cfg),
                      {"@type": "WebPage", "name": h1, "url": f"{base}/{canon_path(path)}", "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
                       "dateModified": page_day, "isPartOf": {"@id": f"{base}/#website"}, "publisher": {"@id": f"{base}/#organization"}},
