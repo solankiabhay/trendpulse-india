@@ -3899,7 +3899,7 @@ def sitemap_xml(cfg, posts, market_paths=(), market_day=None, extra_urls=()) -> 
     base = cfg["site_url"]
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     urls = [("", latest_day), ("en/", latest_day), ("hi/", latest_day)] + [(f"{l}/{pg}.html", None) for l in LANGS for pg in INFO_PAGES]
-    urls += [(path, market_day) for path in market_paths]
+    urls += list(market_paths)
     urls += list(extra_urls)
     urls += [(p["url"], ist_date(p.get("generated_at") or p["published_at"])) for p in sorted(posts, key=lambda p: p["url"]) if indexable(p, cfg)]
     rows = []
