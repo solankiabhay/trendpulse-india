@@ -4057,7 +4057,7 @@ def build_site(root, dest) -> None:
     if dest.exists():
         shutil.rmtree(dest)
     dest.mkdir(parents=True)
-    for name in ("index.html", "sitemap.xml", "robots.txt"):
+    for name in ("index.html", "sitemap.xml", "news-sitemap.xml", "robots.txt"):
         shutil.copy2(root / name, dest / name)
     for d in ("en", "hi", "assets"):
         shutil.copytree(root / d, dest / d)
