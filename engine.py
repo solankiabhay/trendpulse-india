@@ -2957,18 +2957,15 @@ def _pagination(lang, cat, current, total):
     L = T[lang]
     if total <= 1:
         return ""
-    shown = set(range(1, total + 1)) if total <= 7 else {1, 2, total - 1, total, current - 1, current, current + 1}
-    shown = sorted(n for n in shown if 1 <= n <= total)
-    parts, last = [], 0
-    for n in shown:
-        if n - last > 1:
-            parts.append('<span aria-hidden="true">…</span>')
+    # Link every archive page so crawlers can discover older stories without
+    # traversing a long chain of sparse pagination links.
+    parts = []
+    for n in range(1, total + 1):
         name = category_path(lang, cat, n).rsplit("/", 1)[1]
         if n == current:
             parts.append(f'<span class="page-current" aria-current="page">{n}</span>')
         else:
             parts.append(f'<a href="{name}" aria-label="{esc(L["cat_page"].format(n=n))}">{n}</a>')
-        last = n
     prev_link = (f'<a rel="prev" href="{category_path(lang, cat, current - 1).rsplit("/", 1)[1]}">{esc(L["cat_prev"])}</a>' if current > 1 else "")
     next_link = (f'<a rel="next" href="{category_path(lang, cat, current + 1).rsplit("/", 1)[1]}">{esc(L["cat_next"])}</a>' if current < total else "")
     return f'<nav class="pagination" aria-label="{esc(L["cat_pages_nav"])}">{prev_link}{"".join(parts)}{next_link}</nav>'
