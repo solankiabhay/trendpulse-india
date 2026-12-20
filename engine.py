@@ -4034,12 +4034,12 @@ def news_sitemap_xml(cfg, posts, now=None) -> str:
             "</news:name><news:language>" + language + "</news:language></news:publication>"
             "<news:publication_date>" + esc(published.isoformat(timespec="seconds")) +
             "</news:publication_date><news:title>" + esc(normalize_text(post["title"])) +
-            "</news:title></news:news></url>\\n"
+            "</news:title></news:news></url>\n"
         )
-    return ('<?xml version="1.0" encoding="UTF-8"?>\\n'
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\\n'
-            + "".join(rows) + "</urlset>\\n")
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+            + "".join(rows) + "</urlset>\n")
 
 
 def render_site(root, cfg, posts, write=True, now=None) -> dict:
