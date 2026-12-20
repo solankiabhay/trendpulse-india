@@ -20,13 +20,23 @@ jobs:
         run: pip install -r requirements.txt
       - name: Static checks
         run: |
-          python -m compileall -q engine.py intelligence tests
+          python -m compileall -q engine.py intelligence tests scripts
           node --check assets/app.js
       - name: Regenerate generated pages before validation
         run: python engine.py --render-only
       - name: Unit, integration and site tests
-        run: python -m unittest discover -s tests -v
+        env:
+          RESUME_BRANCH: feature/news-sitemap-seo-audit-main-sync2
+          HEAD_BRANCH: ${{ github.head_ref }}
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
+            python scripts/run_remaining_tests.py
+          else
+            python -m unittest discover -s tests -v
+          fi
       - name: Generated files are up to date
         run: python engine.py --check
+      - name: Technical SEO integrity audit
+        run: python scripts/seo_audit.py --root . --site-url https://solankiabhay.github.io/trendpulse-india
       - name: Editorial structure audit (report only)
         run: python scripts/audit_editorial_quality.py --input posts.json

@@ -1,4 +1,5 @@
 import atexit
+import xml.etree.ElementTree as ET
 import json, os, shutil, sys, tempfile, unittest, urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -1547,6 +1548,61 @@ class TeaserAndIndexingTests(unittest.TestCase):
         hindi_description = engine.digest_description(cfg, hindi)
         self.assertIn("वित्त मंत्रालय ने राष्ट्रीय बजट", hindi_description)
         self.assertLessEqual(len(hindi_description), 155)
+
+    def test_news_sitemap_contains_only_indexable_multi_source_stories_from_last_48_hours(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        recent = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        recent["published_at"] = NOW.isoformat()
+        recent["source_summary"] = (
+            "Officials announced a detailed public transport plan with new routes and funding. "
+            "The plan includes regional consultation, implementation dates and service changes. "
+        ) * 4
+        recent["sources"] = [
+            {"publisher": "Publisher One", "title": recent["title"], "url": "https://one.example/news/1"},
+            {"publisher": "Publisher Two", "title": recent["title"], "url": "https://two.example/news/1"},
+        ]
+        old = dict(recent, id="old-news-story", url="en/posts/old-news-story.html",
+                   published_at=(NOW - timedelta(hours=49)).isoformat())
+        single_source = dict(recent, id="single-source-story", url="en/posts/single-source-story.html",
+                             sources=recent["sources"][:1])
+        rendered = engine.news_sitemap_xml(cfg, [recent, old, single_source], now=NOW)
+        self.assertIn("<news:language>en</news:language>", rendered)
+        ET.fromstring(rendered)  # Generated sitemap must be well-formed XML.
+        self.assertIn("https://solankiabhay.github.io/trendpulse-india/en/posts/", rendered)
+        self.assertNotIn("old-news-story", rendered)
+        self.assertNotIn("single-source-story", rendered)
+
+    def test_news_sitemap_excludes_unindexable_and_future_articles(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        post["source_summary"] = "Short teaser."
+        post["sources"] = [
+            {"publisher": "Publisher One", "title": post["title"], "url": "https://one.example/news/1"},
+            {"publisher": "Publisher Two", "title": post["title"], "url": "https://two.example/news/1"},
+        ]
+        future = dict(post, id="future-story", url="en/posts/future-story.html",
+                      source_summary=("Officials outlined a detailed public plan and timeline. " * 15),
+                      published_at=(NOW + timedelta(hours=1)).isoformat())
+        rendered = engine.news_sitemap_xml(cfg, [post, future], now=NOW)
+        self.assertNotIn("future-story", rendered)
+        self.assertNotIn(post["url"], rendered)
+
+    def test_render_site_registers_news_sitemap_in_robots(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        post = engine.build_post(engine.parse_feed(rss([GOOD_EN]), FEED_EN)[0], NOW)
+        post["published_at"] = NOW.isoformat()
+        post["source_summary"] = (
+            "Officials announced a detailed public transport plan with new routes and funding. "
+            "The plan includes regional consultation, implementation dates and service changes. "
+        ) * 4
+        post["sources"] = [
+            {"publisher": "Publisher One", "title": post["title"], "url": "https://one.example/news/1"},
+            {"publisher": "Publisher Two", "title": post["title"], "url": "https://two.example/news/1"},
+        ]
+        generated = engine.render_site(ROOT, cfg, [post], write=False, now=NOW)
+        self.assertIn("news-sitemap.xml", generated)
+        self.assertIn(cfg["site_url"] + "/news-sitemap.xml", generated["robots.txt"])
+        self.assertIn(post["url"], generated["news-sitemap.xml"])
 
     def test_article_schema_uses_honest_article_type_and_has_fallback_image(self):
         cfg = engine.load_config(ROOT / "config.json")
