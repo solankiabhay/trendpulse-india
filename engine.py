@@ -4000,6 +4000,48 @@ def sitemap_xml(cfg, posts, market_paths=(), market_day=None, extra_urls=()) -> 
             + "".join(rows) + "</urlset>\n")
 
 
+
+def news_sitemap_xml(cfg, posts, now=None) -> str:
+    """Google News sitemap for indexable multi-source stories from the last 48 hours."""
+    now = now or datetime.now(timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=timezone.utc)
+    now_utc = now.astimezone(timezone.utc)
+    cutoff = now_utc - timedelta(hours=48)
+    eligible = []
+    for post in posts:
+        if not valid_post(post) or not indexable(post, cfg):
+            continue
+        source_urls = {safe_url(source.get("url")) for source in post.get("sources", [])}
+        source_urls.discard(None)
+        if len(source_urls) < 2:
+            continue
+        title = normalize_text(post.get("title", ""))
+        summary = tidy(post.get("source_summary") or post.get("summary", ""))
+        if not title or CLICKBAIT_RE.search(title) or SPECULATION_RE.search(title + " " + summary):
+            continue
+        published = parse_date(post.get("published_at", ""))
+        if not published or published < cutoff or published > now_utc:
+            continue
+        eligible.append((published, post))
+    eligible.sort(key=lambda item: item[0], reverse=True)
+    rows = []
+    for published, post in eligible[:1000]:
+        language = "hi" if post["lang"] == "hi" else "en"
+        rows.append(
+            "  <url><loc>" + esc(cfg["site_url"] + "/" + canon_path(post["url"])) + "</loc>"
+            "<news:news><news:publication><news:name>" + esc(cfg["site_name"]) +
+            "</news:name><news:language>" + language + "</news:language></news:publication>"
+            "<news:publication_date>" + esc(published.isoformat(timespec="seconds")) +
+            "</news:publication_date><news:title>" + esc(normalize_text(post["title"])) +
+            "</news:title></news:news></url>\\n"
+        )
+    return ('<?xml version="1.0" encoding="UTF-8"?>\\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+            'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\\n'
+            + "".join(rows) + "</urlset>\\n")
+
+
 def render_site(root, cfg, posts, write=True, now=None) -> dict:
     """Return {relative_path: content}; write only changed files when write=True."""
     posts = sorted([p for p in posts if valid_post(p)], key=lambda p: p["published_at"])
@@ -4032,7 +4074,8 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
     market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
     files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls)
-    files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\n"
+    files["news-sitemap.xml"] = news_sitemap_xml(cfg, posts, now=now)
+    files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\nSitemap: {cfg['site_url']}/news-sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
     if write:
         root_path = Path(root)
@@ -4094,7 +4137,7 @@ def build_site(root, dest) -> None:
     if dest.exists():
         shutil.rmtree(dest)
     dest.mkdir(parents=True)
-    for name in ("index.html", "sitemap.xml", "robots.txt"):
+    for name in ("index.html", "sitemap.xml", "news-sitemap.xml", "robots.txt"):
         shutil.copy2(root / name, dest / name)
     for d in ("en", "hi", "assets"):
         shutil.copytree(root / d, dest / d)
