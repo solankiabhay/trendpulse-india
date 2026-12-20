@@ -1,4 +1,5 @@
 import atexit
+import xml.etree.ElementTree as ET
 import json, os, shutil, sys, tempfile, unittest, urllib.error
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -1566,6 +1567,7 @@ class TeaserAndIndexingTests(unittest.TestCase):
                              sources=recent["sources"][:1])
         rendered = engine.news_sitemap_xml(cfg, [recent, old, single_source], now=NOW)
         self.assertIn("<news:language>en</news:language>", rendered)
+        ET.fromstring(rendered)  # Generated sitemap must be well-formed XML.
         self.assertIn("https://solankiabhay.github.io/trendpulse-india/en/posts/", rendered)
         self.assertNotIn("old-news-story", rendered)
         self.assertNotIn("single-source-story", rendered)
