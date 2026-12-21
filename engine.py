@@ -2203,6 +2203,8 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 {gtm}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1f3a">
+<link rel="icon" type="image/png" sizes="512x512" href="{up}assets/logo.png">
+<link rel="apple-touch-icon" href="{up}assets/logo.png">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="author" content="{esc(name)}">
