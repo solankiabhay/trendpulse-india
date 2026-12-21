@@ -34,6 +34,13 @@
 - Track Search Console queries, pages, country, device, impressions, clicks, CTR and indexing status. Use Analytics for on-site engagement, not as a substitute for Search Console.
 - Review US performance separately from UK, Canada, Australia, Europe and India. Expand topics based on real impressions and reader engagement, not assumptions.
 
+## Production domain
+
+- Use `https://trendpulseindia.com` as the single production origin for canonical URLs, hreflang, Open Graph, structured data, RSS feeds, robots.txt and XML sitemaps.
+- Keep the repository-root `CNAME` file set to `trendpulseindia.com` for GitHub Pages custom-domain publishing.
+- After changing the domain, regenerate every checked-in HTML page and discovery file from the source data before submitting the new sitemap in Search Console.
+- DNS records and domain ownership verification must be completed with the registrar and GitHub Pages settings; a repository commit alone cannot configure DNS.
+
 ## Editorial guardrails
 
 TrendPulse must provide original context, useful synthesis and clear source attribution. A country target is not a reason to manufacture a local angle. No SEO implementation can guarantee a ranking or inclusion in Google News.

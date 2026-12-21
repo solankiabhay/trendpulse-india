@@ -238,7 +238,7 @@ def audit(root: Path, site_url: str):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=".")
-    parser.add_argument("--site-url", default="https://solankiabhay.github.io/trendpulse-india")
+    parser.add_argument("--site-url", default="https://trendpulseindia.com")
     args = parser.parse_args()
     errors, warnings, page_count = audit(Path(args.root), args.site_url)
     print(f"SEO audit: {page_count} HTML pages checked; {len(errors)} errors; {len(warnings)} warnings")

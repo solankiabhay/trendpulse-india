@@ -52,7 +52,7 @@ CATEGORIES = {
 }
 DEFAULTS = {
     "site_name": "TrendPulse India",
-    "site_url": "https://example.github.io/trendpulse-india",
+    "site_url": "https://trendpulseindia.com",
     "contact_email": "contact@example.com",
     "timeout_seconds": 15, "retries": 2, "retry_backoff_seconds": 2,
     "max_new_posts_per_run": 4, "max_age_hours": 72, "duplicate_similarity": 0.6,
@@ -1079,7 +1079,7 @@ def fetch_source_page(url, timeout=8):
     if not safe_url(url):
         raise FetchError(f"refusing unsafe source URL: {url!r}")
     req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; TrendPulseIndia/1.1; +https://solankiabhay.github.io/trendpulse-india/)",
+        "User-Agent": "Mozilla/5.0 (compatible; TrendPulseIndia/1.1; +https://trendpulseindia.com/)",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     })
     try:
@@ -4266,7 +4266,7 @@ def find_commons_image(title: str, timeout=8):
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6", "gsrsearch": query, "gsrlimit": "8", "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": "640"}
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "TrendPulseIndia/1.0 (https://solankiabhay.github.io/trendpulse-india; image lookup)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "TrendPulseIndia/1.0 (https://trendpulseindia.com; image lookup)"})
         with urllib.request.urlopen(req, timeout=timeout) as response:
             payload = json.loads(response.read(1500000).decode("utf-8"))
         ranked = []
@@ -4328,7 +4328,7 @@ def cache_image(root, image_url, timeout=8):
     if not image_url:
         return ""
     try:
-        request = urllib.request.Request(image_url, headers={"User-Agent": "TrendPulseIndia/1.0 (+https://solankiabhay.github.io/trendpulse-india)"})
+        request = urllib.request.Request(image_url, headers={"User-Agent": "TrendPulseIndia/1.0 (+https://trendpulseindia.com)"})
         with urllib.request.urlopen(request, timeout=timeout) as response:
             content_type = response.headers.get("Content-Type", "").split(";", 1)[0].casefold()
             data = response.read(1500001)

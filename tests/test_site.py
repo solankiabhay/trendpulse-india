@@ -8,7 +8,7 @@ import engine, htmlcheck  # noqa: E402
 
 REQUIRED = ["index.html", "en/index.html", "hi/index.html", "assets/style.css", "assets/app.js", "engine.py", "config.json",
             "requirements.txt", "posts.json", "published.json", "review.json", "sitemap.xml", "news-sitemap.xml", "robots.txt", ".gitignore", "README.md",
-            ".github/workflows/auto-blog.yml", ".github/workflows/ci.yml"] + [f"{l}/{p}.html" for l in ("en", "hi") for p in engine.INFO_PAGES]
+            ".github/workflows/auto-blog.yml", ".github/workflows/ci.yml", "CNAME"] + [f"{l}/{p}.html" for l in ("en", "hi") for p in engine.INFO_PAGES]
 
 
 class ProjectFiles(unittest.TestCase):
@@ -321,6 +321,15 @@ class HtmlSeo(unittest.TestCase):
     def test_unique_titles(self):
         titles = [htmlcheck.parse(f).title for f in ROOT.rglob("*.html") if "tests" not in f.parts and not f.name.startswith("google") ]
         self.assertEqual(len(titles), len(set(titles)))
+
+    def test_custom_domain_is_used_by_all_public_discovery_files(self):
+        self.assertEqual(self.cfg["site_url"], "https://trendpulseindia.com")
+        self.assertEqual((ROOT / "CNAME").read_text(encoding="utf-8").strip(), "trendpulseindia.com")
+        for relative in ("index.html", "en/index.html", "hi/index.html", "sitemap.xml", "news-sitemap.xml", "robots.txt", "en/feed.xml", "hi/feed.xml"):
+            content = (ROOT / relative).read_text(encoding="utf-8")
+            self.assertNotIn("solankiabhay.github.io", content, relative)
+            self.assertNotIn("example.github.io/trendpulse-india", content, relative)
+            self.assertIn("trendpulseindia.com", content, relative)
 
     def test_sitemap_and_robots(self):
         urls = [e.text for e in ET.parse(ROOT / "sitemap.xml").getroot().iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]

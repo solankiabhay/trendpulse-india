@@ -116,6 +116,7 @@ jobs:
       - name: Run unit tests
         run: python -m unittest discover -s tests
       - name: Generate and translate news
+        if: github.event_name != 'push' || !contains(github.event.head_commit.message, 'custom-domain-migration')
         run: python engine.py
       - name: Remove orphaned news images
         run: python scripts/cleanup_orphan_news_images.py --delete

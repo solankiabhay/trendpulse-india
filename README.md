@@ -28,7 +28,7 @@ invents sources, dates, quotes, statistics or authors. Thin digests without a su
 | `.github/workflows/ci.yml`, `auto-blog.yml` | CI; scheduled pipeline + Pages deploy |
 
 ## Before first deploy (required edits)
-1. `config.json` → `site_url`: your real Pages URL, e.g. `https://USER.github.io/REPO` (no trailing slash). Canonicals, hreflang and the sitemap use it.
+1. `config.json` → `site_url`: `https://trendpulseindia.com` (no trailing slash). Canonicals, hreflang, feeds and both XML sitemaps use this production origin.
 2. `config.json` → `contact_email`: a real address (shown on the Contact pages).
 3. Run `python engine.py --render-only` and commit the regenerated files (CI fails if generated files are stale).
 
@@ -59,7 +59,7 @@ Schedule: `0 */2 * * *` runs every two hours in UTC (GitHub may delay scheduled 
 GitHub may delay scheduled runs, and disables schedules on repos with no activity for 60 days (re-enable under Actions).
 A normal push to `main` refreshes stored summaries; the scheduled run fetches feeds every two hours. Generated content is committed to `main`, and GitHub Pages' built-in deployment workflow publishes it. Workflow-bot commits use `[skip ci]` to avoid CI loops. The home and language listings show only items published in the last 72 hours. Older qualifying digests remain under a separately labelled “Earlier coverage” archive, rather than being presented as current news.
 
-Custom domain: Settings → Pages → Custom domain, add the DNS record GitHub shows, then update `site_url` and re-render.
+Custom domain: `trendpulseindia.com` is the production domain. The repository root `CNAME` file must contain `trendpulseindia.com`; configure the apex A/AAAA records and optional `www` CNAME at your domain registrar using GitHub Pages' current DNS instructions, then verify the domain in GitHub → Settings → Pages. DNS changes must be completed at the registrar.
 Search Console: add the property, submit `<site_url>/sitemap.xml`. Indexing and ranking are not guaranteed.
 
 ## Article structure and manual review
