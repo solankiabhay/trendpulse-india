@@ -1568,7 +1568,7 @@ class TeaserAndIndexingTests(unittest.TestCase):
         rendered = engine.news_sitemap_xml(cfg, [recent, old, single_source], now=NOW)
         self.assertIn("<news:language>en</news:language>", rendered)
         ET.fromstring(rendered)  # Generated sitemap must be well-formed XML.
-        self.assertIn("https://solankiabhay.github.io/trendpulse-india/en/posts/", rendered)
+        self.assertIn(f"{cfg['site_url']}/en/posts/", rendered)
         self.assertNotIn("old-news-story", rendered)
         self.assertNotIn("single-source-story", rendered)
 

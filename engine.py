@@ -50,6 +50,9 @@ CATEGORIES = {
     "trending": ("Other trending topics", "अन्य ट्रेंडिंग विषय"),
     "politics": ("Politics", "राजनीति"), "gaming": ("Gaming", "गेमिंग"),
 }
+GTM_CONTAINER_ID = "GTM-PZBXD43X"
+
+
 DEFAULTS = {
     "site_name": "TrendPulse India",
     "site_url": "https://trendpulseindia.com",
@@ -2179,10 +2182,25 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         for k, h, lg in nav)
     foot = "".join(f'<li><a href="{up}{cl}/{p}.html">{esc(L[p])}</a></li>' for p in INFO_PAGES)
     script = f'<script src="{up}assets/app.js" defer></script>\n'
+    gtm = (
+        '<!-- Google Tag Manager -->\n'
+        '<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({\'gtm.start\':\n'
+        'new Date().getTime(),event:\'gtm.js\'});var f=d.getElementsByTagName(s)[0],\n'
+        'j=d.createElement(s),dl=l!=\'dataLayer\'?\'&l=\'+l:\'\';j.async=true;j.src=\n'
+        '\'https://www.googletagmanager.com/gtm.js?id=\'+i+dl;f.parentNode.insertBefore(j,f);\n'
+        "})(window,document,'script','dataLayer','GTM-PZBXD43X');</script>\n"
+        '<!-- End Google Tag Manager -->\n'
+    )
+    gtm_noscript = (
+        '<!-- Google Tag Manager (noscript) -->\n'
+        f'<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={GTM_CONTAINER_ID}" '
+        'height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\n'
+        '<!-- End Google Tag Manager (noscript) -->\n'
+    )
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
-<meta charset="utf-8">
+{gtm}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1f3a">
 <title>{esc(full_title)}</title>
@@ -2203,7 +2221,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 {social}<link rel="stylesheet" href="{up}assets/style.css">
 {ld}{script}</head>
 <body>
-<a class="skip" href="#main">{esc(L['skip'])}</a>
+{gtm_noscript}<a class="skip" href="#main">{esc(L['skip'])}</a>
 <header class="site-header">
 <div class="utility-bar"><div class="wrap utility-inner"><span>INDIA FIRST <i aria-hidden="true">•</i> GLOBAL PERSPECTIVE</span><span>ENGLISH <i aria-hidden="true">/</i> हिंदी</span></div></div>
 <div class="wrap bar">
