@@ -16,9 +16,11 @@ class ProjectFiles(unittest.TestCase):
     def test_generated_pages_include_google_tag_manager_once_in_head(self):
         cfg = engine.load_config(ROOT / "config.json")
         rendered = engine.page(cfg, "en", "en/about.html", "About", "About TrendPulse", "<p>About</p>")
-        self.assertEqual(rendered.count("GTM-PZBXD43X"), 1)
-        self.assertIn("<head>\\n<!-- Google Tag Manager -->", rendered)
+        self.assertEqual(rendered.count("GTM-PZBXD43X"), 2)
+        self.assertIn("<head>\n<!-- Google Tag Manager -->", rendered)
         self.assertIn("https://www.googletagmanager.com/gtm.js?id=GTM-PZBXD43X", rendered)
+        self.assertIn("https://www.googletagmanager.com/ns.html?id=GTM-PZBXD43X", rendered)
+        self.assertIn("gtm.start", rendered)
         self.assertLess(rendered.index("<!-- Google Tag Manager -->"), rendered.index("<meta charset="))
 
     def test_opportunity_radar_links_to_real_english_pages_and_skips_hindi(self):
@@ -505,7 +507,7 @@ class Accessibility(unittest.TestCase):
             h = f.read_text(encoding="utf-8")
             res = re.findall(r'<script[^>]+src="https?://[^"]+"|<link[^>]+rel="stylesheet"[^>]*href="https?://[^"]+"|<img[^>]+src="https?://[^"]+"', h)
             # TradingView is the explicitly approved third-party source for the free market quote widgets.
-            res = [item for item in res if "s3.tradingview.com/external-embedding/" not in item]
+            res = [item for item in res if "s3.tradingview.com/external-embedding/" not in item and "googletagmanager.com/gtm.js?id=GTM-PZBXD43X" not in item]
             self.assertEqual(res, [], f.name)
 
 
