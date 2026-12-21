@@ -2184,13 +2184,18 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
     script = f'<script src="{up}assets/app.js" defer></script>\n'
     gtm = (
         '<!-- Google Tag Manager -->\n'
-        f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_CONTAINER_ID}"></script>\n'
-        '<script>\n'
-        'window.dataLayer = window.dataLayer || [];\n'
-        'function gtag(){dataLayer.push(arguments);}\n'
-        "gtag('js', new Date());\n"
-        '</script>\n'
+        '<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({\'gtm.start\':\n'
+        'new Date().getTime(),event:\'gtm.js\'});var f=d.getElementsByTagName(s)[0],\n'
+        'j=d.createElement(s),dl=l!=\'dataLayer\'?\'&l=\'+l:\'\';j.async=true;j.src=\n'
+        '\'https://www.googletagmanager.com/gtm.js?id=\'+i+dl;f.parentNode.insertBefore(j,f);\n'
+        "})(window,document,'script','dataLayer','GTM-PZBXD43X');</script>\n"
         '<!-- End Google Tag Manager -->\n'
+    )
+    gtm_noscript = (
+        '<!-- Google Tag Manager (noscript) -->\n'
+        f'<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={GTM_CONTAINER_ID}" '
+        'height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>\n'
+        '<!-- End Google Tag Manager (noscript) -->\n'
     )
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -2216,7 +2221,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 {social}<link rel="stylesheet" href="{up}assets/style.css">
 {ld}{script}</head>
 <body>
-<a class="skip" href="#main">{esc(L['skip'])}</a>
+{gtm_noscript}<a class="skip" href="#main">{esc(L['skip'])}</a>
 <header class="site-header">
 <div class="utility-bar"><div class="wrap utility-inner"><span>INDIA FIRST <i aria-hidden="true">•</i> GLOBAL PERSPECTIVE</span><span>ENGLISH <i aria-hidden="true">/</i> हिंदी</span></div></div>
 <div class="wrap bar">
