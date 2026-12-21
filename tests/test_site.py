@@ -13,6 +13,14 @@ REQUIRED = ["index.html", "en/index.html", "hi/index.html", "assets/style.css", 
 
 class ProjectFiles(unittest.TestCase):
 
+    def test_generated_pages_include_google_tag_manager_once_in_head(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        rendered = engine.page(cfg, "en", "en/about.html", "About", "About TrendPulse", "<p>About</p>")
+        self.assertEqual(rendered.count("GTM-PZBXD43X"), 1)
+        self.assertIn("<head>\\n<!-- Google Tag Manager -->", rendered)
+        self.assertIn("https://www.googletagmanager.com/gtm.js?id=GTM-PZBXD43X", rendered)
+        self.assertLess(rendered.index("<!-- Google Tag Manager -->"), rendered.index("<meta charset="))
+
     def test_opportunity_radar_links_to_real_english_pages_and_skips_hindi(self):
         root = engine.opportunity_radar_section("en", "")
         english = engine.opportunity_radar_section("en", "en/")
