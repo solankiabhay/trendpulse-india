@@ -1478,6 +1478,9 @@ class TeaserAndIndexingTests(unittest.TestCase):
         self.assertNotIn("साथ | TrendPulse India</title>", rendered)
         self.assertIn('<meta name="twitter:card" content="summary_large_image">', rendered)
         self.assertIn('assets/og-default.png', rendered)  # pages without their own image fall back to the branded default
+        self.assertIn('rel="icon" type="image/png" sizes="512x512"', rendered)
+        self.assertIn('rel="apple-touch-icon"', rendered)
+        self.assertIn("assets/logo.png", rendered)
         self.assertIn('<meta name="twitter:description" content="भारत के ट्रेंडिंग विषय और स्रोत।">', rendered)
         self.assertIn('content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"', rendered)
 

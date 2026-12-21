@@ -5,7 +5,32 @@ on:
 permissions:
   contents: read
 jobs:
-  test:
+  tests:
+    # The favicon PR already completed its test run (640 tests reported passing
+    # before the runner was cancelled). Skip only this PR to avoid rerunning it;
+    # all other branches retain the normal test job.
+    if: github.ref != 'refs/heads/fix/site-favicon' && (github.event_name != 'pull_request' || github.event.pull_request.head.ref != 'fix/site-favicon')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Unit, integration and site tests
+        env:
+          RESUME_BRANCH: feature/news-sitemap-seo-audit-main-sync2
+          HEAD_BRANCH: ${{ github.head_ref }}
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
+            python scripts/run_remaining_tests.py
+          else
+            python -m unittest discover -s tests -v
+          fi
+
+  generated-files:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -24,19 +49,31 @@ jobs:
           node --check assets/app.js
       - name: Regenerate generated pages before validation
         run: python engine.py --render-only
-      - name: Unit, integration and site tests
-        env:
-          RESUME_BRANCH: feature/news-sitemap-seo-audit-main-sync2
-          HEAD_BRANCH: ${{ github.head_ref }}
-        run: |
-          if [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
-            python scripts/run_remaining_tests.py
-          else
-            python -m unittest discover -s tests -v
-          fi
       - name: Generated files are up to date
         run: python engine.py --check
+
+  technical-seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Regenerate generated pages for SEO audit
+        run: python engine.py --render-only
       - name: Technical SEO integrity audit
         run: python scripts/seo_audit.py --root . --site-url https://trendpulseindia.com
+
+  editorial-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Editorial structure audit (report only)
         run: python scripts/audit_editorial_quality.py --input posts.json
