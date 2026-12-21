@@ -50,6 +50,9 @@ CATEGORIES = {
     "trending": ("Other trending topics", "अन्य ट्रेंडिंग विषय"),
     "politics": ("Politics", "राजनीति"), "gaming": ("Gaming", "गेमिंग"),
 }
+GTM_CONTAINER_ID = "GTM-PZBXD43X"
+
+
 DEFAULTS = {
     "site_name": "TrendPulse India",
     "site_url": "https://trendpulseindia.com",
@@ -2179,10 +2182,20 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         for k, h, lg in nav)
     foot = "".join(f'<li><a href="{up}{cl}/{p}.html">{esc(L[p])}</a></li>' for p in INFO_PAGES)
     script = f'<script src="{up}assets/app.js" defer></script>\n'
+    gtm = (
+        '<!-- Google Tag Manager -->\n'
+        f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_CONTAINER_ID}"></script>\n'
+        '<script>\n'
+        'window.dataLayer = window.dataLayer || [];\n'
+        'function gtag(){dataLayer.push(arguments);}\n'
+        "gtag('js', new Date());\n"
+        '</script>\n'
+        '<!-- End Google Tag Manager -->\n'
+    )
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
-<meta charset="utf-8">
+{gtm}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1f3a">
 <title>{esc(full_title)}</title>
