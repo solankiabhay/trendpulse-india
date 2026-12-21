@@ -135,6 +135,40 @@ jobs:
           for attempt in 1 2 3; do
             if git push origin "HEAD:$GITHUB_REF_NAME"; then
               echo "Content published successfully on attempt $attempt."
+              # Notify IndexNow about HTML pages changed by this content run.
+              python - <<'PY'
+              import json
+              import subprocess
+
+              key = "44eafc75f8d145e4bbc5d2ef4cbbe6c7"
+              changed = subprocess.check_output(
+                  ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"],
+                  text=True,
+              ).splitlines()
+              urls = [
+                  "https://trendpulseindia.com/" + path.lstrip("/")
+                  for path in changed
+                  if path.endswith(".html") and not path.startswith(".")
+              ]
+              if urls:
+                  with open("/tmp/indexnow-payload.json", "w", encoding="utf-8") as payload:
+                      json.dump({
+                          "host": "trendpulseindia.com",
+                          "key": key,
+                          "keyLocation": f"https://trendpulseindia.com/{key}.txt",
+                          "urlList": urls,
+                      }, payload)
+                  print(f"Prepared {len(urls)} changed page URLs for IndexNow.")
+              else:
+                  print("No changed HTML pages to submit to IndexNow.")
+              PY
+              if [ -f /tmp/indexnow-payload.json ]; then
+                status=$(curl -sS -o /tmp/indexnow-response.txt -w "%{http_code}" \
+                  -H "Content-Type: application/json; charset=utf-8" \
+                  --data-binary @/tmp/indexnow-payload.json https://api.indexnow.org/indexnow || true)
+                echo "IndexNow response: HTTP ${status:-request-failed}"
+                cat /tmp/indexnow-response.txt 2>/dev/null || true
+              fi
               exit 0
             fi
             echo "Push race on attempt $attempt; rebasing generated changes onto latest branch."
