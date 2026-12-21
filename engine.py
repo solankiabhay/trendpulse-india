@@ -2203,6 +2203,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
 {gtm}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b1f3a">
+<meta name="msvalidate.01" content="7441647D49BF98AAA325F968D815D205">
 <link rel="icon" type="image/png" sizes="512x512" href="{up}assets/logo.png">
 <link rel="apple-touch-icon" href="{up}assets/logo.png">
 <title>{esc(full_title)}</title>
