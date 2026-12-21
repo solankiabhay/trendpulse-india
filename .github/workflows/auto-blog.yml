@@ -100,7 +100,7 @@ jobs:
               raise SystemExit("English/Hindi Argos model is missing")
           translation = en.get_translation(hi)
           sample = translation.translate("The government announced a new policy today.")
-          if not sample or not any("\\u0900" <= ch <= "\\u097f" for ch in sample):
+          if not sample or not any(0x0900 <= ord(ch) <= 0x097F for ch in sample):
               raise SystemExit("Offline Hindi translation smoke test failed")
           print("Offline English-to-Hindi translation is ready.")
           PY
