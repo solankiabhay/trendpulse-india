@@ -40,8 +40,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          # Reuse downloaded Python wheels between fresh GitHub-hosted runners.
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-translation.txt
       - name: Install dependencies
-        run: pip install -r requirements.txt -r requirements-translation.txt
+        run: python -m pip install --disable-pip-version-check -r requirements.txt -r requirements-translation.txt
       - name: Cache Argos translation model
         uses: actions/cache@v4
         with:
@@ -50,26 +55,36 @@ jobs:
       - name: Install free offline English-to-Hindi model
         run: |
           python - <<'PY'
-          import logging
-          logging.basicConfig(level=logging.INFO)
           try:
-              import argostranslate.package
-              argostranslate.package.update_package_index()
               import argostranslate.translate
-              langs = argostranslate.translate.get_installed_languages()
-              en = next((lang for lang in langs if lang.code == "en"), None)
-              hi = next((lang for lang in langs if lang.code == "hi"), None)
-              installed = False
-              if en is not None and hi is not None:
+
+              def get_translation():
+                  langs = argostranslate.translate.get_installed_languages()
+                  en = next((lang for lang in langs if lang.code == "en"), None)
+                  hi = next((lang for lang in langs if lang.code == "hi"), None)
+                  if en is None or hi is None:
+                      return None
                   try:
-                      en.get_translation(hi)
-                      installed = True
+                      return en.get_translation(hi)
                   except (ValueError, LookupError):
-                      installed = False
-              if not installed:
-                  packages = argostranslate.package.get_available_packages()
-                  package = next(p for p in packages if p.from_code == "en" and p.to_code == "hi")
-                  argostranslate.package.install_from_path(package.download())
+                      return None
+
+              translation = get_translation()
+              if translation is not None:
+                  print("Argos English-to-Hindi model restored from cache; package-index update skipped.")
+              else:
+                  import argostranslate.package
+                  print("Argos model cache miss; downloading the English-to-Hindi package.")
+                  argostranslate.package.update_package_index()
+                  packages = [
+                      package for package in argostranslate.package.get_available_packages()
+                      if package.from_code == "en" and package.to_code == "hi"
+                  ]
+                  if not packages:
+                      raise RuntimeError("English-to-Hindi package is unavailable in the Argos package index")
+                  argostranslate.package.install_from_path(packages[0].download())
+                  if get_translation() is None:
+                      raise RuntimeError("English-to-Hindi model installation did not register a translation")
               print("Argos English-to-Hindi model is ready.")
           except Exception as exc:
               raise SystemExit(f"ERROR: free offline Hindi translation model could not be installed: {exc}")
@@ -85,7 +100,7 @@ jobs:
               raise SystemExit("English/Hindi Argos model is missing")
           translation = en.get_translation(hi)
           sample = translation.translate("The government announced a new policy today.")
-          if not sample or not any("\u0900" <= ch <= "\u097f" for ch in sample):
+          if not sample or not any("\\u0900" <= ch <= "\\u097f" for ch in sample):
               raise SystemExit("Offline Hindi translation smoke test failed")
           print("Offline English-to-Hindi translation is ready.")
           PY
