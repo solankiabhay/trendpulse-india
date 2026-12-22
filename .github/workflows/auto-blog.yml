@@ -136,32 +136,8 @@ jobs:
             if git push origin "HEAD:$GITHUB_REF_NAME"; then
               echo "Content published successfully on attempt $attempt."
               # Notify IndexNow about HTML pages changed by this content run.
-              python - <<'PY'
-              import json
-              import subprocess
-
-              key = "44eafc75f8d145e4bbc5d2ef4cbbe6c7"
-              changed = subprocess.check_output(
-                  ["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"],
-                  text=True,
-              ).splitlines()
-              urls = [
-                  "https://trendpulseindia.com/" + path.lstrip("/")
-                  for path in changed
-                  if path.endswith(".html") and not path.startswith(".")
-              ]
-              if urls:
-                  with open("/tmp/indexnow-payload.json", "w", encoding="utf-8") as payload:
-                      json.dump({
-                          "host": "trendpulseindia.com",
-                          "key": key,
-                          "keyLocation": f"https://trendpulseindia.com/{key}.txt",
-                          "urlList": urls,
-                      }, payload)
-                  print(f"Prepared {len(urls)} changed page URLs for IndexNow.")
-              else:
-                  print("No changed HTML pages to submit to IndexNow.")
-              PY
+              # Notify IndexNow without a nested heredoc (which breaks shell parsing).
+              python -c 'import json, subprocess; key = "44eafc75f8d145e4bbc5d2ef4cbbe6c7"; changed = subprocess.check_output(["git", "diff-tree", "--no-commit-id", "--name-only", "-r", "HEAD"], text=True).splitlines(); urls = ["https://trendpulseindia.com/" + path.lstrip("/") for path in changed if path.endswith(".html") and not path.startswith(".")]; payload = {"host": "trendpulseindia.com", "key": key, "keyLocation": f"https://trendpulseindia.com/{key}.txt", "urlList": urls}; open("/tmp/indexnow-payload.json", "w", encoding="utf-8").write(json.dumps(payload)); print(f"Prepared {len(urls)} changed page URLs for IndexNow.")'
               if [ -f /tmp/indexnow-payload.json ]; then
                 status=$(curl -sS -o /tmp/indexnow-response.txt -w "%{http_code}" \
                   -H "Content-Type: application/json; charset=utf-8" \
