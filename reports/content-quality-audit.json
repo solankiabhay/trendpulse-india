@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:59:38.069030+00:00",
+  "generated_at": "2026-12-22T13:16:05.682973+00:00",
   "methodology": {
     "purpose": "Mechanical triage signals for editorial review; not a fact-check or quality certification.",
     "context_threshold_words": 60,
@@ -13,7 +13,7 @@
     ]
   },
   "summary": {
-    "total_articles": 1209,
+    "total_articles": 1217,
     "by_language": {
       "en": {
         "articles": 1039,
@@ -31,21 +31,21 @@
         }
       },
       "hi": {
-        "articles": 170,
+        "articles": 178,
         "average_quality_score": 80.9,
         "thin_context": 0,
-        "single_or_zero_source_domain": 162,
+        "single_or_zero_source_domain": 170,
         "noindex": 40,
-        "pipeline_indexable": 130,
+        "pipeline_indexable": 138,
         "pipeline_blocked": 40,
-        "in_sitemap": 130,
+        "in_sitemap": 138,
         "indexability_reasons": {
           "headline_rollup_without_article_body": 40
         }
       }
     },
     "flag_counts": {
-      "fewer_than_2_distinct_source_domains": 523,
+      "fewer_than_2_distinct_source_domains": 531,
       "page_is_noindex": 110,
       "published_over_7_days_ago": 929,
       "thin_context_under_60_words": 340
@@ -2389,7 +2389,7 @@
         "missmalini.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 37,
+      "published_age_days": 38,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -3406,7 +3406,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -5101,7 +5101,7 @@
         "skysports.com",
         "theguardian.com"
       ],
-      "published_age_days": 37,
+      "published_age_days": 38,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -5735,7 +5735,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -7193,7 +7193,7 @@
         "genshin.hoyoverse.com",
         "pcgamer.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -9133,7 +9133,7 @@
         "casemine.com",
         "theguardian.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -15282,7 +15282,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -15308,7 +15308,7 @@
         "theargumentmag.com",
         "theguardian.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -19209,7 +19209,7 @@
         "theguardian.com",
         "toxicfreefuture.org"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -20822,7 +20822,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -23022,6 +23022,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/10-10-9fde332af5.html",
+      "language": "hi",
+      "title": "मोदी ने एक करोड़ महिलाओं को ₹10-10 हजार भेजे:काशी में बोले- जंगलराज नहीं भूलीं बहन-बेटियां; मैं आपका ब्रांड एंबेसडर, कांग्रेस-सपा दुश्मन",
+      "quality_score": 80,
+      "context_word_count": 741,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/10-45-1500-c144cd9a23.html",
       "language": "hi",
       "title": "मोदी बोले- भारत अब फ्रंट फुट पर खेलता है: 10 दिन में दुनिया की 45% इकोनॉमी से ट्रेड डील की, ₹1500 लाख करोड़...",
@@ -23338,7 +23358,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 3,
+      "published_age_days": 4,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -23478,6 +23498,26 @@
       "title": "पाकिस्तान सबसे बड़े आतंकी अड्डे को दोबारा बना रहा:लश्कर के मुरीदके हेडक्वार्टर की सैटेलाइट तस्वीर सामने आई; भारत ने ऑपरेशन सिंदूर में तबाह किया था",
       "quality_score": 80,
       "context_word_count": 827,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/23-10-b68d0eb731.html",
+      "language": "hi",
+      "title": "कश्मीर में एवलांच से सेना की पोस्ट तबाह,जवान की मौत:यूपी में कोहरा, बिहार में कोल्ड डे; एमपी के 23 शहरों में पारा 10° से कम",
+      "quality_score": 80,
+      "context_word_count": 829,
       "context_paragraph_count": 1,
       "source_link_count": 1,
       "distinct_source_domains": [
@@ -24387,6 +24427,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/7-10-42d8a3fc61.html",
+      "language": "hi",
+      "title": "भास्कर अपडेट्स:गुजरात में पूर्व आईएएस एसके लांगा को 7 साल की जेल और 10 लाख रुपए का जुर्माना",
+      "quality_score": 80,
+      "context_word_count": 858,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/7-11-34-8-20-e4cf8eb824.html",
       "language": "hi",
       "title": "बंगाल खदान हादसे के 7वें दिन 11 शव निकाले गए:अब तक 34 बॉडी बाहर लाई गईं, अंदर 8 और शव; 20 मजदूरों की तलाश जारी",
@@ -24531,6 +24591,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/85-31-71fabb90a9.html",
+      "language": "hi",
+      "title": "प्रियंका ने अखिलेश को 85 सीटों की लिस्ट सौंपी:31 दिसंबर से पहले गठबंधन का ऐलान, रामगोपाल यादव नाराज",
+      "quality_score": 80,
+      "context_word_count": 849,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/8bc3c1d87f.html",
       "language": "hi",
       "title": "'संभल मस्जिद में सर्वे की प्रक्रिया गलत नहीं थी':सुप्रीम कोर्ट ने मस्जिद कमेटी की याचिका खारिज की, हाईकोर्ट का फैसला बरकरार",
@@ -24642,6 +24722,26 @@
         "bhaskar.com"
       ],
       "published_age_days": 5,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/97-4-da29aa704d.html",
+      "language": "hi",
+      "title": "दसवीं में 97.4% अंक लाने वाले छात्र ने किया सुसाइड:लेटर में लिखा- फिजिक्स-केमिस्ट्री समझ नहीं आती; नीट की तैयारी कर रहा था",
+      "quality_score": 80,
+      "context_word_count": 868,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -24765,6 +24865,26 @@
         "bhaskar.com"
       ],
       "published_age_days": 4,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/ai-eu-4299046964.html",
+      "language": "hi",
+      "title": "वॉट्सएप से AI एजेंट्स हटाने पर स्टार्टअप्स ने शिकायत की:म्यूस को प्लेटफॉर्म पर बैन किया था; EU, ब्रिटेन और ब्राजील में भी जांच",
+      "quality_score": 80,
+      "context_word_count": 836,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -24966,6 +25086,26 @@
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": []
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/bd4d3169dd.html",
+      "language": "hi",
+      "title": "एकता कपूर ऑफिस पर फायरिंग मामले में मुख्य शूटर गिरफ्तार:राजस्थान का हिमांशु गैंगस्टर रितिक बॉक्सर के कॉन्टैक्ट में था, गुवाहाटी से पकड़ा",
+      "quality_score": 80,
+      "context_word_count": 716,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
     },
     {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/bjp-b7062ecd0c.html",
@@ -25276,6 +25416,26 @@
         "fewer_than_2_distinct_source_domains",
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/dtc-video-bc798e6590.html",
+      "language": "hi",
+      "title": "दिल्ली DTC बस हादसे का नया VIDEO सामने आया:ड्राइवर सीट पर पैर मोड़कर बैठा था, वाहनों को टक्कर मारने के बाद ब्रेक नहीं लगा सका",
+      "quality_score": 80,
+      "context_word_count": 541,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
       ]
     },
     {
