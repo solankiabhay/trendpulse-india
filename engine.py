@@ -4231,8 +4231,8 @@ def global_intelligence_report_pages(cfg) -> dict:
         graph = {"@context": "https://schema.org", "@type": "WebPage", "name": heading, "description": desc,
                  "url": f"{base}/{path}", "inLanguage": "en", "isPartOf": {"@id": f"{base}/#website"},
                  "publisher": {"@id": f"{base}/#organization"}}
-        extra_head = ('<link rel="stylesheet" href="../../assets/global-intelligence.css">\\n'
-                      '<script src="../../assets/global-intelligence.js" defer></script>\\n')
+        extra_head = ('<link rel="stylesheet" href="../../assets/global-intelligence.css">\n'
+                      '<script src="../../assets/global-intelligence.js" defer></script>\n')
         files[path] = page(cfg, "en", path, heading, desc, body, jsonld=graph,
                            active="intelligence", extra_head=extra_head)
     return files
