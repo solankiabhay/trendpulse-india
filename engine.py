@@ -1793,19 +1793,19 @@ INFO = {
 }
 T["en"].update({
     "markets": "Markets",
-    "home_all_title": "TrendPulse India — Trending News Digests from India, with Sources",
-    "home_all_desc": "English and Hindi digests of what is trending in India, each linked to the original reports. Includes daily gold, silver, Sensex and Nifty reference rates.",
-    "home_lang_title": "TrendPulse India — English News Digests: Trending Topics from India",
-    "home_lang_desc": "Latest English digests of trending news from India across business, sports, technology and entertainment, with links to every original source.",
+    "home_all_title": "Latest India News, World News & Trending Updates | TrendPulse India",
+    "home_all_desc": "Latest India and world news, breaking updates, politics, business, markets, sports, cricket, technology, AI and entertainment in English and Hindi, with source links.",
+    "home_lang_title": "Latest English News from India: Business, Sports, Tech & More | TrendPulse India",
+    "home_lang_desc": "Read the latest India and world news in English: politics, business, markets, sports, cricket, technology, AI and entertainment, with links to original reports.",
     "digest_desc": "{title} — reported by {pubs}. Source-linked digest, {date}.",
     "feed_desc": "Source-linked digests of trending topics from India.",
 })
 T["hi"].update({
     "markets": "बाज़ार",
-    "home_all_title": "TrendPulse India — भारत के ट्रेंडिंग समाचार डाइजेस्ट, स्रोतों के साथ",
-    "home_all_desc": "भारत में क्या ट्रेंड कर रहा है, उसके हिंदी और अंग्रेज़ी डाइजेस्ट, हर मूल रिपोर्ट के लिंक के साथ। सोना, चाँदी, सेंसेक्स और निफ्टी की दैनिक संदर्भ दरें भी।",
-    "home_lang_title": "TrendPulse India — भारत के ट्रेंडिंग समाचार: हिंदी डाइजेस्ट",
-    "home_lang_desc": "व्यापार, खेल, तकनीक और मनोरंजन से भारत की ताज़ा ट्रेंडिंग ख़बरों के हिंदी डाइजेस्ट, हर मूल स्रोत के लिंक के साथ।",
+    "home_all_title": "भारत की ताज़ा खबरें, दुनिया की खबरें और ट्रेंडिंग अपडेट | TrendPulse India",
+    "home_all_desc": "भारत और दुनिया की ताज़ा खबरें, राजनीति, व्यापार, शेयर बाज़ार, खेल, क्रिकेट, तकनीक, AI और मनोरंजन की हिंदी व अंग्रेज़ी अपडेट, मूल स्रोतों के लिंक के साथ।",
+    "home_lang_title": "भारत की ताज़ा हिंदी खबरें: राजनीति, व्यापार, खेल और तकनीक | TrendPulse India",
+    "home_lang_desc": "भारत और दुनिया की ताज़ा हिंदी खबरें: राजनीति, व्यापार, अर्थव्यवस्था, खेल, क्रिकेट, तकनीक, AI और मनोरंजन, मूल रिपोर्टों के लिंक के साथ।"
     "digest_desc": "{title} — {pubs} की रिपोर्टें। स्रोत-लिंक वाला डाइजेस्ट, {date}।",
     "feed_desc": "भारत के ट्रेंडिंग विषयों के स्रोत-लिंक वाले डाइजेस्ट।",
 })
@@ -2171,7 +2171,9 @@ def org_node(cfg) -> dict:
 def website_node(cfg) -> dict:
     base = cfg["site_url"]
     return {"@type": "WebSite", "@id": f"{base}/#website", "url": f"{base}/", "name": cfg["site_name"],
-            "inLanguage": ["en-IN", "hi-IN"], "publisher": {"@id": f"{base}/#organization"}}
+            "inLanguage": ["en-IN", "hi-IN"], "publisher": {"@id": f"{base}/#organization"},
+            "about": ["India news", "world news", "breaking news", "national news", "politics", "business news", "economy", "financial markets", "stock market", "sports news", "cricket", "technology news", "artificial intelligence", "science", "health", "education", "entertainment"],
+            "keywords": ["India news", "latest news", "breaking news", "world news", "Hindi news", "English news", "politics", "business", "economy", "stock market", "sports", "cricket", "technology", "AI", "science", "health", "education", "entertainment"]}
 
 
 def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex=False, active="", app=False, og_type="website", og_image=None, og_image_alt="", extra_head=""):
