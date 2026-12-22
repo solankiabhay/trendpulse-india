@@ -1811,6 +1811,10 @@ T["hi"].update({
 })
 
 
+T["en"]["intelligence"] = "Intelligence Lab"
+T["hi"]["intelligence"] = "Intelligence Lab"
+
+
 INFO_PAGES = ("about", "contact", "privacy", "editorial")
 
 
@@ -2198,7 +2202,8 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
         ld = '<script type="application/ld+json">' + safe + "</script>\n"
     cl = "en" if lang not in LANGS else lang
     nav = [("home", up + "index.html", ""), ("english", up + "en/index.html", ""), ("hindi", up + "hi/index.html", "hi"),
-           ("countries", f"{up}{cl}/countries.html", ""), ("markets", f"{up}{cl}/markets.html", ""), ("about", f"{up}{cl}/about.html", "")]
+           ("countries", f"{up}{cl}/countries.html", ""), ("markets", f"{up}{cl}/markets.html", ""),
+           ("intelligence", f"{up}intelligence/index.html", ""), ("about", f"{up}{cl}/about.html", "")]
     navh = "".join(
         f'<li><a href="{esc(h)}"{(" hreflang=hi lang=hi" if lg else "")}{(" aria-current=page" if k == active else "")}>{esc(L[k])}</a></li>'
         for k, h, lg in nav)
@@ -4085,6 +4090,105 @@ def news_sitemap_xml(cfg, posts, now=None) -> str:
             + "".join(rows) + "</urlset>\n")
 
 
+def global_intelligence_page(cfg) -> str:
+    """Premium international research landing page; kept separate from the India news/markets pages."""
+    base = cfg["site_url"]
+    title = "Global Market Intelligence & Strategic Research"
+    desc = ("Premium market-entry, competitor and investment research for companies evaluating "
+            "Dubai, the United States, the GCC, India and other global markets.")
+    body = f"""
+<div class="global-intelligence" data-contact-email="{esc(cfg['contact_email'])}">
+  <section class="gi-hero">
+    <div class="gi-hero-copy">
+      <p class="gi-eyebrow"><span></span> PRIVATE INTELLIGENCE · GLOBAL DECISIONS</p>
+      <h1>See the market<br><em>before you enter it.</em></h1>
+      <p class="gi-lead">High-stakes expansion deserves more than a spreadsheet. Get source-led market research, competitor intelligence and decision-ready analysis for your next move.</p>
+      <div class="gi-actions">
+        <a class="gi-button gi-button-primary" href="#request">Request a private briefing <span>↗</span></a>
+        <a class="gi-button gi-button-quiet" href="#capabilities">Explore capabilities</a>
+      </div>
+      <div class="gi-region-line"><span>RESEARCH COVERAGE</span><b>Dubai</b><i>·</i><b>United States</b><i>·</i><b>GCC</b><i>·</i><b>India</b><i>·</i><b>United Kingdom</b></div>
+    </div>
+    <div class="gi-visual" aria-label="Illustrative three-dimensional global market intelligence visualization">
+      <div class="gi-orbit gi-orbit-one"></div><div class="gi-orbit gi-orbit-two"></div>
+      <div class="gi-globe"><div class="gi-globe-grid"></div><div class="gi-globe-shine"></div><span class="gi-globe-core"></span></div>
+      <div class="gi-map-label gi-label-dubai"><span></span><b>DUBAI</b><small>GCC HUB</small></div>
+      <div class="gi-map-label gi-label-ny"><span></span><b>NEW YORK</b><small>NORTH AMERICA</small></div>
+      <div class="gi-map-label gi-label-india"><span></span><b>INDIA</b><small>GROWTH MARKET</small></div>
+      <div class="gi-visual-caption"><span class="gi-live-dot"></span> GLOBAL MARKET VIEW <b>01 / 05</b></div>
+    </div>
+    <div class="gi-hero-bottom"><span>BUILT FOR FOUNDERS, INVESTORS & EXECUTIVE TEAMS</span><span>RESEARCH · EVIDENCE · STRATEGY</span></div>
+  </section>
+
+  <section class="gi-proof-strip" aria-label="Research principles">
+    <div><strong>Source-traceable</strong><span>Evidence, dates and methodology</span></div>
+    <div><strong>Decision-focused</strong><span>Insights tied to a real business question</span></div>
+    <div><strong>Built to brief</strong><span>Executive-ready findings and visuals</span></div>
+  </section>
+
+  <section class="gi-section" id="capabilities">
+    <div class="gi-section-heading"><div><p class="gi-eyebrow">WHAT WE INVESTIGATE</p><h2>Intelligence for your<br><em>next strategic move.</em></h2></div><p>From first market entry to multi-country expansion, research is scoped around the decision you need to make.</p></div>
+    <div class="gi-capability-grid">
+      <article class="gi-capability"><span class="gi-card-index">01 / MARKET</span><div class="gi-card-icon">◎</div><h3>Global Market Intelligence</h3><p>Market structure, demand signals, customer segments, category dynamics and city-level comparisons.</p><a href="#request">Scope a market study <b>↗</b></a></article>
+      <article class="gi-capability"><span class="gi-card-index">02 / COMPETITION</span><div class="gi-card-icon">⌘</div><h3>Competitor Intelligence</h3><p>Competitor positioning, public pricing, product mix, distribution, strengths and identifiable gaps.</p><a href="#request">Map a competitor set <b>↗</b></a></article>
+      <article class="gi-capability"><span class="gi-card-index">03 / EXPANSION</span><div class="gi-card-icon">⌖</div><h3>Market Entry Strategy</h3><p>Country and city shortlists, entry routes, regulatory questions, operating risks and go-to-market options.</p><a href="#request">Assess an expansion <b>↗</b></a></article>
+      <article class="gi-capability"><span class="gi-card-index">04 / INVESTMENT</span><div class="gi-card-icon">◇</div><h3>Investment & Feasibility</h3><p>Industry landscape, commercial assumptions, scenario analysis and key diligence questions.</p><a href="#request">Review an opportunity <b>↗</b></a></article>
+      <article class="gi-capability"><span class="gi-card-index">05 / LOCATION</span><div class="gi-card-icon">⌗</div><h3>City & Location Analysis</h3><p>Catchment indicators, local competition, access, customer fit and location-level opportunity signals.</p><a href="#request">Compare locations <b>↗</b></a></article>
+      <article class="gi-capability gi-capability-featured"><span class="gi-card-index">06 / BESPOKE</span><div class="gi-card-icon">✳</div><h3>Executive Research Mandate</h3><p>A confidential research engagement shaped around your board, leadership or investment team's brief.</p><a href="#request">Discuss a private mandate <b>↗</b></a></article>
+    </div>
+  </section>
+
+  <section class="gi-report-section" id="reports">
+    <div class="gi-section-heading"><div><p class="gi-eyebrow">SIGNATURE RESEARCH</p><h2>See how the intelligence<br><em>comes together.</em></h2></div><p>Illustrative report concepts. Each engagement is scoped, sourced and dated before findings are presented as client research.</p></div>
+    <div class="gi-report-grid">
+      <article class="gi-report-card gi-report-wide"><div class="gi-report-art gi-art-global"><span class="gi-art-ring"></span><span class="gi-art-pin pin-a">DXB</span><span class="gi-art-pin pin-b">NYC</span><span class="gi-art-pin pin-c">BOM</span><span class="gi-art-label">CROSS-MARKET VIEW</span></div><div class="gi-report-copy"><span class="gi-report-tag">ILLUSTRATIVE REPORT CONCEPT · 01</span><h3>Dubai vs United States vs India</h3><p>A comparative framework for market attractiveness, customer demand, competitive intensity, operating considerations and expansion pathways.</p><a href="#request">Request this research <b>↗</b></a></div></article>
+      <article class="gi-report-card"><div class="gi-report-art gi-art-city"><span class="gi-city-grid"></span><span class="gi-city-signal"></span><span class="gi-art-label">CITY OPPORTUNITY MAP</span></div><div class="gi-report-copy"><span class="gi-report-tag">ILLUSTRATIVE REPORT CONCEPT · 02</span><h3>City Opportunity & Location Scan</h3><p>Compare target districts, demand proxies and competitor clusters before committing capital.</p><a href="#request">Request this research <b>↗</b></a></div></article>
+      <article class="gi-report-card"><div class="gi-report-art gi-art-competitor"><span class="gi-comp-node n1">A</span><span class="gi-comp-node n2">B</span><span class="gi-comp-node n3">C</span><span class="gi-comp-line"></span><span class="gi-art-label">COMPETITIVE LANDSCAPE</span></div><div class="gi-report-copy"><span class="gi-report-tag">ILLUSTRATIVE REPORT CONCEPT · 03</span><h3>Competitor & Market-Gap Dossier</h3><p>Understand who serves the market, how they position and where evidence suggests unmet needs.</p><a href="#request">Request this research <b>↗</b></a></div></article>
+    </div>
+  </section>
+
+  <section class="gi-method-section">
+    <div><p class="gi-eyebrow">THE RESEARCH STANDARD</p><h2>Clarity you can<br><em>interrogate.</em></h2><p>Premium research should make its evidence visible. Every engagement defines the question, geography, sources, assumptions and limits before conclusions are drawn.</p></div>
+    <div class="gi-method-list">
+      <div><b>01</b><span><strong>Define the decision</strong><small>Agree the business question, scope, geography and intended use.</small></span></div>
+      <div><b>02</b><span><strong>Build the evidence base</strong><small>Use traceable public sources, licensed datasets where available and clearly labelled client inputs.</small></span></div>
+      <div><b>03</b><span><strong>Analyse the market</strong><small>Separate observed facts, estimates, assumptions and scenarios.</small></span></div>
+      <div><b>04</b><span><strong>Deliver the intelligence</strong><small>Executive report, visual market maps, comparison tables and a findings briefing.</small></span></div>
+    </div>
+  </section>
+
+  <section class="gi-request-section" id="request">
+    <div class="gi-request-intro"><p class="gi-eyebrow">PRIVATE CLIENT ENQUIRIES</p><h2>Bring us the decision.<br><em>We’ll scope the research.</em></h2><p>Tell us what you are evaluating. We will use your brief to define a research scope, deliverables and a commercial proposal. No generic packages or unsupported promises.</p><div class="gi-confidential"><span>◈</span><div><strong>Confidential by request</strong><small>NDA and restricted-scope discussions can be considered for suitable engagements.</small></div></div></div>
+    <form class="gi-request-form" id="gi-request-form">
+      <div class="gi-form-heading"><span>RESEARCH BRIEF</span><b>01 — 05</b></div>
+      <label for="gi-name">Your name</label><input id="gi-name" name="name" autocomplete="name" required placeholder="Full name">
+      <div class="gi-form-row"><div><label for="gi-company">Company</label><input id="gi-company" name="company" autocomplete="organization" placeholder="Company name"></div><div><label for="gi-email">Business email</label><input id="gi-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"></div></div>
+      <div class="gi-form-row"><div><label for="gi-region">Markets of interest</label><select id="gi-region" name="region" required><option value="">Select region</option><option>Dubai / UAE</option><option>United States</option><option>United Kingdom</option><option>Saudi Arabia / GCC</option><option>India</option><option>Multi-country</option><option>Other</option></select></div><div><label for="gi-service">Research requirement</label><select id="gi-service" name="service" required><option value="">Select requirement</option><option>Market intelligence</option><option>Competitor intelligence</option><option>Market entry strategy</option><option>Investment / feasibility</option><option>City / location analysis</option><option>Custom executive research</option></select></div></div>
+      <label for="gi-brief">What decision are you preparing to make?</label><textarea id="gi-brief" name="brief" rows="4" required placeholder="Describe the market, business question, target customer or competitor set..."></textarea>
+      <button class="gi-button gi-button-primary gi-submit" type="submit">Prepare my research enquiry <span>↗</span></button>
+      <p class="gi-form-note">This first-stage form opens an email draft in your email application. It does not store or transmit your information on this website.</p>
+      <p class="gi-form-status" id="gi-form-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+  <footer class="gi-footer"><span>TRENDPULSE GLOBAL INTELLIGENCE</span><span>Evidence-led research for consequential decisions.</span><a href="../en/contact.html">Contact TrendPulse ↗</a></footer>
+</div>
+"""
+    graph = {"@context": "https://schema.org", "@graph": [
+        org_node(cfg), website_node(cfg),
+        {"@type": "WebPage", "name": title, "description": desc,
+         "url": f"{base}/intelligence/", "inLanguage": "en",
+         "isPartOf": {"@id": f"{base}/#website"},
+         "publisher": {"@id": f"{base}/#organization"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{base}/en/"},
+            {"@type": "ListItem", "position": 2, "name": "Global Intelligence Lab", "item": f"{base}/intelligence/"}]}
+    ]}
+    extra_head = ('<link rel="stylesheet" href="../assets/global-intelligence.css">\\n'
+                  '<script src="../assets/global-intelligence.js" defer></script>\\n')
+    return page(cfg, "en", "intelligence/index.html", title, desc, body,
+                alternates=(), jsonld=graph, active="intelligence", extra_head=extra_head)
+
+
 def render_site(root, cfg, posts, write=True, now=None) -> dict:
     """Return {relative_path: content}; write only changed files when write=True."""
     posts = sorted([p for p in posts if valid_post(p)], key=lambda p: p["published_at"])
@@ -4093,6 +4197,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files = {"index.html": list_page(cfg, "all", posts, "index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)}
     files["en/index.html"] = list_page(cfg, "en", posts, "en/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)
     files["hi/index.html"] = list_page(cfg, "hi", posts, "hi/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)
+    files["intelligence/index.html"] = global_intelligence_page(cfg)
     files.update(category_files)
     for lang in LANGS:
         for pg in INFO_PAGES:
@@ -4115,6 +4220,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files.update(country_files)
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
+    country_urls.append(("intelligence/", now.date().isoformat()))
     market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
     files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls)
     files["news-sitemap.xml"] = news_sitemap_xml(cfg, posts, now=now)
