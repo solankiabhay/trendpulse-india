@@ -4272,7 +4272,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
     country_urls.append(("intelligence/", now.date().isoformat()))
     market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls + [(cfg['site_url'] + '/intelligence/reports/' + slug + '.html', now.date().isoformat()) for slug in ('dubai-usa-india', 'pune-business-opportunity', 'global-market-outlook')])
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls + [(('intelligence/reports/' + slug + '.html'), now.date().isoformat()) for slug in ('dubai-usa-india', 'pune-business-opportunity', 'global-market-outlook')])
     files["news-sitemap.xml"] = news_sitemap_xml(cfg, posts, now=now)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\nSitemap: {cfg['site_url']}/news-sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
