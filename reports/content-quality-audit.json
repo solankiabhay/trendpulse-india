@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:16:05.682973+00:00",
+  "generated_at": "2026-12-22T13:33:03.668541+00:00",
   "methodology": {
     "purpose": "Mechanical triage signals for editorial review; not a fact-check or quality certification.",
     "context_threshold_words": 60,
@@ -13,17 +13,17 @@
     ]
   },
   "summary": {
-    "total_articles": 1217,
+    "total_articles": 1225,
     "by_language": {
       "en": {
-        "articles": 1039,
+        "articles": 1040,
         "average_quality_score": 81.6,
         "thin_context": 340,
         "single_or_zero_source_domain": 361,
         "noindex": 70,
-        "pipeline_indexable": 969,
+        "pipeline_indexable": 970,
         "pipeline_blocked": 70,
-        "in_sitemap": 969,
+        "in_sitemap": 970,
         "indexability_reasons": {
           "english_summary_script_mismatch": 1,
           "summary_below_minimum_length": 25,
@@ -31,21 +31,21 @@
         }
       },
       "hi": {
-        "articles": 178,
+        "articles": 185,
         "average_quality_score": 80.9,
         "thin_context": 0,
-        "single_or_zero_source_domain": 170,
+        "single_or_zero_source_domain": 177,
         "noindex": 40,
-        "pipeline_indexable": 138,
+        "pipeline_indexable": 145,
         "pipeline_blocked": 40,
-        "in_sitemap": 138,
+        "in_sitemap": 145,
         "indexability_reasons": {
           "headline_rollup_without_article_body": 40
         }
       }
     },
     "flag_counts": {
-      "fewer_than_2_distinct_source_domains": 531,
+      "fewer_than_2_distinct_source_domains": 538,
       "page_is_noindex": 110,
       "published_over_7_days_ago": 929,
       "thin_context_under_60_words": 340
@@ -1158,7 +1158,7 @@
         "penguinrandomhouse.com",
         "theguardian.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -2944,6 +2944,25 @@
         "fewer_than_2_distinct_source_domains",
         "published_over_7_days_ago"
       ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/burnham-confirms-he-wants-new-second-chamber-to-be-elected-b-24ed49cf22.html",
+      "language": "en",
+      "title": "Burnham confirms he wants new second chamber to be elected by regional list system – UK politics live",
+      "quality_score": 100,
+      "context_word_count": 312,
+      "context_paragraph_count": 1,
+      "source_link_count": 2,
+      "distinct_source_domains": [
+        "open.spotify.com",
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": []
     },
     {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/burnham-defends-his-firm-line-on-russia-as-wallace-joins-in-ca8586280f.html",
@@ -8181,7 +8200,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -9626,7 +9645,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -9647,7 +9666,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -9669,7 +9688,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 12,
+      "published_age_days": 13,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -12163,7 +12182,7 @@
         "vulture.com",
         "yahoo.com"
       ],
-      "published_age_days": 36,
+      "published_age_days": 37,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -23142,6 +23161,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/14-2027-896f2f1644.html",
+      "language": "hi",
+      "title": "अजय ब्रह्मभट्ट बने गुजरात भाजपा के प्रदेश अध्यक्ष:जगदीश विश्वकर्मा 14 महीने में ही हटाए गए, 2027 साल होना हैं विधानसभा चुनाव",
+      "quality_score": 80,
+      "context_word_count": 674,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/15-4c-52-60-12-8-30fbd45c09.html",
       "language": "hi",
       "title": "हिमाचल में तापमान -15.4°C पहुंचा, 52 सड़कें बंद:यूपी में कोहरा, 60 ट्रेनें और 12 फ्लाइट्स लेट; पटना में 8वीं तक के स्कूल बंद",
@@ -23308,6 +23347,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/18686fa9ad.html",
+      "language": "hi",
+      "title": "मॉर्निंग न्यूज ब्रीफ:संसद में भिड़े भाजपा-कांग्रेस; ईरानी न्यूक्लियर साइंटिस्ट की कार ब्लास्ट में मौत, कश्मीर में खिसका बर्फ का पहाड़",
+      "quality_score": 80,
+      "context_word_count": 844,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/19-f252d3ddab.html",
       "language": "hi",
       "title": "19 की उम्र में खरीदा पहला घर, गृह प्रवेश में रो पड़े पिता",
@@ -23416,6 +23475,26 @@
       "title": "2028 से वायुसेना में स्वदेशी ‘अंकुर’ विमान से ट्रेनिंग होगी:अगले 10 साल में हटेगा स्विटजरलैंड के पिलाट्स ट्रेनर विमान का बेड़ा",
       "quality_score": 80,
       "context_word_count": 863,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/21-23-5-14-1af3664484.html",
+      "language": "hi",
+      "title": "21 दिसंबर साल का सबसे छोटा दिन, रात सबसे लंबी:पृथ्वी का 23.5 डिग्री झुकाव इसकी वजह, लेह में सबसे ज्यादा 14 घंटे अंधेरा रहा",
+      "quality_score": 80,
+      "context_word_count": 696,
       "context_paragraph_count": 1,
       "source_link_count": 1,
       "distinct_source_domains": [
@@ -23920,6 +23999,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/4-cbi-e85c0c8309.html",
+      "language": "hi",
+      "title": "शराब नीति घोटाला-दिल्ली हाईकोर्ट 4 जनवरी से रोजाना सुनवाई करेगा:केजरीवाल-सिसोदिया की आरोपमुक्ति की याचिका को CBI ने चुनौती दी है",
+      "quality_score": 80,
+      "context_word_count": 861,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/4-ea24f69190.html",
       "language": "hi",
       "title": "पीएम मोदी 4 देशों के दौरे के बाद दिल्ली लौटे:एयरपोर्ट पर बंगाल खदान हादसे को लेकर शाह-अफसरों के साथ मीटिंग की, शुभेंदु भी जुड़े",
@@ -23931,6 +24030,26 @@
         "bhaskar.com"
       ],
       "published_age_days": 4,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/440410bdc6.html",
+      "language": "hi",
+      "title": "दावा- कल्याण बनर्जी ने यूसूफ पठान को गद्दार कहा:पूर्व क्रिकेटर बोले- ऐसा नहीं कहना चाहिए था; कल्याण ने कहा- मुझे संसद से सस्पेंड करने की साजिश",
+      "quality_score": 80,
+      "context_word_count": 702,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 1,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -24076,6 +24195,26 @@
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": []
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/50-jk-734174dc50.html",
+      "language": "hi",
+      "title": "विदेशी नागरिकों के भारत में प्रदर्शन पर रोक:अवैध प्रवासियों को नौकरी-घर देने पर ₹50 हजार जुर्माना; JK, लद्दाख जाने के लिए भी परमिशन लेनी होगी",
+      "quality_score": 80,
+      "context_word_count": 867,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
     },
     {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/50-photos-f86af8e635.html",
@@ -26011,7 +26150,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -26482,6 +26621,26 @@
         "fewer_than_2_distinct_source_domains",
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/x-47a7d816c9.html",
+      "language": "hi",
+      "title": "X पर लाइक-शेयर के आंकड़े छिपेंगे:इलॉ मस्क बोले- पोस्ट की क्वालिटी मायने रखेगी, लाइक-रिप्लाई के लिए पोस्ट खोलना होगा",
+      "quality_score": 80,
+      "context_word_count": 871,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 1,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
       ]
     },
     {
