@@ -4151,9 +4151,9 @@ def global_intelligence_page(cfg) -> str:
     <div class="gi-report-section">
       <div class="gi-report-title-row"><div><h2>▤ <em>Featured Premium Reports</em></h2><p>Real insights. Real business value.</p></div><a href="#gi-request-form">View All Reports →</a></div>
       <div class="gi-report-grid">
-        <article class="gi-report-card"><div class="gi-report-art gi-art-global"><span class="gi-report-tag">♛ Premium</span><span class="gi-report-city">DUBAI</span></div><div class="gi-report-copy"><h3>Dubai vs USA vs India</h3><p>Market Comparison Report</p><a href="#gi-request-form">Explore Report →</a></div></article>
-        <article class="gi-report-card"><div class="gi-report-art gi-art-city"><span class="gi-report-tag">♛ Premium</span><span class="gi-report-city">PUNE</span></div><div class="gi-report-copy"><h3>Pune Business Opportunity</h3><p>City Intelligence Report</p><a href="#gi-request-form">Explore Report →</a></div></article>
-        <article class="gi-report-card"><div class="gi-report-art gi-art-world"><span class="gi-report-tag">♛ Premium</span><span class="gi-world-map">◉</span></div><div class="gi-report-copy"><h3>Global Market Trends 2026</h3><p>Strategic Outlook Report</p><a href="#gi-request-form">Explore Report →</a></div></article>
+        <article class="gi-report-card"><div class="gi-report-art gi-art-global"><span class="gi-report-tag">♛ Premium</span><span class="gi-report-city">DUBAI</span></div><div class="gi-report-copy"><h3>Dubai vs USA vs India</h3><p>Market Comparison Report</p><a href="reports/dubai-usa-india.html">Explore Report →</a></div></article>
+        <article class="gi-report-card"><div class="gi-report-art gi-art-city"><span class="gi-report-tag">♛ Premium</span><span class="gi-report-city">PUNE</span></div><div class="gi-report-copy"><h3>Pune Business Opportunity</h3><p>City Intelligence Report</p><a href="reports/pune-business-opportunity.html">Explore Report →</a></div></article>
+        <article class="gi-report-card"><div class="gi-report-art gi-art-world"><span class="gi-report-tag">♛ Premium</span><span class="gi-world-map">◉</span></div><div class="gi-report-copy"><h3>Global Market Trends 2026</h3><p>Strategic Outlook Report</p><a href="reports/global-market-outlook.html">Explore Report →</a></div></article>
       </div>
       <p class="gi-concept-note">Report titles shown as premium research concepts; commissioned findings are prepared to a defined scope and evidence base.</p>
     </div>
@@ -4179,6 +4179,65 @@ def global_intelligence_page(cfg) -> str:
     return page(cfg, "en", "intelligence/index.html", title, desc, body,
                 alternates=(), jsonld=graph, active="intelligence", extra_head=extra_head)
 
+
+def global_intelligence_report_pages(cfg) -> dict:
+    """Render report landing pages describing scoped deliverables, not completed research."""
+    base = cfg["site_url"]
+    reports = [
+        ("dubai-usa-india", "Dubai vs USA vs India | Global Market Comparison",
+         "A decision-focused comparison for businesses evaluating expansion across the UAE, United States and India.",
+         "Founders, investors, family offices and expansion leaders",
+         ["Which market best fits the business model and target customer?", "How do operating conditions, customer access and competitive intensity differ?", "What regulatory, cost and execution risks should be validated before entry?"],
+         ["Executive decision brief and comparison scorecard", "Country and sector landscape with dated source notes", "Competitor and customer-positioning framework", "Risk register, assumptions and validation checklist", "Recommended next-step research plan"],
+         ["Three markets: Dubai / UAE, United States and India", "One agreed industry, customer segment and business model", "Geography, sector and decision criteria confirmed during scoping"],
+         "This is a report specification, not a published market finding. Findings, data coverage and recommendations are produced only after a client brief and evidence review."),
+        ("pune-business-opportunity", "Pune Business Opportunity | City Intelligence Report",
+         "A location and demand assessment for businesses considering a launch, expansion or investment in Pune.",
+         "Retail groups, service businesses, real-estate operators and market-entry teams",
+         ["Which customer segments and localities warrant deeper investigation?", "What competitor formats and price positions are visible?", "Which demand, access and operating assumptions need field validation?"],
+         ["City and locality screening framework", "Competitor mapping template and positioning review", "Customer-segment and demand indicators with source dates", "Opportunity / risk matrix by shortlisted location", "Site-validation checklist and decision brief"],
+         ["Pune city and mutually agreed surrounding catchments", "One sector, format or investment thesis", "Locality shortlist and data availability confirmed during scoping"],
+         "Locality rankings are not pre-claimed. The commissioned report will distinguish public datasets, estimates, client assumptions and items requiring on-ground validation."),
+        ("global-market-outlook", "Global Market Outlook | Strategic Intelligence Report",
+         "A tailored strategic outlook connecting global developments to a defined industry and business decision.",
+         "Executives, strategy teams, investors and international operators",
+         ["Which structural trends could materially affect the selected industry?", "Where are policy, technology, capital and customer shifts emerging?", "What scenarios and early indicators should leadership monitor?"],
+         ["Industry trend map and dated evidence register", "Market and policy developments by selected geography", "Opportunity, uncertainty and risk assessment", "Scenario framework and indicators to monitor", "Executive implications and research priorities"],
+         ["Geographies selected with the client", "One defined industry or cross-sector question", "Time horizon, decision context and evidence standards agreed in advance"],
+         "This page describes a customizable research mandate, not a live forecast or investment recommendation. Any forward-looking assessment will state its assumptions and uncertainty.")
+    ]
+    files = {}
+    for slug, heading, desc, audience, questions, deliverables, scope, note in reports:
+        path = "intelligence/reports/" + slug + ".html"
+        def list_items(values):
+            return "".join("<li>" + esc(value) + "</li>" for value in values)
+        body = f"""
+<div class="global-intelligence gi-report-detail">
+  <nav class="gi-report-breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Global Intelligence Lab</a><span> / </span><span>{esc(heading)}</span></nav>
+  <header class="gi-detail-hero"><p class="gi-eyebrow">♛ PREMIUM RESEARCH MANDATE</p><h1>{esc(heading)}</h1>
+    <p class="gi-detail-lead">{esc(desc)}</p><p class="gi-detail-audience"><strong>Designed for:</strong> {esc(audience)}</p>
+    <a class="gi-button gi-button-primary" href="../index.html#gi-request-form">Request a Private Proposal <span>→</span></a>
+  </header>
+  <div class="gi-detail-grid">
+    <section class="gi-detail-panel"><p class="gi-eyebrow">01 / DECISION FRAMEWORK</p><h2>Questions this research is built to answer</h2><ul>{list_items(questions)}</ul></section>
+    <section class="gi-detail-panel"><p class="gi-eyebrow">02 / CLIENT DELIVERABLES</p><h2>What your commissioned report can include</h2><ul>{list_items(deliverables)}</ul></section>
+    <section class="gi-detail-panel"><p class="gi-eyebrow">03 / RESEARCH SCOPE</p><h2>Defined around your business decision</h2><ul>{list_items(scope)}</ul></section>
+    <section class="gi-detail-panel gi-detail-method"><p class="gi-eyebrow">04 / EVIDENCE STANDARD</p><h2>Clear sources. Explicit assumptions.</h2><p>Research scope is agreed before work begins. Evidence is dated and attributed; estimates are labeled; gaps and limitations are made visible. Final depth depends on the agreed brief and available evidence.</p><p class="gi-detail-note">{esc(note)}</p></section>
+  </div>
+  <section class="gi-detail-cta"><div><p class="gi-eyebrow">PRIVATE CLIENT ENQUIRY</p><h2>Turn your question into a research brief.</h2><p>Share the decision, market and industry you need to evaluate. TrendPulse will use that brief to define a proposed scope and deliverables.</p></div><a class="gi-button gi-button-primary" href="../index.html#gi-request-form">Discuss This Report <span>→</span></a></section>
+  <p class="gi-disclaimer">No market statistics, rankings, client results or completed-report claims are presented on this concept page. Research findings are not available until a specific engagement is scoped and completed.</p>
+</div>
+"""
+        graph = {"@context": "https://schema.org", "@type": "WebPage", "name": heading, "description": desc,
+                 "url": f"{base}/{path}", "inLanguage": "en", "isPartOf": {"@id": f"{base}/#website"},
+                 "publisher": {"@id": f"{base}/#organization"}}
+        extra_head = ('<link rel="stylesheet" href="../../assets/global-intelligence.css">\\n'
+                      '<script src="../../assets/global-intelligence.js" defer></script>\\n')
+        files[path] = page(cfg, "en", path, heading, desc, body, jsonld=graph,
+                           active="intelligence", extra_head=extra_head)
+    return files
+
+
 def render_site(root, cfg, posts, write=True, now=None) -> dict:
     """Return {relative_path: content}; write only changed files when write=True."""
     posts = sorted([p for p in posts if valid_post(p)], key=lambda p: p["published_at"])
@@ -4188,6 +4247,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files["en/index.html"] = list_page(cfg, "en", posts, "en/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)
     files["hi/index.html"] = list_page(cfg, "hi", posts, "hi/index.html", [("en", "en/index.html"), ("hi", "hi/index.html"), ("x-default", "index.html")], now=now, cat_index=cat_index)
     files["intelligence/index.html"] = global_intelligence_page(cfg)
+    files.update(global_intelligence_report_pages(cfg))
     files.update(category_files)
     for lang in LANGS:
         for pg in INFO_PAGES:
@@ -4212,7 +4272,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
     country_urls.append(("intelligence/", now.date().isoformat()))
     market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls)
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls + [(cfg['site_url'] + '/intelligence/reports/' + slug + '.html', now.date().isoformat()) for slug in ('dubai-usa-india', 'pune-business-opportunity', 'global-market-outlook')])
     files["news-sitemap.xml"] = news_sitemap_xml(cfg, posts, now=now)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\nSitemap: {cfg['site_url']}/news-sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
