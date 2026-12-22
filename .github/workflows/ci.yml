@@ -19,6 +19,8 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Regenerate generated pages before tests
+        run: python engine.py --render-only
       - name: Unit, integration and site tests
         env:
           RESUME_BRANCH: feature/news-sitemap-seo-audit-main-sync2
