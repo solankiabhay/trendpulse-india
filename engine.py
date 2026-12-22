@@ -4174,8 +4174,8 @@ def global_intelligence_page(cfg) -> str:
             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{base}/en/"},
             {"@type": "ListItem", "position": 2, "name": "Global Intelligence Lab", "item": f"{base}/intelligence/"}]}
     ]}
-    extra_head = ('<link rel="stylesheet" href="../assets/global-intelligence.css">\\n'
-                  '<script src="../assets/global-intelligence.js" defer></script>\\n')
+    extra_head = ('<link rel="stylesheet" href="../assets/global-intelligence.css">\n'
+                  '<script src="../assets/global-intelligence.js" defer></script>\n')
     return page(cfg, "en", "intelligence/index.html", title, desc, body,
                 alternates=(), jsonld=graph, active="intelligence", extra_head=extra_head)
 
