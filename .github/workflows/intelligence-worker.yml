@@ -33,8 +33,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check email Worker JavaScript syntax
+      - name: Check enquiry Worker JavaScript syntax
         run: node --check --input-type=module < worker/src/index.js
+      - name: Validate Apps Script mailer source
+        run: grep -q "MailApp.sendEmail" worker/google-apps-script/Code.gs
+      - name: Ensure Resend is not used
+        run: "! grep -R -n -E 'RESEND_API_KEY|api\.resend\.com' worker"
       - name: Validate Worker configuration
         run: grep -q 'main = "src/index.js"' worker/wrangler.toml
       - name: Validate site configuration JSON
