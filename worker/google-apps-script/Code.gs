@@ -23,7 +23,7 @@ function doPost(e) {
 
     if (!recipient) {
       message = "The enquiry mailbox is not configured.";
-    } else if (!name || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email) || !service || !region || !brief) {
+    } else if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !service || !region || !brief) {
       message = "Please check the enquiry details and try again.";
     } else {
       var body = [
@@ -64,7 +64,7 @@ function response(success, message) {
     message: message
   });
   var html = '<!doctype html><html><head><meta charset="utf-8"></head><body>' +
-    '<script>window.parent.postMessage(' + payload + ', "*");</script>' +
+    '<script>window.top.postMessage(' + payload + ', "*");</script>' +
     '</body></html>';
   return HtmlService.createHtmlOutput(html)
     .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
