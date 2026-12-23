@@ -48,6 +48,8 @@ jobs:
             exit 0
           fi
           git commit -m "Publish generated Global Intelligence pages"
+          # The renderer may update unrelated generated files; keep them out of this publication commit.
+          git stash push --include-untracked -m "unrelated-render-output"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
