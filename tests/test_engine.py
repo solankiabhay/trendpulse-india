@@ -2787,6 +2787,22 @@ class GlobalIntelligenceBuildTests(unittest.TestCase):
         )
         self.assertTrue((dest / "assets/global-intelligence.css").is_file())
 
+    def test_global_intelligence_reports_are_generated_and_in_sitemap(self):
+        root = make_root()
+        cfg = engine.load_config(root / "config.json")
+        files = engine.render_site(root, cfg, [], write=False, now=NOW)
+        self.assertIn("intelligence/index.html", files)
+        for slug in ("dubai-usa-india", "pune-business-opportunity", "global-market-outlook"):
+            path = f"intelligence/reports/{slug}.html"
+            self.assertIn(path, files)
+            self.assertIn(f"{cfg['site_url']}/{path}", files["sitemap.xml"])
+
+    def test_global_intelligence_styles_include_tablet_mobile_and_reduced_motion_rules(self):
+        css = (ROOT / "assets/global-intelligence.css").read_text(encoding="utf-8")
+        self.assertIn("@media (max-width: 1100px)", css)
+        self.assertIn("@media (max-width: 680px)", css)
+        self.assertIn("@media (prefers-reduced-motion: reduce)", css)
+
     def test_global_intelligence_page_has_email_form_and_search_metadata(self):
         cfg = engine.load_config(ROOT / "config.json")
         rendered = engine.global_intelligence_page(cfg)
