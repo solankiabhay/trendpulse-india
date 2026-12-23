@@ -1,28 +1,57 @@
-# TrendPulse Intelligence — Email Enquiry
+# TrendPulse Intelligence — Gmail enquiry delivery
 
-The Global Intelligence enquiry form sends each submission directly to the configured business inbox. **No database, D1 binding, lead dashboard or stored lead records are used.**
+The Global Intelligence enquiry form sends each submission to your Gmail inbox using **Google Apps Script MailApp**. No Resend account, database, D1 binding, or lead dashboard is required.
 
-## Configure email delivery
+## 1. Create the Google Apps Script mail endpoint
 
-This lightweight endpoint uses Cloudflare Workers and Resend:
+1. Sign in to the Google account that should send the enquiry notifications.
+2. Open https://script.google.com/home and create a project named `TrendPulse Enquiry Mailer`.
+3. Copy `google-apps-script/Code.gs` from this repository into the Apps Script editor.
+4. Open **Project Settings → Script Properties** and add:
+   - `ENQUIRY_SHARED_SECRET`: a long random secret (at least 32 characters).
+   - `ENQUIRY_TO`: the Gmail inbox that should receive enquiries.
+5. Deploy → **New deployment** → choose **Web app**:
+   - Execute as: **Me**
+   - Who has access: **Anyone**
+6. Authorize the mail permission and copy the deployed Web app URL ending in `/exec`.
 
-1. Create a Resend account and verify the sender domain you want to use.
-2. Create a Cloudflare Worker from this directory using `wrangler deploy`.
-3. Set the Worker secrets:
-   ```sh
-   npx wrangler secret put RESEND_API_KEY
-   ```
-4. In Cloudflare Worker settings, configure:
-   - `NOTIFY_EMAIL`: the inbox that should receive enquiries.
-   - `EMAIL_FROM`: a sender address on your verified Resend domain, e.g. `TrendPulse Intelligence <enquiries@your-domain.com>`.
-   - `ALLOWED_ORIGINS`: exact website origins, e.g. `https://trendpulseindia.com,https://www.trendpulseindia.com`.
-5. Set `lead_api_url` in the website `config.json` to the deployed Worker origin:
-   ```json
-   "lead_api_url": "https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev"
-   ```
+Keep the shared secret private. Do not put it in the website, repository, or chat.
 
-The website POSTs the enquiry to `/api/leads`. The Worker validates the fields and sends an email to `NOTIFY_EMAIL`; it does not write enquiry data to persistent storage. The visitor's email is set as reply-to so you can reply directly.
+## 2. Configure the Cloudflare Worker
 
-## Security and privacy
+Deploy from this directory:
 
-Keep `RESEND_API_KEY` in Worker secrets only. Never put it in website JavaScript or `config.json`. Restrict `ALLOWED_ORIGINS` to the production website origins. The Worker processes submitted details to send the email and does not persist them. Publish a privacy notice explaining the email-based handling of enquiries. Do not ask visitors to submit sensitive personal or payment information.
+```sh
+npx wrangler deploy
+```
+
+Add these Worker secrets:
+
+```sh
+npx wrangler secret put GOOGLE_APPS_SCRIPT_URL
+npx wrangler secret put GOOGLE_APPS_SCRIPT_SECRET
+```
+
+Set `GOOGLE_APPS_SCRIPT_URL` to the Apps Script Web app URL and `GOOGLE_APPS_SCRIPT_SECRET` to the exact same value as `ENQUIRY_SHARED_SECRET`.
+
+Set this non-secret Worker variable:
+
+- `ALLOWED_ORIGINS`: `https://trendpulseindia.com,https://www.trendpulseindia.com`
+
+## 3. Connect the website
+
+Set `lead_api_url` in website `config.json` to the deployed Worker origin:
+
+```json
+"lead_api_url": "https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev"
+```
+
+The website posts to `/api/leads`. The Worker validates and forwards the enquiry to Apps Script. Apps Script sends the email through the Google account that deployed the script, with the visitor's email set as Reply-To.
+
+## Privacy and security
+
+- No enquiry is written to a database or persistent lead store.
+- The recipient and shared secret stay in Apps Script Script Properties; the shared secret is also stored as a Cloudflare Worker secret.
+- The Worker enforces an origin allowlist, validates fields, and honours the honeypot field.
+- Never put the shared secret or Google credentials in website JavaScript or `config.json`.
+- Google applies account-specific Apps Script email quotas. Actual delivery begins only after Apps Script deployment and Worker configuration are completed.
