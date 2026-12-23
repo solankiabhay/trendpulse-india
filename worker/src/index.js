@@ -19,33 +19,19 @@ export default {
   async fetch(request, env) {
     const cors = corsHeaders(request, env);
     const url = new URL(request.url);
-
     if (request.method === "OPTIONS") {
       if (!cors["Access-Control-Allow-Origin"]) return new Response(null, { status: 403 });
       return new Response(null, { status: 204, headers: cors });
     }
-
-    if (url.pathname === "/health" && request.method === "GET") {
-      return json({ ok: true, service: "trendpulse-enquiry-email" });
-    }
-
-    if (url.pathname !== "/api/leads" || request.method !== "POST") {
-      return json({ success: false, error: "Not found." }, 404, cors);
-    }
-    if (!cors["Access-Control-Allow-Origin"]) {
-      return json({ success: false, error: "Origin not allowed." }, 403);
-    }
-    if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL || !env.EMAIL_FROM) {
-      return json({ success: false, error: "Email service is not configured yet." }, 503, cors);
-    }
+    if (url.pathname === "/health" && request.method === "GET") return json({ ok: true, service: "trendpulse-enquiry-mail" });
+    if (url.pathname !== "/api/leads" || request.method !== "POST") return json({ success: false, error: "Not found." }, 404, cors);
+    if (!cors["Access-Control-Allow-Origin"]) return json({ success: false, error: "Origin not allowed." }, 403);
+    if (!env.GOOGLE_APPS_SCRIPT_URL || !env.GOOGLE_APPS_SCRIPT_SECRET) return json({ success: false, error: "Email delivery is not configured yet." }, 503, cors);
 
     const length = Number(request.headers.get("Content-Length") || 0);
     if (length > 12000) return json({ success: false, error: "Request is too large." }, 413, cors);
-
     let input;
-    try { input = await request.json(); }
-    catch (_) { return json({ success: false, error: "Invalid request." }, 400, cors); }
-
+    try { input = await request.json(); } catch (_) { return json({ success: false, error: "Invalid request." }, 400, cors); }
     if (clean(input.website, 200)) return json({ success: true }, 200, cors);
 
     const enquiry = {
@@ -59,46 +45,17 @@ export default {
       referrer: clean(input.referrer, 1000),
       language: clean(input.language, 12) || "en"
     };
-    if (!enquiry.name || !enquiry.email || !enquiry.service || !enquiry.region || !enquiry.brief ||
-        !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(enquiry.email)) {
+    if (!enquiry.name || !enquiry.email || !enquiry.service || !enquiry.region || !enquiry.brief || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(enquiry.email)) {
       return json({ success: false, error: "Please provide a valid name, email and complete research brief." }, 422, cors);
     }
-
-    const message = [
-      "New Global Intelligence research enquiry",
-      "",
-      "Name: " + enquiry.name,
-      "Email: " + enquiry.email,
-      "Company: " + (enquiry.company || "Not provided"),
-      "Research type: " + enquiry.service,
-      "Target market: " + enquiry.region,
-      "",
-      "Research brief:",
-      enquiry.brief,
-      "",
-      "Website page: " + (enquiry.page_url || "Not provided"),
-      "Referrer: " + (enquiry.referrer || "Not provided"),
-      "Language: " + enquiry.language
-    ].join("\n");
-
     try {
-      const response = await fetch("https://api.resend.com/emails", {
+      const response = await fetch(env.GOOGLE_APPS_SCRIPT_URL, {
         method: "POST",
-        headers: {
-          "Authorization": "Bearer " + env.RESEND_API_KEY,
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          from: env.EMAIL_FROM,
-          to: [env.NOTIFY_EMAIL],
-          reply_to: enquiry.email,
-          subject: "New Global Intelligence enquiry — " + enquiry.service,
-          text: message
-        })
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ secret: env.GOOGLE_APPS_SCRIPT_SECRET, enquiry })
       });
-      if (!response.ok) {
-        return json({ success: false, error: "Email could not be sent. Please try again or contact us directly." }, 502, cors);
-      }
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || result.success !== true) return json({ success: false, error: "Email could not be sent. Please try again or contact us directly." }, 502, cors);
       return json({ success: true, message: "Your enquiry email has been sent." }, 200, cors);
     } catch (_) {
       return json({ success: false, error: "Email service is temporarily unavailable. Please try again." }, 502, cors);
