@@ -1190,7 +1190,7 @@
           "publisher": "News18 Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-22T15:44:41.900515+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T18:34:28.581479+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -2748,11 +2748,12 @@
           "publisher": "India TV Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-22T15:44:41.900515+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T18:34:28.581479+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-23T18:41:44.844311+00:00",
       "image_path": "assets/news-images/5d7df3ee2aebbef08c5d.svg"
     },
     {
@@ -44818,7 +44819,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-14T12:17:41+00:00",
-      "generated_at": "2026-12-22T15:44:41.900515+00:00",
+      "generated_at": "2026-12-23T18:34:28.581479+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 82.37,
@@ -44864,10 +44865,11 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-22T15:44:41.900515+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T18:34:28.581479+00:00",
       "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-23T18:41:44.844311+00:00",
       "image_path": "assets/news-images/fe3489adaf87e5a8d54c.svg"
     },
     {
@@ -50546,7 +50548,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T18:06:05.054544+00:00",
+      "image_lookup_attempted_at": "2026-12-23T18:41:44.844311+00:00",
       "image_lookup_version": 2
     },
     {
@@ -63891,6 +63893,75 @@
       "image_lookup_attempted_at": "2026-12-23T18:03:49.151993+00:00",
       "image_path": "assets/news-images/4686fa4a1640b139976c.svg",
       "image_kind": "generated-fallback"
+    },
+    {
+      "id": "en-f51de1c01f",
+      "lang": "en",
+      "slug": "aneet-padda-calls-birthday-star-ahaan-panday-the-best-man-in-f51de1c01f",
+      "url": "en/posts/aneet-padda-calls-birthday-star-ahaan-panday-the-best-man-in-f51de1c01f.html",
+      "title": "Aneet Padda Calls Birthday Star Ahaan Panday The Best Man in The Whole Wide World | Filmfare.com",
+      "summary": "Filmfare: Aneet Padda shared the sweetest birthday wish for her Saiyaara co-star Ahaan Panday, giving fans a glimpse into their off-screen bond. The actress posted a series of unseen pictures and…",
+      "source_summary": "Filmfare: Aneet Padda shared the sweetest birthday wish for her Saiyaara co-star Ahaan Panday, giving fans a glimpse into their off-screen bond. The actress posted a series of unseen pictures and videos from their vacations and outings, including a heartwarming photograph of Ahaan with his grandmother.…\n\nOutlook India: Ahaan Panday celebrates his 29th birthday after Saiyaara's phenomenal success.His Instagram showcases his love for dogs, family and photography.The actor has two YRF films lined up for 2027.Ahaan Panday turns 29 on December 23, marking another year for the actor who went from being a…\n\nHindustan Times: Actor Ahaan Panday turns 29 today! The actor received the sweetest birthday wish from Saiyaara co-star and rumoured girlfriend Aneet Padda. Taking to Instagram, Aneet shared a bunch of unseen pics of Ahaan and wrote a lovely message for him.Aneet's wish for AhaanIt read, \"You…",
+      "article_body": "Filmfare: “Aneet Padda shared the sweetest birthday wish for her Saiyaara co-star Ahaan Panday, giving fans a glimpse into their off-screen bond.”\n\nFilmfare (additional detail): “The actress posted a series of unseen pictures and videos from their vacations and outings, including a heartwarming photograph of Ahaan with his grandmother.”\n\nFilmfare (additional detail): “The post also featured a video of the actor, along with a candid picture of Aneet, Ahaan and a pet dog, where he is seen shirtless.”\n\nOutlook India: “Ahaan Panday celebrates his 29th birthday after Saiyaara's phenomenal success.His Instagram showcases his love for dogs, family and photography.The actor has two YRF films lined up for 2027.Ahaan Panday turns…”\n\nOutlook India (additional detail): “His debut with Mohit Suri's Saiyaara brought him widespread recognition, but his Instagram offers a different picture of the actor.”\n\nOutlook India (additional detail): “Away from film promotions and red carpets, Panday's posts reveal his playful side, affection for animals and close-knit family life.Here are five moments from his social media that offer a…”\n\nHindustan Times: “The actor received the sweetest birthday wish from Saiyaara co-star and rumoured girlfriend Aneet Padda.”\n\nHindustan Times (additional detail): “Taking to Instagram, Aneet shared a bunch of unseen pics of Ahaan and wrote a lovely message for him.Aneet's wish for AhaanIt read, \"You light up the dark with your…”\n\nHindustan Times (additional detail): “For the joy, for the charm, for the laughs, for the happy tears, for gifting all those around you with the best of the best feelings, and doing so, just…”",
+      "article_length_chars": 2547,
+      "category": "entertainment",
+      "published_at": "2026-12-23T18:00:00+00:00",
+      "generated_at": "2026-12-23T18:34:28.581479+00:00",
+      "kind": "digest",
+      "keyword": "ahaan panday",
+      "score": 99.68,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IN": [
+          "Outlook India",
+          "Hindustan Times"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Aneet Padda Calls Birthday Star Ahaan Panday The Best Man in The Whole Wide World | Filmfare.com",
+          "url": "https://www.filmfare.com/photos/aneet-padda-calls-birthday-star-ahaan-panday-the-best-man-in-the-whole-wide-world-87874.html",
+          "publisher": "Filmfare"
+        },
+        {
+          "title": "Ahaan Panday Birthday: 5 Instagram Moments That Reveal The Actor Beyond Saiyaara",
+          "url": "https://www.outlookindia.com/art-entertainment/ahaan-panday-birthday-5-instagram-moments-that-reveal-the-actor-beyond-saiyaara",
+          "publisher": "Outlook India"
+        },
+        {
+          "title": "Aneet Padda pens sweet note for Saiyaara co-star Ahaan Panday on his birthday, calls him best man in the whole wide world | Bollywood",
+          "url": "https://www.hindustantimes.com/entertainment/bollywood/aneet-padda-pens-sweet-note-for-saiyaara-co-star-ahaan-panday-on-his-birthday-calls-him-best-man-in-the-whole-wide-world-101798044634712.html",
+          "publisher": "Hindustan Times"
+        },
+        {
+          "title": "\"Best man in whole wide world\": Aneet Padda's birthday wish for Ahaan Panday is quite adorable",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcmdHNHNEMmRzajdRMl9YQ1BycFVtZUR0SHhmbC1Rd3ZFQVZHZXpJVHBLOFdZTUlJYy1Yc3IwVlUxR0ZHUi1rT0ZSOUtEdmJFS0k0TThPY05iZzJ6eV9nVEV0eGFwNVRwQkVyV3c4ZmNJUkhqX2RtWlJkZUpaOEx0R0JWZWZSX09KOGgzcjBOb2ZUWFNsdWNWZ0EyMWU3SFZiZk9Wb2h4U091RDI0ME41RXhCWGVwX0x2OGlZaEU5WHlmV29MY29BZFBHYjdwdWdlWjNoQUg5UWtnRzNQLWNUR3piRjhFYWNTZDQ0bGlB?oc=5",
+          "publisher": "ANI News",
+          "feed_timestamp": "2026-12-23T16:22:00+00:00"
+        }
+      ],
+      "image_url": "https://filmfare.wwmindia.com/content/2026/dec/aneet-padda-ahaan-panday1798042595.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-23T18:41:44.844311+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/793fd7056a060a864900.jpg"
     }
   ]
 }
