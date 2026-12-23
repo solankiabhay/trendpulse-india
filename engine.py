@@ -4218,6 +4218,28 @@ def global_intelligence_report_pages(cfg) -> dict:
     <p class="gi-detail-lead">{esc(desc)}</p><p class="gi-detail-audience"><strong>Designed for:</strong> {esc(audience)}</p>
     <a class="gi-button gi-button-primary" href="../index.html#gi-request-form">Request a Private Proposal <span>→</span></a>
   </header>
+  <section class="gi-preview-board" aria-label="Illustrative report preview">
+    <div class="gi-preview-heading"><div><p class="gi-eyebrow">SAMPLE REPORT EXPERIENCE</p><h2>How your intelligence brief is structured</h2><p>Preview of the analysis format. No market values or rankings are being represented here.</p></div><span class="gi-preview-stamp">FORMAT PREVIEW</span></div>
+    <div class="gi-preview-layout">
+      <div class="gi-preview-chart">
+        <div class="gi-preview-chart-head"><strong>Decision comparison framework</strong><span>Illustrative · not market data</span></div>
+        <div class="gi-preview-axis"><span>Research dimensions</span><span>Evidence status</span></div>
+        <div class="gi-preview-row"><b>Market demand</b><span class="gi-evidence-track"><i></i></span><em>To assess</em></div>
+        <div class="gi-preview-row"><b>Competitive intensity</b><span class="gi-evidence-track"><i></i></span><em>To assess</em></div>
+        <div class="gi-preview-row"><b>Operating environment</b><span class="gi-evidence-track"><i></i></span><em>To assess</em></div>
+        <div class="gi-preview-row"><b>Execution risk</b><span class="gi-evidence-track"><i></i></span><em>To assess</em></div>
+        <div class="gi-preview-foot">Evidence is populated only after scope approval and source validation.</div>
+      </div>
+      <div class="gi-preview-map">
+        <p class="gi-eyebrow">RESEARCH WORKFLOW</p><h3>From question to decision</h3>
+        <div class="gi-preview-step"><b>01</b><span><strong>Define</strong><small>Decision, sector and geography</small></span></div>
+        <div class="gi-preview-step"><b>02</b><span><strong>Evidence</strong><small>Sources, dates and assumptions</small></span></div>
+        <div class="gi-preview-step"><b>03</b><span><strong>Compare</strong><small>Opportunities, gaps and risks</small></span></div>
+        <div class="gi-preview-step"><b>04</b><span><strong>Recommend</strong><small>Options and validation actions</small></span></div>
+      </div>
+    </div>
+    <div class="gi-preview-table-wrap"><h3>Example report comparison matrix</h3><table class="gi-preview-table"><thead><tr><th>Decision lens</th><th>Evidence reviewed</th><th>Client output</th></tr></thead><tbody><tr><td>Demand & customer</td><td>Sources and indicators to be validated</td><td>Segment opportunity brief</td></tr><tr><td>Competition</td><td>Competitor set to be defined</td><td>Positioning and gap analysis</td></tr><tr><td>Costs & operations</td><td>Comparable cost inputs to be sourced</td><td>Assumption and risk register</td></tr><tr><td>Market readiness</td><td>Regulatory and execution checks</td><td>Entry decision checklist</td></tr></tbody></table></div>
+  </section>
   <div class="gi-detail-grid">
     <section class="gi-detail-panel"><p class="gi-eyebrow">01 / DECISION FRAMEWORK</p><h2>Questions this research is built to answer</h2><ul>{list_items(questions)}</ul></section>
     <section class="gi-detail-panel"><p class="gi-eyebrow">02 / CLIENT DELIVERABLES</p><h2>What your commissioned report can include</h2><ul>{list_items(deliverables)}</ul></section>
