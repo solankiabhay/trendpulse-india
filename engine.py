@@ -4102,11 +4102,11 @@ def global_intelligence_page(cfg) -> str:
     <div class="gi-hero-copy">
       <p class="gi-pill"><span>♛</span> Global Intelligence Lab</p>
       <h1>See the Market<br><em>Before You Enter It.</em></h1>
-      <p class="gi-lead">Get premium 3D market intelligence, competitor analysis and strategic insights from across the globe.</p>
+      <p class="gi-lead">Get decision-focused market intelligence, competitor analysis and strategic insights for the markets that matter to your business.</p>
       <div class="gi-benefit-row">
         <div><b>▥</b><strong>3D Analytics<br>& Insights</strong></div>
         <div><b>◎</b><strong>Global Market<br>Comparison</strong></div>
-        <div><b>♧</b><strong>Verified<br>Sources</strong></div>
+        <div><b>♧</b><strong>Evidence-led<br>Research</strong></div>
         <div><b>ϟ</b><strong>Actionable<br>Strategies</strong></div>
       </div>
       <a class="gi-button gi-button-primary gi-main-cta" href="#gi-request-form">Request a Private Research Brief <span>→</span></a>
@@ -4158,11 +4158,11 @@ def global_intelligence_page(cfg) -> str:
       </div>
       <p class="gi-concept-note">Report titles shown as premium research concepts; commissioned findings are prepared to a defined scope and evidence base.</p>
     </div>
-    <aside class="gi-trust-panel"><h2>♧ Why Choose TrendPulse?</h2><ul><li>Global Coverage: 100+ Countries</li><li>3D Interactive Data Visualizations*</li><li>Expert Analysis & Insights</li><li>Confidential & Secure</li><li>Dedicated Research Support</li></ul><div class="gi-trust-foot">◎ <span><b>Trusted by Businesses Worldwide</b><small>Research designed for founders to global enterprises</small></span></div></aside>
+    <aside class="gi-trust-panel"><h2>♧ Why Choose TrendPulse?</h2><ul><li>Geographic scope defined for each engagement</li><li>Custom data visualizations where suitable</li><li>Source-attributed analysis and stated assumptions</li><li>Confidentiality terms agreed per engagement</li><li>Research scope tailored to your decision</li></ul><div class="gi-trust-foot">◎ <span><b>Built for Business Decisions</b><small>Research briefs for founders, investors and leadership teams</small></span></div></aside>
   </section>
 
-  <footer class="gi-metrics-footer"><div><b>▥</b><strong>50+</strong><span>Industries Covered</span></div><div><b>◎</b><strong>100+</strong><span>Countries Analyzed</span></div><div><b>♧</b><strong>1000+</strong><span>Business Clients</span></div><div><b>◇</b><strong>Premium</strong><span>Research Quality</span></div><div class="gi-footer-brand"><strong>TrendPulse Global Intelligence</strong><span>Your Strategic Partner for a Smarter Business Future</span></div></footer>
-  <p class="gi-disclaimer">*Interactive visualizations and coverage are scoped to each engagement. Illustrative page artwork is not a live market-data feed. Client and coverage metrics are design placeholders and must be verified before public launch.</p>
+  <footer class="gi-metrics-footer"><div class="gi-footer-brand"><strong>TrendPulse Global Intelligence</strong><span>Independent research briefs shaped around your business decision, target markets and evidence requirements.</span></div></footer>
+  <p class="gi-disclaimer">Illustrative page artwork is not a live market-data feed. Geographic coverage, data availability and visualization depth are confirmed in the agreed research scope.</p>
 </div>
 """
     graph = {"@context": "https://schema.org", "@graph": [
