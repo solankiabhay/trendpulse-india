@@ -3979,311 +3979,471 @@
       ]
     },
     {
-      "id": "en-a8155aa0df",
-      "lang": "en",
-      "title": "Canada's real GDP up 0.2 per cent in October as resource extraction surges: StatCan",
-      "category": "world",
-      "published_at": "2026-12-23T14:15:00+00:00",
-      "summary": "Statistics Canada says the economy rebounded in October on the back of strong results in resource extraction sectors.",
-      "sources": [
-        {
-          "title": "Canada's real GDP up 0.2 per cent in October as resource extraction surges: StatCan",
-          "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
-          "publisher": "CBC News",
-          "feed_timestamp": "2026-12-23T14:10:23+00:00",
-          "rss_excerpt": "Statistics Canada says the economy rebounded in October on the back of strong results in resource extraction sectors."
-        },
-        {
-          "title": "Canada's real GDP up 0.2 per cent in October as resource extraction surges: StatCan",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11RHZMUFk2VGlKR0NSU19hRkdCVVFwTHNBaXVodHFuVEpjRml5YnZZUTJpVk9JNGg3T3czRm40NW9EQjB5NElCY0xISW84S21yWVdvM1R6MUY1X0UzVzFLWlFLbWtsYVE0eWxPbjVpUQ?oc=5",
-          "publisher": "CBC",
-          "feed_timestamp": "2026-12-23T14:15:00+00:00"
-        },
-        {
-          "title": "Canada’s economy grows 0.2% as resource industries rebound",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBua2diaE5tNVBtdjRPTFRockl1MmJFZzBLT1dpcENTY3F3T0F6VTkxUGFjSklXZGxJeDE0XzlmTWlYNGt2SnlYQ0Z5OVZoNWRlcmtYWkxFT0JSWDQ5TmRXOVZtVVhqdWw3dVdEemVsN2pyM3AwOFlxd3lNbDVjQQ?oc=5",
-          "publisher": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Canada posts modest GDP growth in October, matching expectations",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQUNNYV83RmNILS1uRnlGR2FqNVFLVzVyTUVXRmlPbHFobms5b19SWDNvcVZHYXMtWEZyaUtOU1UyU2FPaEhVZ1Jic2VNZlBzTnExZzY5c2xBaEJSMUxKWFVKbjhZUHNldlBTNHdYWEVkVFgzOWZxZ2ZBVHNDTWVSYkQweUtIeUU?oc=5",
-          "publisher": "The Globe and Mail"
-        },
-        {
-          "title": "Manufacturing, gambling sectors boosted GDP by 0.2% in October: StatCan",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mTXI3Q3RkUV9VZUxBMHFYZ2FjcUs0RW5HNW5Jbm9yMzk2bVRlYXNveUctd1ZCRlFDT3NjekJOR2gxUEtwUHlkR1Q5alJUQjQ0aTNaaWppdDFSTlc2aG1YbFpWaw?oc=5",
-          "publisher": "Global News"
-        },
-        {
-          "title": "Canada Economy Tracking Decline After October Expansion",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaW1ieEhzcV9Lc0tEODBKTXlPMVMtZ1A1amNidlhZdHFpdy15ZVliOFQwZFVRbFJMUzJ4c05RRGhmeWQ3eFY3M1hZQ0dFamhpeENHQkhscjlGYzBUT0dGcUV2WHpfa3R1YjRUTDhScUlzbTQyQ0JUaWZwT19IVWVFRG5BZllSa1R4ZmhCVTFtQVVEeTdreEw1MlFXdUZkMm05cThYZzE4ZnRtZw?oc=5",
-          "publisher": "Bloomberg.com"
-        }
-      ],
-      "market": "CA",
-      "keyword": null,
-      "feed": "CBC Top Stories",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T15:13:28.530242+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-5f2dacbde9",
+      "id": "hi-9f0e87cce2",
       "lang": "hi",
-      "title": "एडिलेड टेस्ट-न्यूजीलैंड ने ऑस्ट्रेलिया को 351 रन का टारगेट दिया: चौथे दिन स्टंप्स तक 9/0, कैरी और मिचेल चोट...",
-      "category": "world",
-      "published_at": "2026-12-23T13:48:24+00:00",
-      "summary": "",
+      "title": "पंजाब में चुनाव से पहले AAP के सभी उम्मीदवार घोषित: 117 सीटों पर 11 महिलाएं, CM के OSD भी कैंडिडेट; 37 विधा...",
+      "category": "india",
+      "published_at": "2026-12-23T14:48:11+00:00",
+      "summary": "पंजाब में 2027 के विधानसभा चुनाव के लिए आम आदमी पार्टी (AAP) ने चुनाव की औपचारिक घोषणा से पहले ही सभी 117 सीटों पर अपने उम्मीदवारों के नाम घोषित कर दिए हैं। पार्टी ने 3 चरणों में 110 उम्मीदवारों की घोषणा की थी और अब सात सीटों की अंतिम सूची भी जारी कर दी है। इसमें मुख्यमंत्री भगवंत मान के OSD राजबीर घुम्मन को संगरूर से उम्मीदवार बनाया है। पार्टी ने कुल 37 विधायकों की टिकट काटे हैं, इनमें से 10 पार्टी छोड़ चुके हैं। 6 भाजपा, 3 अकाली दल में शामिल हुए। एक विधायक ने टिकट मिलने के बाद कांग्रेस जॉइन कर ली। 49 नए चेहरे व 11 महिलाओं को टिकट दिया गया है। कांग्रेस और अकाली-भाजपा गठबंधन ने अभी तक अपने उम्मीदवारों की सूची जारी नहीं की है। AAP ने पहले ही अपनी पूरी चुनावी टीम मैदान में उतार दी है। AAP की 4 लिस्टों से जुड़ी अहम बातें.... 10 विधायकों ने पार्टी छोड़ी, सबसे ज्यादा BJP में गए",
       "sources": [
         {
-          "title": "एडिलेड टेस्ट-न्यूजीलैंड ने ऑस्ट्रेलिया को 351 रन का टारगेट दिया: चौथे दिन स्टंप्स तक 9/0, कैरी और मिचेल चोट...",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkN4aFVxRzFkd1FsclpmM0xfbUZnWUxENXdRekEyN1piMXJDZ1VxQllxNllYMjBub1VsVThxZzdEcUFnUUpJazdlcU9wM1lfZU1rNGtKLUkxZnFoX1hpazR1R1JSa1FBTGlvQ2lyOFRmMktQUDFhejA4VkhNUmlya3FlQjh6dXFSUEhLaUQ1bmw2NENVM3VuUFR6ZHJJenZUNm9BMVRBMTlvX25PYVZBNFZrVWlWZEdYU19Mdjd3VUtPSUHSAcgBQVVfeXFMUEktaTlUbDZxVG5UTUkzSGVfVU4xSmtqbUNvakFEXzd6TXR1TlA4ODhDNDMteHJIckhEbGlUVlN4QUphNVdVNDJRVGZpNzU5R1RQcG1rSGdXbXJISTA4Q3o4SVVqdVNYZ0NfN2luQW9EZlNmNGNOVm5MVFVyeE55bGd0YnBqS29uUXFQT0pVTk0ya0xsSnZQMGcxSVNyTkkyeGsxbVdOOVg5LWNUZ0Qwckk3LUxSRHZSUWRpZ2lMZDdEYzJ6eWE3a3E?oc=5",
+          "title": "पंजाब में चुनाव से पहले AAP के सभी उम्मीदवार घोषित: 117 सीटों पर 11 महिलाएं, CM के OSD भी कैंडिडेट; 37 विधा...",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNam43ODB2ajY4aVNDRVM5WEF5Rkp2RmVidDlWRUpIQjZObzdMSHZUWmtkblBKZTltSnppVzhoSDY5OWlNRkxSeXN4ZWZPQW5GVVktbjBEdEY3V1hzQWN1WUJrU1YzOWdxRnZaSll4RnR0c09uQXdRWkNiSllMVTBhUHVVWjdweDFqaHpGVUhXRTJuWDVkaU1LQUlqOTZmYnB5OWRGQlNoaU5Yb1FGSHU0elNRSnBDUVhzbVdLejRB0gHDAUFVX3lxTE4tZE1famVxdjRHQkNUeDE3YlJlREE0RDdscEpGVnRabVI1N1hRQVE2b1V4YmxRRDlKQW5aM0pyWW9Jbjl3UEhMNVZGYmFlZnFTQzVydTY1NXVYelZTQ2h3d2VNeXBaZjZvOUp4dDIwY0dBenItZUJSN1hIWG9lQkVNQzdtZE5KNENyanI3Wl8xQThCdndHbzRwM05kTWloR05ZU1lMcXl2UjlxWFNwLWZWM29tVzF2YTF3dDhLNUctT0hPTQ?oc=5",
           "publisher": "Dainik Bhaskar",
-          "feed_timestamp": "2026-12-23T13:48:24+00:00"
-        }
-      ],
-      "market": "AU",
-      "keyword": null,
-      "feed": "Google News Hindi Australia coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T15:13:28.530242+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-8c715223be",
-      "lang": "hi",
-      "title": "ईसीबी: इंग्लैंड को मिला ओली पोप का साथ, दक्षिण अफ्रीका के खिलाफ टेस्ट टीम में शामिल; क्या मिलेगा खेलने का मौका",
-      "category": "world",
-      "published_at": "2026-12-23T10:37:26+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "ईसीबी: इंग्लैंड को मिला ओली पोप का साथ, दक्षिण अफ्रीका के खिलाफ टेस्ट टीम में शामिल; क्या मिलेगा खेलने का मौका",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOFZRS2pjN3NSeW5oR1R2bl8zX3htRnczMjBHUEFxekhSNUdmZ2ZiTFE3N0JkenJwVDh1OVQ2U1IxT2I2S25wWlVicG9XLTdnYVJPTFBPc2F2VEtwR3N4bE5wMjB5Z2N5cXRtN1BwTkJMYkF4UGxQN3lRTnFoWS1VX1dZVDJTMmVoTWpGOTNKYy0xdkxIaVpBU2RZRl83ajd5VXZwQTdGVGt4SHpXU1BhNXZ3czN2QUNLQ1hkajJUcFNHU2ZVVDRQRGxIVURCczdfNm1mRUpXRDVpYzhGR0ZHVHU4c05hcktjTHBCRdIB8gFBVV95cUxQYjhLdzBBR1ZjWEN1eUdOTXhzMXJ2aUg3UnJDdzBadHBsMWNTTG4xS2FYa0NIZkxWRFkxNXNvQWFJbEtxSTY0aENYUGNtNEtBVkNvT0JHMEZEX3VtWEtObFRnZi1BVU01NU9BV19QejY0c3ZWOHAzT2szUmJEX1VuRF81dDdfRm9RWldPbWdqQk1IWTlpWE03dGluMjRWQ25wYkwxczB4WnpDZm1oSlRBYy10Q1NlVjRUcnVmRUx6c0FVbk5nUGFnWnZqbzhSSmw2MU5DS1JlS2FWZjM3bEVsc0FwbFRYWFVKaEhleWgxZVEwdw?oc=5",
-          "publisher": "Amar Ujala",
-          "feed_timestamp": "2026-12-23T10:37:26+00:00"
+          "feed_timestamp": "2026-12-23T14:48:11+00:00"
         },
         {
-          "title": "इंग्लैंड को मिला ओली पोप का साथ, साउथ अफ्रीका के खिलाफ टेस्ट टीम में शामिल",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU05KM2xnRFAySzJQanNjQmpjX3BVaFhtYkVHSkQ3VHFVSlZmcFZKMGNfVXBtek9GbDlnMXZxQU02VkE5TDlKZFc2TG1veHNGdDl3enhXeXhmYjI4WXhRb29JbVhWVExUMlQxX29pM0FvSDE2clZOTUVUbUtWRUNGZnByX09hVEpaVFIzWTh1NHlvbWFPdEQ4TmhScktxazAyTFN5WmdVMmIwWENmSFVyRURTZ2VEemVEd2hmckxkT20?oc=5",
-          "publisher": "दैनिक भास्कर हिन्दी",
-          "feed_timestamp": "2026-12-23T10:31:07+00:00"
+          "title": "Punjab Assembly Election: AAP के सभी 117 उम्मीदवार घोषित, किस सीट से कौन लड़ रहा चुनाव? देखें पूरी लिस्ट",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnZaNEJVYk5ZUnM3Y25WWU1TZjJ4YVhYRnhTSzkyV3VwV2h2V0pxU3I4Z0ZocXQzYXJxMWhCZ1hjUFc1alhGb09HNHlIekxBTzBicGpRR2g3VFN5SFpMdWVISFBMa0lSNFBFcTg2LXVkU1l6NUNSUUU1cWdrSDJacExuNjhzYlJ4ellTWjFkWkZJZVJtOWtQTWNkMkVwbFdvLU9YQkVRd9IBtAFBVV95cUxPZDNuNHFaRHVqak9HbVBmR1M3LW1WSE11WV9BOG9FbllWVk1rakdiamY1d28wNXlUQTFpaEZ2WjlMMGpGMXRzWU1TTjQ3RzJOUVRnRHlMSXJWbnE1YkktX0wwTGZ0ZnVGNFBWMWxnRWNGbFpUNUVvSlNxcUpENHdBMW9VZFk0M0EzTG9EYXZ3cGZhMDJldlA4c1p4NVVFTlJBNFM2MnBVU1AwbWkzay1fNThWZWs?oc=5",
+          "publisher": "Navbharat Live"
+        },
+        {
+          "title": "पंजाब चुनाव 2027: लंबी कशमकश के बाद बुढलाडा से प्रिंसिपल बुधराम को तीसरी बार मिला AAP का टिकट",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSE5MemJCNzJkeHA2UVdXdUo3MGZZSW8wOVc1V2x2eHQtMFdNb3VneXBJamZYZENTVmlDOE1XYUNTRWZrdEFaeFBsX1plaFpTM1dWeWl4QWw0bHhTNHA3dXJVdURUSGtLQXc0ejVtYXRJOTlsa3Rnd09ZU2VCbHpnWC1zNTkyVTN5dW9tUEU4em0wRXdJSUp4dDlVUU1hTy1HajJpRUdOQkdlaG5xOGR4SURBQjkzMXRLZUduRlJ5bmJZYVBZRFRCOWNJLURDMUJlRUpjblpn?oc=5",
+          "publisher": "Jagran"
+        },
+        {
+          "title": "पंजाब विधानसभा चुनाव: AAP ने जारी की एक और लिस्ट, सात उम्मीदवारों के नाम का किया ऐलान",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3dWa256R3V4Y0llMmEyQUpGQ1Y5ZkQ1Vk9TdFQwZUMzNzFwbGJ2ZFJ3bG0tcjB2YVVKREZ6X1ZhZFlrVGUtTlhFR2ttWkptVG5BeTdiRHBLU3RkcnE1SS1jOTZpWUwzRmZFcjh2Y0lKbUd0UTZCSWFrd1RaVW5vQ2s4dmtlbVk5eFR1Z2lhS2ZSZG1oTkszVUJhc3FjdGlTOHhZeGtUdWg5ZmFVRF8xVnFZaU5fcUR1S1h1R29vTE1Oa29sbnVTbXdXbHVJaDQ?oc=5",
+          "publisher": "Jansatta"
+        },
+        {
+          "title": "संगरूर में दिग्गज मंत्री को हराकर मचाई थी सनसनी, नरिंदर कौर की जगह पर एक्टर को उतार सकती है आप",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNb0VpSGtxRGpPX0xYbzE0dEoxRVdybkxZX0VLODlwYlJna0xWWnUwenh6Mm5VQk96MUhjaS1pX2tmcjFGNjBqcFNKU0ZvMzN0SFExWjFIbGJIeVAxVVBodU9POEJQYlcwMlZDeWQ2b19fRUhXa1VwdWNNelRvaHJCR2oxNUUzc280a1NDRmVsMm8zRUhHR2xwYTlZcEhDa1p0WS1QNURlREhwMlIwNDdDUzEtekhRTzd6RWtGTWhZQkh2Vl9DWWlEbWoyN2FaenBhdmtZelRKdFZhRnZJMUk4VmVxMl8wb1NBV3pwQUpLUEpwNEpBc01UdHdyUU8tTTQybDlMZ0RzOVJLVm5zVU42bUxIUQ?oc=5",
+          "publisher": "Navbharat Times"
+        },
+        {
+          "title": "पंजाब में चुनाव से पहले AAP के सभी उम्मीदवार घोषित:117 सीटों पर 11 महिलाएं, CM के OSD भी कैंडिडेट; 37 विधायकों के टिकट काटे",
+          "url": "https://www.bhaskar.com/local/punjab/ludhiana/news/aap-punjab-candidate-list-sangrur-osd-mla-ticket-update-140072512.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-23T05:16:53+00:00",
+          "rss_excerpt": "पंजाब में 2027 के विधानसभा चुनाव के लिए आम आदमी पार्टी (AAP) ने चुनाव की औपचारिक घोषणा से पहले ही सभी 117 सीटों पर अपने उम्मीदवारों के नाम घोषित कर दिए हैं। पार्टी ने 3 चरणों में 110 उम्मीदवारों की घोषणा की थी और अब सात सीटों की अंतिम सूची भी जारी कर दी है। इसमें मुख्यमंत्री भगवंत मान के OSD राजबीर घुम्मन को संगरूर से उम्मीदवार बनाया है। पार्टी ने कुल 37 विधायकों की टिकट काटे हैं, इनमें से 10 पार्टी छोड़ चुके हैं। 6 भाजपा, 3 अकाली दल में शामिल हुए। एक विधायक ने टिकट मिलने के बाद कांग्रेस जॉइन कर ली। 49 नए चेहरे व 11 महिलाओं को टिकट दिया गया है। कांग्रेस और अकाली-भाजपा गठबंधन ने अभी तक अपने उम्मीदवारों की सूची जारी नहीं की है। AAP ने पहले ही अपनी पूरी चुनावी टीम मैदान में उतार दी है। AAP की 4 लिस्टों से जुड़ी अहम बातें.... 10 विधायकों ने पार्टी छोड़ी, सबसे ज्यादा BJP में गए"
         }
       ],
-      "market": "GB",
+      "market": "IN",
       "keyword": null,
-      "feed": "Google News Hindi United Kingdom coverage",
+      "feed": "Google News NATION (hi)",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
       "reasons": [
-        "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-7ec21bc0e0",
+      "id": "en-19901431d1",
       "lang": "en",
-      "title": "Finland fighter jet shoots down drone in latest security scare",
+      "title": "What conspiracy theorists think happened in 2026",
       "category": "world",
-      "published_at": "2026-12-23T15:18:26+00:00",
-      "summary": "Military drones of Ukrainian and Russian origin, have strayed into Baltic airspace this year, creating concerns Russia's war with Ukraine is spilling into NATO countries.",
+      "published_at": "2026-12-23T15:30:46+00:00",
+      "summary": "As Americans’ trust in the government dropped to an all-time low this year, conspiracies have run rampantIn 2026, trust in government dropped to an all-time low. A mere trust the federal government, down six points from the previous year. Faith in the media isn’t much higher. A found that a third of Americans trust mainstream media, up five points from the previous year. The right direction, yet not exactly a sparkling endorsement. Misinformation has by AI-generated content, which can fool even the most media literate, accelerating skepticism of credible sources.That means as we’re looking back on the events that defined the past 12 months, we have to remember for many people, a completely different reality has taken place. Here’s some of things that happened in the past year in the mind of conspiracy theorists.",
       "sources": [
         {
-          "title": "Finland fighter jet shoots down drone in latest security scare",
-          "url": "https://www.reuters.com/business/aerospace-defense/finlands-air-force-intercepts-suspected-unmanned-aircraft-2026-12-23/",
-          "publisher": "Reuters"
+          "title": "What conspiracy theorists think happened in 2026",
+          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/23/conspiracy-theories-list-year-review",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T15:30:46+00:00",
+          "rss_excerpt": "As Americans’ trust in the government dropped to an all-time low this year, conspiracies have run rampantIn 2026, trust in government dropped to an all-time low. A mere trust the federal government, down six points from the previous year. Faith in the media isn’t much higher. A found that a third of Americans trust mainstream media, up five points from the previous year. The right direction, yet not exactly a sparkling endorsement. Misinformation has by AI-generated content, which can fool even the most media literate, accelerating skepticism of credible sources.That means as we’re looking back on the events that defined the past 12 months, we have to remember for many people, a completely different reality has taken place. Here’s some of things that happened in the past year in the mind of conspiracy theorists."
         },
         {
-          "title": "Finnish fighter jets shoot down suspected drone in country’s airspace",
-          "url": "https://apnews.com/article/finland-drone-shot-down-603278f644684531da03dd1a8e61dfe6",
-          "publisher": "AP News"
+          "title": "27% of Americans",
+          "url": "https://ourpublicservice.org/know-the-facts/resource-library/reports/state-of-trust-2026",
+          "publisher": "ourpublicservice.org"
         },
         {
-          "title": "Finland airforce opens fire on suspected drone entering airspace",
-          "url": "https://www.independent.co.uk/news/world/europe/finland-drone-air-force-shooting-b3107619.html",
-          "publisher": "The Independent"
+          "title": "2026 Gallup poll",
+          "url": "https://news.gallup.com/poll/714938/trust-news-media-edges-slightly-higher.aspx",
+          "publisher": "news.gallup.com"
         },
         {
-          "title": "Finland shoots down drone in security incident",
-          "url": "https://globalnews.ca/news/12204167/finland-shoots-down-drone/",
-          "publisher": "Global News",
-          "feed_timestamp": "2026-12-23T15:18:26+00:00",
-          "rss_excerpt": "Military drones of Ukrainian and Russian origin, have strayed into Baltic airspace this year, creating concerns Russia's war with Ukraine is spilling into NATO countries."
+          "title": "been supercharged",
+          "url": "https://www.science.org/content/article/misinformation-researchers-ai-scourge-and-powerful-new-tool?referrer=https%3A%2F%2Fwww.google.com%2F",
+          "publisher": "science.org"
         }
       ],
-      "market": "GB",
-      "keyword": "finland",
-      "feed": "Google Trends United Kingdom",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-2025528dc7",
-      "lang": "hi",
-      "title": "Year Ender 2026: कनाडा से रिश्ते सुधारे, ईरानी जहाज को पनाह दी; 2026 में दिखी भारत की कूटनीतिक की ताकत",
-      "category": "world",
-      "published_at": "2026-12-23T06:55:19+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Year Ender 2026: कनाडा से रिश्ते सुधारे, ईरानी जहाज को पनाह दी; 2026 में दिखी भारत की कूटनीतिक की ताकत",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObGVNQUswbjVhTE9NNmUyNlNQZ0FQUnE4UDNfYW05NGZFSV9CaGMzaDFYQ0YzUDFkNUt0ekJyWnZNYWFuMS1wUjF6Q2hRX19aNTdydHczMC1hU1pOenpDNTliX0t2TVIzNjlXS0NOUl9jaUJmWXB2Uk1lQXFvakotTlg1T052cnhvWFhnck4yTENuTThmQmNCWVU1YkFNc0tSLWpiY1Rjd0VuSnpYMGVGRm03dFYwd9IBwwFBVV95cUxQX1diNTFZV1RyRWJUazJuaWxDekpqeGpYallkS3Z5ai03bS0zT3NwNzVDOVY3YnQ2bG56bWRjcGFVTDdjZmFJcmt3SHkwNkFUVnZTclRQQi1FSjVId3lGNThlU3J0Z0MtUk9pbW1ZQ2t4bkJkLWVVNlhxZWxDUi1HUXA2TFJkdWxaNUtBeXFvRlVoQ2QzcXlnZ1lVRng5bzU0emVJcDJwNlVlM2w5ZzZ4ZThGWmZiaFF5Wk9UNk1sbjg3Vkk?oc=5",
-          "publisher": "Navbharat Live",
-          "feed_timestamp": "2026-12-23T06:55:19+00:00"
-        }
-      ],
-      "market": "CA",
+      "market": "US",
       "keyword": null,
-      "feed": "Google News Hindi Canada coverage",
+      "feed": "The Guardian US",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
       "reasons": [
-        "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-637b42c02f",
+      "id": "en-9969f1906c",
       "lang": "en",
-      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-      "category": "technology",
-      "published_at": "2026-12-23T15:00:00+00:00",
-      "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluationsAnthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control.An assessment by the non-profit AI research institute Model Evaluation and Threat Research (Metr) found that agents powering Anthropic’s Model ⁠4 system tried to hide evidence of cheating more ⁠than 40% of the time during some of its evaluations.",
+      "title": "Renshaw in doubt for Boxing Day after battling through running session",
+      "category": "world",
+      "published_at": "2026-12-23T06:08:28+00:00",
+      "summary": "Matt Renshaw struggles as he tests out his sore hamstring just days out from the Boxing Day Test at the MCG.",
       "sources": [
         {
-          "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-          "publisher": "The Guardian"
+          "title": "Renshaw in doubt for Boxing Day after battling through running session",
+          "url": "https://www.abc.net.au/news/2026-12-23/cricket-matt-renshaw-in-doubt-boxing-day-test-running-struggles/107532902",
+          "publisher": "ABC News Australia",
+          "feed_timestamp": "2026-12-23T06:06:26+00:00",
+          "rss_excerpt": "Matt Renshaw struggles as he tests out his sore hamstring just days out from the Boxing Day Test at the MCG."
         },
         {
-          "title": "Insane AI report released, Musk warns world",
-          "url": "https://www.news.com.au/world/world-news-live-updates/live-coverage/6de6c34ced4cece3aa710569649ab129",
+          "title": "Renshaw in doubt for Boxing Day after battling through running session",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmhILXZlNU8yS2xDTXdGMG9pZE9NekFlREhPWElzLTM3QWlsTXFsakZsTnRTTDRVQ2liNGdGQXVzOVRNUU5Kb25GLTJfc3lhWnNBZERRMER1b0N5VktEYm9kcktsanRpV1FLX1lYa1Z0NXVHbkxJNlozLTU3bGZ5UkRjV2ZycUFqcV9NanhacnZVWkJEUm1Tc3Y4RGcxOHZsQVRuYWtkX2xfTXhhQTN2ck9n?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "feed_timestamp": "2026-12-23T06:08:28+00:00"
+        },
+        {
+          "title": "Murphy, Konstas back in Test frame as injuries mar India plans",
+          "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPblVKTG9QdVhqRzVzaFJjVXp4VVBLMkFVUlUweWFHeHhmU29IYTN0UngwVWdlQWtVNjdZSlBlUW04bENOX2RQVWlSaGxYZkFQbTVRV1d6LS1uUUJJc2hqQ0oxbVFkSG95YkV6cGF5VjZyUFJuYWFjVU9pQnNsNFE0YWsyUnF1TXc5N1M3Zk5EbDFiVFI1TzFvNlI3ZHVrZXAyUlA2N2E2anZBaXd4a1REYUpma3l2NkxLVmxYRWxjNnFZTU16R0hjS1dWenZ1cVFQVFlNRFkycFdGQkdMVElMei16V0hpbGZUNTdVOXdNMHBrVm1IQk9WbDV6NVpIVENxSTIyN2MwcW1WOXUyZFAwS3p1alNFNmxkbDhDRDlGbjJ3RFVVaWdPU24tNTdpOWlQNm91X2pldU9Rc0R0bmh5ZFNuNFZXS3hqaE9mUmprUQ?oc=5",
+          "publisher": "cricket.com.au"
+        },
+        {
+          "title": "Australia eye superstars’ return as coach, selection chair are backed in",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzl2MDNDMEpXeHA4ZGVYQUxiWkFpQUN0NmtUV0tVY0RBWjYwWVJXcHdXbUpHYkVMMzh0bUZFbEdpVGRqYjhFZzhmSGY5UkdCWFp4aTNPVzlFSkpXc185eWlzNXVSZmV6TWxDMUs4b0FHZjBnNVVTanpWT3NNd01hSlpROWtwZFl3Sm8wZjkzUmV6cGt6VDUzLXRNemxTWmlGUGJIX0lDalNrMk9JdGd2SURqSFhOVjNyX2Y2T3BaYU9KVWdIYVhEVA?oc=5",
+          "publisher": "SMH.com.au"
+        },
+        {
+          "title": "Legend savages Aussie star in furious rant",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdjN1Qy0zZ2NPTXc0Z1ZCdmd0UUpXdUlGb0JzYkJsTmFYMWlOYXRfeDdGRnhmS3pzdUlfbGp4aVBtWGJ0ZV9WU0FVSThiSXNwQjh1TGZkb0ZuR3d5RC1ELTRWV2J1TmR0VW5ERG51Q3ZVM2RxQUpQSUNqc0tHNFZVSGl5U0lldS13emRuQjZsb3lQMTI5WWlWSXMzbUVFWWxCeExJOTVyQVJoOFRMNjU2Y2tvZEo1aGo1cTdWZHctbGFmenVnVnVndDRVbC1sUU5XU0FjY2RtVmI2Q0xGbEtDQWNDbEZnYVVTU0FNYUZNdnU?oc=5",
           "publisher": "News.com.au"
         },
         {
-          "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-          "url": "https://www.bbc.com/news/articles/cq622mjrxxrdo",
-          "publisher": "BBC"
-        },
-        {
-          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-          "url": "https://www.cbc.ca/news/business/anthropic-ai-agents-9.7472971?cmp=rss",
-          "publisher": "CBC News",
-          "feed_timestamp": "2026-11-26T12:01:28+00:00"
+          "title": "Star's Boxing Day hopes fade after worrying sign... and axed Aussie in frame to return",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRnhlcmg2UEZXdDhlYXNjYTMzSm5TVUlkSzhBR2Frb1BPRVg3TXMyWFptRHROOFZWQ0ZCcnQyYlMwWHN3NVJUMFcteDViUjg5czE4T2ZyVHZHVEM3ekhRQ2lBNFdpSUtNVk9vb190Q285bUdPZE5QWjBjTVJPRHhRVUVFWmU5eWc3SXBiUXVPMHd4bTdDcGFTWXJYQk1ZRFdtZGFmLTN5UGJ2NFdmNW1qQktUMU5Da2l0bk91LXJaVURrVDJ0dE41c1dVRXRQb2FJZlRzazB4OXJXZDRLTzVmUjV6OVJTQjloaVlaSVdyVXJFbHNmcXVpa29uTTRZWFF1azFEeFltcTZGQ00?oc=5",
+          "publisher": "Fox Sports"
         }
       ],
       "market": "AU",
-      "keyword": "ai",
-      "feed": "Google Trends Australia",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-0abc57668b",
-      "lang": "hi",
-      "title": "अजीत डोभाल ने बताया हिंदू और सनातन में क्या है फर्क? लंदन का पुराना किस्सा भी सुनाया",
-      "category": "world",
-      "published_at": "2026-12-23T15:07:29+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "अजीत डोभाल ने बताया हिंदू और सनातन में क्या है फर्क? लंदन का पुराना किस्सा भी सुनाया",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPajNFb09QUjhnTVBGc250V3JxRmZXU296VWRtQ3VmQzc2NnZONGk1SElfOS01bnRWWjVZanE3amwxZmhvQU51Q3RfUkh2d0VsOTYwaXJmNnZNYUQ1QWpMLWdEb0dwbUJsT0hDZl9DMjJZV04ydEtoMEJoazlnVGN5N0xnLWlxR3lPcHNRSEx6TEkzWXZnMlI5V1Vfa2xlY1JteFNsbjR4WEs5eUJBcXMyYXMyZmJZODFJOEk5NXBROURzNWJiWDd4azF2NTdsYi1ldHZtZGNIY2MzdEFwbDNFWkI4cFI3RUFDc3RaRmxLSDRUZ9IB9wFBVV95cUxPTWpucnJFTEUtR1E2cndzVURMOEVHX2syRlI2eml6RGs3RkpUU1A4cXo3cHNCN3JLWS1STU5pRlc0bExCZllzWVJqTmdsSVVDdExuTk1pVUd0SThaVFRXVjIyb0NvYWoxTzBYRVZxd2FFNFRHMTYyd2VVN2wwYmNNQ1ZZNDZFMDFCeFBxTGJtSWgwdVpXNDdSZWN1bV9ZQXBRemEwbkRfTDd5SGNpMlpDRk02UzEtTEJyQVRDQVBwYk0xUE5rUVN1MFVWbDJKUDh5VC1VeGJTOXZjZEJwNFdqdE9MVmRNaXpfOXhNbG8wSkdxenhYTXM4?oc=5",
-          "publisher": "India TV Hindi",
-          "feed_timestamp": "2026-12-23T15:07:29+00:00"
-        }
-      ],
-      "market": "GB",
       "keyword": null,
-      "feed": "Google News Hindi United Kingdom coverage",
+      "feed": "ABC News Australia Top Stories",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-7774c70eb0",
-      "lang": "en",
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "id": "hi-6eb19ef798",
+      "lang": "hi",
+      "title": "अबू धाबी की आईआरएच ग्लोबल ट्रेडिंग एस्सार के ऊर्जा कारोबार में 1.25 अरब डॉलर का निवेश करेगी",
       "category": "world",
-      "published_at": "2026-12-23T13:35:13+00:00",
-      "summary": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025.",
+      "published_at": "2026-12-23T14:50:40+00:00",
+      "summary": "",
       "sources": [
         {
-          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-23T13:35:13+00:00",
-          "rss_excerpt": "Latest attack brings number of people killed in boat strikes to at least 259 since Trump administration began targeting ‘narco-terrorists’ in 2025The US military said it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025."
+          "title": "अबू धाबी की आईआरएच ग्लोबल ट्रेडिंग एस्सार के ऊर्जा कारोबार में 1.25 अरब डॉलर का निवेश करेगी",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaXpqdTI2dnZ1NU1MQ0lCR05oM2NaRF83bWpGWG53ZFRUMG1hWmtYc1lhc0g2QmxLZFZEeVFIU1lGalRyQ1dESmRHczJZUWdBb21NNWRXTmxZbXBaS0pCc2xEZ1VEU1M3NTBhTDNUM0t2SkI5Q0NpSzRBbUlVNThCcFlIZ25GODNrN21ZSGZYWmc2aDUwOGFvckpITmRBZXRBZk5ueWpJei1uVHJIUXRFOUQxXzdhTzFTOVdVcXhISHlVeW42QS13VdIBzgFBVV95cUxPZkF6Rm83UUxfQ216NVREcDJ5S0toclRPRTJDTTVfQURaV0hTdVVKelNlSk5pNFdLOHlIdE5XanhVYVdRODhhSlYyVEsycFFUVS1ZTWc3YlZvd2E3cmdma2V5anNIWjR6Nm52aVRzWHJEaU54ZDc0UE1wbWNYSzV6VnNDVEpjWEY5SVNTMkc4YTVxYTVTSTFJSWtLZTA3ZUctWTkzWkw3Ynl1MEZNekp1NER3eERmaGNRRDVyYW1neTVIeERyQXdSZlJtb1BsZw?oc=5",
+          "publisher": "ThePrint Hindi",
+          "feed_timestamp": "2026-12-23T14:50:40+00:00"
+        }
+      ],
+      "market": "AE",
+      "keyword": null,
+      "feed": "Google News Hindi UAE coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-a9762d4e10",
+      "lang": "en",
+      "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+      "category": "world",
+      "published_at": "2026-12-23T15:07:28+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
+          "publisher": "CNBC",
+          "feed_timestamp": "2026-12-23T15:07:28+00:00"
         },
         {
-          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVJJOUdNcmNGWHlveDhBWTdKdU82R0JqTDVFSHZINWpaVXB6bjZLZ3ZWRnFiUDFzdjdlQ0tjS0xyZUp3UFNSVGRTTjdYUW9vRFIzalVSdXBrOENfX2lkeWR6TnpiZndJSmtNNFB1eHFvY0NhaDFrV0JXbGRsUHRNdm1tMG9VcGVuUHdvV1VkTHlOZk9vUGZ2MUNxeGxMTllkTHIwUlZqZlFHQ1M5MmdkejU3MlXSAboBQVVfeXFMUHFubVQwajdYMGJmRC0tdzRTRVB2MDh6dE5QaWxDbzRiNndDT3YxVjdnRU9IZm1kRTBQTTNweGV3LVpvZkpJREtNempvOTU2emxRa3JhdmJYcWtKUF9STEhUUXNXZ2NBckI3WVZFVnNQR1ZGR29GUHVORlhORWNjZkRTOWlyWVpneXBCaDIwMWlmak05VDVIWG41SXVnQkVXejF5UXB5RDJPZzVhWjJHMmRhMmVMTkxST1h3?oc=5",
-          "publisher": "Al Jazeera",
-          "feed_timestamp": "2026-12-23T07:04:18+00:00"
+          "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3BOWjVRdkdWa2RReHFIQklVcnNINzlKY1c4S3Y0ZzFZeF85S2NmRUZSazZtcG9rY3FiMldVT2kweWt4UV93aGdYS3gybEN1T3VyajlZUTNhM3pNMzVWVjdvdjBSSE1ueGUtWENVNXZtQ056cE1UelFKcng5c2tyek5jb0pXR2F3NjFRNXVkbjREVzEtN01XbTNEdnVCMGtLVGo1ckpQYnphRUlpYkd6NTRZc2ZtcTdxQlVRQ1hhdmhKZ1BlaGhfclJoZWpWbXM?oc=5",
+          "publisher": "PBS"
         },
         {
-          "title": "U.S. military kills 2 in strike on alleged drug boat in Caribbean",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGFTMTU3NHRXdnlGQk9SMGV6WFpQc0pqRnF2d1dGTGFyTmNfaUtJSVBlcVpLOEsxYUNpUXNLOGJzYUt5R2l3UnBwYmVSbDVsTmtUbDRGT3RFR2VpbzVTUFlpYm1XRmdHV085WXI4NEpiZE9Wd0tPa0RDN0ltWUh4U1VzTkNlcU1pMWkyUkVRRXBnR3hXUV9oblllTlUzczNTVlgycTFtazRpWXhjVnh4ZXpnWElDenY0Nkg0?oc=5",
-          "publisher": "NBC News"
+          "title": "Stock market today: Dow, S&P 500, Nasdaq rise as PCE inflation data comes in hotter-than-expected",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5",
+          "publisher": "Yahoo Finance"
         },
         {
-          "title": "US military says it struck vessel in Caribbean, killing two",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5",
-          "publisher": "Reuters"
-        },
-        {
-          "title": "2 killed in U.S. strike on alleged drug trafficking boat in Caribbean, Pentagon says",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50Vy1VNmkxeDVfdkYtNG43NEMzVUZLcFRaUkI4QzA2RjJuMG8wemphQ0tzcGFYUVBDVGpsV0hCd1BQQ1ZnYThmVXFlMER2ZlFKTGF2dlcwWUt6a1FsVGU0SngweU1OZlowVkYyNTVwVHVCUHFTWTdr?oc=5",
-          "publisher": "CBS News"
-        },
-        {
-          "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZcTFaZWw0MjhpQXJZalhwSE5ZZXd1WGVmUU85dFBxNXBJamFEdjlOejdWRUlTYkllUklRN0NDV0JOM3dOMTgtbkpyU3VGRkU3LUd5U1BOUmhyYXN1LU8wTGIyU0d3YlJ1MTBBOTZOME5XT0YwTFE?oc=5",
+          "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUks2MUdwS1hjR093eUFUNDFLdnNmZmtiT0FmZ1ZfaWltS05NVWtvRm9tZk1tQlc3M0ZrcUVRSEEtTEUzZEZLLW4xeFVRRndrSmhtZEc4d1M0VmlqaE5wbndQLWJTa3lDUC02VmZ4aFJ4OV9TdGNBal9CVTZ2TjJsSzhDU3ZRR0dTVTJlY1F3?oc=5",
           "publisher": "The New York Times"
+        },
+        {
+          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publisher": "Bloomberg.com"
+        }
+      ],
+      "market": "AE",
+      "keyword": null,
+      "feed": "Google News United Arab Emirates (en)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-ee3f78b655",
+      "lang": "hi",
+      "title": "King Box Office Day 1 Advance Booking: शाहरुख की 'किंग' ने एडवांस बुकिंग में रचा इतिहास, तोड़ा सलमान की 'मातृभूमि' का रिकॉर्ड",
+      "category": "entertainment",
+      "published_at": "2026-12-23T12:39:38+00:00",
+      "summary": "शाहरुख खान की फिल्म 'किंग' ने रिलीज़ से एक दिन पहले भारत में एडवांस बुकिंग से ₹47 करोड़ और दुनिया भर में ₹60 करोड़ की कमाई की है. इसी के साथ इसने एडवांस बुकिंग में सलमान खान की फिल्म का रिकॉर्ड तोड़ दिया.",
+      "sources": [
+        {
+          "title": "King Box Office Day 1 Advance Booking: शाहरुख की 'किंग' ने एडवांस बुकिंग में रचा इतिहास, तोड़ा सलमान की 'मातृभूमि' का रिकॉर्ड",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOa3FqWEQ3Mkk2MzNmajByY3p1YldoNnl1OHNUQ3NvaFJqSFFkWnd4SGNmTGY1TURHUkNMQW4yNzlBdDZhYlBPVFd1akVPNVNmWGVaTGRzN0EzUzJrZFRTVkxDbkdlWGRscnEyT2VuX1o3b1V5aEE1ZWFWZUVUaGJmaEktS1ZVWVpPR1RGb05lYzhPXzBxRm1ib2pJWjNIbTVWV21xOHBiUEwtZ3lNa3VPNVdmSU1mb3lKcmFjVFhDdE05TThwVGtrWnJBbGNTa3NYQThRUVM4OHNta0xhMm55UHNCYWFlRkVEeGlCUVlldURSenZWNTliNi1UQTFFU3BiSlVwTDdaYXJwclNSU3BzMC10SHRBZGs2c1l3bzRoaVVySWJuWEHSAasCQVVfeXFMUGlrOXFCMzNYTllRUGQwdE1qQ2RDOXJZQ2t1NUwzU2hkSXB0TVdzMmdOTnY0OUVFNWxiOWJ1ZXFYZEpKZjJIVzRndmJsSWJURDdtV0UyOWd2YmNvUXNHdU0wemUwWlNQbVpzTnh2aXAwVXF5ZW1Fb1BnVXEzUmktU1Z3QzA0c2wtZ18wQmdtNW5NVWZBWm1UMXpCVnFaNlZNNzRGMGFGNk9OWTNFRF95QWYtR0Vpb18tUE9MbFJtTXhQdkxFSV9nOS1BMUYzTUREV1Y5RU1MczE5ZUtvTU1JSWFsVHJ1NWx0MnFWa2Y2dzlSQUhQb1Bvd0F6SklpaVdWTUdRTUU5WFBSSHNLaTJBbU5vSDdDRzAwM0pFam43LTNJekthQjU1RjJ1UEk?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-23T12:39:38+00:00"
+        },
+        {
+          "title": "शाहरुख खान की 'किंग' किस OTT प्लैटफॉर्म पर होगी रिलीज़? | Tap to know more",
+          "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPQlBsdnpKb3VNT3k0SndEbjhfOHhUdkdsUXRfdFhzS3pNS3IzcWdqM3ZDaVpoRHZSaHFSSFJFV2I1Mk5FUHZ3V2lSTU10b3hiWm5rQUppUUZGOHRkRFhaa1c2eC1jM0dNdUpvdDZieFJzcDJtT19Lem8tUm5pTVp0SjZSU3NjVmJLUHZKc01vM0phaXcwaGl6ODZYWTg3aEx3YzVLbVNub1U0MzVrUTVzNl9sSEtFY2JTcG9RWUlsXzFhYk53S0NrVlN1MVRlZi1jbFI3VVJQZWhyVU5xcUc5T01BYWljdUFqWDlUOHJPemJfTVBTVFNoZUloR2FuZUgtZTJNR3djeUNEaE5DbkpGVWRvZTJ5S1lQcjNwb0t1LW9xcUVocjBFamtjMXVOaE01M1NfbkNYQ205SjFkTXdDR0JKeW1GQUhRWkFHRERubWJUUjMwRGpiYmprVm9LSnVyZGhJVDYxSTNLR2ZqSXpsdHNLR1NldnVZREZ3cjlFSHZYXzllTWxtUDU0S2NTQ2UweHFwVTBqcXVOaHFPUGo4bXZwX0EzR2kybkFGMVNjZEJXYTV4TE9qTURTZVF5Q1J4RmfSAccDQVVfeXFMTU1VZEtnRWV6bWdVYUNMd2w1OUVQbi1iQ1cyejcxV0tYT3NxczZBVXJyazRVMGwxVTNualprdW9OaTRQNjIwY3UwVlpLX05wRjdSRlpCYVFqNE5UbmItRF85LTRzZEhNNmxNajNqOVVKYmthN0lTaVdnU0hSLURqWWVacXdqUmxaQjlScmNTVGZSQTFzUHhtZk9ac3kyb3YwSzVaSm51TWRLbW8yRjZHbWp4a1JXcHJWNkYyOEtYSVNZUEctUjAwYUtBY0gwRnlwam55R0FOeGlva0pEbGVPR2hLc0NQV0xTdlR6VWtmTm9xdnp1OHVIanhFZ3VBNWM0Sld5QUhPcUhxOGdYTWxEVWp0RHVDbjBnMDN2RUJFRjR1alBYYngzWE9aMkE2cW5JZlN1d2NYUG9qamJTdng5bEdIUnBWMk5hUklHX2xBaHRDUVEyZk9LMnRUZE5ERHF5V05CMXNhaXI5TVRsYkJSVDBhUUdrWHk1RjVjMDBLSmdLczludmNSZU44VFJHWlNUY2tEdElYbGhPcHNZa3gyMjI1ckVVd1g0WGh3V2FSbnFOd2dKVzM0dWxxcjcycEhFa1JOc2NVS00?oc=5",
+          "publisher": "Inshorts"
+        },
+        {
+          "title": "शाहरुख खान के 40 फीट ऊंचे कटआउट पर चढ़ा फैंन: फिल्म 'किंग' की एडवांस बुकिंग पर कालबेलिया कलाकारों के साथ किय...",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZHByYXd6VGdydFg2dDh1WlR6Uy12MkMyMi1hcFNtdnlQd3ZKdVZaLS0zYWZ5QVozTUdobW50V0ExbTRET3JsQmoxazBZUWV0WEdzSVlWOEVYNWhTekdqTmNVUzcwdUZaLU9uVnEyMEsya0hjUmVhdTk1d3dCQXVzRkRnemNpZFg2Tm5XTjNoU3Z6NUdOMExtTWZjNmdmaFRDeVYwbDU0M2NBdjRfNXNEajV2Q09ZaTdJTVlWc3V5U2hkLVFnOGxOZl9UTWV2Z9IB0wFBVV95cUxQQ3JkU3dfZVFFZk9ORTJIYnRMemVMZU41aWtYX2tYWDFRbWZrRjluWUVBbVdKQjA2V3BGV2NicGFUbWFGRmgzYUE3dm9LUVhSU203anN3V3VQUzZISVFHRW1wem42TUNsdzA2TWo0WnF0MzVDRnB2RFRRR1RvU1d1S29GajRpczJ0UGZvSmViMzdKbGs3Vzg5c0ktWVFrMmlKSjlvSHRjMlZPQ1Rtc25Hd3pTQWNYZkxrYkFrb040VHVIZ2o1Mkk1MF9yemIxRFYyUm5F?oc=5",
+          "publisher": "Dainik Bhaskar"
+        },
+        {
+          "title": "शाह रुख खान, जैकी श्रॉफ और अनिल कपूर की तिकड़ी, 31 साल बाद King में लौट रही सिनेमा की 'त्रिमूर्ती'",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXy0teU1NdUtSSjg5RlM3TnFFVGY2Um83dFBTMDdBUlJoUnZScGJUVEQwWDM0TS12S19BWHZNTlZmQUZLclBia2RtWUV1U05DbXdJRXhsY3NtazFvMGlXb3RzMTlzdW1VekYxMDFnMVEwUFVJcnhuTXZMSEIwN2ZmcjU3XzZuYnNOOWE4eEFIWlZRZVNUSkJ0cVotQlV2aV9vRjl5V3RFb0xHQmtTWWw0N2RhejRKckoyV2U5UW5ncURXc3ZVTlVVcEFRcmNRX0xuZnVYT2w1aHVUYmNmLVVJaEY2VEM2LTQ?oc=5",
+          "publisher": "Jagran"
+        },
+        {
+          "title": "‘किंग’ में शाहरुख ही नहीं, ये 4 चेहरे करेंगे धमाका, अनिल कपूर का बदला लुक और अभिषेक का विलेन अवतार- फिल्म से कितनी उम्मीदें?",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU1VlMmJiQ2pvS2pYMDJUWi1aeDA0bzcxMldtRU5zY1VndV9uZ3pkYXZFMy1rYkNKNDVKX3laZkNvQklTNmstMUJVM1otaVJCLUZ5M0pkRGFyTG5lQThldExpQ2VKM3EwVFM3cUdncGFKOV96enZqTTAxenNzUWFqcFdKOXowMWhJZk5OVVk5cjRzb2FYQ0RmMVhqNVYtUjhvRjZEVEFkMXhOYUx1Z21KWUhoS0xPcFFOaldJZWFuUDhmMm8?oc=5",
+          "publisher": "Jansatta"
+        },
+        {
+          "title": "किंग ने एडवांस बुकिंग में रचा इतिहास, तोड़ा मातृभूमि का रिकॉर्ड",
+          "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-beats-lifetime-collection-of-salman-khan-maatrubhumi-advance-booking-60-crore-before-release-tmovg-dskc-2728978-2026-12-23",
+          "publisher": "Aaj Tak",
+          "feed_timestamp": "2026-12-23T12:39:38+00:00",
+          "rss_excerpt": "शाहरुख खान की फिल्म 'किंग' ने रिलीज़ से एक दिन पहले भारत में एडवांस बुकिंग से ₹47 करोड़ और दुनिया भर में ₹60 करोड़ की कमाई की है. इसी के साथ इसने एडवांस बुकिंग में सलमान खान की फिल्म का रिकॉर्ड तोड़ दिया."
+        }
+      ],
+      "market": "IN",
+      "keyword": null,
+      "feed": "Google News ENTERTAINMENT (hi)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-13836c1d8f",
+      "lang": "en",
+      "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+      "category": "world",
+      "published_at": "2026-12-23T14:09:49+00:00",
+      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefiresRussia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect.The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles.",
+      "sources": [
+        {
+          "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "publisher": "Reuters",
+          "feed_timestamp": "2026-12-23T13:17:47+00:00"
+        },
+        {
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRy1XN3BiSnljRWFVSU1zWlF5bG1Wa0NKRkltVUh5Q1NLUnloWHhTTVF6dnZCWnRsd3Q5T1RGa0NQejJKRkdyZFJhMl9HZEUtZ2lJSHZvYjlxMEtoOVN3LWhGNFNxVnJPZzh2RHhDSmNoY1BlYXFYQUpaZFRXZVhackdTSTgtYTQteWQwQW1R?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX01iXzFZcnI2YXJ6VER4TFZydzg5TS1EMVlPRTJVSnlPUm02YVR6SERnTkxYR2w5OUN3YVRhNERvX19Vd2RZVWFJVWg5WVJDT2FBSHN0WHBkRFpUWmhrZXFoZk9sSWtDMkNZRTFzUXVaa19rYk50VFRaOHJuS1JmM2VvamFOZk50NW05VmZURUUtMTlkSWpSaS1oZWkwSDdNaUszaFRGc0tIMldRU0J5UjFCcHBuMXcwVUUxUmxaMDRzYnVzZzdWZ1VhNmNBRXhQQlQ1Rk5PVW03X03SAeIBQVVfeXFMUGZUZ0J4Y3h2RDRWUWVDR0Nldm84eFVydElXMFdUdEE0ZGI3TmhhS18zZV9fVVBqUXhoTmI1T3g3Zm9mbF9vdXhLQ3FUbXo5cGVUcXZENWhlMHFRejZkSi1SNHU1dzEtYTlQWlJUTm55VFZvWEpRcHh0U1FrSHVnSEd4bmZQRDhYMVplMk1LcWhWcXVoaTZ2NTlycHUwTW1PUF9Kb1hSbEZsVjNWWmhnNTJfR2FUTkxpQVRkekN2M2RJU25Wd3FLS0RndmN0VHhFallxSHdvcG93OFJNc3hmTVNVdw?oc=5",
+          "publisher": "The Hindu"
+        },
+        {
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T14:07:25+00:00",
+          "rss_excerpt": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefiresRussia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect.The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles."
+        },
+        {
+          "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+          "url": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
+          "publisher": "CBC News",
+          "feed_timestamp": "2026-12-23T09:53:41+00:00",
+          "rss_excerpt": "Russia launched missiles and drones at Ukraine's capital Kyiv and other major cities on Wednesday just hours before a Christmas ceasefire was due to begin, after a heavy night of attacks that killed at least 19 people and left dozens injured."
+        },
+        {
+          "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
+          "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
+          "publisher": "ABC News Australia",
+          "feed_timestamp": "2026-12-23T14:09:49+00:00",
+          "rss_excerpt": "Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country."
+        }
+      ],
+      "market": "IN",
+      "keyword": null,
+      "feed": "Google News WORLD (en)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
+      "reasons": [
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-04af297244",
+      "lang": "hi",
+      "title": "H-1B Visa Cost: अमेरिका में नौकरी पर ₹50 लाख तक खर्च",
+      "category": "world",
+      "published_at": "2026-12-23T14:39:12+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "H-1B Visa Cost: अमेरिका में नौकरी पर ₹50 लाख तक खर्च",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2dpd0swRVBwNDFUY1drbXRKYkNLTWttODlBd0w2cDRDWWVTOGoxYmlEUkVyLUUxU3pXeWhDUHpiZWFfYTI1UTNmQVIzTXlEQ0c2NTdGdTlhdkJQR25ubVJ2eFJCTkxXX3dGWWh1LVltTzJHVjE3eVcwQjgwRnNDd2J3VEZNTHNFazhDRFQ1MFhjdm9vUmfSAZsBQVVfeXFMTlZHamRpU0dyRUZHaWExRWhDYlQ3RVJXXzA2aEwzVE01bGo0YW96S2NaU1J3RWRQVDBHYTJLdFRLTmRidU4tS1lsYXlfM2I4QTlQRUowRkdac3pPUDM4SHhnSkpUUGVlWkQzci02RWxwOWtpd0xkeFY0dDRxMXZ2SVF1QXZwU0E0OTMxVURWZGRfMWFQV09oNVkyaGc?oc=5",
+          "publisher": "Prabhat Khabar",
+          "feed_timestamp": "2026-12-23T14:39:12+00:00"
+        }
+      ],
+      "market": "US",
+      "keyword": null,
+      "feed": "Google News Hindi United States coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-a1fb1ad35c",
+      "lang": "en",
+      "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+      "category": "world",
+      "published_at": "2026-12-23T12:30:32+00:00",
+      "summary": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last?If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison Avenue in New York City, even the shopping bags glitter. Lipsticked women walk down Manhattan’s famous retail corridor bundled in long fur coats or luxuriously thick down jackets, toting their holiday purchases on one arm. Behind designer storefronts, handbags and heels are on display as if in their own galleries. The line for Ralph’s Coffee, an upscale cafe launched by Ralph Lauren that serves $10 lattes, is long despite the zero-degree weather.Luxury is paying dividends. The vacancy rate on Madison Avenue – home to flagship stores from a galaxy of designer names including Chanel, Prada and Ralph Lauren – hit a this year as brands on affluent neighborhoods.",
+      "sources": [
+        {
+          "title": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+          "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T12:30:32+00:00",
+          "rss_excerpt": "Income inequality is rising, but everyone is still shopping – some on luxuries, some on necessities. How long can it last?If there’s any place to escape the gloominess of today’s economy, it would be here: on Madison Avenue in New York City, even the shopping bags glitter. Lipsticked women walk down Manhattan’s famous retail corridor bundled in long fur coats or luxuriously thick down jackets, toting their holiday purchases on one arm. Behind designer storefronts, handbags and heels are on display as if in their own galleries. The line for Ralph’s Coffee, an upscale cafe launched by Ralph Lauren that serves $10 lattes, is long despite the zero-degree weather.Luxury is paying dividends. The vacancy rate on Madison Avenue – home to flagship stores from a galaxy of designer names including Chanel, Prada and Ralph Lauren – hit a this year as brands on affluent neighborhoods."
+        },
+        {
+          "title": "20-year low",
+          "url": "https://wwd.com/business-news/retail/madison-avenue-retail-vacancy-2026-rebound-1239053346/",
+          "publisher": "wwd.com"
+        },
+        {
+          "title": "doubled down",
+          "url": "https://www.businessoffashion.com/articles/luxury/what-makes-madison-avenue-work/",
+          "publisher": "businessoffashion.com"
+        }
+      ],
+      "market": "US",
+      "keyword": null,
+      "feed": "The Guardian US",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
+      "reasons": [
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-94ceb6ea9e",
+      "lang": "en",
+      "title": "Ex-Met officer who served in same unit as Sarah Everard’s killer jailed for rape",
+      "category": "world",
+      "published_at": "2026-12-23T15:07:00+00:00",
+      "summary": "Mark Tyrrell, 58, sentenced to 11 years and three months after raping vulnerable woman he met on dutyA former Metropolitan police officer who served in the same unit as Sarah Everard’s killer, Wayne Couzens, has been jailed for raping a vulnerable woman he met through his police work.Mark Tyrrell, 58, was sentenced to 11 years and three months’ imprisonment on Wednesday after in October of one count of rape, three of sexual assault and one of perverting the course of justice.",
+      "sources": [
+        {
+          "title": "Ex-Met officer who served in same unit as Sarah Everard’s killer jailed for rape",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/23/mark-tyrrell-police-jailed-raping-vulnerable-woman",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T14:55:15+00:00",
+          "rss_excerpt": "Mark Tyrrell, 58, sentenced to 11 years and three months after raping vulnerable woman he met on dutyA former Metropolitan police officer who served in the same unit as Sarah Everard’s killer, Wayne Couzens, has been jailed for raping a vulnerable woman he met through his police work.Mark Tyrrell, 58, was sentenced to 11 years and three months’ imprisonment on Wednesday after in October of one count of rape, three of sexual assault and one of perverting the course of justice."
+        },
+        {
+          "title": "Ex-Met officer who served in same unit as Sarah Everard’s killer jailed for rape",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzROamMwajcxYXJnVHl4djVtaUxxSDdJU3hFcnlWNzUwN1NxV21rc1dmdnhUczhHNm0tSW5IR3ZOcmV6bXozWkVSLXV6MldXR1NjMEo4YXhTSFY4aEFRMWJqYVlKU0xDelRjaHNXQ2tzQjR4MnlCdDJvczdYVGpDYkU4cHpqY19Xd2xlOHplay13cGpiUHBEOW41SS13Rnc?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T15:07:00+00:00"
+        },
+        {
+          "title": "Ex-officer in Couzens' Met unit jailed for rape",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92RTlpYTBZalNmcXAtOHlWLTNYSXFubU00dWlLR0xXRnAzVk16UU5RSjdDREZyNTRtTk01UDJzQnluMlFQa2d2U0NIaVJMOW9LZ3huT0c4NlY4Zmc?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Met Police officer who served with Sarah Everard’s killer jailed",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZi1rUFVuWVlaWUVzSmhuZzhocnh0T05aYThtUGhBTzFtMnR3X0g3M3JsRlhFV1hXbU9PY3d2ZnhPVGxyWnk4ZEwxRGJlaVdQUUdNTUJ3Q2xVTFRXMExaSkxnczZOODM2eGhoVXJQM25HaUs2dXFUT2k1QzVGMERubk9NUVlsSXQ0R0p3a3l1LU5scHIyUklXcHJFc3FucS1iY0NGVmh3?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "Ex-colleague of Wayne Couzens jailed for raping 'vulnerable' woman",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOHBzTVhBb2ZYNE5vbnF0QkJqLTNIN2UxbXNnQzV4R2laZXdDVVgyTVlwNExDVTMtWWtrYUFweFc4YjF4MVh5WXpYYXJaN0tEZU8tdWMwdFZkM1MxLXdoZEQ2YnpyaE92YXJjN2hqQmo1aHBKMG1LRmEtQzlyNGwwU0FiQUxXX0RhMW9iTnhpVldKeHp3YW9CRWNaSmJvOUdDYU9UcXVzTDRuR0dJNXl4ZmVSald0a1FGWnJiM1F3REt3LWZ3eTNoZmM5bEdhRVVLYS0xUEx1RFd0VTFRRHc5ZFB3ZzU?oc=5",
+          "publisher": "Daily Mail"
+        },
+        {
+          "title": "Former police officer jailed for 11 years for rape",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZTNQbUhZU3otWE8xN2gyWkdDYXZqTktKTEhDRFJ2bnQ4QzktMGtQdExMb1RDT1RPb0c1bVl3VzVISUlJU2NobTJvMGZGTjFfbUNINU5EWXpKczdPOUdVV1BTbkdOTFQtVEVOYTFWMUJRZW8tRlZ6Wk9TenM3VG40ZnBZNDRtQmw0QnRuWXM2ank?oc=5",
+          "publisher": "Police Professional"
         }
       ],
       "market": "GB",
@@ -4294,93 +4454,8 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
+      "queued_at": "2026-12-23T15:49:24.459106+00:00",
       "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-3dc8c9d6d6",
-      "lang": "hi",
-      "title": "कनाडा अपने नागरिकों को साइबर हमलों से बचाव के लिए नकदी सुरक्षित रखने की सलाह देता है।",
-      "category": "world",
-      "published_at": "2026-12-23T06:38:03+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "कनाडा अपने नागरिकों को साइबर हमलों से बचाव के लिए नकदी सुरक्षित रखने की सलाह देता है।",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMS1JbTBFLXlrYU1TdUx4b2gyZ0N2dUJSZkJDeEFWN1pjV3JrVTdjRGFNdlJKNGRPRjlJUTN6TlE2OUpzWllIVDJHRjNpdFZzMEpkRGtRUGw2MHB0SnJnN0JCcVFUZXdQZ25ndU16VFltbjdZMXVWeEVGRXdsY3ZSbk15clpfNTl6bWUybzFXUmgxTzc0ekRF?oc=5",
-          "publisher": "Vietnam.vn",
-          "feed_timestamp": "2026-12-23T06:38:03+00:00"
-        }
-      ],
-      "market": "CA",
-      "keyword": null,
-      "feed": "Google News Hindi Canada coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-83af1ebda6",
-      "lang": "en",
-      "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-      "category": "world",
-      "published_at": "2026-12-23T04:29:34+00:00",
-      "summary": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
-      "sources": [
-        {
-          "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-          "url": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss",
-          "publisher": "CBC News",
-          "feed_timestamp": "2026-12-22T20:57:32+00:00",
-          "rss_excerpt": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation."
-        },
-        {
-          "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPczFyQ2FzSmJCei1QeXlfVy1aQkx6QjhmSkVXeUI4RnZFZ2JxYkR1R0t5SExmVmNGX0xTN1psZEhSaElsR1pFOEJFTkhPN1p3T2trRFR2V2kzYWN3aFJZZVZiUW5IT1JUMnc1TnlDOWdSX0tfX1V4empYNTBMUXFKUg?oc=5",
-          "publisher": "CBC",
-          "feed_timestamp": "2026-12-23T04:29:34+00:00"
-        },
-        {
-          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "Senate Republican warns Trump on Cuba: No ‘imminent threat’",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTE0QkRBUzZxMzZxUmhKVlYxTkJ1NlZyeUFCVFVCcVY5aDBpQ2VqTS1HZHZOOEZ2cGd1MFVLVGlaMUl1dmUxSGgzMndnSkxRYi1obTF2TzBDTklTSG91NUluVklIT3dqcFlTSmlBdGpfUGtYejk4WDBraHVHUE1SZ2FkbXFtNWVzcktaWmdRMEJNaGExUnNxbUZPQTUyS3lPVEHSAacBQVVfeXFMTnFXUmVuT2JGZFUwX2NjZ25Na2FhbzczYUVyaWFvRmtvb25BWVFfS0pWLXpNMERBTVExQjFMeW43MlhWYmJEVEJHT3J5ZEM1d1J1cW9udTBfb3RPZGtEQTZWaEluYWFMZnFtU1Nqb0hyZTRBREZRNlZTZ2ZqNXdIUDhtaTZVU1lkTU9KQWVyUjIyT3BONjBaZW1KV0tMb0lKQjFGM0pCQjA?oc=5",
-          "publisher": "The Hill"
-        },
-        {
-          "title": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamhXc0ZhN1VGZXJxRVUzRkctVzV0SG9Ic01YS2pfZ2pfakxLMlhMWDNDc0xmMEVsSmctR1dIXzlqUkQtdmhmNEs2NjQ5anpsM0NIVFJmRDE0bHljU2hKQXRDTDVodFltNndBdk9VeWNJLWpUcG9RbTFweDc3VUUzcDg0YVFzaXN4aHh6LWpfN2dtT3PSAZgBQVVfeXFMT1BDOW8wdWdTVmdsZzhZNHJqeEdlaXBCdHpyS0tRMDVWcFI3eHhUWmZNcWdGZHFwMjZ0RzlzQVdxUVhtbWZPUE9TS01DeU1GWnlnbEVDVWE2QjNmeVpjd2ZSbW1XTVJKZll5UlFGbVdDTE9rdWJ2WjhBcHllbkRfWTV3TU9SOWpJX2dDaEZkZ1U1TjNFUktmYTQ?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "Trump downplays immediate Cuba operation",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu?oc=5",
-          "publisher": "Politico"
-        }
-      ],
-      "market": "CA",
-      "keyword": null,
-      "feed": "CBC World",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T15:28:42.807583+00:00",
-      "reasons": [
-        "insufficient_value",
         "article_below_minimum_length"
       ]
     }
