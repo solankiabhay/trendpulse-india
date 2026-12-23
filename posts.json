@@ -3887,13 +3887,14 @@
           "publisher": "Digit Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-19T21:27:47.092564+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T18:55:27.210895+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOck9wdXpQaTJxWjg5VnhSTVBPV3V3Y1BHRUpRNXF6MWh5blNDd0JKSDlwZTFKNmgxRkQ4ZEtMRHloYXdmdjlodFhXZlZXWi0zY1RuSnNlVmQ3QTdMdHhOTVVsMWZCRkhXc1MwMlZjWWVUMWVXcVpEWi0yeE51LVlGc2dQYkstLU5STFdiMFEzcDlPUVJJT19pdnZLQ0oyTzBPZXU5YUVUamVLTDJpTFhCU0EyNjg5RVRmUExFdkt4RnJSVTFBaURjS0V1ZEc5aWJKMGRR?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "Jagran",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-23T19:08:04.124338+00:00",
       "image_path": "assets/news-images/7a6257bf8c30324d9216.svg"
     },
     {
@@ -4025,7 +4026,7 @@
           "publisher": "Prabhat Khabar"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-19T21:27:47.092564+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T18:55:27.210895+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeFBWd3ZzUWMtZUpQSjgzaDg3dlVYTW0zSTBDTm8wWjdHbU1Qc3Y3SmNNSV9pNXI1X1BKU3c4bnM2cGF0RDFBMmQxYnhPQTdnd19MYU1wMUNWRnlXTVRteXk3NGM3b0NtS3M0WDItcWRzSW0wUzROQ2QtYlZicGF5b0RZVTVmY0p6dHV1XzVzWEFNY1dwUFRhR3VuRS1kLWNmYXoySktVUUZiTWRlQWd0WGFVenMyNHpoOTN6QTcxZVVWVThLcDlnelk3bXh6N0ZwNWR1SVV4UTfSAd4BQVVfeXFMTS14ZV9JdU94RDdBaHo5UFRqY2F3c1poaGlvck5ia185QVVxX0ZjaEt0VE14dTBIeGdZcDFjRWtlVFdSUElrRlhpSEN1VkdoUk5sOERXaHFwWmlIanJkeXRXN0N4RUhXTnIyd2w0UW9adUl2cUNqZ0U2aWZqeUUyMEVGM2pMblgxLUJDT3lfUXdKMjlkSzhWVTltVXpnUmdUN1lVTUJBYWRyQ0NJSlZvU1MtRjZEUDIyVkNjamI3VGtZM3N1dEQ4SWtQYzBxQ2dxdVg4VG5QekthSXdpUkt3?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
@@ -49565,17 +49566,15 @@
           "publisher": "Goal.com"
         }
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-23T17:27:01.798940+00:00",
+      "image_lookup_version": 1,
       "image_source": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
-      "image_credit": "BBC",
-      "image_path": "assets/news-images/70d02c23030e0beae27a.jpg"
+      "image_credit": "BBC"
     },
     {
       "id": "en-a6a1b363b8",
@@ -50624,7 +50623,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-cut-spending-10-year-plan-tough-decisions",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T18:06:05.054544+00:00",
+      "image_lookup_attempted_at": "2026-12-23T19:08:04.124338+00:00",
       "image_lookup_version": 2
     },
     {
@@ -51617,9 +51616,9 @@
       "translation_reviewed": false,
       "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-19T21:27:47.092564+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T18:55:27.210895+00:00",
       "summary_refresh_version": 21,
-      "image_lookup_attempted_at": "2026-12-19T21:34:03.152723+00:00",
+      "image_lookup_attempted_at": "2026-12-23T19:08:04.124338+00:00",
       "image_path": "assets/news-images/bfb11790e31eb409f8ce.svg"
     },
     {
@@ -63962,6 +63961,88 @@
       "image_lookup_attempted_at": "2026-12-23T18:41:44.844311+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/793fd7056a060a864900.jpg"
+    },
+    {
+      "id": "en-755ed8c281",
+      "lang": "en",
+      "slug": "olympiakos-vs-aek-athens-greek-super-league-stats-head-to-he-755ed8c281",
+      "url": "en/posts/olympiakos-vs-aek-athens-greek-super-league-stats-head-to-he-755ed8c281.html",
+      "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head",
+      "summary": "BBC: Follow live text commentary, score updates and match stats from Olympiakos vs AEK Athens in the Greek Super League\n\nOneFootball: Olympiakos Piraeus host AEK Athens FC at the Georgios Karaiskakis…",
+      "source_summary": "BBC: Follow live text commentary, score updates and match stats from Olympiakos vs AEK Athens in the Greek Super League\n\nOneFootball: Olympiakos Piraeus host AEK Athens FC at the Georgios Karaiskakis Stadium on Wednesday, 23 December, in the Greek Super League. Kick-off is at 18:00 (UK time). Just two points separate the teams in the league table. Olympiakos have won four consecutive league matches, while AEK…\n\ncwibc.co.id: Armando Gonzalez is competing for another starting opportunity as Olympiacos prepare to face AEK Athens in their final match of 2026. Coach Imanol Alguacil must choose between the Mexican forward and Ukrainian striker Roman Yaremchuk, with the derby carrying significant implications for the Greek league…\n\nGainblers: The head-to-head record points to extreme parity. The recent history is full of draws and narrow results, with Olympiakos slightly ahead but AEK beaten only once in the last five. The H2H is also low-scoring, with fewer than two goals per game on average, a…",
+      "article_body": "OneFootball: “Olympiakos Piraeus host AEK Athens FC at the Georgios Karaiskakis Stadium on Wednesday, 23 December, in the Greek Super League.”\n\nOneFootball (additional detail): “Just two points separate the teams in the league table.”\n\nOneFootball (additional detail): “Olympiakos have won four consecutive league matches, while AEK are unbeaten in their last three meetings with their Piraeus rivals.”\n\ncwibc.co.id: “Armando Gonzalez is competing for another starting opportunity as Olympiacos prepare to face AEK Athens in their final match of 2026.”\n\ncwibc.co.id (additional detail): “Coach Imanol Alguacil must choose between the Mexican forward and Ukrainian striker Roman Yaremchuk, with the derby carrying significant implications for the Greek league standings.”\n\ncwibc.co.id (additional detail): “According to Roundtable, Olympiacos could use a victory to reduce the gap to the league leaders while increasing their advantage over AEK Athens.The encounter also represents an important opportunity for…”\n\nGainblers: “The recent history is full of draws and narrow results, with Olympiakos slightly ahead but AEK beaten only once in the last five.”\n\nGainblers (additional detail): “The H2H is also low-scoring, with fewer than two goals per game on average, a clear sign of tight matches.”\n\nGainblers (additional detail): “The recent form of Olympiakos is excellent: eight wins in the last ten games and plenty of solidity.”",
+      "article_length_chars": 2425,
+      "category": "trending",
+      "published_at": "2026-12-23T18:00:00+00:00",
+      "generated_at": "2026-12-23T18:55:27.210895+00:00",
+      "kind": "digest",
+      "keyword": "olympiacos vs aek",
+      "score": 99.49,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "BBC"
+        ],
+        "DE": [
+          "OneFootball"
+        ],
+        "IN": [
+          "Sportskeeda"
+        ]
+      },
+      "trending_in": [
+        "IN",
+        "CA"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "CA",
+          "feed": "Google Trends Canada"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c9e858gne77gt",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Olympiakos Piraeus vs AEK Athens FC - Prediction, where to watch, kick-off time and line-ups 23-12-2026",
+          "url": "https://onefootball.com/en/betting/predictions/olympiakos-piraeus-vs-aek-athens-fc-23-12-2026",
+          "publisher": "OneFootball"
+        },
+        {
+          "title": "Olympiacos vs AEK Athens Prediction and Betting Tips | December 23rd 2026",
+          "url": "https://www.sportskeeda.com/football/olympiacos-vs-aek-athens-prediction-betting-tips-december-23rd-2026",
+          "publisher": "Sportskeeda"
+        },
+        {
+          "title": "Gonzalez Challenges Yaremchuk for Olympiacos Starting Role",
+          "url": "https://cwibc.co.id/en/gonzalez-olympiacos-starting-role",
+          "publisher": "cwibc.co.id"
+        },
+        {
+          "title": "Pronóstico Olympiakos vs AEK: hándicap asiático y cuota 1.98",
+          "url": "https://gainblers.com/us/picks/football/greece/superleague/prediction-olympiakos-aek-23-12-2026/",
+          "publisher": "Gainblers"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-23T19:08:04.124338+00:00"
     }
   ]
 }
