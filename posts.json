@@ -1750,11 +1750,12 @@
           "publisher": "ABP News"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-22T13:07:47.258801+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T17:16:53.103794+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-23T17:27:01.798940+00:00",
       "image_path": "assets/news-images/3906cc29b9cbb05ea0d2.svg"
     },
     {
@@ -1767,7 +1768,7 @@
       "source_summary": "Hindustan: कमजोर दिल वालों के लिए नहीं है कानूनी पेशा, छात्रों से बोले CJI सूर्यकांत – न्याय के लिए लड़ना जरूरी\n\nAajTak: 'कुछ बाहरी ताकतों ने खड़ी की थीं बाधाएं...', NALSAR विवाद के बाद NLSIU पहुंचे CJI सूर्यकांत\n\nABP News: दुर्भाग्यपूर्ण, कुछ बाहरी ताकतों की वजह से..., CJI सूर्यकांत का बड़ा बयान\n\nDainik Bhaskar: CJI बोले – असहमति के साथ सम्मान जरूरी: फैसला देने से पहले सुनें: NLSIU समारोह में शामिल, 3 महीने पहले यहां…\n\nदेशबन्धु MP, देशबन्धु, मध्य प्रदेश, भारत लाइव updates: एनएलएसआईयू के दीक्षांत समारोह में सीएम शिवुकमार बोले – लोकतंत्र की हो रही परीक्षा, भारी दबाव में हैं संस्थाएं",
       "category": "india",
       "published_at": "2026-10-17T09:29:54+00:00",
-      "generated_at": "2026-12-22T13:07:47.258801+00:00",
+      "generated_at": "2026-12-23T17:16:53.103794+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 79.2,
@@ -1798,7 +1799,7 @@
           "publisher": "देशबन्धु MP, देशबन्धु, मध्य प्रदेश, भारत लाइव updates"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-22T13:07:47.258801+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T17:16:53.103794+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -49561,14 +49562,17 @@
           "publisher": "Goal.com"
         }
       ],
-      "image_url": "",
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-16T16:05:05.187507+00:00"
+      "image_lookup_attempted_at": "2026-12-23T17:27:01.798940+00:00",
+      "image_source": "https://www.bbc.com/sport/football/live/cre3dqlegepwt",
+      "image_credit": "BBC",
+      "image_path": "assets/news-images/70d02c23030e0beae27a.jpg"
     },
     {
       "id": "en-a6a1b363b8",
@@ -49898,7 +49902,7 @@
           "publisher": "GOV.UK"
         }
       ],
-      "image_url": "https://i.guim.co.uk/img/media/11e26f981b747287151a112e37784d3295102f23/795_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=50f1e53e9f850930663e7126291bc09d",
+      "image_url": "https://i.guim.co.uk/img/media/859857527ed9c8616215d314831c4d3ac9b7e1a4/401_0_4269_3415/master/4269.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5386191f2c776170a3bb522bc91ed1fd",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
@@ -49906,7 +49910,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T16:05:05.187507+00:00",
+      "image_lookup_attempted_at": "2026-12-23T17:27:01.798940+00:00",
       "image_lookup_version": 2
     },
     {
@@ -49983,10 +49987,11 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-22T13:07:47.258801+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T17:16:53.103794+00:00",
       "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-23T17:27:01.798940+00:00",
       "image_path": "assets/news-images/c2a0168aca09332c9412.svg"
     },
     {
