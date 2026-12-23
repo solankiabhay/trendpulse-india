@@ -1,0 +1,57 @@
+name: Global Intelligence Enquiry Validation
+
+on:
+  push:
+    branches: [feature/global-intelligence-platform]
+    paths:
+      - "worker/google-apps-script/**"
+      - "assets/global-intelligence.js"
+      - "assets/global-intelligence.css"
+      - "engine.py"
+      - "config.json"
+      - "tests/test_global_intelligence.py"
+      - ".github/workflows/intelligence-worker.yml"
+  pull_request:
+    paths:
+      - "worker/google-apps-script/**"
+      - "assets/global-intelligence.js"
+      - "assets/global-intelligence.css"
+      - "engine.py"
+      - "config.json"
+      - "tests/test_global_intelligence.py"
+      - ".github/workflows/intelligence-worker.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Apps Script mailer source
+        run: grep -q "MailApp.sendEmail" worker/google-apps-script/Code.gs
+      - name: Validate direct Apps Script endpoint configuration
+        run: |
+          python - <<'PY'
+          import json
+          with open("config.json", encoding="utf-8") as handle:
+              config = json.load(handle)
+          endpoint = config.get("lead_api_url", "")
+          assert endpoint.startswith("https://script.google.com/macros/s/")
+          assert endpoint.endswith("/exec")
+          PY
+      - name: Validate site configuration JSON
+        run: python -m json.tool config.json > /dev/null
+      - name: Compile site generator
+        run: python -m py_compile engine.py
+      - name: Check enquiry form JavaScript syntax
+        run: node --check assets/global-intelligence.js
+      - name: Run focused Global Intelligence regression tests
+        run: python -m unittest discover -s tests -p "test_global_intelligence.py" -v

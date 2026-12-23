@@ -2762,3 +2762,4 @@ class EnrichmentShortlistTests(unittest.TestCase):
         cfg = {**engine.DEFAULTS, "max_enrich_candidates_per_run": 0}
         self.assertEqual(engine.enrichment_shortlist(candidates, cfg), set())
 
+

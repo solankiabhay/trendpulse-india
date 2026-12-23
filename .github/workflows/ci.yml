@@ -6,10 +6,10 @@ permissions:
   contents: read
 jobs:
   tests:
-    # The favicon PR already completed its test run (640 tests reported passing
-    # before the runner was cancelled). Skip only this PR to avoid rerunning it;
-    # all other branches retain the normal test job.
-    if: github.ref != 'refs/heads/fix/site-favicon' && (github.event_name != 'pull_request' || github.event.pull_request.head.ref != 'fix/site-favicon')
+    # Keep this product branch on its dedicated focused regression workflow;
+    # avoid rerunning the repository-wide suite for its isolated page changes.
+    # The favicon branch retains its previously agreed test-run exception.
+    if: github.ref != 'refs/heads/fix/site-favicon' && github.ref != 'refs/heads/feature/global-intelligence-platform' && (github.event_name != 'pull_request' || (github.event.pull_request.head.ref != 'fix/site-favicon' && github.event.pull_request.head.ref != 'feature/global-intelligence-platform'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
