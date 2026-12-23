@@ -321,3 +321,25 @@
 @media (prefers-reduced-motion: reduce) {
   .gi-reference-visual .gi-globe { animation:none; }
 }
+
+
+/* Three.js premium Earth globe */
+.gi-reference-visual .gi-three-globe {
+  width: min(35vw, 440px);
+  aspect-ratio: 1;
+  border: 0;
+  background: radial-gradient(circle at 42% 38%, rgba(34,105,173,.16), rgba(2,12,31,.08) 60%, transparent 72%);
+  box-shadow: none;
+  overflow: visible;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.gi-three-globe:active { cursor: grabbing; }
+.gi-three-globe::before, .gi-three-globe::after { display: none; }
+.gi-three-globe-stage { position:absolute; inset:0; z-index:1; border-radius:50%; overflow:visible; }
+.gi-three-globe-stage canvas { display:block; width:100%; height:100%; outline:none; }
+.gi-three-globe .gi-globe-shine { z-index:2; pointer-events:none; border-radius:50%; background:radial-gradient(ellipse at 31% 23%,rgba(137,207,255,.20),transparent 44%); }
+.gi-globe-fallback { position:absolute; inset:8%; z-index:0; border-radius:50%; background:radial-gradient(circle at 35% 30%,#397eb0,#09294c 60%,#020a19 82%); box-shadow:inset -24px -20px 45px #020817,0 0 48px rgba(20,129,255,.45); }
+@media (max-width: 760px) {
+  .gi-reference-visual .gi-three-globe { width:min(72vw,330px); }
+}
