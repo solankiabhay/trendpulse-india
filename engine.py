@@ -4097,7 +4097,7 @@ def global_intelligence_page(cfg) -> str:
     desc = ("Premium global market intelligence, competitor analysis and strategic research "
             "for business leaders evaluating Dubai, the United States, India and worldwide opportunities.")
     body = f"""
-<div class="global-intelligence gi-reference-layout" data-contact-email="{esc(cfg['contact_email'])}">
+<div class="global-intelligence gi-reference-layout" data-contact-email="{esc(cfg['contact_email'])}" data-lead-endpoint="{esc(cfg.get('lead_api_url', ''))}">
   <section class="gi-hero gi-reference-hero">
     <div class="gi-hero-copy">
       <p class="gi-pill"><span>♛</span> Global Intelligence Lab</p>
@@ -4120,7 +4120,8 @@ def global_intelligence_page(cfg) -> str:
       <div class="gi-map-label gi-label-india"><span>🇮🇳</span><b>India</b><small>Growth Opportunities</small></div>
       <div class="gi-platform"><span></span><span></span><span></span></div>
     </div>
-    <form class="gi-request-form gi-hero-form" id="gi-request-form">
+    <form class="gi-request-form gi-hero-form" id="gi-request-form" novalidate>
+      <div class="gi-form-trap" aria-hidden="true"><label for="gi-website">Leave this field empty</label><input id="gi-website" name="website" tabindex="-1" autocomplete="off"></div>
       <div class="gi-form-title"><b>▥</b><h2>Request a Research</h2></div>
       <p>Tell us your business requirement and get a customized research proposal.</p>
       <label for="gi-name">Full Name *</label><input id="gi-name" name="name" autocomplete="name" required placeholder="Your full name">
@@ -4130,7 +4131,7 @@ def global_intelligence_page(cfg) -> str:
       <label for="gi-brief">Your Requirement Details...</label><textarea id="gi-brief" name="brief" rows="3" required placeholder="Describe your business decision and research needs"></textarea>
       <label class="gi-market-label" for="gi-region">Target Market</label><select id="gi-region" name="region" required><option value="">Select target market</option><option>Dubai / UAE</option><option>United States</option><option>India</option><option>Dubai vs USA vs India</option><option>Multi-country / Global</option><option>Other</option></select>
       <button class="gi-button gi-button-primary gi-submit" type="submit">Submit Your Inquiry <span>→</span></button>
-      <p class="gi-form-note">♙ Your information is confidential. This opens a pre-filled email draft; it is not stored on this website.</p>
+      <p class="gi-form-note">♙ Your enquiry is handled securely. Do not include confidential or sensitive information in this form.</p>
       <p class="gi-form-status" id="gi-form-status" role="status" aria-live="polite"></p>
     </form>
   </section>
