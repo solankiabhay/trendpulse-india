@@ -38,7 +38,7 @@ jobs:
       - name: Validate Apps Script mailer source
         run: grep -q "MailApp.sendEmail" worker/google-apps-script/Code.gs
       - name: Ensure Resend is not used
-        run: "! grep -R -n -E 'RESEND_API_KEY|api\.resend\.com' worker"
+        run: '! grep -R -n -E "RESEND_API_KEY|api[.]resend[.]com" worker'
       - name: Validate Worker configuration
         run: grep -q 'main = "src/index.js"' worker/wrangler.toml
       - name: Validate site configuration JSON
