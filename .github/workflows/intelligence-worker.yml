@@ -1,0 +1,45 @@
+name: Intelligence Enquiry Worker Validation
+
+on:
+  push:
+    branches: [feature/global-intelligence-platform]
+    paths:
+      - "worker/**"
+      - "assets/global-intelligence.js"
+      - "assets/global-intelligence.css"
+      - "engine.py"
+      - "config.json"
+      - ".github/workflows/intelligence-worker.yml"
+  pull_request:
+    paths:
+      - "worker/**"
+      - "assets/global-intelligence.js"
+      - "assets/global-intelligence.css"
+      - "engine.py"
+      - "config.json"
+      - ".github/workflows/intelligence-worker.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Worker JavaScript syntax
+        run: node --check --input-type=module < worker/src/index.js
+      - name: Validate lead database schema file
+        run: test -s worker/schema.sql && grep -q "CREATE TABLE IF NOT EXISTS leads" worker/schema.sql
+      - name: Validate site configuration JSON
+        run: python -m json.tool config.json > /dev/null
+      - name: Compile site generator
+        run: python -m py_compile engine.py
+      - name: Check enquiry form script syntax
+        run: node --check assets/global-intelligence.js
