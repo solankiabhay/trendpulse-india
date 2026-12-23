@@ -5,7 +5,6 @@
   const ctx = canvas.getContext("2d", { alpha: true });
   if (!ctx) return;
   const globe = canvas.closest(".gi-globe");
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const points = {
     americas: [[70,-168],[62,-145],[58,-130],[52,-125],[48,-124],[42,-123],[36,-121],[32,-117],[27,-112],[23,-108],[20,-103],[18,-97],[15,-92],[10,-84],[8,-78],[9,-75],[13,-77],[18,-76],[22,-80],[26,-80],[29,-82],[31,-81],[34,-77],[38,-74],[42,-70],[46,-64],[50,-58],[54,-60],[58,-67],[62,-72],[66,-78],[70,-90],[72,-110],[70,-130],[70,-168]],
     southAmerica: [[12,-81],[8,-78],[4,-77],[-2,-80],[-7,-78],[-12,-77],[-18,-70],[-23,-70],[-29,-71],[-36,-73],[-43,-73],[-51,-74],[-55,-68],[-53,-63],[-48,-66],[-42,-64],[-35,-58],[-28,-52],[-22,-48],[-16,-40],[-9,-35],[-4,-38],[2,-50],[6,-60],[9,-70],[12,-81]],
@@ -59,13 +58,14 @@
     const rim=ctx.createRadialGradient(cx,cy,r*.86,cx,cy,r*1.04);
     rim.addColorStop(0,"rgba(93,184,242,0)");rim.addColorStop(.82,"rgba(88,181,244,.10)");rim.addColorStop(1,"rgba(132,210,255,.75)");
     ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.strokeStyle=rim;ctx.lineWidth=Math.max(2,w*.012);ctx.stroke();
-    if(!reduceMotion.matches){const dt=last?Math.min(40,time-last):16;angle=(angle+dt*.006)%360;last=time;raf=requestAnimationFrame(draw);}
+    const dt=last?Math.min(50,time-last):16;angle=(angle+dt*.022)%360;last=time;raf=requestAnimationFrame(draw);
   };
-  const start=()=>{if(!raf&&!reduceMotion.matches){last=0;raf=requestAnimationFrame(draw);}else if(!raf)draw(0);};
+  const start=()=>{if(!raf){last=0;raf=requestAnimationFrame(draw);}};
   const stop=()=>{if(raf){cancelAnimationFrame(raf);raf=0;}};
-  const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)start();else stop();},{threshold:.05});
-  observer.observe(globe);
-  reduceMotion.addEventListener?.("change",()=>{stop();start();});
-  window.addEventListener("resize",()=>{resize();if(!raf)draw(0);},{passive:true});
+  if ("IntersectionObserver" in window) {
+    const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)start();else stop();},{threshold:.05});
+    observer.observe(globe);
+  }
+  window.addEventListener("resize",()=>{resize();if(!raf)start();},{passive:true});
   start();
 })();
