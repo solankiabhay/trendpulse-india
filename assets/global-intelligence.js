@@ -12,6 +12,7 @@
     status.dataset.state = state || "info";
   };
   const originalLabel = button ? button.textContent.trim() : "";
+  let submitting = false;
   const setBusy = (busy) => {
     if (!button) return;
     button.disabled = busy;
@@ -21,7 +22,7 @@
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (!form.reportValidity()) return;
+    if (submitting || !form.reportValidity()) return;
     const values = new FormData(form);
     if (String(values.get("website") || "").trim()) return;
     if (!endpoint) {
@@ -42,6 +43,7 @@
       website: ""
     };
 
+    submitting = true;
     setBusy(true);
     setStatus("Sending your enquiry…", "info");
 
@@ -73,6 +75,7 @@
       window.clearTimeout(timeout);
       frame.remove();
       postForm.remove();
+      submitting = false;
       setBusy(false);
       if (ok) {
         form.reset();
