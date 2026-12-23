@@ -35,7 +35,7 @@ function doPost(e) {
         "Website page: " + clean(item.page_url, 1000),
         "Referrer: " + clean(item.referrer, 1000),
         "Language: " + clean(item.language, 12)
-      ].join("\\n");
+      ].join("\n");
 
       MailApp.sendEmail({
         to: recipient,
