@@ -2762,3 +2762,38 @@ class EnrichmentShortlistTests(unittest.TestCase):
         cfg = {**engine.DEFAULTS, "max_enrich_candidates_per_run": 0}
         self.assertEqual(engine.enrichment_shortlist(candidates, cfg), set())
 
+
+
+class GlobalIntelligenceBuildTests(unittest.TestCase):
+    def test_build_site_copies_global_intelligence_pages_and_reports(self):
+        root = Path(tempfile.mkdtemp())
+        dest = root / "dist"
+        for name in ("index.html", "sitemap.xml", "news-sitemap.xml", "robots.txt"):
+            (root / name).write_text("fixture", encoding="utf-8")
+        for directory in ("en", "hi", "assets", "intelligence/reports"):
+            (root / directory).mkdir(parents=True, exist_ok=True)
+        (root / "en/index.html").write_text("english", encoding="utf-8")
+        (root / "hi/index.html").write_text("hindi", encoding="utf-8")
+        (root / "assets/global-intelligence.css").write_text("css", encoding="utf-8")
+        (root / "intelligence/index.html").write_text("lab", encoding="utf-8")
+        (root / "intelligence/reports/dubai-usa-india.html").write_text("report", encoding="utf-8")
+
+        engine.build_site(root, dest)
+
+        self.assertEqual((dest / "intelligence/index.html").read_text(encoding="utf-8"), "lab")
+        self.assertEqual(
+            (dest / "intelligence/reports/dubai-usa-india.html").read_text(encoding="utf-8"),
+            "report",
+        )
+        self.assertTrue((dest / "assets/global-intelligence.css").is_file())
+
+    def test_global_intelligence_page_has_email_form_and_search_metadata(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        rendered = engine.global_intelligence_page(cfg)
+        self.assertIn('id="gi-request-form"', rendered)
+        self.assertIn('data-lead-endpoint="', rendered)
+        self.assertIn('name="email"', rendered)
+        self.assertIn('name="brief"', rendered)
+        self.assertIn('rel="canonical"', rendered)
+        self.assertIn('application/ld+json', rendered)
+        self.assertIn("Do not include confidential or sensitive information", rendered)
