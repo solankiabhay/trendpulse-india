@@ -444,7 +444,7 @@
           "publisher": "Dainik Bhaskar"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-21T12:01:03.935195+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T02:05:15.976100+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -3090,7 +3090,7 @@
           "publisher": "Pasquale Pillitteri"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-19T17:21:40.222657+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T02:05:15.976100+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFZpODNPNlJELXdWaVE0NG1WZXpwYWRNU3JvSVIyRWhwLTBVcDBRamhsblVYVXFuM2ZFR2QyMHBiSzNkRXpNejZHY29GUWswU1Zjd25NTnpndlZUMEYwY2FYRmc1R29lMFhILU1ZSWI1a0xJUjFMdVRhdmVQRWlpMS1pN0o1azJTUXZ5U2trOFlyb3VFUy11WTk0U21kNnQwZ20zQXdMb2xLNUVRcnRxcEJRMzItTHh1RllldEo4SlZlTV92TU5ibF9LbzJTa18wVFgtVWFn?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
@@ -3533,7 +3533,7 @@
           "publisher": "ABP News"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-19T17:21:40.222657+00:00",
+      "summary_refresh_attempted_at": "2026-12-23T02:05:15.976100+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yeWlndjcwRHZxM2w1VFpiQmJacHdMdjhROTY2dldZRGtrNzJEMTJFb2ZhZml2Y1hSQmxVRVBqRjBGMmtONldFQlQ3ZXJSdERjNG1WZjZIWXJQVmNKQUxEZ0R0R3BpdU5MNEkzcDlhSQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
@@ -47534,7 +47534,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/uk-news/2026/dec/15/tube-drivers-strike-called-off-last-minute-talks-tfl-london-uk",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T02:17:15.977537+00:00",
+      "image_lookup_attempted_at": "2026-12-23T02:17:23.972823+00:00",
       "image_lookup_version": 2
     },
     {
@@ -62552,6 +62552,296 @@
       "machine_translated": false,
       "translation_reviewed": false,
       "image_path": "assets/news-images/df77915168157a9ff1ae.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "en-6080aa9747",
+      "lang": "en",
+      "slug": "clint-eastwood-tough-guy-titan-of-hollywood-dies-at-96-6080aa9747",
+      "url": "en/posts/clint-eastwood-tough-guy-titan-of-hollywood-dies-at-96-6080aa9747.html",
+      "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+      "summary": "The Hollywood Reporter: As a performer, Eastwood’s eminently powerful style was couched in his own soft-spoken approach. Like his most popular characters, the ruggedly handsome star let his work do…",
+      "source_summary": "The Hollywood Reporter: As a performer, Eastwood’s eminently powerful style was couched in his own soft-spoken approach. Like his most popular characters, the ruggedly handsome star let his work do his talking. He was widely mimicked — and revered — for his signature line as San Francisco cop…\n\nVariety: Clint Eastwood, the legendary actor and director whose iconic performances in films of the 1960s and 1970s such as “Dirty Harry” were matched by his work behind the camera such as the Oscar-winning “Unforgiven” and “Million Dollar Baby,” has died. He was 96. A family…",
+      "article_body": "The Hollywood Reporter: “As a performer, Eastwood’s eminently powerful style was couched in his own soft-spoken approach.”\n\nThe Hollywood Reporter (additional detail): “Like his most popular characters, the ruggedly handsome star let his work do his talking.”\n\nThe Hollywood Reporter (additional detail): “He was widely mimicked — and revered — for his signature line as San Francisco cop “Dirty Harry” Callahan from the 1983 film Sudden Impact : “Go ahead, make my…”\n\nVariety: “Clint Eastwood, the legendary actor and director whose iconic performances in films of the 1960s and 1970s such as “Dirty Harry” were matched by his work behind the camera such…”\n\nVariety (additional detail): “A family spokesperson confirmed his death to The New York Times.”\n\nVariety (additional detail): “Clint Eastwood, 'Dirty Harry' star and 'Unforgiven' director and one of Hollywood's top actors and directors for more than seven decades, has died.”",
+      "article_length_chars": 1502,
+      "category": "entertainment",
+      "published_at": "2026-12-23T01:50:00+00:00",
+      "generated_at": "2026-12-23T02:05:15.976100+00:00",
+      "kind": "digest",
+      "keyword": "clint eastwood",
+      "score": 99.86,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "US": [
+          "The New York Times",
+          "The Hollywood Reporter",
+          "Variety"
+        ],
+        "IN": [
+          "The Indian Express"
+        ],
+        "GB": [
+          "The Telegraph"
+        ]
+      },
+      "trending_in": [
+        "IN",
+        "US",
+        "GB",
+        "CA"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "GB",
+          "feed": "Google Trends United Kingdom"
+        },
+        {
+          "country": "CA",
+          "feed": "Google Trends Canada"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+          "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/",
+          "publisher": "The Hollywood Reporter"
+        },
+        {
+          "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
+          "url": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+          "publisher": "Variety"
+        },
+        {
+          "title": "Clint Eastwood, Hollywood’s iconic tough guy and Oscar-winning director, dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWGRRdFF3YTlmN2d0NFB0WHI2alNjVHBHaW5CT0RwWDZxTUp0UTd2SkdNeS1La01YQXZ1YU1mTENsbDBlNUp4LVZjZU9MYzdvSFdvZlIzbFFiV0RwQl8yeHBqZWdQdGticGVkVkkzZm1DUWJndC1VOTRuR3hObGI1a1Q4U2t6aUJ5VFBVVm5uLWVUMUZCQWFIUVFqRE5CaHd0OEFzU0xlNGp6R1VXTlVLUm1Pbl9xMkhjd3pVWjQ0ZWRfMnR6b0NZbWhB0gHQAUFVX3lxTFBXV2xzZFk4NTRMTnk5TEtzWW1DQ2w0RjVGU1ZsVjRRbEV3NFN5U2VBS3F2VURDTzRXT0ZQSWpBbVhGbl82Q2hfTTh3OEljSVFGdmNOZ1hSVVpSZGhCc1R1cHhTR3hlRllGOW1kenBEdG14N0RKM19hNjduQXNhRGFDQ01DMGR1cnZfT3FFeXRQU0lfZGpkdWZ4azRBUVpCS0ZEcU1lNDFkQzBQbW5CbzFqUW5SZmNXZUN5Y0d4NDVMdFh2T1pEM3FBamJfQVFNb3I?oc=5",
+          "publisher": "The Indian Express",
+          "feed_timestamp": "2026-12-23T01:44:21+00:00"
+        },
+        {
+          "title": "Clint Eastwood, Hollywood’s iconic tough guy and Oscar-winning director, dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUxObnBYdUV6V0t0QTgtZGZBV010OUVuUlRwODVzb1VpVHUtWUV6N01VbFZCRDU1Ym5wUmRTNzV1OXJhYWR4WkdtUWRYVEFvdm9ZTHBrOUNGa2d6M2pEU2p2NDN5YUFIbldVTWQ3dzgtZUtLOW00djh2ZUFUZVJJRTBZSmVwamJ5cndMYzE0VE1IVUtGM1BoSl92MVZQSXBxOU9kVUlqTV90dnhULWpwRnhVbTU3SDdoYzJQdWFOM29VSzVIUmdxejF5bVdaaE11LUMwbtIB2wFBVV95cUxObThMZ05hc2dJSjI3Xy1VMkFpQWN1emdmSDV1VmZlb2w3ZHdSYkh3N0ZiNEFNRmdHWXNudWEtU0k3Wmxpc3hoRTBjS00wMXBScHB6V2FhQTcxS3BuVkdkd3RrVmVybE1SMEgwU3pXa0VaVk9VckVZNGZ2UFZHaDJpY2MtbjB4RkxrT3loZHY2RUE1V0dDMXIyUHZnSklOcTZMcHp1N05fSHBUU25zZXlfdzloZldVZGlPc2xTQWJ6T2xqNm82NFJ0d1RVb01IYUtDbUFGcDF3SWZjNTA?oc=5",
+          "publisher": "The Indian Express",
+          "feed_timestamp": "2026-12-23T01:44:21+00:00"
+        },
+        {
+          "title": "Clint Eastwood, Oscar-winning Hollywood icon, dies aged 96",
+          "url": "https://www.telegraph.co.uk/us/news/2026/12/23/clint-eastwood-dies-tributes-reaction-hollywood/",
+          "publisher": "The Telegraph"
+        }
+      ],
+      "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Clint-Eastwood-Obit-Template-Headshot-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-23T02:17:23.972823+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/e8ad5e5131f64bd5f1a9.jpg"
+    },
+    {
+      "id": "hi-11d58a75a9",
+      "lang": "hi",
+      "slug": "11d58a75a9",
+      "url": "hi/posts/11d58a75a9.html",
+      "title": "संसद के शीत सत्र का तीसरा दिन, हंगामे के आसार:लोकसभा में सप्लीमेंट्री डिमांड्स का बिल पास, आदिवासी मुद्दे पर सरकार चर्चा को तैयार",
+      "summary": "संसद के शीत सत्र का बुधवार को तीसरा है। विपक्ष के सदस्य दोनों सदनों में हंगामा मचा सकते हैं। उधर, आदिवासी मुद्दे पर चर्चा के लिए सरकार और विपक्ष में सहमति बन गई है। लोकसभा में सोमवार को और राज्यसभा…",
+      "source_summary": "संसद के शीत सत्र का बुधवार को तीसरा है। विपक्ष के सदस्य दोनों सदनों में हंगामा मचा सकते हैं। उधर, आदिवासी मुद्दे पर चर्चा के लिए सरकार और विपक्ष में सहमति बन गई है। लोकसभा में सोमवार को और राज्यसभा में मंगलवार को चर्चा होगी। संसद सत्र के दूसरे दिन मंगलवार को राज्यसभा में कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे और सभापति सीपी राधाकृष्णन के बीच नोक-झोंक हुई। खड़गे ने राधाकृष्णन से कहा कि आप कई बार RSS के कार्यकर्ता जैसा बर्ताव करते हैं। इस पर केंद्रीय मंत्री जेपी नड्डा ने कहा कि खड़गे जी का ऐसा कहना गलत है। आपके इस व्यवहार के कारण ही कांग्रेस खत्म हो रही है। राहुल गांधी और मल्लिकार्जुन खड़गे ने आदिवासियों के जल, जंगल और जमीन के अधिकारों का मुद्दा उठाया। कांग्रेस सांसदों ने लोकसभा में बैनर दिखाकर नारेबाजी की। लोकसभा में सप्लीमेंट्री डिमांड्स की पहली खेप वाइस वोट (ध्वनिमत) से पारित हो गई। वहीं राज्यसभा में 'राष्ट्रीय राजधानी क्षेत्र दिल्ली कानून (विशेष प्रावधान) दूसरा (संशोधन) विधेयक, 2026' पारित हो गया। शीतकालीन सत्र 21 से 30 दिसंबर तक चलेगा, जिसमें कुल 7 बैठकें होंगी। ट्रेड डील से भारतीय प्रोफेशनल्स के लिए रोजगार के मौके पैदा होंगे वाणिज्य मंत्री पीयूष गोयल ने लोकसभा में कहा कि भारत-कनाडा व्यापार समझौता भारतीय पेशेवरों और छात्रों के लिए बड़े अवसर प्रदान करेगा। इन व्यापार सौदों की सफलता इस बात पर निर्भर करेगी कि वह जमीन पर कितने रोजगार के मौके पैदा करता है। यूरिया,पोटाश, सल्फर विदेश से आयात करना पड़ता है वित्त मंत्री निर्मला सीतारमण ने कहा कि भारत खाद बनाने के लिए आयातित कच्चे माल पर काफी निर्भर है। देश कनाडा, रूस और बेलारूस से पोटाश, फॉस्फेट, सल्फर और यूरिया आयात करता है। हम कनाडा, रूस और बेलारूस जैसे देशों से पोटाश आयात करते हैं। हमें सल्फर भी आयात करना पड़ता है। इस साल सल्फर की कीमत 600% तक बढ़ गई। इसलिए हमें सल्फर पर सब्सिडी बढ़ानी पड़ी। मौजूदा रबी सीजन के लिए यह कदम उठाना जरूरी था। संसद के सबसे छोटे 7 शीतकालीन सत्र संसद सत्र का दूसरा दिन, उपराष्ट्रपति से खड़गे बोले- आपका बर्ताव RSS कार्यकर्ता जैसा संसद के शीतकालीन सत्र का मंगलवार को दूसरा दिन है। राज्यसभा में कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे ने अनुसूचित जाति के मुद्दे पर चर्चा की बात कही। उन्होंने सभापति सीपी राधाकृष्णन से कहा कि आप कई बार RSS के कार्यकर्ता जैसा बर्ताव करते हैं। इस पर केंद्रीय मंत्री जेपी नड्डा ने कहा कि खड़गे जी का ऐसा कहना गलत है। आपके इस व्यवहार के कारण ही कांग्रेस खत्म हो रही है। नड्डा ने खड़गे का बयान सदन की कार्यवाही से हटाने की मांग की। पूरी खबर पढ़ें ... संसद सत्र का पहला दिन, नड्डा बोले-विपक्ष चुपचाप सुने संसद के शीतकालीन सत्र के पहले दिन सोमवार को विपक्ष ने लोकसभा और राज्यसभा में ",
+      "article_body": "",
+      "article_length_chars": 2719,
+      "category": "india",
+      "published_at": "2026-12-23T00:30:00+00:00",
+      "generated_at": "2026-12-23T02:05:15.976100+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 62.12,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "संसद के शीत सत्र का तीसरा दिन, हंगामे के आसार:लोकसभा में सप्लीमेंट्री डिमांड्स का बिल पास, आदिवासी मुद्दे पर सरकार चर्चा को तैयार",
+          "url": "https://www.bhaskar.com/g/national/news/loksabha-supplementary-grants-bill-passed-tribal-issue-discussion-140068270.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-23T00:30:00+00:00"
+        }
+      ],
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/22/dbgifmagic_1797956457516.gif",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.bhaskar.com/g/national/news/loksabha-supplementary-grants-bill-passed-tribal-issue-discussion-140068270.html",
+      "image_credit": "Dainik Bhaskar",
+      "image_lookup_attempted_at": "2026-12-23T02:17:23.972823+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/02f2a3ad8fa7428cb42b.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "hi-b163cdffdd",
+      "lang": "hi",
+      "slug": "16c-50-mp-23-10c-b163cdffdd",
+      "url": "hi/posts/16c-50-mp-23-10c-b163cdffdd.html",
+      "title": "चमोली-यमुनोत्री में झरने जमे, नीती घाटी में तापमान -16°C:यूपी के 50 शहरों में घना कोहरा, MP के 23 शहरों में पारा 10°C से नीचे",
+      "summary": "उत्तराखंड में मंगलवार को सभी जिलों में धूप खिली, लेकिन पहाड़ों में ठंड का असर बरकरार है। चमोली की नीती घाटी में तापमान -16°C तक पहुंच गया है। यहां नदी, नाले और झरने जमने लगे हैं। मौसम विभाग के…",
+      "source_summary": "उत्तराखंड में मंगलवार को सभी जिलों में धूप खिली, लेकिन पहाड़ों में ठंड का असर बरकरार है। चमोली की नीती घाटी में तापमान -16°C तक पहुंच गया है। यहां नदी, नाले और झरने जमने लगे हैं। मौसम विभाग के मुताबिक, 23 दिसंबर को मौसम शुष्क रहेगा। कश्मीर घाटी में इस समय भारी बर्फबारी का दौर चल रहा है। गुलमर्ग, पहलगाम, सोनमर्ग, तंगमर्ग और श्रीनगर के कई इलाकों में बर्फ की सफेद चादर बिछी हुई है। घाटी के ज्यादातर हिस्सों में पारा शून्य से नीचे दर्ज किया गया है। यूपी में भी कड़ाके की ठंड पड़ रही है। पारा 5°C के आसपास बना हुआ है। मंगलवार सुबह लखनऊ, कानपुर, उन्नाव, वाराणसी, अयोध्या, प्रयागराज, लखीमपुर, रामपुर, संभल, मुरादाबाद और बरेली समेत 50 से ज्यादा शहरों में घना कोहरा छाया रहा। मध्य प्रदेश के उत्तरी हिस्से में घना कोहरा छा रहा है, जबकि बाकी हिस्सों में कड़ाके की ठंड पड़ रही है। बीती रात 23 शहरों में न्यूनतम तापमान 10 डिग्री से नीचे रहा। शहडोल के कल्याणपुर और दमोह सबसे ठंडे रहे। भोपाल में 8वीं तक के स्कूल सुबह 9 बजे से लग रहे हैं। पहाड़ी इलाकों में बर्फबारी की 5 तस्वीरें --- 24 और 25 दिसंबर के मौसम का अनुमान 24 दिसंबर- 25 दिसंबर- देशभर में सर्दी का हाल मैप से समझिए दिल्ली में हवा बेहद खराब, AQI 331, न्यूनतम तापमान 9°C दिल्ली में मंगलवार को भी हवा ‘बेहद खराब’ श्रेणी में दर्ज की गई और औसत AQI 331 रहा। केंद्रीय प्रदूषण नियंत्रण बोर्ड (CPCB) के आंकड़ों के मुताबिक, शहर के 56 निगरानी केंद्रों में से 6 में स्थिति ‘गंभीर’, 35 में ‘बेहद खराब’, 13 में ‘खराब’ और 2 में ‘मध्यम’ रही। मौसम विभाग के मुताबिक, सोमवार को न्यूनतम तापमान 9°C दर्ज किया गया, जो पिछले दिन के मुकाबले 0.2°C ज्यादा है। दिन में मध्यम कोहरा छाए रहने का अनुमान है। अधिकतम तापमान 23°C तक पहुंच सकता है। देशभर में प्रदूषण की स्थिति दिखाता मैप नोट: CPCB के मुताबिक, 0-50 AQI अच्छा, 51-100 संतोषजनक, 101-200 मध्यम, 201-300 खराब, 301-400 बहुत खराब और 401-500 गंभीर श्रेणी में आता है। देशभर से मौसम की तस्वीरें... देशभर का तापमान, एक टेबल में",
+      "article_body": "",
+      "article_length_chars": 1796,
+      "category": "india",
+      "published_at": "2026-12-22T23:35:00+00:00",
+      "generated_at": "2026-12-23T02:05:15.976100+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 61.61,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "चमोली-यमुनोत्री में झरने जमे, नीती घाटी में तापमान -16°C:यूपी के 50 शहरों में घना कोहरा, MP के 23 शहरों में पारा 10°C से नीचे",
+          "url": "https://www.bhaskar.com/g/national/news/up-mp-weather-update-cold-wave-chamoli-niti-valley-temperature-140068320.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-22T23:35:00+00:00"
+        }
+      ],
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/23/comp_15_1797964979585.gif",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.bhaskar.com/g/national/news/up-mp-weather-update-cold-wave-chamoli-niti-valley-temperature-140068320.html",
+      "image_credit": "Dainik Bhaskar",
+      "image_lookup_attempted_at": "2026-12-23T02:17:23.972823+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/409878f149d333358ad0.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "hi-2f30bb6920",
+      "lang": "hi",
+      "slug": "cm-2f30bb6920",
+      "url": "hi/posts/cm-2f30bb6920.html",
+      "title": "राहुल गांधी आज बंगाल की चिनाकुरी खदान जाएंगे:पीड़ित परिवारों से मिलेंगे, CM शुभेंदु बोले- स्वागत है, लेकिन अंदर जाने की अनुमति नहीं",
+      "summary": "राहुल गांधी बुधवार को पश्चिम बंगाल की चिनाकुरी खदान जाएंगे। वे हादसे में मारे गए लोगों के परिवारों से मिलेंगे और हालात का जायजा लेंगे। हालांकि पश्चिम बंगाल के मुख्यमंत्री सुवेंदु अधिकारी ने कहा है कि…",
+      "source_summary": "राहुल गांधी बुधवार को पश्चिम बंगाल की चिनाकुरी खदान जाएंगे। वे हादसे में मारे गए लोगों के परिवारों से मिलेंगे और हालात का जायजा लेंगे। हालांकि पश्चिम बंगाल के मुख्यमंत्री सुवेंदु अधिकारी ने कहा है कि राहुल आसनसोल आ सकते हैं, लेकिन उन्हें खदान परिसर में जाने की अनुमति नहीं दी जाएगी। राहुल के मुताबिक वे सुबह करीब 10.15 बजे अंडाल एयरपोर्ट पहुंचेंगे। इसके बाद पश्चिम बर्धमान जिले के हादसे वाली जगह जाएंगे। पूर्व प्रदेश अध्यक्ष अधीर रंजन चौधरी ने कहा कि अगर उन्हें रोका गया तो पार्टी प्रदर्शन करेगी। राहुल के आरोप- ये सिर्फ हादसा नहीं, एक मॉडल का नतीजा है मुख्यमंत्री बोले- खदान में जाने की अनुमति नहीं मुख्यमंत्री सुवेंदु अधिकारी ने मंगलवार को कहा कि राहुल गांधी को प्रतिबंधित खदान क्षेत्र में जाने की अनुमति नहीं दी जाएगी। उन्होंने पत्रकारों से कहा, “राहुल जी का स्वागत है। वह आसनसोल में जिलाधिकारी, पुलिस कमिश्नर और ECL अधिकारियों से मिल सकते हैं। वह पीड़ितों के परिवारों से भी बात कर सकते हैं। हम इसकी जरूरी व्यवस्था करेंगे। इसमें कोई समस्या नहीं है।” मुख्यमंत्री ने कहा कि उन्हें खुद भी खदान में जाने की अनुमति नहीं है। उन्होंने बताया कि रेस्क्यू और मलबा हटाने का काम चल रहा है। उन्होंने कहा, “आपको भी खदान स्थल में जाने की अनुमति नहीं है। मुझे भी अनुमति नहीं है। आर्मी और NDRF के जवान खदान में बिना अनुमति किसी को जाने देने की स्थिति में नहीं हैं।” अधिकारी ने कहा कि खदान में किसी को जाने देने का फैसला ऑपरेशन की निगरानी कर रहे तकनीकी विशेषज्ञ करेंगे। इनमें IIT धनबाद के विशेषज्ञ और टीमों की मदद कर रहे ऑस्ट्रेलियाई विशेषज्ञ शामिल हैं। उन्होंने कहा, “अगर वे प्रमाणित करते हैं कि कोई व्यक्ति खदान में जा सकता है और सुरक्षित बाहर आ सकता है, तो मुझे कोई आपत्ति नहीं है। यह तय करना मेरी जिम्मेदारी नहीं है। सिर्फ तस्वीरें खींचने के लिए लोगों को प्रतिबंधित क्षेत्र में भेजने का कोई मतलब नहीं है।” 26 दिसंबर तक लागू रहेंगे प्रतिबंध मुख्यमंत्री ने कहा कि हादसे वाली जगह पर भारतीय नागरिक सुरक्षा संहिता की धारा 163 के तहत प्रतिबंध जारी रहेंगे। ये प्रतिबंध 26 दिसंबर तक लागू रहेंगे। उन्होंने कहा कि रेस्क्यू ऑपरेशन की प्रगति के आधार पर प्रतिबंधों की अवधि बढ़ाई जा सकती है। अधिकारी के मुताबिक, कोल इंडिया, ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) और आर्मी के रेस्क्यू ऑपरेशन पूरा होने की औपचारिक घोषणा के बाद ही प्रतिबंध हटाए जाएंगे। कांग्रेस बोली- राहुल को रोकना गलत होगा पूर्व सांसद अधीर रंजन चौधरी ने कहा कि हादसा बड़ा है। इसलिए राहुल गांधी को घटनास्थल पर जाने का पूरा अधिकार है। उन्होंने प्रशासन से राहुल गांधी को रोकने की कोशिश नहीं करने की अपील की। चौधरी ने कहा, “सिर्फ इसलिए कि मुख्यमंत्री वहां नहीं जा सकते,",
+      "article_body": "",
+      "article_length_chars": 3346,
+      "category": "india",
+      "published_at": "2026-12-22T23:30:00+00:00",
+      "generated_at": "2026-12-23T02:05:15.976100+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 61.56,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "राहुल गांधी आज बंगाल की चिनाकुरी खदान जाएंगे:पीड़ित परिवारों से मिलेंगे, CM शुभेंदु बोले- स्वागत है, लेकिन अंदर जाने की अनुमति नहीं",
+          "url": "https://www.bhaskar.com/g/national/news/rahul-gandhi-bengal-chinakuri-mine-visit-suvendu-adhikari-statement-140066879.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-22T23:30:00+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_path": "assets/news-images/b81eaf36069387445038.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "hi-4cb51b09e0",
+      "lang": "hi",
+      "slug": "pm-10-10-4cb51b09e0",
+      "url": "hi/posts/pm-10-10-4cb51b09e0.html",
+      "title": "मॉर्निंग न्यूज ब्रीफ:पाकिस्तानी PM बोले- भारत आगे निकला, हम देखते रह गए; यूपी की महिलाओं को ₹10-10 हजार मिले; राजस्थान में कोर्ट में मर्डर",
+      "summary": "नमस्कार, पाकिस्तान के प्रधानमंत्री ने माना कि भारत की अर्थव्यवस्था आगे निकल चुकी है। PM मोदी ने यूपी की महिलाओं को बड़ी सौगात दी। राजस्थान के अजमेर जिला कोर्ट में गैंगवार हुआ। ⏰आज के प्रमुख…",
+      "source_summary": "नमस्कार, पाकिस्तान के प्रधानमंत्री ने माना कि भारत की अर्थव्यवस्था आगे निकल चुकी है। PM मोदी ने यूपी की महिलाओं को बड़ी सौगात दी। राजस्थान के अजमेर जिला कोर्ट में गैंगवार हुआ। ⏰आज के प्रमुख इवेंट्स... 📰 कल की बड़ी खबरें... 1. शहबाज शरीफ बोले- भारत आगे निकल गया और हम देखते रहे, कभी पाकिस्तान की इकोनॉमी भारत से अच्छी थी पाकिस्तान के प्रधानमंत्री शहबाज शरीफ ने माना है कि भारत की अर्थव्यवस्था उनके देश से काफी आगे निकल चुकी है। ओमान में एक कार्यक्रम के दौरान उन्होंने कहा... पूरी खबर पढ़ें... 2. पहले टी-20 मैच में भारत ने श्रीलंका को हराया: अभिषेक ने 48 रन बनाए; सूर्यवंशी का भारत में पहला इंटरनेशनल मैच भारत ने पहले टी-20 मैच में श्रीलंका को 5 विकेट से हरा दिया। इसी के साथ टीम ने 3 मैचों की सीरीज में 1-0 की बढ़त बना ली है। दूसरा मैच 24 दिसंबर को कटक में खेला जाएगा। राजकोट में भारतीय कप्तान श्रेयस अय्यर ने टॉस जीतकर गेंदबाजी चुनी। श्रीलंका ने 20 ओवर में 8 विकेट पर 168 रन बनाए। टीम इंडिया ने 169 रन का टारगेट 16.3 ओवर में 5 विकेट पर चेज किया। भारत में पहला इंटरनेशनल मैच खेल रहे वैभव सूर्यवंशी ने 9 गेंद पर 23 रन बनाए। अभिषेक ने 4 चौके और 6 छक्के के सहारे 19 गेंद पर 48 रन बनाए। ईशान किशन ने 22 गेंद पर 41 रन बनाए। पूरी खबर पढ़ें... 3. पीएम मोदी ने यूपी की एक करोड़ महिलाओं को ₹10-10 हजार भेजे, बोले- मैं आपका ब्रांड एंबेसडर, कांग्रेस-सपा दुश्मन प्रधानमंत्री नरेंद्र मोदी ने अपने संसदीय क्षेत्र वाराणसी सीएम कमल योजना के तहत यूपी की एक करोड़ महिलाओं के खातों में ₹10-₹10 हजार की पहली किस्त भेजी। इस योजना के तहत करीब 3 करोड़ महिलाओं को कुल ₹20-₹20 हजार दिए जाएंगे। पीएम मोदी के भाषण की प्रमुख बातें... पूरी खबर पढ़ें... 4. राजस्थान- अजमेर कोर्ट में गैंगवार, 2 की गोली मारकर हत्या; काले कोट में आए थे बदमाश राजस्थान की अजमेर जिला कोर्ट में गैंगवार में हिस्ट्रीशीटर संजय मीणा और उसके साथ आए ओम प्रकाश गहलोत की गोली मारकर हत्या कर दी गई। घटना एडीजे कोर्ट नंबर-5 में हुई। गोली मारने वाले बदमाश वकील की ड्रेस में आए थे। बदमाशों ने 10 से 12 राउंड फायरिंग की। फायरिंग में हाथ-पैर में गोली लगने से एडवोकेट वकील मोहम्मद गंभीर घायल हो गए। घटना के बाद वकीलों ने दो आरोपियों को पकड़ा और जमकर पीटा। दो आरोपी गिरफ्तार, दो फरार पुलिस ने दो शूटर को पकड़ा है। इनके पास से दो पिस्टल, पांच मैगजीन और 31 कारतूस बरामद किए हैं। दो शूटर फरार हैं। पूरी खबर पढ़ें... 5. सोना ₹1249 घटा, ₹1.24 लाख पर आया; चांदी ₹4370 सस्ती हुई, 1.44 लाख रुपए किलो बिक रही 10 ग्राम 24 कैरेट सोना मंगलवार को ₹1,249 सस्ता होकर ₹1.24 लाख पर आ गया। वहीं, 1 किलो चांदी ₹4,370 घटकर ₹1.44 लाख पर आ गई। एक दिन पहले सोना ₹1.25 लाख प्रति 10 ग्राम और ",
+      "article_body": "",
+      "article_length_chars": 4290,
+      "category": "india",
+      "published_at": "2026-12-22T23:10:00+00:00",
+      "generated_at": "2026-12-23T02:05:15.976100+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 61.38,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "मॉर्निंग न्यूज ब्रीफ:पाकिस्तानी PM बोले- भारत आगे निकला, हम देखते रह गए; यूपी की महिलाओं को ₹10-10 हजार मिले; राजस्थान में कोर्ट में मर्डर",
+          "url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-pakistan-pm-india-economy-up-women-aid-rajasthan-court-murder-140068224.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-22T23:10:00+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_path": "assets/news-images/1a639948507f223cbd9e.svg",
       "image_kind": "generated-fallback"
     }
   ]
