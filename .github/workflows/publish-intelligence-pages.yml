@@ -1,0 +1,51 @@
+name: Publish generated Global Intelligence pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "engine.py"
+      - "config.json"
+      - "posts.json"
+      - "market.json"
+      - ".github/workflows/publish-intelligence-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-global-intelligence
+  cancel-in-progress: false
+
+jobs:
+  generate-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate static site pages
+        run: python engine.py --render-only
+      - name: Verify Global Intelligence page exists
+        run: |
+          test -s intelligence/index.html
+          grep -q "See the Market" intelligence/index.html
+          test -d intelligence/reports
+      - name: Publish generated pages to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f intelligence/index.html intelligence/reports/
+          if git diff --cached --quiet; then
+            echo "Generated Intelligence pages are already current."
+            exit 0
+          fi
+          git commit -m "Publish generated Global Intelligence pages"
+          git push origin HEAD:main
