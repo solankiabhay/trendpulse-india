@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:26:27.182300+00:00",
+  "generated_at": "2026-12-23T15:47:14.023688+00:00",
   "methodology": {
     "purpose": "Mechanical triage signals for editorial review; not a fact-check or quality certification.",
     "context_threshold_words": 60,
@@ -13,7 +13,7 @@
     ]
   },
   "summary": {
-    "total_articles": 1262,
+    "total_articles": 1264,
     "by_language": {
       "en": {
         "articles": 1044,
@@ -31,21 +31,21 @@
         }
       },
       "hi": {
-        "articles": 218,
+        "articles": 220,
         "average_quality_score": 80.7,
         "thin_context": 0,
-        "single_or_zero_source_domain": 210,
+        "single_or_zero_source_domain": 212,
         "noindex": 40,
-        "pipeline_indexable": 178,
+        "pipeline_indexable": 180,
         "pipeline_blocked": 40,
-        "in_sitemap": 178,
+        "in_sitemap": 180,
         "indexability_reasons": {
           "headline_rollup_without_article_body": 40
         }
       }
     },
     "flag_counts": {
-      "fewer_than_2_distinct_source_domains": 574,
+      "fewer_than_2_distinct_source_domains": 576,
       "page_is_noindex": 110,
       "published_over_7_days_ago": 1003,
       "thin_context_under_60_words": 340
@@ -673,7 +673,7 @@
         "tntsports.co.uk",
         "worldsoccertalk.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -2587,7 +2587,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -4009,7 +4009,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -4206,7 +4206,7 @@
         "nytimes.com",
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -8553,7 +8553,7 @@
         "telanganatoday.com",
         "telegraphindia.com"
       ],
-      "published_age_days": 30,
+      "published_age_days": 31,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -9694,7 +9694,7 @@
         "theguardian.com",
         "youtube.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -10020,7 +10020,7 @@
         "theguardian.com",
         "x.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -13547,7 +13547,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14613,7 +14613,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -15508,7 +15508,7 @@
         "gwotmemorialfoundation.org",
         "theguardian.com"
       ],
-      "published_age_days": 12,
+      "published_age_days": 13,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -15927,7 +15927,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16019,7 +16019,7 @@
       "distinct_source_domains": [
         "npr.org"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19446,7 +19446,7 @@
         "skysports.com",
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -20398,7 +20398,7 @@
         "corkbeo.ie",
         "mmafighting.com"
       ],
-      "published_age_days": 31,
+      "published_age_days": 32,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -21150,7 +21150,7 @@
         "sports.ndtv.com",
         "thetopbookies.com"
       ],
-      "published_age_days": 30,
+      "published_age_days": 31,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -23967,6 +23967,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/28-4-48171fc20e.html",
+      "language": "hi",
+      "title": "भास्कर अपडेट्स:उन्नाव रेप केस- कुलदीप सेंगर को 28 दिसंबर से 4 जनवरी तक कस्टडी पैरोल, एम्स में कराएंगे इलाज",
+      "quality_score": 80,
+      "context_word_count": 870,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/2874999d78.html",
       "language": "hi",
       "title": "तलाक के बाद मां ने बेटी को दिया अपना सरनेम:कलकत्ता हाईकोर्ट ने मंजूरी दी, कहा- आज पिता का सरनेम रखना जरूरी नहीं",
@@ -24381,6 +24401,26 @@
         "bhaskar.com"
       ],
       "published_age_days": 5,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/42-7d730dc8b8.html",
+      "language": "hi",
+      "title": "बंगाल पुलिस ने राहुल को चिनाकुरी खदान जाने से रोका:समर्थकों-पुलिस में धक्का-मुक्की, 42 मजदूरों की मौत के बाद परिवारों से मिलने जा रहे थे",
+      "quality_score": 80,
+      "context_word_count": 842,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
