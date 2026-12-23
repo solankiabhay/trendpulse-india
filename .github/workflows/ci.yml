@@ -1,7 +1,33 @@
 name: CI
 on:
   push:
+    paths-ignore:
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.md'
+      - '**/*.svg'
+      - '**/*.png'
+      - '**/*.jpg'
+      - '**/*.jpeg'
+      - '**/*.webp'
+      - '**/*.ico'
+      - '**/*.woff'
+      - '**/*.woff2'
+      - '.github/workflows/ci.yml'
   pull_request:
+    paths-ignore:
+      - '**/*.css'
+      - '**/*.html'
+      - '**/*.md'
+      - '**/*.svg'
+      - '**/*.png'
+      - '**/*.jpg'
+      - '**/*.jpeg'
+      - '**/*.webp'
+      - '**/*.ico'
+      - '**/*.woff'
+      - '**/*.woff2'
+      - '.github/workflows/ci.yml'
 permissions:
   contents: read
 jobs:
