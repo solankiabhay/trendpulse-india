@@ -5034,3 +5034,5 @@ def main(argv=None) -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# Keep the Global Intelligence static-page publisher in sync with main.
