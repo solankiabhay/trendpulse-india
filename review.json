@@ -2,60 +2,6 @@
   "version": 1,
   "items": [
     {
-      "id": "hi-f87968f11e",
-      "lang": "hi",
-      "title": "AI करेगा आपके लिए कॉल और शॉपिंग! Google का बड़ा ऐलान, Meta और OpenAI से मुकाबला",
-      "category": "business",
-      "published_at": "2026-12-16T00:52:26+00:00",
-      "summary": "नया Google Gemini AI टूल लॉन्च हो गया है, जो बैकग्राउंड में एक्टिव रहता है. यह आपके कई कामों को आसान बनाने में मदद कर सकता है. इसके लिए बार – बार AI ऐप को ओपन करने की जरूरत नहीं होगी. आइए इसके बारे में...",
-      "sources": [
-        {
-          "title": "AI करेगा आपके लिए कॉल और शॉपिंग! Google का बड़ा ऐलान, Meta और OpenAI से मुकाबला",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3oySGtOREpHU085MFhDUktvV1Y0ZnBjVnJPZ0pxRGc3NmxPQ0RvY080RE4wWGtBcDlRTkdUTENzYmFwc19yWV9UOHBxSWMzeGwwXzU1UzJ0WDVHamhYYjVqWmpNODdfNkhEeWVtOHpSeC15dHVDTFFkNnVnWTdhWjhpS08xMFVqM2xCN01aaVZfdW5mVlpiX05XZHNwYmVVemlPYmJsd3p6LVdUUlHSAbMBQVVfeXFMUGg1X1JIblU3aS0xRnFXX1p1YlZlak1Rc3lyRk5YM1NiWVY1VmljbTY0amZwZERkbWpMYm1EU1VkazFWV2hOc3hEQXN0NWpCbk5ZeXNDdDRDaXlBc0t0RWhTUFdkMlgzRzg4dUQzblZISm0xNjY3U3lqLVBVSHRxWGp1OG5VVjRZMy1BalBkNXlhYklhZWdTazdjQTVkMTZBd1pxTm4tbmtlbkdLMzBEbklvYWc?oc=5",
-          "publisher": "AajTak",
-          "feed_timestamp": "2026-12-16T00:52:26+00:00"
-        },
-        {
-          "title": "टिकट बुकिंग से ऑनलाइन शॉपिंग तक: रोज के काम आसान बनाएगा गूगल का नया AI एजेंट, दूसरे टूल से कितना अलग?",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdnpDTllmMFM4ZzlvY29fNU9DQWtjQzEyNGhzY0NobUptYVlyZlRhaUpwSGYzcnJuVlBmT1pQODJIbWtkaEcyYzRxOWluLW56R2lmT05NQVhqTUp0LS1CZnhmRVIxUVl2OUtLTDhVOTRSWG5rb1lsSHFGZjhQd0NpMUZIb0dDZk8waUtjcENnYU9NdU84cHYwc1VxTnB5Y21rOHR0V2JaRkFsM1lUMDFGUDIteFNJSEhlNGFfQlRNQUJYUml1bklJVUdpTFNyT2VXbTVDRDVYemRBZXFCMHpIVGF0NUw?oc=5",
-          "publisher": "Amar Ujala"
-        },
-        {
-          "title": "गूगल ने रोज़मर्रा के कामों को स्वचालित करने के लिए Gemini AI एजेंट लॉन्च किया",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tbW14YmUzOWhKUk5Na0JrZ2FkMFRWQUplZXFUZVEyd2hCZ1dEWkVHb0gyb1pfTmdOMkhrWGpIUklaZ0theDRmMEs4c0ZQbS02bDhrZXppd2duT2lpODdyT0FnaWN1MGhqZS1Bay02cw?oc=5",
-          "publisher": "Investing.com भारत"
-        },
-        {
-          "title": "मेटा के म्यूज को टक्कर देने के लिए गूगल ने पेश किया जेमिनी एजेंट, जानिए खासियत",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGpTMUZhakc3cldNQzhmLXRXZ3U4b21UWHpuMjNEY1kzWlZtSHlteHcwNk5SbHppZVpyeHRHanNLcEdwVm5CZmltbHlYVW5uM3pKYzdMRWZMbkpnMVVyZjF6TTRCbE5ZenR2VTE3MUdfWTVsZWt1cmJOejF3R0kybTVmdEU4blh4eTRrcWdxeG4wRnlSd2VNMWpIZzZ2ZVh5LUF4MGZ2V3UtZkpDZ01GZjZfOWZIR3V4QzNDaWZqMjdvUQ?oc=5",
-          "publisher": "NewsBytes"
-        },
-        {
-          "title": "गूगल ने म्यूज़ और डॉट्स को टक्कर देने के लिए जेमिनी को नया रूप दिया",
-          "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxQSnBJbGkyb1h6SjRXR2VHWFRVeVhTYW1Tdjc5ckF6NkhnVjVzMzVCMC1ueDk2LUZWMGwzdmQ2SmlXSTM5OWpYUlE4R2xXNElCRVZ1T3lOQlRMV0lFUzM4b1JuRHcyWGRBalY1aDBjcXFmU1lJUDl4QWhuYm1WU0FVZVZWSm1VSnF3YXc4RkV6SEpWekZjREw4VkFibWRDdGhXYkVSZjl6dkNubW1obUtfTm1tQXFFOEZUSDBTTW02cmpqdklVSDI2MkRVM0Z2Mmt3M01ubklhUlRyWEU2SzJaRU1JU1pvSm5JclJjT0lIdHNCQXZ6WTA0M0ZyYUdLUThMRi00VVlDYXhSdFZvYkF1NDZENEVTM090M0xsU1Z4NjVYWWR3RXpUaTdMTGpUTklRSzRvM0ttenlDa2JncnBHZjlzYjYxWFpyNkpDWFE4cU5kYzAzN2IteExqSnIwaGlsZTJiaGFKSTF4Qk1PNWQzQ1RPS21lbm9YczlRaG11R3k1Z3g5OXlvQ2xuOFhCY0d3aWNaZkViU2g3ZnZOeDBkeGtvTm9DNU9NekRPSDMyamEyUVFuZ0NETVhuN3A4UmRYX2EwQVBJZGtnOEp6ZV9iUU1kZERCbmVBM2dWdjhBZGhPc1RjVWV5bVZzQWx0MzRMTzhLMjM0QnE1Q05zTnZ2d21GUGdmNFhodUczTlRfTEF1NkdmSW8xM2s5U3dEZndlNmlfcnB0LVZQZVFjUnhPQVBGeFVHS3c2SVFpLUVMLUVnUHFqOGkwR3o4QkxRSmlTcGVLb2NjZFlOajQtWEhUMTZmR3RNUnNSWWZreUYxVE91TTBEd0lpbkVmSjZCckhYZThSWjBuYXB6bk05UEFDMm9zSUNQY2ZyTGYzVGxLbHoySTM5ZnhLc2w0UGlnaEd5S2JsT1BKUmVKSVZIaGRacEw0WjhYZXRydXBoSHZPY1dxcDlPTXhBbDFSbzNhc2xabTRVdDR3?oc=5",
-          "publisher": "IDNFinancials"
-        },
-        {
-          "title": "AI करेगा आपके लिए कॉल और शॉपिंग, Google का बड़ा ऐलान",
-          "url": "https://www.aajtak.in/technology/tech-news/story/google-gemini-ai-agent-release-ttecr-dskc-2722399-2026-12-16",
-          "publisher": "Aaj Tak",
-          "feed_timestamp": "2026-12-16T00:52:26+00:00",
-          "rss_excerpt": "नया Google Gemini AI टूल लॉन्च हो गया है, जो बैकग्राउंड में एक्टिव रहता है. यह आपके कई कामों को आसान बनाने में मदद कर सकता है. इसके लिए बार-बार AI ऐप को ओपन करने की जरूरत नहीं होगी. आइए इसके बारे में डिटेल्स में जानते हैं."
-        }
-      ],
-      "market": "IN",
-      "keyword": null,
-      "feed": "Google News BUSINESS (hi)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "queued_at": "2026-12-16T02:15:49.558731+00:00",
-      "reasons": [
-        "insufficient_value"
-      ]
-    },
-    {
       "id": "hi-63a551505d",
       "lang": "hi",
       "title": "iPhone 17 पर बंपर ऑफर, फ्लिपकार्ट पर 10 हजार का प्राइस कट, कैसे मिलेगा सस्ता",
@@ -3633,165 +3579,58 @@
       ]
     },
     {
-      "id": "en-75001ad658",
+      "id": "en-f8fb0eca20",
       "lang": "en",
-      "title": "Kevin Durant 'shocked and saddened' after Nike cuts ties over youth league",
-      "category": "sports",
-      "published_at": "2026-12-22T12:45:06+00:00",
-      "summary": "Rockets star was one of three players to sign for lifeLeBron James is also an investor in Futures LeagueRep: ‘Nothing has changed with LeBron and Nike’Kevin Durant’s business relationship with Nike came to a sudden end on Monday, after the sneaker giant terminated its deal with the NBA’s fifth all-time scorer and Houston Rockets star after nearly two decades.The reason, according to Durant in a statement that he released Monday night, was that he is also an investor in the Futures Basketball League – which is a competitor to Nike’s EYBL program for youth players. Durant has also backed EYBL teams for years.",
-      "sources": [
-        {
-          "title": "Kevin Durant 'shocked and saddened' after Nike cuts ties over youth league",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEZ4WVpLUElXLWdiT24xZWdITHBWRjNxQTJvVWlVMWN6aHFRWjlncFVfN0JsYndPTTBwT3U3a2J2ZFF5U19jMEduZ2pDVlpPOGc2Wnp4eHAyelZhYk5UYnlKSmxuY1VQWFhTWWo2RGxrakMxdzMwdzR3czJ0NF90LTBKVXRROHJodXppX1NtUXQwVzhqaFp5WlRCYUVyZw?oc=5",
-          "publisher": "ESPN India",
-          "feed_timestamp": "2026-12-21T21:57:00+00:00"
-        },
-        {
-          "title": "Nike ends lifetime contract with NBA star Kevin Durant",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNmlUbzNwYVJMX0VsSk5sT2pfMnRHcWwzZ2VDbzRGaC15alNFSk4zbnNMR0ZOTzEzVlBFLXdGVmlleV9Lc3hHeHJjdjZiSmprb0Rpd3R1b2Y3eFlKTFd4U2NfVTFkTk9HanZEdkd0azlkTXdxMGlScFdoYkZpVGx6UEtSQllCLUNjY3FlU1g0MlhzbFJ3dGEyUTlBZWZ1ZVRnVmkzWVFOU2R0WHBJWjQtTWFVREJUdw?oc=5",
-          "publisher": "Reuters"
-        },
-        {
-          "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcmZYaTNCLTU0WGFtVHFMZUc1YmE3WlEyWDl4eTRnQklzSWc0VkFyY1I1T1pTdDdJckI5OEhLU1gxbVpxOTJGekM4dzJvOEhYQ3c5c0c1SlBBYXB6Vi05bnB6aHRKeHpxZlE0bWRuRzkxejJ5WEFTelNWbGFwN0JTelpXc003dVhTdDRQWmxZUWx2MXVNNktadW90ZHROdk0wOU9NYWRISi1zRlRwUl9xY3NZbkxnQ0RhaXlXZ0Y4TkJmZ2k3ZVg1VS1xdXYtSUFWNUk4ZlBVaXhqdzVxWmdGUTJXWkhwTjdabkJVajM5TEg5dm5UTV9ZX2NTTnZ5VFlDaHR30gGIAkFVX3lxTE1CUVUtTmxLejNqUTVnMDVTRWptT1ZsaGxIbU1nRmhMRmNOQ1U4Qm54Z2FwLVRDU0JQZFpsTjBLdjJoS0lFSkl6T1U5SFQ3Snd6RUZRckFuSnNBSTBpbWFCS0Nqdy1SRHYyTnUwYjFlRXR2MlEyNktLR3JubktxRHJ3aDQ4bk9RT0dubDlhS0Ztd1ZCWlVLWDNFanhVUGROcUVhcWtsSTJCZHpETTRjOFBnWlRmTGUwYUx3T0NpbmJLelhsUHNRelpTV2ZaX3Z4Ymg1eEdUUXdJX3dMNzIwT0JBRnVFSWdPZVJWMEtaUjhESTNyVHJ5ODlmMUZpdkJmUHBUaTZNMWZwWQ?oc=5",
-          "publisher": "ET BrandEquity"
-        },
-        {
-          "title": "Will Nike End Partnership With LeBron James? Philadelphia 76ers Star’s Stake In Question After Brand Drops Kevin Durant",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPci12VUNoUGZmLVdqZG5qdndsanJyOEZ4TlVDLTQ4RllqUXFvUkFIRzNFTm85MThhay1wdDZiVDl2WmZzNEhpUkNNajhsa19BV3ItVERuZE0yM3BOd19maHZEQ0paaEQydHN0LXF6c2lIY2Z1RlM1MzgxdGZkTHFOUnBqaUVVeDZXQnpOTkphSlFGb1pHWHpEYzRwTTFXbHpONEFYemFPbjFodVloaW1pazZfUHExNFFoOW1aandwczN0cldqRXNTWnNCY1ZxTnBOdlh4SmxRN3NLdGowSXc5bW1tRDl1SzFvekJQdDVhaw?oc=5",
-          "publisher": "NDTV Sports"
-        },
-        {
-          "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM0pJWGdGNU1KU0U2R1A5TXBhWUJwNjhubTljY2Q4dGNBLU5faERpQ1NkVEhJdXRIbFhpbi1sNUlCRndXV3JXWFBQXzFGNHFUU3YxcVktNHVqMHQ2Yk9TdmphYzR3OFo0bXNZNTllbkl6VVhSaEUwWFZCLWJTdWRaV0lWdGlLd9IBiwFBVV95cUxOWmVMYmJ0WkZKUk56bWttcUx2djNVMG5qZDJXcElhY2M2ZzJydVlfWkhZMF94MVNYTlpLMDRWVG9sUVFfX1dZTnBhRy1uUWZEUjBJU2dQam9WZk03d2RJNG9HdnNSS3VCOHAwQ29TWWg0VFFSNmhORTBNRmVlR1lPa1h2Y0thRUhNNHhz?oc=5",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Kevin Durant ‘shocked and saddened’ after Nike abruptly ends lifetime deal over rival youth league",
-          "url": "https://www.theguardian.com/sport/2026/dec/22/kevin-durant-nike-lifetime-deal-youth-league",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-22T12:45:06+00:00",
-          "rss_excerpt": "Rockets star was one of three players to sign for lifeLeBron James is also an investor in Futures LeagueRep: ‘Nothing has changed with LeBron and Nike’Kevin Durant’s business relationship with Nike came to a sudden end on Monday, after the sneaker giant terminated its deal with the NBA’s fifth all-time scorer and Houston Rockets star after nearly two decades.The reason, according to Durant in a statement that he released Monday night, was that he is also an investor in the Futures Basketball League – which is a competitor to Nike’s EYBL program for youth players. Durant has also backed EYBL teams for years."
-        }
-      ],
-      "market": "IN",
-      "keyword": null,
-      "feed": "Google News SPORTS (en)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-22T13:07:47.258801+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-3bbd6a813a",
-      "lang": "hi",
-      "title": "सहारा निवेशकों की डूबी रकम वापसी में तेजी, अमित शाह बोले- 4.93 लाख लोगों को मिले 10,658 करोड़",
-      "category": "india",
-      "published_at": "2026-12-23T01:21:06+00:00",
-      "summary": "शाह ने कहा कि सीआरसीएस – सहारा रिफंड पोर्टल के माध्यम से भुगतान किया जा रहा है। यह पोर्टल 29 मार्च, 2023 को सुप्रीम कोर्ट के आदेश के बाद स्थापित किया गया था। इसका उद्देश्य वास्तविक जमाकर्ताओं को अपनी राशि वापस पाने में मदद करना...",
-      "sources": [
-        {
-          "title": "सहारा निवेशकों की डूबी रकम वापसी में तेजी, अमित शाह बोले- 4.93 लाख लोगों को मिले 10,658 करोड़",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORnlPNUhOTnVGdkY1UmxXMmZmQnc1VjVDTXd0d2hnTnd1OHN4Y0c1a1dSckZaLTFOU1RnVzZtR0ZtdXhBVHFfU2JUWXlMTm9xWk82cFV1OXJpdjFib09hOUVKUDBnMURESzVyT1U3VmxzQURYcV9hX3MxQzdmSDBFZThLQ2xYelFMWG56MXc4YVExeGpRc3NBREFiaUxqUFZxZ2RvMzFwTEtGVFFycGxaNW0teFgwUF9za2s3WFNqb0VBa0F3V3dYNi16NnRsa2s?oc=5",
-          "publisher": "Jagran",
-          "feed_timestamp": "2026-12-23T01:21:00+00:00"
-        },
-        {
-          "title": "Sahara Refund: मृत जमाकर्ताओं के परिजन कैसे करें क्लेम? इन नंबरों पर करें फोन, Business Hindi News - हिन्दुस्तान",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcGN3bDBPU005Zk9XTmhwUTc5SGNvSTN4WUx5cFRHYzVUMWxMQTE1QS1xNzlySEVoWE9Pa2dQWXRua25leWFycEhyNGFheUx4WEZMLWFqZG5zbENGQV9rQXZqai1iWVVIdVNkMDBhZVc0eHdFeFNTbndPeGJuOWJxMHpPSkZBNXF4RVoyb1AtU2IzY1hzTmNUWEtmUUplclZoM3VtSXhyMDdtRDFiejVCR0hUWWU5aFdCbmVycWZCbzhTN3NMRnhCRGFVR0RpT3h0TWRFSzZvN0NqU2hEdmpjRjdJenhfaWNZaVpCWDNWczR6VFBiUER2Yg?oc=5",
-          "publisher": "Hindustan"
-        },
-        {
-          "title": "सहारा रिफंड के लिए 1.50 करोड़ ज़्यादा लोगों ने किया क्लेम, 50 लाख लोगों से कम को मिला पैसा | Tap to know more",
-          "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQQVlPTjhoNGNhYi1mYzNOZjlYdVhiM3FCYU1jenNfd1Q2V2RyVXNEZjZ3ZVJJZFB0UlVkakRVTHFpNklZVEN0SXFNaHFDYXFGLVc2eWRsQ1lUallRTm9VaGY4T0dVajg5QzdLejFfMC0zQVhVZVNRb2tYRk02dEFlYVdUb3FXQVhaeFpvUWhsOWJKaDIwcUoteXRLcFhCNFlJdlBpcVJ0LXg3Z09YQXRuenlhaXV3T0hsWFBWRnBZcGdTTTlWZDdvT3BoVVZCTGNFbzA3dzFzY1FGVnlYRk1LenduS19pU0JpNkZvenFRYjhSWXFPOFA4M1Z5UzF4d09xZ3NlN0pzRi1qNlBoN0hRaG53TnZoYVYyT2VrSmhkRFdNZVdWcVA2UkZIWVpmMnJ6dEVHNkl2TXFHcHN3TmdvZXpQZFVFYU94NXpIRjhYTWxZQkFwTm01alo1cFFlckppSHlGa08xNnJZRU5fd2w1YldvSHZlaUpFSU5jSm05NGJkTE1TUUljaVJENUZVN3dXcU9WR3NwZHl2TDdpaTN6emtPQm9oVWdCRzh4MkY3YWl2bkJKSWZOTndPV3k0MVZFbHRjOTlJSzFscnY1bkNJYzQyTUlKNTBpVWwwdWJtcklyb2RNQnlNQ01VeXIyUmhXc1RISjhJNkxxV0VY0gGCBEFVX3lxTE55WUZmSy1KdDZzeVl5Y1BWWEV5UmZuVUpKR1JZYmFZNGlqemRyZEdYUGdjODFrY3dzUE1pNGxab2VTVmEyWklVYkdvT1dtWVhCSmo4dFU2a2FpcHUwNG1SN1hFYkUwYTdZaVhkSi1JZzU4MmZLbUJDbzVTaWN0bHFmMVZBcWt3YjV0RUluZjhHeDlDejFnZUtzOERLVVl5emVXU0hucUtDZ09JT2t4dnYxUlBFSlVpTGQyMF9yb2JZZnU1YkFFcHVyR1k1X3hlYlB5S1J4YmM2T1BYSzFQdFgyWkx3SVJrcUR2UnhwbVEzbjlEYi1iNWZZZ3lmWjcxRG42RG5LcUJtWGRGekp2dm5VS2xNRENMSVBVbXIxdGNaZHc0WWtkbnFJV1NlRjNRYUpwUEEzX2JybU5rUVh5eHJFUm5QYmNDZ3lUUElYMlNEazVtZ01TWFE0dTJwai1vRURyUl8xXzhjSGlTQkgybnI1NGl3UjFfMWcwNWNud2dfd3Z5UzhURDluRlVVNGF0czFKT1VqSHo2N0RoaS1UM0MyQkExUGJNQ1NHVXJ5Q0JZd2lvak1SbjdVMHBrYnF5dEhaYk9qbWFoenQyTGswcXFKSENONXgyaG9nYWpSUVJrZnkta1RlanZ4TUVnSWMwRXpLZG5KSWFQeVJuRUZkbng5cWc?oc=5",
-          "publisher": "Inshorts"
-        },
-        {
-          "title": "फरवरी 2025 में बना था प्रस्ताव: सहारा में राज्य के 90 लाख निवेशकों के फंसे 32,600 करोड़ दिलाने को बनेगा आयोग",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb1h4WTNVOVc3RDh2OHNHQ19IVVQ5eWNrMUdxdGEtQXFJQnAzSG1kOFVXZ1pFeDBtZVRERWNhajR1c3NtaF9mRU40R1ExZm9sYVlDSDFVUVItT3oySHBtaVcxY3ktVEs2TTZRMVFRT01vT29TdzVHcUpqRHNDQnBGa2J6MVVDS3ZhVVp6UFZnME1lS043ZXM5V2ZGakxHTzVyeUJOQmdYX1BRb01oOFHSAbMBQVVfeXFMT2hlWGNnOUhPaDlUU3dZT0pMTGxwMDJHRGo0OWxaZkN1c1VlVl9CTVQ2NmhMTE16d3g5cjFfeUNlcDQ2bzNDbUtWdDYwd195ZkJSSXhzb0ZpOVQtVGVLc25uQUItUjlTNHp3WkF3RUFmcDRTcjBiTGtaQ0RNWVJMaHFjNnZpc1V5SXlVeXB6UWc4dlhpOXFDYXlGSEdsYUpTT1h6Smd3Vm9OYUFlRmE2aXZRd2s?oc=5",
-          "publisher": "Dainik Bhaskar"
-        },
-        {
-          "title": "Sahara Refund Status: सहारा में लाखों रुपये फंसे हैं? रिफंड को लेकर आया 5000 करोड़ का ऐसा अपडेट, तुरंत जान लें",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQzItMVRBWDZGRHJyQXoxUGxtR04xS3NDa2NpMzM0R1MwMUxIekZCd3JPZUdxS05NcWxuZkJoNlFSdm1YMkJTTG5WLXpzVGg2VW9abzhCaDdKWWYxMmN1NG51cWw5MEdzSzFQV1BpZXBmdWNRT3NpX0FYSUVpOGlaQ3JFUEtiazIxbWZjVER3YXJRcDBhSDlMWFdsS1hkTFNQbkg1ejB4bVRJSl9hakFIek9vOVdCMDZOekpfdm1pTk1fbW1EbnY1VHZVcDk5T0QwcTFXSHh1czdzMDJvaHREeFhtYmdhVkpK?oc=5",
-          "publisher": "Livemint"
-        },
-        {
-          "title": "सहारा निवेशकों की डूबी रकम वापसी में तेजी, अमित शाह बोले- 4.93 लाख लोगों को मिले 10,658 करोड़",
-          "url": "https://www.jagran.com/news/national-amit-shah-stated-that-rs-10658-crore-has-been-returned-to-493-lakh-sahara-investors-40478023.html",
-          "publisher": "Dainik Jagran",
-          "feed_timestamp": "2026-12-23T01:21:06+00:00",
-          "rss_excerpt": "शाह ने कहा कि सीआरसीएस-सहारा रिफंड पोर्टल के माध्यम से भुगतान किया जा रहा है। यह पोर्टल 29 मार्च, 2023 को सुप्रीम कोर्ट के आदेश के बाद स्थापित किया गया था। इसका उद्देश्य वास्तविक जमाकर्ताओं को अपनी राशि वापस पाने में मदद करना है।"
-        }
-      ],
-      "market": "IN",
-      "keyword": null,
-      "feed": "Google News NATION (hi)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-a8aeae06bb",
-      "lang": "en",
-      "title": "Aries Horoscope Today: December 22, 2026",
+      "title": "Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
       "category": "entertainment",
-      "published_at": "2026-12-23T01:50:00+00:00",
-      "summary": "",
+      "published_at": "2026-12-23T07:48:51+00:00",
+      "summary": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world —…",
       "sources": [
         {
-          "title": "Aries Horoscope Today: December 22, 2026",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZTTF0OEphUXBqZ2x6cHV0T0JNN0Q4dEVhbzhSV0gwRWFhRTkzbThoMlg4Z0lCaVRRNVVtWE00WXhtM29YcXdQTHljRTc3MTRuODZFYlF0SHdVdnVNRU5KQ0J5eUhCcW02a0diczk2cTlWSlptbkE?oc=5",
-          "publisher": "Vogue India",
-          "feed_timestamp": "2026-12-22T00:20:00+00:00"
+          "title": "Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ0s5eXB5aXlzdmRuRHpNdWl3ZGhfVkdUYUFsNWVNb3ljakV6UEhJcVotZmdQQkRxUVdOZ1lnUFVQTWF5OG4zdnc5TXJjdGNlQVZQUzhwRHVabVRhQ1pOME16MDUweGdmMFlpNE5KdjZackhKbENKSVZRQWtMdGdPYU1xdDhyRkJta3NpVGNZQ2cteF9qWmV2RzVSQTlJcW5RVUFr0gGqAUFVX3lxTFBicmdGN0o0cGNiOUp6UEN2RnY4a0c0cnRva01reV80ZlFFWmlDd2dVQXdyR18zQlVZZEwxN2I2SWFTM0sybDhOSl9VcFFrNFN2bEVJbzZ0VFk3NUdNQ3RYVXlCclNtcExwRk1EY28xXzJVTmw0cThUYmUwUUVGZExBUXM2a0Ywd1JLeTRlaVc2NmNSSC1UcVpic1lTVzdiTmpGbUtOX2VqMUlB?oc=5",
+          "publisher": "The Hindu",
+          "feed_timestamp": "2026-12-23T02:05:29+00:00"
         },
         {
-          "title": "Today’s Daily Horoscope For All 12 Zodiac Signs – December 22, 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFFCU01kbE1yaG5DSFRxLXM1MV9pVVk2eG1UOGdwN3RMRmdudDBLazFELUpXMUZUc3VoVlROQnNOa3YwM19mNmFHWTB5WkNtUVNJRGlMSTVGaHBHbE1ZTThaQnFiUlROWHVKaTNqT2RsZFdqTlU0aW5naVFfbjI2M0F5Z3VPTHZsWFhoQUgwSlltWUU0ZUxXNlJVc1dnS0RvRnY1cFU1NA?oc=5",
-          "publisher": "iDiva"
+          "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy?oc=5",
+          "publisher": "The New York Times"
         },
         {
-          "title": "Today's Horoscope - December 22, 2026: Check horoscope for all sun signs",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajNsbkV4SlFMZmxnUHUwdExsd0hiVXlJU1lQdU5Yc0NIeHJYUkxicmQtVlJLMVpaeWEzRmxTdWhOUU1JQXc5cUZUcHVMR3hDWU1tTWRDczZKbmh2ckx1VTFPM240aDFPd2RTdk5sTUpkMnNBUER1N0hDQ0l1Rm8xbXlUc2NZQml1MVZaUWRfX3IxanB1Rlgwd0xOSW1UM3dPSU1fbVlDMm0tc1RPcmozOG1HTks?oc=5",
-          "publisher": "Deccan Herald"
+          "title": "The final glimpse of Clint Eastwood revealed with photo released as legendary actor and director dies aged 96",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVEcxdERnM2dudG5LV21KdUs1Z1I4Nmt1VTNZcEdnbkxBeWJoLTRBTkRBTm5sTk1Vb3VKSWJMdy1TdDgybkloaEZXbTFJVlJUQnJIamh4VEMwVUtBaGg1dm9oTVNrZ2dlUU9NbXE0UnhGcmxudzRPOGE1VTNJUW45ZlNvX095V3VkcDVwMmhlY1NwX3RLTHhiclpGYm4zSTc4X1NmcTZ4YS1pRXJsaDNySmI2cml1Y01FU3NIdDZqVlJ6dV8xYjJkRThsYmVNY3N6VjdBRUR2UXAxYl9qeFhrWGpFamhkUnpoa0xqbm5TYno2XzBENHBRWjZxUVfSAfwBQVVfeXFMTnJya1V5MmNLQVdkU2VhRDNhTXk0bUNTTGs5ekJkX3VSOU0tc0ZLNTBpU3dyY3Jha2ZfQlhuWUVOUlJRbV9jV3NhbDVscUFrYWVna1hpamFmV2psSHNRdlJicklxa1hWbnZ6cXJ5cUZDd3NkVU5EYTctSWRLTzV6Q2d3OHhPVUxBNjVkQzVreDNUN1FSWk1pT3p2VmhDUzFEYXZRZ3hFeEQ4Ul9VdENtR2dFWktLWGZJN0NzVDRfX2QwUmlsdXJiRm51eUNZRUFmQkRuR2xQaDZZYXNRUk1qMTRwRl9zck1JcWl0NUl5TmhvNlgyWHpPanlfN21x?oc=5",
+          "publisher": "MARCA"
         },
         {
-          "title": "Aries, Taurus, Gemini horoscope today, December 22, 2026: A day for smart money moves, honest talks and fr",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZWl1NUMxZDRkSHBfM1phMFB4aEx0UnowMmlvM293aDlMbUhsR3pEZVI0YWU0SlVxY2c2cFAyMFFSWTJDLUw4R2UwLUtzRF9Ic05IZzFVNlJXWHhwVDNyYnBMZnROVC1LdWZQWWlyb2ZRbHpDS2hSLVk2OTZkVXBoU2QxWWg5aDBodHlfNlU3Y2lqVXlkekV3U2YxaWJsaGlCNzVMd1Riakd5VW5zbGFwT1FnVV95U1h4Z1kxVUhkWmJXSHlvQXlJWUpPUHF6cTUxMzdaakoycDJZaEptNEtfRS1XZXpSSG1veDVYbkFRNzYtSVE0MW9DS3NWYkFqZmljTzhBcFV4V2VIYU8zTkxHN3h5MVdKNkVWM3lJ0gGgAkFVX3lxTE91Y2VIcmJTVUYxSlJBanRRNXpGRFpCbE5fRUt0LXl6TU5YdTVyTUxjYlBVbFdkRWJrcG85V1N5VWQ1R0pvd3l4R1U0NXZLaEQ0ejlwOEE1YWRnc3hvNlRlMkl1UG55R1J0dWNxSzRxak14YjV6TWlEOGJRb1ZjVWZDZ0FXMkM2STNaa1JWUlduaWw3MThnYl9YSXlsWGlla0Y0VWs5UjNXSU5kSi1XUHBXWnZoTnVhS1g1a0lKRXA1bURxWGV0Z2QxUHpXZVF2TlRzWkhhVjVnVEY0Y1dxeFdHSGJKMGlFc2xJdGdQU0NjbVhDbUg1SU1fQm1SOFVFeTNEMjJtSzFxMGR5enlueF9aLXJ5U3hjelU5cU9iR0ludA?oc=5",
-          "publisher": "The Economic Times"
+          "title": "Share your tributes and memories of Clint Eastwood",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzk4Vks5OUxzZGQ3MzJfczJrc2sybUlSUWd4RC00MXpBYVpENU9rRDRYSUJNSmszd0J5bHpzTEJlRDRlWnZucUNxUGRqeEIzZnJ5bG96Sl9fRVJnRFVaMktKLXBpZjA2RUdBLTF4QnRIOURQYzhuWXlrME5QMXIyNHNvaWxYLUU0cTRrT3hZWjNqUmVISzl0aVBjaw?oc=5",
+          "publisher": "The Guardian"
         },
         {
-          "title": "Taurus Horoscope Today: December 22, 2026",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84d29QSXNpUm9icXFtMGd6LThUUkdPUy1fSHRiUGc0TjU1QWoxQmtlNVpRaUtNZVN0UGNwb1JhZGhxMUxYdjhtMDFrSk1ESDd1LWF2bEJ4SGlRZmt5eHdmSWpwQW12clN4UXlRRWRfYXhQR01ZVldj?oc=5",
-          "publisher": "Vogue India",
-          "feed_timestamp": "2026-12-22T00:20:00+00:00"
+          "title": "Clint Eastwood turned down the roles of James Bond and a superhero. Here’s why",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONnFJNWxGUzVReFM1NFhhOTFXbEJpTmN1Mk1FdUFxbXNjLWZGbEI5S1RsSUFqbEtRZ0psVXdmLTJNenZZX2lJOG5JOWxzLTI2UTZVMVV0cmlJWHBydVdLcUs3YjA4ZVZwLUlySlV5S1gzckhxYk82SVZRamk3M0FVUEpIM055dUwxdVhkc3pfeHkzVDRXZThubTB5WndkN3lucDd6d2ZlazR4dWl3WGtVRW5PNE9SeU1tTjg2SERPMUtZOUhOQWZ6NUVnRWdDdw?oc=5",
+          "publisher": "Telegraph India"
         },
         {
-          "title": "Taurus astrological prediction, December 22, 2026: Fresh business orders may boost earnings, but one big decision needs careful thought",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmU1UGFxeUNINGZxX2cxNjNOTmVBWm9kMjRENGctWThBRnY1ZFFVNWJ2MzE5V2J6ZWgzZV9IN2tQSm5abWJhbnViMi14X29VbWt1Q1J5ZTJBcHVPVG80cjJZX0YxN3NnYloyWVI4OTduWUtMaWZuOHB2RGplUXJsQkcyM050aHlaYVpFRnVPaHRoZEFCZFRBaGxobWN0QURJNG5Qa3hGQ21QRUhXanpBMGQ1MXU5MFMwNmZn?oc=5",
-          "publisher": "Hindustan Times"
+          "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
+          "url": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss",
+          "publisher": "CBC News",
+          "feed_timestamp": "2026-12-23T02:04:14+00:00",
+          "rss_excerpt": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world — has died."
         },
         {
-          "title": "Taurus Shani Horoscope Today, 23 December 2026: Moon Sextile Jupiter Late Tonight, Shani Tests Your Patience Over an Unpaid Bill",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQck45UThGZ1NSRG1UbXcwRjdTOEQ1cEFmRWZac0JxNXZmV1Z4THBwSXZMdkxUXy1DcmxDQjlzNUVKMlpGSGtUM0VzaUZ6Q0hFWGoyZ1FpNlhLWmZyNzBndzF0NE85ajUtd3p3eWlQdklQSTJOQXFDb0RCemZRc296UzBVMmc3eF9GRmZ0MWRfMmwxVk85MXV4UXVZS2xvaE1ESkZuU25BZUpDcVFsdmlVbEcwWDR4dnZNNkNBUlZ6M3pHb2xNX3ZBVm5lbHhCZjRoNVMtYWhOT1RFejdlclUxSmJJZWVUaVJsX3VERl9FVlBvMV95ZmdfdnVoSnNWXzJHcGRjaXo3MXIxZC1DaG1lQUlHaUM2YnFSRkR6eUZULVdQdFJIQUNQQTYwaUhEWlho?oc=5",
-          "publisher": "The Times of India"
+          "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+          "url": "https://globalnews.ca/news/12203780/clint-eastwood-dead/",
+          "publisher": "Global News",
+          "feed_timestamp": "2026-12-23T02:23:31+00:00",
+          "rss_excerpt": "Clint Eastwood, the legendary actor and Oscar-winning director behind “Unforgiven” and “Million Dollar Baby,” has died at 96, leaving a lasting Hollywood legacy."
         },
         {
-          "title": "Taurus Tarot Horoscope Today, December 21, 2026: Increase Trust, Do Not Expect Too Much",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNYXZfLTE3Zno4UTBjcTlYbHY1SnRkRFhfNGk5MU1IUEpCSG92UjQ0eHlGZWNBT21NRjhzRW1MMDlMZ2c2TE14aGJxc2ZtLW1lR2duYXlWUzItVUhic2E2TGVEcFBHQThUZEJCNVZCYmotRGpMU1ZaUTJVMHhDdGhXQldMVVVEaEdBX0lkNER6ZU85Q1NkWjZDcWhtb0lQSW1lRkp1Z0o3aXpJX19rQjF0Vmp5d2E0LVRNeUdyNVQ4cHJIWndhbUhuY0N3SERDaWFtRlh3akNnNWs2RWFlLW9hYlExczhnTWctWUxVZk0taUd5dGM0VmNpb0R3X21xM1J6eGtxS0RkbTlwSjNUbU1fN0p6ajI5MjNW?oc=5",
-          "publisher": "India Today"
+          "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5",
+          "publisher": "Reuters",
+          "feed_timestamp": "2026-12-23T07:48:51+00:00"
         }
       ],
       "market": "IN",
@@ -3802,25 +3641,25 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-40b045e011",
+      "id": "hi-ccc2454627",
       "lang": "hi",
-      "title": "खसरे के मामलों में रिकॉर्ड वृद्धि, अमेरिका प्रतिक्रिया के लिए तैयार हो रहा है।",
+      "title": "'खाद की कालाबाजारी रोकने-फसलों को उचित मूल्य की मांग': किसान गोष्ठी में अमेरिका से कृषि समझौते पर उठाए सवाल, सरकार को घेरा - Sitamarhi News",
       "category": "world",
-      "published_at": "2026-12-23T01:56:55+00:00",
+      "published_at": "2026-12-23T11:08:53+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "खसरे के मामलों में रिकॉर्ड वृद्धि, अमेरिका प्रतिक्रिया के लिए तैयार हो रहा है।",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5Y1VJOXJUb1ZtclEwSk0zMG9jQlVMSzd1bE1WX2lKSTdrRlZFSU9Vd2pOZFNPUUlmSllnY3NlZy1vT0NUaTRBaGhicVR4LUs2bm5vYWltQzRKa1NyZUJFQmtWUzVRQ3pZTXJ0akk1TnhhVlJGcGJVNHpFRUc?oc=5",
-          "publisher": "Vietnam.vn",
-          "feed_timestamp": "2026-12-23T01:56:55+00:00"
+          "title": "'खाद की कालाबाजारी रोकने-फसलों को उचित मूल्य की मांग': किसान गोष्ठी में अमेरिका से कृषि समझौते पर उठाए सवाल, सरकार को घेरा - Sitamarhi News",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZkxSZTVUR0ZCWWNtRlMtRGF4N280QW5XdUt1UjdhVDQwdzRsNl9rU2l1NmVoYjZkTEFPSDNoREdxN0pfNXJ6dUV0TUlCWVo1d29YTWxERGdOZktQUWpWRmR1ZU1GcTVEU3Ztckd6UWZzQmREZXE2dzl4SkRGSFlic2ltdUNCX0dSdnJZM0FDRjlkWkxyVDBLbjJlakdaakMySWdwbVJEUVBacVBDOVJYeWpaTFMxQ25uZjdUUkRmcUFhN2xHampmYzl0S2VEM3lPVThKYkVqRHVFQQ?oc=5",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-23T11:08:53+00:00"
         }
       ],
       "market": "US",
@@ -3831,52 +3670,52 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-95474d7fa1",
+      "id": "en-a811d03612",
       "lang": "en",
-      "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
+      "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
       "category": "world",
-      "published_at": "2026-12-22T21:15:51+00:00",
-      "summary": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservationPublic lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling.Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservation and energy extraction with two secretarial orders issued on Monday.",
+      "published_at": "2026-12-23T03:05:42+00:00",
+      "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailersThe former Oakland mayor Sheng Thao has been convicted on several bribery charges for a with a prominent East Bay family that began during her 2022 campaign for office.The verdict came after 12 days of jury deliberation.",
       "sources": [
         {
-          "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+          "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
           "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-22T21:15:51+00:00",
-          "rss_excerpt": "Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservationPublic lands advocates are raising deep concerns over a new plan from the Trump administration that will dramatically change how hundreds of millions of acres across the US are managed, potentially reducing already spread-thin parks staff and further hampering the government’s ability to regulate logging, mining, grazing and oil and gas drilling.Doug Burgum, the interior secretary, launched a sweeping reorganization of frontline agencies that oversee national parks, wildlife conservation and energy extraction with two secretarial orders issued on Monday."
+          "feed_timestamp": "2026-12-23T01:07:54+00:00",
+          "rss_excerpt": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailersThe former Oakland mayor Sheng Thao has been convicted on several bribery charges for a with a prominent East Bay family that began during her 2022 campaign for office.The verdict came after 12 days of jury deliberation."
         },
         {
-          "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW0tM3hhV1lYX0lDbzBlYlY1OHdfckJ4UExiX1h0QlFaVnc5ejlHNWRoVWFQWjVnUFR1bFM2NmFlV2RudXh6UWhVLUNrTVUxblpKc29MTW1Bc09OVlRGOXFWS2NEWElGWTJ0RG9uT3RMQV8xNHl1c0ZSOW5mZF9lejdB?oc=5",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-22T21:15:00+00:00"
+          "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzVlhINjI2cnI3eF9EendxN3B4cmRrMmw0UEtfck5uNFJRQXc1OUtDX29wS25XbGt3UmZTSUtqNGxfRWRZRGN0MTVMU3VDYk9qc0dzRWJsUkVOZG1IcjFHa05Od0UyQVpWVjlpajcwdXdXcmNQeTlWTzRYWG5LUHM?oc=5",
+          "publisher": "The New York Times",
+          "feed_timestamp": "2026-12-23T03:05:42+00:00"
         },
         {
-          "title": "Interior Dept. launches overhaul of Park Service and other public lands agencies",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNblJnV012Q21pcXZEZlpIQVA5TEFPVEtreHJyLW54dnpGNnk3ZHZpR3BjOFRnRTk4V2hZNnFpVHhZbjhJZzA0OTdvLUVGbFlBUU5Ia2JqYmpVd2JISllsemNLMlZZUTZRbzZLZFpPUkZzSUEzaktLVkVic0pGRDVIaWxGY0M1SndoVk5vVm85U2FZWGhMNWFqZ3RSMllkX1FBaWd6dlhBcTZNbWZnbTd5MFZZYWo1SHJRbzV2aHdaYWNCb2RySWt3aEJENWxMMnFL?oc=5",
-          "publisher": "The Washington Post"
+          "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFJwWHlTdDR4SVd1Tmxoc0NCVFR2VklYS05LWlBxemxrRjFrQTVPcVhObno5cGdDdDZBa2ZWajd2Z1ZUM0d5OFBOVTZKRGNtUDJaYUtYTFhwd0wxWjE5azJ3MVZqWEk4TVhaMFU1eTZ1U3F4YnF5OHpPMDl4SHlLSmdBSVJLeVY3ZUJoSkNmMnY3MjJZYm1VQkJJYw?oc=5",
+          "publisher": "The Guardian"
         },
         {
-          "title": "Trump overhauls parks, wildlife and other agencies, brutal job market hits Black women hardest",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBldWlhajh4ak9jbXVPdVN1UzFDM0dDUG1zZVpsWUk4T3ZKa2kyUWJlY2R5MXRWN3dvdjBuS3FYdjN4WUNRTUlrNG45bW1aaXpuRHdNQmtfc0xtQjFMX1l0bmVIZk05ZGxsWjVj?oc=5",
-          "publisher": "AP News"
+          "title": "Verdict reached in trial of former Oakland Mayor Sheng Thao",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSDR5QnZuU0ZVMHUzN293SzdwSU1lTGJHRGduRGhyTDl4eUxINFZrNTgwLU56ellUNU9UNmswdW40bWxSaTY3ZkxJRG9rdmNrNzZBZ0JINF8xa1pXQlZlY2NGdGV6Wmx2bkxrdmZFNTBHQ1FpUHY1cFNsbWhURTlzbjQ3NDd0c25FZlFfMFZmUThudDZSYzRoSkZPTnbSAaIBQVVfeXFMTllWODVNMEpFMTEtVlNkSmxTbEhlSjRBRlh3cU0tOEN0amRDQ2dpMjFNLTQtc19sNnR2SnkzSklScENfLW0wVm9MTkh3LVpVLWFESFJ3VFJsYXZzc0JlZ3R6UV90UVVHVnZ6cHprblFISkczWjJJd1FWMlNDcFZfbFN6U2hENUY1MHZ5NXY0MmJJZjJNTE8zNERocS0xSlQzdXln?oc=5",
+          "publisher": "KRON4"
         },
         {
-          "title": "Parks Group Demands Answers as Administration Rushes Park Service Reorganization Plan",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjlUaHR0RlFSNzg2QUxaZC1BQVVKMW1DWko0bGxCUl9uODBFU0xCT2xCaDR1LUEyUlgzcFhQZkJVcHJ0UHdTMHFvbndwbjc3WTJta05nM0RLcFlSZUFmZGNJRjYtVVlFeUtIRFZHTEF1UllYZzdlejg4SXJ5TzBQeFIxeDlXcEd0YmM4R0JUWTJmaWM1NzR6elRtcGxpWW4yck9Z?oc=5",
-          "publisher": "National Parks Conservation Association"
+          "title": "Guilty verdicts in Sheng Thao corruption case",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVm53N1J3Ny0xSUdGN2FtRW5LcUZ0cVVtUnRQQ2FNelhkZzhGYjdRbWRNeWtCa1M4NUd5VF9PY1R3T3hrSVc2ZE8yMXVTVTljeWx3TVk5endhTFpsMzIycWhEMkZ3dWZmY0lNQktJOFlteVdYazNxTUFWRThwVHJ5VkJhaGN3NkVsR1hkYWg4Q2ZzNUMtdEHSAZ4BQVVfeXFMTVdfd0dNdGN5c1ROb0hIRG1kSmlyYllYdEh4b2xoYjNlYzU4OEEwTUpsOVQ4OFZEMFRjV3k3VWRzTS1TWFRDVFBRanZUbmNKNHViU1NxRWpIaXNheXN5dGZMbUJvYW5xcXVUVXhXRTZ1cTR1RXVwNkd0Umttb1FoaEJBYzFSQnFoa2k4bm9STnlJY1Z0MTJDWWJkektrc0E?oc=5",
+          "publisher": "NBC Bay Area"
         },
         {
-          "title": "Trump Administration Will Reorganize the National Park Service",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUJrc09JMy0wUnRiUHBBUDdVZXU5MXEzTXpPeU90SGtTU0JQRjc2eTdVZEhWQXU1YjV1SGpMX0JwYzNObTJYbGlrUkR2bi0weHlhTG1xbTdseTlTbTg3eXU3SzFBMVE3ZGpMdkF1N05KaDhDRTZudENmNlVwSGdLeTBBZEJqMlVITTBLNXcyaV9lYjZyamQ0bWl0d0wwdw?oc=5",
-          "publisher": "NOTUS"
+          "title": "Former Oakland Mayor Sheng Thao, Andre Jones, David and Any Duong found guilty in federal bribery trial",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcWVaQTg3cEh0RXhwVm1SMDRadk1jWU56UVZDNFI1eWY5OURBajlLWEpfS0FKOHd0Yl90M081emRtWUdIbjdza0dCQlBZczI0SGlzWk9mVElBRW5yWURpX0thalRESXBhNU1BcE5pSUN4d1Zwak82UGJUcHFuX0RhR2ppaHoxMUZsTFlVaUxYdy1ELV9lRDJzS24ydGlSb1hhWnZQdTBoXzlqMkxIM2fSAbMBQVVfeXFMTS1XeTBrU1l0Y3VWcUxjMmhPY0x6Z2FiNGVxVm9uMmd3ODZra0wyMEZCQWNidEVyRFR1NkZ1TzRCc1dWdDk1U0h0bGY2b1VBZnFzWHl3TklvNGZYVTloaVpwT1VPVWFUYUs5TVd5OXJJa1JDVFQyQU5mNWc3SXVhSmlFSW1BbnlqU2N5cDNJQVR6NTFRMGVyd2FNVkF0OVFtOS02RS04bkNhQ0t0eDh3dVltMkU?oc=5",
+          "publisher": "ABC7 Bay Area"
         }
       ],
       "market": "US",
@@ -3887,24 +3726,31 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
+        "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-085c22db29",
+      "id": "hi-8c715223be",
       "lang": "hi",
-      "title": "लंदन से घर लौटने के बाद, क्या जनरल ज़ालुज़नी यूक्रेनी राष्ट्रपति को चुनौती देने में सक्षम होंगे?",
+      "title": "ईसीबी: इंग्लैंड को मिला ओली पोप का साथ, दक्षिण अफ्रीका के खिलाफ टेस्ट टीम में शामिल; क्या मिलेगा खेलने का मौका",
       "category": "world",
-      "published_at": "2026-12-22T23:20:52+00:00",
+      "published_at": "2026-12-23T10:37:26+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "लंदन से घर लौटने के बाद, क्या जनरल ज़ालुज़नी यूक्रेनी राष्ट्रपति को चुनौती देने में सक्षम होंगे?",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOFhrX2VOTHcwb2NfejlJeU9EX0ZDM19oQkY2ZlJ6MzFYTkNZQ1pham5oekN1emItajR0cjU2WkljQ2Q0NnRBcUVaRkdzb3dEdVMyYWYwYWdOVGxBWDZma0JZNE9uNzJDdHZpaTlWcVgzUkxYZnNTejliRkJfeUNuaEdDdU04NWtQVGdBNTJCWWk5elBWMGJ0cjlCZy1EQQ?oc=5",
-          "publisher": "Vietnam.vn",
-          "feed_timestamp": "2026-12-22T23:20:52+00:00"
+          "title": "ईसीबी: इंग्लैंड को मिला ओली पोप का साथ, दक्षिण अफ्रीका के खिलाफ टेस्ट टीम में शामिल; क्या मिलेगा खेलने का मौका",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOFZRS2pjN3NSeW5oR1R2bl8zX3htRnczMjBHUEFxekhSNUdmZ2ZiTFE3N0JkenJwVDh1OVQ2U1IxT2I2S25wWlVicG9XLTdnYVJPTFBPc2F2VEtwR3N4bE5wMjB5Z2N5cXRtN1BwTkJMYkF4UGxQN3lRTnFoWS1VX1dZVDJTMmVoTWpGOTNKYy0xdkxIaVpBU2RZRl83ajd5VXZwQTdGVGt4SHpXU1BhNXZ3czN2QUNLQ1hkajJUcFNHU2ZVVDRQRGxIVURCczdfNm1mRUpXRDVpYzhGR0ZHVHU4c05hcktjTHBCRdIB8gFBVV95cUxQYjhLdzBBR1ZjWEN1eUdOTXhzMXJ2aUg3UnJDdzBadHBsMWNTTG4xS2FYa0NIZkxWRFkxNXNvQWFJbEtxSTY0aENYUGNtNEtBVkNvT0JHMEZEX3VtWEtObFRnZi1BVU01NU9BV19QejY0c3ZWOHAzT2szUmJEX1VuRF81dDdfRm9RWldPbWdqQk1IWTlpWE03dGluMjRWQ25wYkwxczB4WnpDZm1oSlRBYy10Q1NlVjRUcnVmRUx6c0FVbk5nUGFnWnZqbzhSSmw2MU5DS1JlS2FWZjM3bEVsc0FwbFRYWFVKaEhleWgxZVEwdw?oc=5",
+          "publisher": "Amar Ujala",
+          "feed_timestamp": "2026-12-23T10:37:26+00:00"
+        },
+        {
+          "title": "इंग्लैंड को मिला ओली पोप का साथ, साउथ अफ्रीका के खिलाफ टेस्ट टीम में शामिल",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU05KM2xnRFAySzJQanNjQmpjX3BVaFhtYkVHSkQ3VHFVSlZmcFZKMGNfVXBtek9GbDlnMXZxQU02VkE5TDlKZFc2TG1veHNGdDl3enhXeXhmYjI4WXhRb29JbVhWVExUMlQxX29pM0FvSDE2clZOTUVUbUtWRUNGZnByX09hVEpaVFIzWTh1NHlvbWFPdEQ4TmhScktxazAyTFN5WmdVMmIwWENmSFVyRURTZ2VEemVEd2hmckxkT20?oc=5",
+          "publisher": "दैनिक भास्कर हिन्दी",
+          "feed_timestamp": "2026-12-23T10:31:07+00:00"
         }
       ],
       "market": "GB",
@@ -3915,52 +3761,47 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-6c020fe1b8",
+      "id": "en-9728da89ba",
       "lang": "en",
-      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
       "category": "world",
-      "published_at": "2026-12-23T00:44:34+00:00",
-      "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thawChile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a that has threatened the capital’s drinking water, authorities said.The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crimes” and “malicious submission of incomplete information,” the agency said in a statement.",
+      "published_at": "2026-12-23T11:06:22+00:00",
+      "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leadersAndy Burnham has welcomed the news that the cross-party Northern Ireland executive has finally agreed to accept This is a move towards breaking the deadlock over agreeing a budget that has .In a statement issued last night, he said:This is good news for the people of Northern Ireland. It allows everyone to go into the Christmas period with more peace of mind. This agreement gives us immediate stability and a platform to build on come the new year.I would like to thank the first and deputy first ministers for working constructively with myself and the secretary of state for Northern Ireland to find a way through a difficult situation.All executive parties have now agreed to the funding package negotiated with the British government.As finance minister, I have proposed a budget paper that can deliver fair pay for public sector workers.The Lib Dems have urged the government and Great British Railways to end the total trains blackout and reward staff who volunteer to keep services running.It comes after House of Commons Library research has found that out of 26 European countries with a national rail network, only the UK and Ireland shut down their trains completely on December 25.All over Europe people can hop on a train to see their loved ones on Christmas Day.Yet in Britain, the whole network grinds to a halt because we haven’t modernised.",
       "sources": [
         {
-          "title": "Chile charges Anglo American executives over copper mine river spill",
-          "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+          "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
           "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-23T00:44:34+00:00",
-          "rss_excerpt": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thawChile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a that has threatened the capital’s drinking water, authorities said.The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crimes” and “malicious submission of incomplete information,” the agency said in a statement."
+          "feed_timestamp": "2026-12-23T11:06:22+00:00",
+          "rss_excerpt": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leadersAndy Burnham has welcomed the news that the cross-party Northern Ireland executive has finally agreed to accept This is a move towards breaking the deadlock over agreeing a budget that has .In a statement issued last night, he said:This is good news for the people of Northern Ireland. It allows everyone to go into the Christmas period with more peace of mind. This agreement gives us immediate stability and a platform to build on come the new year.I would like to thank the first and deputy first ministers for working constructively with myself and the secretary of state for Northern Ireland to find a way through a difficult situation.All executive parties have now agreed to the funding package negotiated with the British government.As finance minister, I have proposed a budget paper that can deliver fair pay for public sector workers.The Lib Dems have urged the government and Great British Railways to end the total trains blackout and reward staff who volunteer to keep services running.It comes after House of Commons Library research has found that out of 26 Europe"
         },
         {
-          "title": "Chile charges Anglo American executives over copper mine river spill",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXU2cml6LUxUdU5tRW5TdGZaeUR4NUNCYTZDTVREX0VNazVYZUZ0NzZvV3FQSHJqSUQ0N3RKYkJLWGxyeS1UZGF3Snp6V3N0UFZQRjdTNWRUaTJhdlo1ZUsza3EtNkx4ZFN6ZUY1U0ZLS0RPZzJ0UzQ4aHdJTGZYYWxfS01VUnNNSVVEZTZRVXR0VkJOU0RIOXJBdGx6VWxVeTNTcERjaU9fOUp5U2dEUw?oc=5",
+          "title": "a £1.5bn funding package from the UK government.",
+          "url": "https://www.gov.uk/government/news/uk-government-offers-over-15bn-to-the-northern-ireland-executive",
+          "publisher": "gov.uk"
+        },
+        {
+          "title": "already lasted for about nine months",
+          "url": "https://factcheckni.org/articles/ni-politics-is-the-executive-breaking-the-law-by-having-no-budget/",
+          "publisher": "factcheckni.org"
+        },
+        {
+          "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGwtQVJCZXY3TmFPYzZTczloYm5YNFFmYXJiWUNZa1hnZ1ZMcVRRcW9lSTI0YlRXOEtfVFJzdzFLU0dJeHFtNmxzUy1UbThySzFUejVmSS04X2lWN2lESnZsOW9fZUl4Q3B2c0xfNlQyN2ozY29tRkJzMEE1dmppQldWMWZkZWRkTlFzVlRCd3dyUmZmdWpMUndESTVITmtUc2V3TWNjMWM4WUVwMURPR1BaTm92R2V3am9Yci1Ia3k4YlRq?oc=5",
           "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-23T00:44:00+00:00"
+          "feed_timestamp": "2026-12-23T09:22:00+00:00"
         },
         {
-          "title": "Chile’s president seeks sanctions against copper mining company over polluting key river",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQeDR6RHV1SVlqakpyc0Q1V0pGb3ljWTItbVNlMmRJMnBVd3JoNFNwUmlLMmUxeUdyNlpCLW83MFBPVlFnNEJZdVBrZGtnTEVjSGw1U2NxOHotUmNQSWFTNjJIWkRvdGg4ZHVhV0F5T0swYml5WjhUaUpOeE9mMTNPSXphbUxIcmZFN1FXRExSOUU2XzVSRjhyRl9rVllEM0MwYXdqUmFvQ3U3VXNERUxxbXhfVDRsdGxobVBmYk50d0tzOFMzaGd4STlYZXlrYlZ6SjdTRk1aMkxYUW51Y3ZDNGdsV2JiSFdjS0UxNHBoWDlVQzQ?oc=5",
-          "publisher": "Winnipeg Free Press"
-        },
-        {
-          "title": "What to know about the toxic spills in Chile’s Mapocho River",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcHUzekFGWDVUUzM5Q2YyV2ZucHpCWXBidFlTNmZCZTl1bEFMQng5amtibnc2dXp2emNuR3l6U1UzbUpCRUN6SFBnWWJkY1lLTEdvYXlvazE0SWFlZGlhdEtGWGlFbUVEcXZBaE5jQjlfTEZiOV9XMU5PUUMyNFhyZDNJRksyY0taLUZsaVpoTGl6LWNvMmpQLWRPNWtwVEdDQVpYa29UODY0YjcwS3hVODlzNDhnVG4zWXh2Q09ET2tad0p4YXpOei1sWFJRcmtsSzZkUTJCYWp6ZktHUzlQTmF3Wk4zcVAxdlE?oc=5",
-          "publisher": "Toronto Star"
-        },
-        {
-          "title": "Anglo CEO Seeks to Win Back Chile’s Trust as Crisis Deepens",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2ladnhocjc3R2JrZmZOMWdYc25sME56Q19iZ2NkMkdjRkR3UmV5RnZIY0lZMFk0WWc3QVNVZGw5NTlIWmNLR3BGQkhRTGs1Qm9GZ0xzWVBXTm9BejVLQzVJUW9RbWVCelJUMHhHcnFrVnNrdll4WXVXTldvM2ttQ3lyejZzNWlBOFFPWk1BLXhTRFBmU3ZvZGFhSTBRekUxTHNkSVBXcmZZTURrdVpJOUhWY1M?oc=5",
-          "publisher": "Bloomberg.com"
-        },
-        {
-          "title": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbkdSTTNqMi0zSzZQR05HSTItQk1XREcxeGxjRjRLVVRoS0NyZDg2TUVQVXFOcXRIV2JLMTM4MmF3a3JUQU1ZcVAzUGg3MFMzaE1iTmZIYWloTTZLOFJraUFSU09kZEhjVXozT1Awb3dQbFF3TWRaSXlPOTJHV0NaSnI0Zw?oc=5",
-          "publisher": "Mining.com"
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lSeS1mWEVoRjNaMXI3SG1yWVZpZ0FQAQ?hl=en-GB&gl=GB&ceid=GB%3Aen&oc=5",
+          "publisher": "news.google.com"
         }
       ],
       "market": "GB",
@@ -3971,343 +3812,24 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-7ba95e1107",
-      "lang": "en",
-      "title": "B.C. man surprised by cash withdrawal limits after federal cyberattack warning",
-      "category": "world",
-      "published_at": "2026-12-23T01:41:55+00:00",
-      "summary": "Colin Macdonald said he went to his bank after the federal government recommended that Canadians have cash in case a cyberattack disrupts daily life for at least 72 hours.",
-      "sources": [
-        {
-          "title": "B.C. man surprised by cash withdrawal limits after federal cyberattack warning",
-          "url": "https://globalnews.ca/news/12203316/bc-man-cash-withdrawal-limits-federal-cyberattack-warning/",
-          "publisher": "Global News",
-          "feed_timestamp": "2026-12-22T22:20:02+00:00",
-          "rss_excerpt": "Colin Macdonald said he went to his bank after the federal government recommended that Canadians have cash in case a cyberattack disrupts daily life for at least 72 hours."
-        },
-        {
-          "title": "B.C. man surprised by cash withdrawal limits after federal cyberattack warning",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkdRd2RNR0tMemI3MnlSeWpxSnB2eDBCd2hkdjZZcXJzWk1OUjdza3NuTnFHNk1PTmhBZG5oazNxNjVnTnVoWGcxZnpUQ081VGJ1aEdrSURSVi1LM3NxUVJ2WE1BeGdVTWxaem1KNzdzaGFFWFdfMUxLdGZhemQwU3dULXhidC0zaVFEUnc4SU5nSXVwVjBMb0J3?oc=5",
-          "publisher": "Global News",
-          "feed_timestamp": "2026-12-23T01:41:55+00:00"
-        },
-        {
-          "title": "Cyberattack warnings: How much cash should you keep and is your bank account insured?",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV0RHNUVHNU5Za1JqU1haVXZaU19VR2pOcWFWbVNiRVRqaGdab2FUVE4ycFNhSERXSzg3dTVzSEFXRGhPeEs4U2dSR0tnRmpIYXNCY18zREtqZk5XNnY0c0RBX19wOUZYQmJNTHQzVU9fVElGZjBxY1g5OGJJLUVuWHNPQmxrd21QWHpyWVhxRW9QUHd3WHhJcG5mSE5LZHlacjhuQzlZVHZpaHFDNk9OVjZ3?oc=5",
-          "publisher": "CHEK News"
-        },
-        {
-          "title": "Opinion: Waiting for the end of the world",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmdwTk1YdTB3enR3cU5vbDBzUXdIaG9hR190MHlXVjNEQ0pSNnk1bGk3YUZ5MG9FNEkzVUR0Rk9qWG9rb2hkRVc0Mjl5ODVKRldHcU85X1p5RWtTQUNhUFdGOE02eTlHYnJ1d01SaVQ0WmhtRDhRSXV5b2ZaaUxDQWtuNU14OUMyLS1TTHJ4bnNWeEpX?oc=5",
-          "publisher": "The Globe and Mail"
-        },
-        {
-          "title": "Ottawa advises Canadians to keep cash reserve to cover 72 hours' worth of essentials",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHdNSThCWHFGdGlYMGVINjdsVE01SEFZU0pVNWlPdHViZ3lpa3NwN20wRnlWM2tIdjF2QkZiZXUyZlBwWXlMU3JDY01tSGZmR1pLaDF4enVOWm9ZSVBhajcyZlZ2Vl9BS01UNWs3OFlsdVhac2lWUFlCTEhwVFlYQlV1cEVnTDdGZm16SUNWVmd6a1FMYl9velR3RV9IWXdNc2g5QjNON0g1Z2taRG9LbWpiYTRNLTBxY3pKU2xnSm02QQ?oc=5",
-          "publisher": "CTV News"
-        }
-      ],
-      "market": "CA",
-      "keyword": null,
-      "feed": "Global News Canada",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-a48a27406c",
-      "lang": "en",
-      "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
-      "category": "world",
-      "published_at": "2026-12-23T01:16:00+00:00",
-      "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid has welcomed the Israeli prime minister, , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank.In remarks to the press after their meeting, Trump said there was “no immediate plan” on Iran, indicating they had not seriously discussed an escalation of combat operations against Tehran.",
-      "sources": [
-        {
-          "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
-          "url": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
-          "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
-          "publisher": "Sky News",
-          "feed_timestamp": "2026-12-22T08:13:00+00:00",
-          "rss_excerpt": "Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
-        },
-        {
-          "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
-          "url": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
-          "publisher": "CBC News",
-          "feed_timestamp": "2026-12-23T01:08:56+00:00",
-          "rss_excerpt": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran."
-        }
-      ],
-      "market": "AU",
-      "keyword": "donald trump",
-      "feed": "Google Trends Australia",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-294d0685e1",
+      "id": "hi-2025528dc7",
       "lang": "hi",
-      "title": "दुबई जा रहे युवक का बैग महावीर मंदिर से चोरी",
+      "title": "Year Ender 2026: कनाडा से रिश्ते सुधारे, ईरानी जहाज को पनाह दी; 2026 में दिखी भारत की कूटनीतिक की ताकत",
       "category": "world",
-      "published_at": "2026-12-23T00:00:00+00:00",
+      "published_at": "2026-12-23T06:55:19+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "दुबई जा रहे युवक का बैग महावीर मंदिर से चोरी",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWlsYmZ4cXBWZzVyem9HTzNWVzBHelRZdnZSTEd0MjR6WURObExtcUVEbi1MdTNUUDVmZE9uUHJnVlBJdG10enJ2Mi1zbHdPM3JRWEZSWUVOZm9ueXUzM2JDTWRvU2ZZZzF6ZlVJQm5CU3BpWnowbmJsNWVXNFZIbkVqS3JtRDJLNzVFMDEtVlVwWlZOM0RTdHRabTREMlR3ak9LWkhDdDg2c09OUkltLThkNGlJS3dr0gG-AUFVX3lxTE00Vk44RzBLdGQxSkNoX1lQRFFXSi10WFZUVWlLaTFIUG5lenRCQkNtRDVSd3UwSTlFbl9teFRVTk93Z2Z0Z2lLM3NFTDBKc2tsTkVCTmh3VXZSWDVCMzFZRUVIV1E0WGhwWE0zdVg1RXRzVWxNSnhGTWdOOFhnbGRhZFh0N2tMeURUVmZTUXdlMGtKb3llTDFZb3NoemFiNHg5bUMteVR1ZGJUci1TamxxX0lNM3pHdzBUWHdKNXc?oc=5",
-          "publisher": "Dainik Bhaskar",
-          "feed_timestamp": "2026-12-23T00:00:00+00:00"
-        }
-      ],
-      "market": "AE",
-      "keyword": null,
-      "feed": "Google News Hindi UAE coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-04a6aec088",
-      "lang": "en",
-      "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
-      "category": "world",
-      "published_at": "2026-12-22T23:44:37+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbUJHYkRpbjQ5U1NMUXBzemJVSEpTWm45MU1FNERrbDlZTGZlMlJNZDNlRzhZLUtMdWNTVVF3RlNGeWp1V25ydFNkQ2c4T3h3U0dlTFY3MG5mdFhWdzZCRFBvT0t1Z1VuY3U4NUpuMkk0NjR0eVhsZThqM0pIWWFKNzlCRm81WWdPa1h1Z1hZckZGTlNBTmo1YmducUlDbDhzU2ZyazBJclRSMDc30gGyAUFVX3lxTE11bTNTTVJqd3BfNl9GelhwMkl5Rmx4V1lYd0o1Mmx4WHFWRmZPekZqQzRHdDBxT0NuLU5heEdDelI4cDJCa2k1NDJacUxwZzNXQVdKeWM2LTZJT3ZRVVVOdTN2MjFrcENiNVNuS2dnTlhmSUlKd2VJblFud09HSVZ5X1FOalMyWmM3TW01bmRtTXF3RThUQUdKeWxPdHAzTk1EUDFCdm5vNmhSWk84Y25VQVE?oc=5",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "feed_timestamp": "2026-12-22T23:44:37+00:00"
-        },
-        {
-          "title": "Trump signals hesitation over signing chip export control bill",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRG5ndkFpRDZLazdoTGV6elNnZnptV0I5UHp3STdHVXU1dFpzUUtOYl9oNVRJc2tmallWSTg3elVOSHhtTVNpQTlENWV3WFVHYWU4ZEF1TWhrT0RXQ2VtX3MweE5IRU54WGJGeGMzTFowQ2dyNTAtRURhSU1HdUdfMmMxbHlNMHdUTVF1TDJ1dVljdDZJdmZiM29TdnZMUmxxZ1lqSS13WEdqNE9VWkNDeEdEbUlfN0I5OWpv?oc=5",
-          "publisher": "Yahoo Finance"
-        },
-        {
-          "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHJjXzVONkNyYXM4VmVPTHhqT1ZzNUwxRHVSNU9rdjRSc016UGNZc1lLQ0NlZDd6QUIycVphdXpYUm5zVFdaV19GT3BUNFg4bkMyanpRZGFqcFJWdzlSckhWWVhaWXVfMnRvSGtldHBZRnNHenVaUDVubERXQ2FLVVkzQWdxaURMSWY0RTNMWjBGUnJCVUFSaW1vVUcyZTJwc0NqT2FlelhkT1VLcDJCQ1Nha1FjYXVTRkVyRUM4UHQ3aUd3NGZqTHpR?oc=5",
-          "publisher": "South China Morning Post"
-        },
-        {
-          "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUhQU3hDSFl3UlJ3cG1SUTNGNDRoOXVOaldPajZ3eHJmX2tvTE1vRGtuck5iWkIzQndSTUgxbEY3cGQ0N3dfZlZUUk1mMUFJSzBxMHFyV2NNcGM0bTBnaTdjbmFMcGk2NG16bzZJcmg3VGpEMXNpYko2ZmRodkptTEhhQ1NWTGFNX2haTEpqaEMwdzVtUVJIV3RoU1NJTlN5MFZLTnEyTXB5VFBOMERuRUYwakhpcUVfOFp5V2xHcmJCdTQ?oc=5",
-          "publisher": "Fortune"
-        }
-      ],
-      "market": "AE",
-      "keyword": null,
-      "feed": "Google News United Arab Emirates (en)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-b4921ed274",
-      "lang": "hi",
-      "title": "MC Stan ने टॉयलेट में फेंकी Bigg Boss की ट्रॉफी, Yung DSA ने कंधे पर उठाकर दिया जवाब, लिखा- लक्ष्मी ची रिस्पेक्ट",
-      "category": "entertainment",
-      "published_at": "2026-12-22T20:54:53+00:00",
-      "summary": "बिग बॉस 20 का सीजन खत्म हो चुका है, लेकिन विनर यंग डीएसए और बिग बॉस 16 के विजेता एमसी स्टैन के बीच सोशल मीडिया पर नई चर्चा छिड़ गई है. स्टैन की ट्रॉफी टॉयलेट में रखने वाली तस्वीर के बाद यंग डीएसए ने अपनी ट्रॉफी कंधे पर उठाकर पोस्ट शेयर की. इसे स्टैन को जवाब माना जा रहा है. विवाद की कड़ी सलमान खान के एक कमेंट से भी जुड़ रही है.",
-      "sources": [
-        {
-          "title": "MC Stan ने टॉयलेट में फेंकी Bigg Boss की ट्रॉफी, Yung DSA ने कंधे पर उठाकर दिया जवाब, लिखा- लक्ष्मी ची रिस्पेक्ट",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTENSSGRIT2ttOXBQLTBDQ0tVNDFpdWF1QllROUpNSXhOTXlUTXFybmk1QUZ2U0o4R1ZFNmtsRFdPNktnU3FoOE1FVkNrVGNwMV96eDdLQ1hpSGFXdTZIWXo1cXQ1RE9iMnVpSmlQcVRVZ3hNU1dCazc5cFpqZjAzMVhlZ0pEc0hUSkFFaEtxMlF1TG5NUFhmNVlvTjJNaEZxdlNiSzFGVGw3NEpZQl9LYlU0UkwtNERqMGU5Y3A1SzVZcGJZa0JmZ2NpN1U2aGkxcWdlVG1VOXpVV2dBbHl3T3FjdDBEbk9CSlVZ0gHwAUFVX3lxTE1CbDBsX1R0aE5fYWlfQmxZYXAyVmdUaV8wN2hjLUVwb25wZEN2S0FwOUNTcmRoZ3hfZ1NDdnJMcTI3amNLSWJ5aHdHMkZBcGNGenF0SjRHMnFyNmVWS2tHUjhnVXVkNC1Xa1JHUkZrcmxHMXZGRks2eGNXZUNLS3Z0Z21tMXYtOHJwSXh6OXY0OFd1X2JLbFcxaXFJVHdyWWY4eHpmSE51U2RTS3JZZmQyYVk4VVBWQU5lbEhUUzd1Nl92UEhnSkktUHM0WGJpdDZIQ2ZvZE9hUmxaX25POHVFeVlfTUo5eU9ZdGxkX2pXUg?oc=5",
-          "publisher": "AajTak",
-          "feed_timestamp": "2026-12-22T20:54:53+00:00"
-        },
-        {
-          "title": "बिग बॉस-16 की पोस्ट एमसी स्टेन ने हटाईं: सलमान यंग DSA की तारीफ में बोले थे- 'तुमने एमसी स्टेन की वाट लगा दी'",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYS14TFFrWjM0OTFhaTcwVWRmbVE4ZVd0cThqMHRMQ1ljUE8tWmhnRzdUeGtHUks4anlPTVFXM2RTMEVLbVJNU3laMUl3LV9vdk9WcUpCZ0t3SnR6Z1dTSnlhQ2dXRUpEMDF2WnB6M2o1ZFUybjRQYTlMQlNCTXdqdE5nMlR4V2V6XzJra1dQMDhnUlFwb1NXWXVvWUJSbFoyZzB5ZjJoYXVrZS1BRVh0c2NNbXo4alV0THJVR3ZtUmtzbVdKd2fSAcsBQVVfeXFMUGhoTmRBbjhRYUhIUk9qdzJtWFR4ZGt0ck1kR3ktSkpGa2NrTTFqMTUwdHNQOG5VNFRDbWdhcjBvemxDcXJHZ29zSkl6NkYxNUdZWEpObXFXLTZLWW1UQ1VXdmNlNThodzV0QWVLMDJQSFVBS3B2c1BqQW03QUYwLVZJdXM0Wi1IUkp1V2s3NU9xaHphNnlsdVdfbFVzMWxmVkFDdGYzMFh3SEgxczBpX3UyWnNiRkNKdXU1RkxYWWZkZjNua0NCbENtcHM?oc=5",
-          "publisher": "Dainik Bhaskar"
-        },
-        {
-          "title": "एमसी स्टैन ने टॉयलेट में पटकी बिग बॉस की ट्रॉफी: क्या सलमान के कमेंट से हुए नाराज? सोशल मीडिया पर तस्वीर वायरल",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcEl4SUo4aFZvUTVrb29nejN0YVpXRzBrS0ZFUUNiQ3luMjZ3TzVfMUUydnZYMjFiVjVIYWU0S3JWajF3VlBqRzFPbmUwaXI0ZDF6a194SEZDWXNCcjFLdThyVjgzdloxZ0E3eEo5Z2o2X2pjYnROd0dLd3p5MktrVVByWkdPYkx0Y09DZm1fcHNIaTE1anQ0cERxZHFtVG91Z2p2Q2ZmOU5zbFJWVEsydTE5bVNveUw0eGhSSkszWGNlWlZiTEJ3Q3EtMFpleVN2QTdyem1zS3A0NmxFZVd1a0NiUHluYndiekJMc9IB8gFBVV95cUxPVVlLell1NW54bW9hWm9sM1pHME9nMUxOSlE1MmstS1VtWktPcF9TT1VYd3ZlMldfMjRLeGRrRms3bGhnZG5JWm9wM3dNaGQ0NHEzc1V6dHBXUEVYVzcyYkpBTkxpNHAyNV9JTkVveVQzdVZILVdiOF80R3hhTjdBM2xMLU95b3BvQ0dYa2Y5Z0JvQ3FlOTdEc282UzVMSENPWUVreldsWV96S2lYdW5pOVdpRmF0LVJZbWxvdXFZZ1lkSDZ2enE0SGFVcDBaZFF3UlcySTdaNHc0V19qYTJ1ZG1tNXRTc1c5S3R5TDFra2hGZw?oc=5",
-          "publisher": "Amar Ujala"
-        },
-        {
-          "title": "Fact check: सलमान खान के कमेंट से नाराज हुए MC स्टैन? ‘बिग बॉस’ से जुड़े पोस्ट हटाए! जानिए सच",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTC13QnlSSzl6UzV5M2psS1owanNJNVZEREFOR3FYOGVWN0tLZjhEUlU1ZUUxNmhERE5GSGZKdzJKaHVEaWtKRnJhZ0t2Y3hneURyQWtNMzgxOHdMZlZuMmJqSWRRQnJjcVBFLXA2NkNhcGR3OUgyU3NKX3FlMENjLVJoeldCX1dZdEx2d2YyaUIxNDM2VmVLek4tQldaWkJyaHRndGdRSFdDSjVwTDJWemVQRUxENm9fSmlUbDlhV0JLSVByY2Y2R25yam9hYUY0YUZHWVJnZXpJaGJSd1Z5c1I4bmQxOWRWTk9GNzY5amh0RTJtYXV2WVVDb0REQ094YldGa2gwQ2RWLWQ2Z2lJVDdnXzcydw?oc=5",
-          "publisher": "TV9 Hindi"
-        },
-        {
-          "title": "MC स्टेन ने यंग की जीत के बाद टॉयलेट में डाली अपनी बिग बॉस ट्रॉफी | स्टेन ने इंस्टाग्राम से बिग बॉस 16 की पोस्ट भी हटाईं",
-          "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNOHBraVVxZjZ5VmZCNklTUXZUU2h5YklyY0NPOUYtVnBGOWpYQ3NxMmxQNkN0eVhaQUxlN3V0UkFmb0l2ekhMc3dUSk9GRmVSMmQ5bUx5aGxaWGtaUkxidjJjR2tpa2JpNm5wZDhsOHE0eS10Njg3blpESFVKVEZucXNBZ0NtenR6RkNWaTZ4bEhqTTJEQzYyMkxibUxWTU1jWDkxaUw2VmZpblE0Z2FOODVaZ1FCcW1wZHdnUHRoZVVnWXo2cEU2YldES0lqTjVoX1FaY0hOcFFzRE5SZ1czdjRyVGVvUkl5blZJR1hrb2RFX19kVTdDZWhuTFJsWDEyd2J2QWlFQ0ZnNmZEZnVsWHJpam5QdUlKVDk0RnNjWDF5enJ5UU9vVU16TUg5NW55bVhxLUY5a2VRWTJseVJfVE42cmMzUkJJSXdtZmhuRklBZUktM1dRWWo2MXE2bFJkenFYVmZuSDBUVURLV3NSekJvOVI3WTNsQ0xxYWZsYjhqaHoyczVQbUJja0NnLUNPeUtjOTBxT3R3WUpiLUlpTXBSY0M1cWdfanhFVzZaQktVVWY5ZE82ZmJMMDRRNU5aUnJ1YUxYSkg2SUZVMnZoUHpWUnctdHpoWWN4UEgySnltd9IB5wNBVV95cUxOUEdONzlDTkJ1Vm94VzlLNTdBaXNETWZpU0FJSE5xQ0k0OHFFLUc5em1JSl9pdWdxVDZxWGpUcXlHQk5OUElucUw4amxnZ3hrUzJPUU5zRVJaZnkxRDdKM3gtMXBLSDMxOWtNUjZ3NWdCUzFNR1hWZ3JscGdiUUd6ckFhUjNDeXlzalVlNHpvenpKejl5X29MX3M4M0p4bW5UOVN6aHJFUlRTVXJidWFrcXlEdERNMEtsUmxQM1kxSlRScTVDY05lQzVZd1ZlV1BzeFJxQ3BxYVp0YlRYRVA2cldSVHlsZWcxYjB2ajlxNzJaVGhXOW1saUk2MUlLVWxIVlEwam1rNjZpRHRKa2JYdERLcFpoQVllczRmU1Y4Q0x5NlVJanZCSlNXRHlGaWNTVHhEX05ab3lxWkoxejZ0THNpM0d0OGNkS19uLUt6Y0dCandCeHJWVHNMU3Q2V0xTcmtZODFSTGY0UVotN2gzTk54R3pEM0ZwbUt2TDdpVy1oVVlIaUVzbWJJSGc5ZmFDLS1ScEdRVXlobnZ2M1U0RS10ZmNacnEwRnJfdUdrTS1jcXl2N0t0YmFLeG84MnJDaUY5RXVTMFJBSm9XRHh6aTcySWZqVzM3cGhrYXp1c3JzQWo1c1Vn?oc=5",
-          "publisher": "Inshorts"
-        },
-        {
-          "title": "MC Stan ने टॉयलेट में फेंकी Bigg Boss ट्रॉफी, Yung DSA ने दिया जवाब",
-          "url": "https://www.aajtak.in/entertainment/news/story/bigg-boss-20-winner-yung-dsa-mc-stan-trophy-controversy-salman-khan-comment-ntc-vhrw-dskc-2728480-2026-12-23",
-          "publisher": "Aaj Tak",
-          "feed_timestamp": "2026-12-22T20:54:53+00:00",
-          "rss_excerpt": "बिग बॉस 20 का सीजन खत्म हो चुका है, लेकिन विनर यंग डीएसए और बिग बॉस 16 के विजेता एमसी स्टैन के बीच सोशल मीडिया पर नई चर्चा छिड़ गई है. स्टैन की ट्रॉफी टॉयलेट में रखने वाली तस्वीर के बाद यंग डीएसए ने अपनी ट्रॉफी कंधे पर उठाकर पोस्ट शेयर की. इसे स्टैन को जवाब माना जा रहा है. विवाद की कड़ी सलमान खान के एक कमेंट से भी जुड़ रही है."
-        }
-      ],
-      "market": "IN",
-      "keyword": null,
-      "feed": "Google News ENTERTAINMENT (hi)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-cde3d5a307",
-      "lang": "hi",
-      "title": "गादी आइसेनकोट के साथ ट्रंप की पहली मुलाकात, ईरान पर हमले को लेकर लिया बड़ा फैसला",
-      "category": "world",
-      "published_at": "2026-12-23T01:18:04+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "गादी आइसेनकोट के साथ ट्रंप की पहली मुलाकात, ईरान पर हमले को लेकर लिया बड़ा फैसला",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNEdFLVFhdDJSNGR2TnQ2QTFzTE1aMGJ0S05HTnU0dUVMOGdYZTctRERnYVNaM1h3QnJCM2p3Z3dJQkVwZE5RREh6M1UtNzZ2ZF9NMXcyaHhQcG5ZelJsOHg4clg5Mmt0RlVTX2wySmF5MWRLRDY0bXBFTXVMYm1UN196c091dkswNGM5TTdBZzBES0ZSeWdfZFhrMGkyM1VHT0tLeVF3R3Y2bENMNjloM0dkbGdBTzNETEZTY2FxTmZpSUdleU1XMkhIMUhLSklpUFRET3lCaXg1YmfSAeABQVVfeXFMTlZybjhUMVZOQ0lsenZQNGNVODMwMGRJTnE1MkROT3pRbjBJRDFYOWdjMjlZamxXMEx6ZENoX3JUZEJSaEpSM3RsMW5BSVJ0NG9xeUROOWlZakNDZlYyTGdEQ01QUEpURlF5aTVTbU9FSlAwYXRYdDJkeXFxelZOYnJRcGVGVUdqbFlqbmc3TVZ1QmtxcG9mWHE4a2hJNE1aOEJsY0sza25KZ1Bsaklwd0p1QWdUa2wwV01TdGNVMlQ0UFNkck1NaTNrblU3RFh5WE05T2c2bnVnRFFPeUVhMEg?oc=5",
-          "publisher": "ABP News",
-          "feed_timestamp": "2026-12-23T01:18:04+00:00"
-        }
-      ],
-      "market": "US",
-      "keyword": null,
-      "feed": "Google News Hindi United States coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-5b7a9b56a5",
-      "lang": "en",
-      "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-      "category": "world",
-      "published_at": "2026-12-22T23:46:00+00:00",
-      "summary": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway.Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near-daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait.",
-      "sources": [
-        {
-          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-22T13:27:25+00:00",
-          "rss_excerpt": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway.Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near-daily naval battle is under way to prevent oil tankers not authorised by Iran from passing through the strait."
-        },
-        {
-          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-22T23:46:00+00:00"
-        },
-        {
-          "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeWxKXzZtWUw1QkhfSXBsSTFrVW9GRUpGRXJ2MEFISld4Q0tGYmpnSE4yNzhVcEpyMG9PZUtYRW9wSEFJM21EMWZoMTVGT0Q3WThYY2REQWRyRUE4ZWQ5SzhFRU1qUnBVbXByb3R5NG14ZlFqUmtGUEkzUGI4TjdkbllDZml6QTUtVk9TWlE0aUVaM3ZsMWp6N0U4dUhyQdIBowFBVV95cUxNcVBRRTJqOExScmlHOThXZWJyUkRreXBfSTJqOERHRzJuTGtMUTZ5MFFCSzhvclJ5am1ucWdTVlpCX1dZcFVTd1UwSzM2V1AwRThkckJHQjV6Zm1QWU85M2hnOF9kRHVXcF9TYWM0cndaN3IwaHZHUFZCdTBzb2pZMGIyN3dVNGpUTEg5Uy1kbHNSaXlXVVVKd01LYzA4RzZoVXRV?oc=5",
-          "publisher": "Fox News"
-        },
-        {
-          "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3hHZk5GQktZcDVwMDdxR2lkLU9kZ0thbmhiQUxoYVhINU1wVDJpLUIxbU1vT2I0QTI5WG1mMGI1Zzc5Nk95LW54eER4Sy11UjhyX2JnOWx3MFlfakJIZTdfTFVBMEl0TVNPUjdoaXJldVE0bFBBZjN2RVVQeF9LX25IczRNVGo1VDVHTDNsVUFYSG91RDJpajZEMDFFSHVMVXBNNmFDSXcxTXpQbk9vZXV6NTgxVGxxNTZMVkRxZElOUdIBxwFBVV95cUxQcDFWSGFySUlLMVZBc3I2LTV5aTFSNTBGU29qdnljQjBOR1hURnpBS3A2c3RBRzVsS0o5Ukl5Y3pYcjZNRTl2RmwtTktVTks3YkFtUzEzdWN6Vmw4NS01eFlnaUdvTlJQd0ZHSThpOGN6V0Y2Zk5wdGctOGFvb3BzRXIzVDlZSFBfTGo2MVhvTVVqUU1NWEZSOTJCeUR6R3VlUHExdU1HeTNNdFhMV01mS3FsdEtNZXdHWWhhVXEyOEs3R1B6NHNB?oc=5",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "title": "Iranian security chief warns of \"painful revenge\" for \"hasty assassinations\" in Iraq and Tehran",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdEtibG5hRGcyRVFvNFBUWkNINmlsSm9qN29fM1lkcndFNGdXaHBFbFBIY24yQjY5UlBBVHNiTGtxSnM3bEk1R043dmVPLUl6SmsyNDRXT2UwWUVqREhWRmw4WWpqZjdQUFN4RFZxMVMwT3dkSkprUUdpZFlpWEc1Y1VfVUJweTNaazFULVdPb1lVcEZhbHZoeEcySlZBakE?oc=5",
-          "publisher": "CBS News"
-        },
-        {
-          "title": "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wUFBNUEJpMG5aUDEtaWZrNndXZDlLYkNQN0Rtejh2U3F0eDJ1elZZWGNOazNSSDM2X0luek9TaHBBbmgyMHFvMkZQVzdTZFZ5cDJOcXZDY050eVlWTDlUS21vQ19WSEI4ZU9NdDJpLVdRUDhOS0JuVWZtOVY?oc=5",
-          "publisher": "CNN"
-        }
-      ],
-      "market": "GB",
-      "keyword": null,
-      "feed": "The Guardian World",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-fa3bfe6aec",
-      "lang": "hi",
-      "title": "मोदी ने कनाडा के साथ व्यापार को दी इंसाफ़ पर तरजीह, एयर इंडिया धमाके के पीड़ितों को किया नज़रअंदाज़",
-      "category": "world",
-      "published_at": "2026-12-22T05:30:24+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "मोदी ने कनाडा के साथ व्यापार को दी इंसाफ़ पर तरजीह, एयर इंडिया धमाके के पीड़ितों को किया नज़रअंदाज़",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY083bzg4Ym5aRXo3OW11UDUxZ2xLRlBnVGRpYWtnQXhNQ0ZMUllTZE1Dd2pKQ0R2T3BaTmlIVzJHRll3b1dzVnJNcWpSdl9DYTRNcV9hck0zVE1QLXpTUHFYTmpkWU1zUS03am05UjZYY1pGOEl0dkRpVVBIUkhjcEttdC1SeWhQR1NrRHpkONIBlAFBVV95cUxPZmNsbHV5VVd3QnFwQUt6YVVLR25iTU1YcjZHeWhVM3BNMWtGV1c5N1RESjNJcFJ0N1ZpNTZRQ3NiTk4xWlFZSGY1RGU1UW9LQVBYVzl5aHJWWVNxM3Byd2lRLUgxWHU3c2FwdVFlc09xR3ZYOW9qb1gyN2RvSC1ocVNZYUVxaENRTF9lZGZuOEdFYjQx?oc=5",
-          "publisher": "ThePrint Hindi",
-          "feed_timestamp": "2026-12-22T05:30:24+00:00"
+          "title": "Year Ender 2026: कनाडा से रिश्ते सुधारे, ईरानी जहाज को पनाह दी; 2026 में दिखी भारत की कूटनीतिक की ताकत",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObGVNQUswbjVhTE9NNmUyNlNQZ0FQUnE4UDNfYW05NGZFSV9CaGMzaDFYQ0YzUDFkNUt0ekJyWnZNYWFuMS1wUjF6Q2hRX19aNTdydHczMC1hU1pOenpDNTliX0t2TVIzNjlXS0NOUl9jaUJmWXB2Uk1lQXFvakotTlg1T052cnhvWFhnck4yTENuTThmQmNCWVU1YkFNc0tSLWpiY1Rjd0VuSnpYMGVGRm03dFYwd9IBwwFBVV95cUxQX1diNTFZV1RyRWJUazJuaWxDekpqeGpYallkS3Z5ai03bS0zT3NwNzVDOVY3YnQ2bG56bWRjcGFVTDdjZmFJcmt3SHkwNkFUVnZTclRQQi1FSjVId3lGNThlU3J0Z0MtUk9pbW1ZQ2t4bkJkLWVVNlhxZWxDUi1HUXA2TFJkdWxaNUtBeXFvRlVoQ2QzcXlnZ1lVRng5bzU0emVJcDJwNlVlM2w5ZzZ4ZThGWmZiaFF5Wk9UNk1sbjg3Vkk?oc=5",
+          "publisher": "Navbharat Live",
+          "feed_timestamp": "2026-12-23T06:55:19+00:00"
         }
       ],
       "market": "CA",
@@ -4318,42 +3840,52 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-d628a73066",
+      "id": "en-3e8a2d6d36",
       "lang": "en",
-      "title": "Quebec says municipal buildings cannot display menorahs",
+      "title": "Get ready for the Christmas Eve supermoon, the closest and biggest of the year",
       "category": "world",
-      "published_at": "2026-12-23T00:55:09+00:00",
-      "summary": "Quebec's secularism ministry says displaying a menorah on a municipal building is prohibited under provincial law, weighing in on a dispute over holiday decorations at a Montreal suburb's city hall.",
+      "published_at": "2026-12-23T09:17:08+00:00",
+      "summary": "If you're celebrating Christmas this year, you’re getting an extra present on Christmas Eve. But you can’t put this one under the tree. You’re getting an extra special supermoon.",
       "sources": [
         {
-          "title": "Quebec says municipal buildings cannot display menorahs",
-          "url": "https://www.cbc.ca/news/canada/montreal/quebec-menorahs-buildings-9.7472675?cmp=rss",
+          "title": "Get ready for the Christmas Eve supermoon, the closest and biggest of the year",
+          "url": "https://www.cbc.ca/news/science/december-2026-supermoon-9.7470529?cmp=rss",
           "publisher": "CBC News",
-          "feed_timestamp": "2026-12-23T00:51:51+00:00",
-          "rss_excerpt": "Quebec's secularism ministry says displaying a menorah on a municipal building is prohibited under provincial law, weighing in on a dispute over holiday decorations at a Montreal suburb's city hall."
+          "feed_timestamp": "2026-12-23T09:00:00+00:00",
+          "rss_excerpt": "If you're celebrating Christmas this year, you’re getting an extra present on Christmas Eve. But you can’t put this one under the tree. You’re getting an extra special supermoon."
         },
         {
-          "title": "Quebec says municipal buildings cannot display menorahs",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGE3YUVsX2loWHZuTzFtSFpkQ3NkX2xsMzZScUNKMDVzRldPaEtvVE53SmNaR1FsbWFqSmdfSUFUenVxSHpYdV9XcTZnNGhQcnpLTDIwMGgwU2d0TGtNbWxHNUFVQ0MtNzQ4cm1UcEpOVElnVmxTVjVkcFlJbGI2aQ?oc=5",
+          "title": "Get ready for the Christmas Eve supermoon, the closest and biggest of the year",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lRFlzR0w3MG80bjBJcm1TRDB4cnNpdjIyaFdaWW1QYnMtaXNYV2dEOXBtODMxMXh0MVFVd080ZzExazIwYXVOYUxMclpoaHVqX2JnejdQOXJZOXdfbnZScldFWnhyN1ZsUlVSYXRxRFB5cWs?oc=5",
           "publisher": "CBC",
-          "feed_timestamp": "2026-12-23T00:55:09+00:00"
+          "feed_timestamp": "2026-12-23T09:17:08+00:00"
         },
         {
-          "title": "Are Quebec towns defying secularism laws by displaying holiday symbols at city hall?",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMlIwUkYyTUhfMWpCWDV4ejFja1J3WkI0OEc1N2EyV3ZQd2dmUWNSZFlUS0kwaVlwS2RZVzFhMG1DQjFNMUxXcWRVb0NRU1NqUmx1MUxhSk1PdFR3d3V1cVNjY1JMNWl1dExnUzlyaGlVZ1VPSHdpV2NhRnJ3aGhJTEJBUQ?oc=5",
+          "title": "The Perigee Supermoon, 2026's biggest, brightest Full Moon, shines this week",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeTJySWI3anRFYjVlWHR3WjVsbWo2NE01bWdKWWtiMEhHS2p4NVJodk9pdExNTE1zbmZmcDB5bGFOdFNEYU9PZ3pGdC1XZzdpenU4eDU2OG9uVExsY2c4OWhycm1QanN0d2FTOTluSFhRdTd3QUpvcGVKNVRNazc2U3N3RkpCanp2d3VtVWdQQlhEQ3c5MDV2dUN4S1lRSW5nNE1nVFBabi0yaFdiWW5ITVNnaWN2MFg4c29TWjN1ZVBkV0VvUDlFY0tqWUFFN3hsdG93TDBHNGE?oc=5",
+          "publisher": "The Weather Network"
+        },
+        {
+          "title": "A Bright Supermoon Will Light Up the Sky on Christmas Eve",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWdtQ3pCekVvazY2NEJ0TzhTNXBhYW55Q2cxYTFObVYwWF9KcWp0d0ZRQW80SlJSR3JqSFdUSmpnNDhST3VqLURXYks2bmZGbUpfcXFvWWRyREFqcHlTeDNXVW5BTzFiMVhfMl82QXF2bTBnVUNEdWczTGRfLTQ1emlVYVdGQThNcUw2Z2hRV1k1b1diejNSN00wTkUyQQ?oc=5",
+          "publisher": "PetaPixel"
+        },
+        {
+          "title": "Christmas Eve supermoon on the way",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdmhIUmdBLUhHdDVVVWNxYl9paFdTbGhoQlNmRmNCTjFIM0FwUWhJTjJBV3VGdVAwSGxTeG11N3d1QlZob2pMVE1zSjN6bU9OYjRrYUxtNEpRZHl3OW1naHhLX25LeWRUT2cwVjV4SU04dW81VzRjWVNNVWd3RGtrVjRR?oc=5",
+          "publisher": "CTV News"
+        },
+        {
+          "title": "Kentucky's brightest supermoon of the year peaks this week. When to see it",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXRyRTZNRUcxRm1rVnA3cF9HY1JiU3E1bmFKaEVvZEJ1ZkxHTVZiQjYxWEMxdXBQaUxFcjREVWstM1JyLXl4dWJQanpHVHk5ejc5VU1yRllOcnU3YzRhVkxIVXJraHQtZXJWM3VVSzRiRFgwR0NFcGxjdURnVlBxTkxsVDE3VzRW?oc=5",
           "publisher": "Yahoo News Canada"
-        },
-        {
-          "title": "Quebec says Montreal West defied secularism law by displaying menorah at city hall",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcmxZdGN3emw5Q0VsUWE4RlNMblBPakFFbGxuNExWMnJsanVyUnJfcEV4SkZBVWFDaHhEYm5GbG1iX09FMXBEcnJyeW1iemdlRHBwNWttZmZnMmN5VnFPc0sxNlJtb0N1b1hMNVlmZTZLRmRxejB1RHRuQ2RDMzJhU3pCem1neHh1Y1hVX0R4STdoNlpwN05kaTNlOWJGZ2tnOGdQMkxjNDRVS3ZRQ2RHY1hUQmFwSUIyN0tJeUJXeXl6eGNzRW9oSEM1ZFdZMktCY2lNdXFQb2w1OFVBUEFhcjduRzlvZlE?oc=5",
-          "publisher": "Montreal Gazette"
         }
       ],
       "market": "CA",
@@ -4364,52 +3896,81 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-e22b476733",
-      "lang": "en",
-      "title": "Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
+      "id": "hi-99d3a8e052",
+      "lang": "hi",
+      "title": "ऑस्ट्रेलिया पहली पारी में 363 पर ऑलआउट: ट्रेविस हेड के 151 रन, न्यूजीलैंड को 21 रन की बढ़त; नाथन स्मिथ ने 5...",
       "category": "world",
-      "published_at": "2026-12-23T02:01:18+00:00",
-      "summary": "Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing.",
+      "published_at": "2026-12-23T09:51:15+00:00",
+      "summary": "",
       "sources": [
         {
-          "title": "Breaking: Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
-          "url": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
+          "title": "ऑस्ट्रेलिया पहली पारी में 363 पर ऑलआउट: ट्रेविस हेड के 151 रन, न्यूजीलैंड को 21 रन की बढ़त; नाथन स्मिथ ने 5...",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYnRJckNfN2k4T2Q4OGR0WnROVTlZZzRnemJsM09Ub0ZibnFhWG9lNHFzYU9MX3Q2X3pqejBrWmZieTRabERQWlp4R04ya3RlclF5NkRjUjJDajN5SmxQQm4yNkVQUnlDdmpoOTRSVHJZRTVtYnBqYzJ6Wk5tLUZDX2dfY0ctZnhEeUNMVDRMRjkyU2NwWU9DSVdRQ3Q0TlBrdTBJcWFjU0ZCR1pqMzlxZ1VhYkY4aTZBM0swR2loa9IBxAFBVV95cUxOdzlvMk5JQkpMc2lKc21qMEJ0Y3JOR2x2UThSeHhjUTdhbTJKd25ScUlZOVVfYlNYUGxVQVdSckdRcUhic2MtR2s5SEhkb1Z1cGJmaVJHVkJEQWdHak11YzVNZ2E4Q0R0T2t1U24zZ2J3a0FibGFhRXk2S21NYkI4UExJbTU2SHM0ZGVPdnVnTTFLTVBlSGNHUW9pVUpoVXJOQkZ1THZOLXo4QTVBd2d0UWZYT0xTSU44ZE50MVhuUXRiT2g4?oc=5",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-23T09:51:15+00:00"
+        }
+      ],
+      "market": "AU",
+      "keyword": null,
+      "feed": "Google News Hindi Australia coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-9969f1906c",
+      "lang": "en",
+      "title": "Renshaw in doubt for Boxing Day after battling through running session",
+      "category": "world",
+      "published_at": "2026-12-23T06:08:28+00:00",
+      "summary": "Matt Renshaw struggles as he tests out his sore hamstring just days out from the Boxing Day Test at the MCG.",
+      "sources": [
+        {
+          "title": "Renshaw in doubt for Boxing Day after battling through running session",
+          "url": "https://www.abc.net.au/news/2026-12-23/cricket-matt-renshaw-in-doubt-boxing-day-test-running-struggles/107532902",
           "publisher": "ABC News Australia",
-          "feed_timestamp": "2026-12-23T02:01:18+00:00",
-          "rss_excerpt": "Emerging as a star of the western film genre in Man With No Name, then building his name as an embattled cop in the Dirty Harry films, Eastwood's later career would lean into directing."
+          "feed_timestamp": "2026-12-23T06:06:26+00:00",
+          "rss_excerpt": "Matt Renshaw struggles as he tests out his sore hamstring just days out from the Boxing Day Test at the MCG."
         },
         {
-          "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjdiWTdBc2txNW1NZkdQY25CaHdFLXZ2QTVKM2w1WGUxbGpyMVUwZzRocEwzV0ZVem4xWk9HTVFwbFlpNFp2RWU0UTBvVEZweUJKc2p1Q3VXMHJlUDhEdXVQU0JPYlE1Tm5fUldGbHRUVmZJakp2R3NzMWtxLWpxbGhnVmlLTzVYS0sycEt2RkpjR0t1dE5PaWFRUlhZX3hmRkgw?oc=5",
-          "publisher": "Variety",
-          "feed_timestamp": "2026-12-23T01:44:00+00:00"
+          "title": "Renshaw in doubt for Boxing Day after battling through running session",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmhILXZlNU8yS2xDTXdGMG9pZE9NekFlREhPWElzLTM3QWlsTXFsakZsTnRTTDRVQ2liNGdGQXVzOVRNUU5Kb25GLTJfc3lhWnNBZERRMER1b0N5VktEYm9kcktsanRpV1FLX1lYa1Z0NXVHbkxJNlozLTU3bGZ5UkRjV2ZycUFqcV9NanhacnZVWkJEUm1Tc3Y4RGcxOHZsQVRuYWtkX2xfTXhhQTN2ck9n?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "feed_timestamp": "2026-12-23T06:08:28+00:00"
         },
         {
-          "title": "Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKdDFoTUdjTUZKc3JsZVUxaXFlbFZYcEJsa3FjOTVYd2FKU2hnU01UeDFacmVVZWg5dldDVm5jRy1mU0dSS1NhYUJXeVgzVVEtaGItNU9YaUdqN2RMVnY1dTlQMUFobFhRVHV6SmVCRURiVDBy?oc=5",
-          "publisher": "The New York Times"
+          "title": "Aussies sweat on injuries as new openers, spinner enter the mix",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUThJVlllVVQxWXFQUng4cE84SmJ5OVl1OEdwWGIwZFZsb3ZZQS1WcVh4QnE3c1Z3UzBZQlZkWVkwT0drWUNZUm9iekxFdTJyUXM2MXMyeHFZTjYwa292RUxBOWdWZkVKRVZrV1NZMUJBZTg1OFRxN19VazNWX1BEeXNNRmo2VGdQWUZIMzFfZ3VhTnNVVC00TkR6bE9mSU1STzRoOVZoNnh0aUtGR3RfWXdGdEZaei1yUkRod0l6dVBnNHpJZ0ZyM0RKcDRFalEyR0J3U0g5VXBBUVJWV3JUa3Jjd043OEtQaUpESE5GcGlBUjA?oc=5",
+          "publisher": "cricket.com.au"
         },
         {
-          "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IbTZRaU1XblhIbU5TcVFxbmRHZ0pyT3BDVzRTYWg2Mms3UHBRS0V0eVpVVVBYZTJ6b3ZQSWstYmtlcUFJMEEtc2U2UVlsRjFUeE4wUVMyMHE2R19JS0xnTmFZRy1xVkFqdWY0VnBFaW5UREpfM21CRVk0N2U?oc=5",
-          "publisher": "NBC News"
+          "title": "Australia eye superstars’ return as coach, selection chair are backed in",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzl2MDNDMEpXeHA4ZGVYQUxiWkFpQUN0NmtUV0tVY0RBWjYwWVJXcHdXbUpHYkVMMzh0bUZFbEdpVGRqYjhFZzhmSGY5UkdCWFp4aTNPVzlFSkpXc185eWlzNXVSZmV6TWxDMUs4b0FHZjBnNVVTanpWT3NNd01hSlpROWtwZFl3Sm8wZjkzUmV6cGt6VDUzLXRNemxTWmlGUGJIX0lDalNrMk9JdGd2SURqSFhOVjNyX2Y2T3BaYU9KVWdIYVhEVA?oc=5",
+          "publisher": "SMH.com.au"
         },
         {
-          "title": "Clint Eastwood, Hollywood Legend and Oscar-Winning Director, Dies at 96",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZjRiX2ZQbzVTNmxLZ3phc0NvcjU5ZnpWWE9nb3ZKaUdzbzhNQ1ZzT09qNEYzTk5oUmlUc1hZNGFnQmhPN3E3NEJWeGZCakxqN19zRUllTlE5czJtcWJCUUZaOVAtSVFBQ2FiSmpJMFBmRGVvMXpBZm03bF9UUWNLeGpDXzFPcU9ISUtqUDlDU3Rkb2FRNHFTVUtYMXlyZlJpM0FrUW9lbWhQNTFvNXp6RE9WdmxEM3V2eG1Kb3A5WER6YkE?oc=5",
-          "publisher": "Yahoo"
+          "title": "Todd Murphy stays grounded as he steps into Australia's spin merry-go-round",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcnlZNFZ1eVR6Q1k3WjBaTkRWdVVXei14cVFGSUQ1Q015MkJsNXpPY0RmMDFCbzNxd29FUTlKektaSzdHbEo5X0dhclgyV2JMLTAwek9oemhlb1UtWmFLdGtuN3RFT2wxTTBzQlFSZnk0OV9IaWM3bkxFeXR0bTFkTW5kY1ZDdFFYSmhQRVFKV0k1Uno5bG9CMGtMYmpqTGppMzlWc01qUGxWR01nOWhxZlQ4ck1iNmkwSXRiQUx2RUUxWG90NFRLMHE4Q1J1UQ?oc=5",
+          "publisher": "ESPN"
         },
         {
-          "title": "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1RpMGJ2Y2hmUXlxZmpqQTA4VWhzbVJhcUNwNTRHdzdld2I4eUV4cG1FZzlva3hqUDJ5X2lKNm9WWTNWOFhybkN0ZGRyQW1WWTBKS3c4RWw1a1M3RktNaERlQnpzWTFUaERtRVhUckhMY05QeW04SEJjVEg5UmwxYmZ6M2lwby1VVE1Vd0prLUV3Y2NpbVNwbVp2X2xqbEI1NG1PS2otRWpLQQ?oc=5",
-          "publisher": "The Hollywood Reporter"
+          "title": "Star's Boxing Day hopes fade after worrying sign... and axed Aussie in frame to return",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRnhlcmg2UEZXdDhlYXNjYTMzSm5TVUlkSzhBR2Frb1BPRVg3TXMyWFptRHROOFZWQ0ZCcnQyYlMwWHN3NVJUMFcteDViUjg5czE4T2ZyVHZHVEM3ekhRQ2lBNFdpSUtNVk9vb190Q285bUdPZE5QWjBjTVJPRHhRVUVFWmU5eWc3SXBiUXVPMHd4bTdDcGFTWXJYQk1ZRFdtZGFmLTN5UGJ2NFdmNW1qQktUMU5Da2l0bk91LXJaVURrVDJ0dE41c1dVRXRQb2FJZlRzazB4OXJXZDRLTzVmUjV6OVJTQjloaVlaSVdyVXJFbHNmcXVpa29uTTRZWFF1azFEeFltcTZGQ00?oc=5",
+          "publisher": "Fox Sports"
         }
       ],
       "market": "AU",
@@ -4420,7 +3981,452 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-23T02:05:15.976100+00:00",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-96c4dcdca8",
+      "lang": "en",
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
+      "category": "world",
+      "published_at": "2026-12-23T09:57:33+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5",
+          "publisher": "CNBC",
+          "feed_timestamp": "2026-12-23T09:57:33+00:00"
+        },
+        {
+          "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUhQU3hDSFl3UlJ3cG1SUTNGNDRoOXVOaldPajZ3eHJmX2tvTE1vRGtuck5iWkIzQndSTUgxbEY3cGQ0N3dfZlZUUk1mMUFJSzBxMHFyV2NNcGM0bTBnaTdjbmFMcGk2NG16bzZJcmg3VGpEMXNpYko2ZmRodkptTEhhQ1NWTGFNX2haTEpqaEMwdzVtUVJIV3RoU1NJTlN5MFZLTnEyTXB5VFBOMERuRUYwakhpcUVfOFp5V2xHcmJCdTQ?oc=5",
+          "publisher": "Fortune"
+        },
+        {
+          "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+          "publisher": "Bloomberg"
+        },
+        {
+          "title": "Trump caught between Congress and China in high-stakes chip fight",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEdKbTBIR2pOaF90Q09MTWVfZ1djeGlfVXNZYlVzT1V3c2ZXcVdhY0phcVVTVF9vNmV5LTN6eDFSZDV1RXAyd2ptemt3VnNGRzVTUEhWcEJld29mbnNBdmE4SDlCTERQcU5BQjJHRkljY2hjdnY1MEZNcUFkRDRIekFpZEVyZGoz?oc=5",
+          "publisher": "The Hill"
+        }
+      ],
+      "market": "AE",
+      "keyword": null,
+      "feed": "Google News United Arab Emirates (en)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-73678d3839",
+      "lang": "hi",
+      "title": "28KM माइलेज, नया इंजन और बहुत कुछ, लॉन्च से पहले दिखी Maruti Fronx Facelift",
+      "category": "business",
+      "published_at": "2026-12-23T07:14:43+00:00",
+      "summary": "मारुति सुजुकी फ्रॉन्क्स फेसलिफ्ट हमें 2027 में देखने को मिल सकती है. इस कार को कई बार टेस्ट करते हुए देखा जा चुका है. इसमें नया इंजन कंपनी दे सकती है. साथ ही हमें कैबिन में भी कई नए फीचर्स मिलेंगे. कार के बहुत से फीचर्स बलेनो वाले हो सकते हैं. हालांकि, इसकी लॉन्च डेट अभी कन्फर्म नहीं हुई है. आइए जानते हैं इसकी डिटेल्स.",
+      "sources": [
+        {
+          "title": "28KM माइलेज, नया इंजन और बहुत कुछ, लॉन्च से पहले दिखी Maruti Fronx Facelift",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGRUa3c2YVhfZ3FpUGFfV1ZRUHhpQWFBTDhVakhtTTBlUHJhd1hTMEZnYWVCVEI5TnJZZ3k1Q250NHZKenlycjhYaUZLQ1otaXlwS1Y2V0NtYVJoOVJ0eVYzZkRlaGhjUmRNNWdSVEFOeWxNUmtvTS1Zelc1RXZPalZvS2hPSURNM1pmTXNhTUlCQXRNUlpWQ0RueDdybnJYZHEwRkRDdFFLc1pjVU5hOGVFSXhCZndCX1NaZ0psTdIBxAFBVV95cUxNTzVkVW9haUJ6cVVxQklfRktNUlpNVHg2c0lHRXhubG5CYW55UFhPMS1JRDhlVUVQUVFGN0Y0UEVXRW5NWU85cVZpSjVYekdDWFVRb21vaTI3ZUQzSUktcjRCS3ZVS3R2eTF1ejNpUGNESXZ2WkU3Mm5jdFpXcVVJeHoxdmJkMXNiSm05YlFZdE5vWE1Fd1ljdmtrWnNPMVYyWExXeUY2djROeUI0VVRGWWVGQkxOaVcyNE5lT3pVRnJiaFN5?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-23T07:14:43+00:00"
+        },
+        {
+          "title": "35 KM माइलेज, सनरूफ और 6 एयरबैग! मार्केट में धमाकेदार एंट्री को तैयार ये सस्ती SUV; कीमत ₹8 लाख से कम",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1VDd2hOekZmOW5YZDBPZTlTdUkwaWhCdUJsZ0N1VG5CZHhjNE9tYnlfMXJ1UTRsaWxqLTVEV251X1hZQWRNaWtXZU54OWVMdV9KMzVzSlB1V3VUc0VyUmwyZkI2cXFpYTV5R2tyQjQyTVlfbUdrZjFaLUt6bjdCc2dzNFkzSGx5RVJvX2dDOHhZNzFHcmFtZW5GRlFBYktkM0U3WGo1bXJtTTdCcHJFRTU2dGh4TlJVek5IcQ?oc=5",
+          "publisher": "News18 Hindi"
+        },
+        {
+          "title": "28KM माइलेज, नया इंजन और कई बड़े अपग्रेड: लॉन्च से पहले टेस्टिंग में दिखी Maruti Fronx Facelift",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYmppQS1UTjNhVzJfYVZJSHNxSHk3aWd1anNnRGNpYW1HLTBsWjFfNmpNWVZDaW1BWDlKOFVLUE81d3V0WGlBZVRPZ3Q0MjVVMlZiRzBrVjlyeVZUS1h3WEdQRnZ3UUd2M2NGbUtsMGY3ajU1cks2cWpwcERpWlcxeWhadnI4bHVtWDlUeGJpZFppUUF4Q3g4dThYLXNCSUJHdHdTRXFlcWxybEprMHY5TEZZZmtBdFZOdTRDcVZIdnV0X1ZrZzlZcUtwTGt6NUc4N3FwZE4wS25uM2JFMkU2RHBtRQ?oc=5",
+          "publisher": "www.jansamaj.com"
+        },
+        {
+          "title": "28KM माइलेज, ADAS और बहुत कुछ, लॉन्च से पहले दिखी SUV",
+          "url": "https://www.aajtak.in/auto/news/story/maruti-fronx-cng-facelift-spied-expected-price-features-auam-dskc-2728716-2026-12-23",
+          "publisher": "Aaj Tak",
+          "feed_timestamp": "2026-12-23T07:14:43+00:00",
+          "rss_excerpt": "मारुति सुजुकी फ्रॉन्क्स फेसलिफ्ट हमें 2027 में देखने को मिल सकती है. इस कार को कई बार टेस्ट करते हुए देखा जा चुका है. इसमें नया इंजन कंपनी दे सकती है. साथ ही हमें कैबिन में भी कई नए फीचर्स मिलेंगे. कार के बहुत से फीचर्स बलेनो वाले हो सकते हैं. हालांकि, इसकी लॉन्च डेट अभी कन्फर्म नहीं हुई है. आइए जानते हैं इसकी डिटेल्स."
+        }
+      ],
+      "market": "IN",
+      "keyword": null,
+      "feed": "Google News BUSINESS (hi)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "Aaj Tak: “2026 में मारुति सुजुकी ने कई कारों को अपडेट किया है.”\n\nAaj Tak (additional detail): “वहीं 2027 में भी ब्रांड अपनी कुछ कारों का अपडेट लेकर आ रहा है.”\n\nAaj Tak (additional detail): “हाल में ही मारुति सुजुकी फ्रॉन्क्स फेसलिफ्ट को स्पॉट किया गया है.”",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-76392a3592",
+      "lang": "en",
+      "title": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more",
+      "category": "entertainment",
+      "published_at": "2026-12-23T10:20:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkJ3QmkwTWlFdXVxQ0owb2RMMHVaNnJLdTlHOHZxcjNobWEtUWtmS05LMktGNHlyRy1QbHNMd2F5T1RibG5IRFlxU2JqaUNTWVAxNUhaVWxzT3ZhZmFVb0lEMlZQVml4T3ZOQjJJODJXN0U0d2l2dmdMRlYwTDN5UWlmRTRiTjlrZ3ZGR1FYblJpUTRteHNMVHFXdDRzTFJNUEdsdDNyMzh5VjFtODRzMnRSNG9fNDRYTVo2dktNZw?oc=5",
+          "publisher": "GQ India",
+          "feed_timestamp": "2026-12-23T06:30:00+00:00"
+        },
+        {
+          "title": "King to Emily in Paris: 9 Theatrical and OTT Releases This Week (December 21—27)",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeUtqMm45WXp4czA2OHRjTTZybDNiSm5qaFZ6V0NwSDRncFRfOEdoUENmR1g1TjdWWXB3YmJnVXJDUEZTYnM4Q3NhR3FCa3FvM2Q3YTNEZW5RU1Jsb19oOWRFbkNHcGppT05LMmx6NEZYV1IxUTI4OXlwbHgtaHRENmNKajRlRGQ4ejdNa1JYMGhOLTY5cUMtSDB1b2xUczdVUmp2TTY3RjR3cW13U3p2SXJBaGxFMGFaWE9nYUMyX2JDMGptS1Y4aEtTM1JRTHVX0gHWAUFVX3lxTFBMTklTMVYzRTJ4LWcybV80Z2RpR3FkcUNaRURCVG4tLXFUX2hQZUViNWRXdzlNM1BqNFlkZW04eTEzSlVYY0hGdWhBM2t5NFlaN3pmQ2stUEljWjREdURjZVVrcEljLVprNFMyYnRCcTFOQnJja1ZHcWF6ZG5jOHRqRTJTaWVBX0R1cmwxNEtmdnJKLUdaNFhHNFRkdnptN3kxZENIbHBnSm9iS2ZOMDdJbTNGUEMxOV9FSEtBcUxHWm9kNXF2cHpSMXB3NVhCN3p3UXF3akE?oc=5",
+          "publisher": "iDiva"
+        },
+        {
+          "title": "What’s Coming to Netflix This Week – December 21 to 27, 2026",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX0RzWjN4d1pGaHh1UE43Rm55V0lLY3NENEpXWWQydjVsS3pTd0NoZEFSMjBkVDgzbks4ZTB3MkN2aVRmREh4ZmxXQUU0aDhhTXFGbWdZempaLTkwWVVmMWVRR05rZlFRZWZPdkt1cEx6NHkyc3N3b2hwLUlueUxjTDZIdFd4cmQ4LTFTRjRqR2toS2F6V1FrdjN1dEk1Y0VOQ3Q5TVJsd2U2TjlQWVpQaXJ3?oc=5",
+          "publisher": "What's on Netflix"
+        },
+        {
+          "title": "Weekend OTT Watchlist: 7 New Movies and Web Series to Watch on Netflix, JioHotstar and More",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU1hESEgzcThvQ0YtRm1QS3phVXVwdVVoMWM0ZVVrTENXa3V5bWJrWnV2dUJ6RFNXZ1NIT3JuZnFKQW50eUE1NUE0S0RWVVhEbVdxSFFtUDhiaW9LdmlPclZneGhCS3dOSURFTHp5cHNXRG9RbzFuTzZndjI2dzNWM29JSU9VNmtUM2drZ1NIRmYxaGs3Q2Z2ZjJjQklaRElsNkxWY1NiZzZHNWNOREs3MGU2OFM1dU9COXZmd0hFeUs1aDlReWVBenhTUEdjbW5oMGItd2JwdG8wYlR1UDkwQlVSejBYZUtYR0HSAe8BQVVfeXFMT1N5NnMtMEZpMjNHR3ZteW5pWEpudzA1cjg0V1c0NENkYnRZRXppblFqN3FCNHJPQ0tIaVJtQndfbGhrcndCd0Z0TzF4SUtyamlKSDU0VEQzdDNZVnlxeFZkU2s4bU9PQXpIcDZDakd1VHhBYzFlemgydno4YW4wdmRRN3VNVmFGejNmV25OeTNKODFReGNzTXNsUGR5X09kcWVudUZudV95Mk9aOUNRV0J2amtjM2Vxa1dwWFpfaXpsVGZBdDdaaExzVXRiUDNzZHdfZlNPODgyRGZmQlNrRjdqMkJDRmk1d3ExalkzTXM?oc=5",
+          "publisher": "Moneycontrol.com"
+        },
+        {
+          "title": "New OTT releases: Emily in Paris, Adhure Hum Adhure Tum & Haiwaan",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMDBnUHJ1dVpKeTBWbHlSLVRFNm9paU5BTXBieXYzVmNGeGgxMUpoUXpyNkRnYTdKOEkxRDZMU0JySlctQ0Y5bWs0M0FadTJKMVREYVN0RjlEYzNKUDZON2M1LW0ycHdMbGpsMmgtWHdSbG1IYmJKdGtyeW9STEQzc1JtckhnQjJQMVQ5SFpsVEVXZkNsd2QwOWJBZzdFbGh3dmFmd2ZKUWdRVTJZX1NaUHlPdnJxUmtETGRZMi1TTFlKNnI4WmNMaW5VSkZwZWQ3VUNEZ3c4X0VZb3AwN09McGhsbzJzSGNHeFhwT19xS0dISVFDdUxr?oc=5",
+          "publisher": "Deccan Herald"
+        },
+        {
+          "title": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more",
+          "url": "https://www.gqindia.com/content/friday-ott-releases-december-25-2026-4-new-movies-and-shows-on-netflix-jiohotstar-and-more",
+          "publisher": "GQ India"
+        },
+        {
+          "title": "What’s Coming to Netflix This Week – December 21 to 27, 2026",
+          "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-christmas-week-dec-21-to-27-2026/",
+          "publisher": "What's on Netflix"
+        },
+        {
+          "title": "King to Emily in Paris: 9 Theatrical and OTT Releases This Week (December 21—27)",
+          "url": "https://www.idiva.com/entertainment/bollywood/king-to-emily-in-paris-9-theatrical-and-ott-releases-this-week-december-21-to-27/18099339",
+          "publisher": "iDiva"
+        }
+      ],
+      "market": "IN",
+      "keyword": null,
+      "feed": "Google News ENTERTAINMENT (en)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-49bbcfb169",
+      "lang": "en",
+      "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+      "category": "world",
+      "published_at": "2026-12-23T01:11:19+00:00",
+      "summary": "League’s 31st franchise awarded to ownership group led by Walmart heirSeattle in line for basketball return after SuperSonics relocated in 2008Las Vegas landed an NBA expansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie.The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004.",
+      "sources": [
+        {
+          "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T01:09:34+00:00",
+          "rss_excerpt": "League’s 31st franchise awarded to ownership group led by Walmart heirSeattle in line for basketball return after SuperSonics relocated in 2008Las Vegas landed an NBA expansion franchise on Tuesday after the league’s Board of ⁠Governors voted unanimously to award the team to an ownership group led by Walmart heiress Nancy Laurie and ⁠her husband, Bill ⁠Laurie.The team ​are set to begin playing in the 2029-30 season and will be the NBA’s 31st franchise, marking the ⁠league’s most significant expansion since the Charlotte Bobcats joined in 2004."
+        },
+        {
+          "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+          "url": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss",
+          "publisher": "CBC News",
+          "feed_timestamp": "2026-12-22T23:19:47+00:00",
+          "rss_excerpt": "Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital."
+        },
+        {
+          "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmIzS3JPMTRnSHoybDF6TDYyRUhYczd6eVRSMF9BY25jN0hjNnlCdXNhdzlUdlVZLV80aVZrVWhYNG1OWU1qVkktSEZfbGdyaFlqTzdVMTNLOVhacnlDa00yNU1XY0hDY3hfOUFydlZiY1JEMnRUT3FXZUVVUEl6V1I4QkpWeTYzWkIweGZMVVlQQjYxUXhVdlhWQlZ0V1VfY3YyTEVRZGpEczJ2?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T01:11:19+00:00"
+        },
+        {
+          "title": "NBA owners unanimously approve Las Vegas expansion team",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOW5LMTY3T0hoY0VyZWtkX3FwQWpXWFJPTXM3eTBsbW5WSGpzTGFQM013RGdGRVVsc2lvaV9yYjJnU2dkRDFRZUx3NGt3QWY1M1p4Zk9od3RaY3otb0NXU05jY2pZRnJ0U3hEcTgwQXAzQUZuY0k0WFlySlczaHFwUDViZFFHTjZmVEJmcE9XVElYbWNUWkFacmhMUlpGRW9XaFE?oc=5",
+          "publisher": "ESPN"
+        },
+        {
+          "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aVDlfbXhoWnFMNGYtZ082MGpRTmZVR3BvTHpGaXVPMTNGc3ZVOEw5Nk9pV2V4TDVEYkJFYktYVGRzcXJmZGVjR0F6NTNERU5JNm1KUzBDRkZWNUMyS21OUTRvZ3ZIcS1SaGdZZ185TDNWbE9JLUR1czlvTk1zZWM?oc=5",
+          "publisher": "CBS Sports"
+        },
+        {
+          "title": "NBA awards expansion franchise to Las Vegas",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EeWlXUWxwQ3ZWWk05V2dHbl9nTkI1V1BwRUQ5NTRKSDRxRGs2STgySEIwZm9lYml6aGFqVXl2QzNFazFtdTJ2Y21zNTRsckV6ZzF4UUNwazllQWRKMVNxb0JIZ2xHRVE5cVh4SmM4U1I0X3ctTUpV?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "Kraken owner hasn't agreed to NBA's $8 billion asking price for SuperSonics expansion team, per reports",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZDk4SjUtRktHSm1LbEFLdUROM01FeXVucGI1RENGdEh6TnQzMU1jTDNPZUlMSjhESHQtOTdESWNseV9QS19qalEwd25lbHJKQ2tDcDk4R3h4dU02NnRGN1V5ZlRCX2dOSERjdnhuWnR6bURKeVVWZXltdzVhWl9GRjJjMy12UUVfRkRXeDlVNFktZWpHZGlCRGxKMFV3MzMxTjZYY0JfOFNlTXJ6ZUhXUzFsemhUejV3RTYxeVdkMFhJVVdlczVfRTJZMjZGWkl5azhuYU9ibXZ4ZF9rTVBHOVlibk5Mdw?oc=5",
+          "publisher": "Yahoo Sports"
+        }
+      ],
+      "market": "US",
+      "keyword": null,
+      "feed": "The Guardian US",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-9c13e20c28",
+      "lang": "hi",
+      "title": "साउथ अफ्रीका दौरे के बीच ओली पोप की इंग्लैंड के स्क्वॉड में हुई वापसी, बैटिंग-विकेटकीपर कवर के रूप में किए",
+      "category": "world",
+      "published_at": "2026-12-23T10:16:11+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "साउथ अफ्रीका दौरे के बीच ओली पोप की इंग्लैंड के स्क्वॉड में हुई वापसी, बैटिंग-विकेटकीपर कवर के रूप में किए",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMmQxOWo3a0U4aEs2azBZTGhmNGk5aFZKS2JoQ0VBOXRNbE5vc3V1a1BKTmY1SWRRS2dESW04eUNDcHVBOFU2QjBKTGpjTllCRUhOSzRxdFAzYURCNmlNWl8zU1VsMDhYSGQ4cjhiWkIyN0JsUWs4UjRlTHFwUXBLRF93RUZTTEVqYkl6RG9vb2ZXM0Fsb1dHSHBFLTJUODVZZnpRcndsLURJRWkyZlNZRWRmVFYxd2p3WEpieWZ6MDg3RzlyMWtuNld4NWg2LU9FQi13YUpQV3NnTFlfSVZBWEFkWmVRWGxuZm53bjJLSTBGejltLWxObtIB_gFBVV95cUxNZWFONXp4bFFlc3U1R2FVR3BBd1RKTW9SYmxLeHN3amNqa0x1bU40ZU5GRExfdUc2SmpzVl8xTGdtc2FhMzR0aEs4cFp2X3k1MGlnRTBrREgzR0I5NGFxR3ZUZU4xeXBFZEVmQ1NwUjVYZWlGS1NYN0p1OGtFcGhZZEJ0NmZNSXJOcnF0c1IyOXY3Uk9QUzJDVHdaTnZxbEVLNElTN3JudW9DVjBSdzQ2VjAxSkxRZkp0UzJRMi1fOTh3NzJHdlV1TUVnZDRwV1R6eTByeFRySWVkQ3g5SU1weU9MWHI0Y3d5d0JhTHRLaDRiVGdYM3VpbG1nLWNsZw?oc=5",
+          "publisher": "India TV Hindi",
+          "feed_timestamp": "2026-12-23T10:16:11+00:00"
+        }
+      ],
+      "market": "GB",
+      "keyword": null,
+      "feed": "Google News Hindi United Kingdom coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-b41a5c6d6c",
+      "lang": "en",
+      "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+      "category": "business",
+      "published_at": "2026-12-23T10:40:08+00:00",
+      "summary": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in LondonThe traditional UK north-south divide on house prices is the narrowest it has been for 15 years, with parts of London in the grip of a slump while areas such as Orkney and Inverness race ahead, new data shows.House prices are falling across all four regions of southern England, including London, while homeowners in Scotland and northern England have seen considerable gains in property values over the past year, according to the property website Zoopla.“We wanted to let you know about a security issue in which an unauthorised third party has obtained some of your personal information.”",
+      "sources": [
+        {
+          "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T10:40:08+00:00",
+          "rss_excerpt": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in LondonThe traditional UK north-south divide on house prices is the narrowest it has been for 15 years, with parts of London in the grip of a slump while areas such as Orkney and Inverness race ahead, new data shows.House prices are falling across all four regions of southern England, including London, while homeowners in Scotland and northern England have seen considerable gains in property values over the past year, according to the property website Zoopla.“We wanted to let you know about a security issue in which an unauthorised third party has obtained some of your personal information.”"
+        },
+        {
+          "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZWw5eXZpcU9rT0dDWU9ZT1cza1JSQWYwek5hOGt6eUcwdXh3cllwOFZlUHJJUnZkUWlWQ3F3cUJxelNFcU9MQ2RqSWswZmpmX0hTelJFazAtSmZOa0Nsd2Nydk5TenppaERHUE5PbU9ZVTcyQnNycGFLN1NILTR4WUIyeWRFZUFkUVRZRWdiRHIxQVE2cTViZmhURldOZGVld0hYbnF1MHZGZzdWN2p3X25Hc1M2aGlFZXdIRg?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-23T07:53:00+00:00"
+        },
+        {
+          "title": "FTSE 100 on longest winning streak since 1980s Big Bang - so which shares are the best and worst performers?",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZWcwcWstS2E3bVlGSFpYS3NnbFJhclRONVh5RkJOZnR3aGtpLVBVdjlkWTdXeUlMekRMX21SUndjSWFKMHVicmJvQXVpWEdPVjJBRGtVUG1wUzR6ajN0VjFRQVRqZERVeU50OGx5d3JsalRiQnhGMlNRUmcxTVY4ajU3Ym9MMzN2LXdrZEhxSmhTbUFRY3dyOEVSLWUzRGQtN2daMkZ1WjNIMFRld083aUJlUklUMUVPVWJvMUE4UkprbnZueGcxc0NkcE82b2xkZm5ieXhXVTg?oc=5",
+          "publisher": "This is Money"
+        },
+        {
+          "title": "FTSE 100 rises for fourth day as energy and financials gain",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1Z1RGNEVlF2alRMeVZ1X045RHZ1MHd0M1pUc3MzOE8wbFBwWkpPSU1Db2tZYVF6ejQyYUZPZlVLMTBhZzBCNXkyTWJCR3FjSDZxUDJ6Ml9MSVl6RzRmaHUxdngxcGRCR0hWNU5PUnVmRDdBMVZkVXR5VXY0UUFWN1JpejJNSDZ5bEZCbEo3R1lHWThLelM0Wk94R2l5MDFodEl4UEtiNDQ?oc=5",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "UK Shares End in Green on Defense Rally; Imperial Brands Lags",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0Y3QXVlenZ1b0FLUFNyMFJabDdteVJLZ0tZMktwRGxFQmdpY25aSFlEcTZ5Nm55cjl6b1U3bnZibW1ZV0ZtMm9ONUNObVY2SnZIZHNDTEk4bFlkbzVUN19nWGtPRlFaTlRTZ2hHVG1JeFpQY0p3Rk10UjNoOEpwWXd3?oc=5",
+          "publisher": "Yahoo Finance UK"
+        },
+        {
+          "title": "LONDON MARKET EARLY CALL: FTSE 100 called up ahead of key US data",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3lZenc3SHVTaUpmRVZ2dUMxUzdkU1g4bUl0NEgyS0dkS2toUnJMWmtMV3JqbV85ZzBWc0s0cFFLUkpTRDhzaW5NbzlPVDZHME1sTDluZTlnY2lfbURnNkU5SVd6Rzkta2FZdl9TSEt1eVF2eVJIMFJhYlVhS19DNU5RVElOU3gyTXVzMGZ3OUtxUlhJRmhHak9PV1VibWloYmZnTElrSzVxOXUwUmlSZTVR?oc=5",
+          "publisher": "London South East"
+        }
+      ],
+      "market": "GB",
+      "keyword": null,
+      "feed": "The Guardian Business",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-3dc8c9d6d6",
+      "lang": "hi",
+      "title": "कनाडा अपने नागरिकों को साइबर हमलों से बचाव के लिए नकदी सुरक्षित रखने की सलाह देता है।",
+      "category": "world",
+      "published_at": "2026-12-23T06:38:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "कनाडा अपने नागरिकों को साइबर हमलों से बचाव के लिए नकदी सुरक्षित रखने की सलाह देता है।",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMS1JbTBFLXlrYU1TdUx4b2gyZ0N2dUJSZkJDeEFWN1pjV3JrVTdjRGFNdlJKNGRPRjlJUTN6TlE2OUpzWllIVDJHRjNpdFZzMEpkRGtRUGw2MHB0SnJnN0JCcVFUZXdQZ25ndU16VFltbjdZMXVWeEVGRXdsY3ZSbk15clpfNTl6bWUybzFXUmgxTzc0ekRF?oc=5",
+          "publisher": "Vietnam.vn",
+          "feed_timestamp": "2026-12-23T06:38:03+00:00"
+        }
+      ],
+      "market": "CA",
+      "keyword": null,
+      "feed": "Google News Hindi Canada coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-5e4fd10e7c",
+      "lang": "en",
+      "title": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
+      "category": "world",
+      "published_at": "2026-12-23T04:55:05+00:00",
+      "summary": "Hockey Canada said it was informed by the IIHF on Monday that its teams would not be allowed to wear national team jerseys unless the organization permitted the \"IIHF to commercialize any jersey Canadian teams wear at IIHF events moving forward.\"",
+      "sources": [
+        {
+          "title": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
+          "url": "https://www.cbc.ca/sports/hockey/canadian-hockey-players-generic-jerseys-world-juniors-9.7471934?cmp=rss",
+          "publisher": "CBC News",
+          "feed_timestamp": "2026-12-22T18:08:51+00:00",
+          "rss_excerpt": "Hockey Canada said it was informed by the IIHF on Monday that its teams would not be allowed to wear national team jerseys unless the organization permitted the \"IIHF to commercialize any jersey Canadian teams wear at IIHF events moving forward.\""
+        },
+        {
+          "title": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY00zYjROUUJzNUgtMUp6UEJZMmtkSEtuLW1KdWlrVVpUTnozcUMyZFlZbngzdC1JWWQyRENodDV4SV80VlA0cjViU01mWVBLeUJYRW5sVEdidnB3TmwzSXlUc1A5NzZmRFUzaXNZRXB5S2ZsMDZYNW5Mb0VhbFB5amJQZWZJWnh6dEVreWdkbV9KTTEzTTl4Ujl0TUw?oc=5",
+          "publisher": "CBC",
+          "feed_timestamp": "2026-12-23T04:55:05+00:00"
+        },
+        {
+          "title": "Team Canada Not Permitted to Wear Iconic Maple Leaf Jerseys During World Juniors",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ubG1md1o5bDgwVmZHQkRYMFBpeVQ3UXJiaVRCR0xsSVRNWGI5Nk5SZkdlTkJQdEFPeXZaQjVVdjZWSlNQMm1RN2NyNA?oc=5",
+          "publisher": "VOCM"
+        },
+        {
+          "title": "Why Team Canada will be wearing generic jerseys at the 2027 World Juniors",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZlVPemNLQndFampIZDM0MHRiSDhySTgxLVBhaTNISkItX2E5LWVoRDVWVnlvZXIxUENEeWY3eGpOak1nSjg0dnE5NHhqZWZTUmY4MzduNEhGdDdaMmRqeE1NVXNuTDR2QkVhNi1JeG51SzhtaU1jLVVtcFBhbGx1T3dVRW83VFRrQWowdmZjSUIwRGx4b3p2YVRxMDRYekhIRUlva0dLaEo3cVRqQkRvRmV3?oc=5",
+          "publisher": "CTV News"
+        },
+        {
+          "title": "Edmonton, Red Deer hoping to finally host a normal world juniors",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQakN6UTFlRldiSXJ3UWpyaUQ1VDF3RzRKMGZGaW8xeWRUU2x5TzVFVG1RMzVYUlB4d3BsYlFFdUJKR3QyVVVCUTFBMmJSYmx1bUhpTHhveXFrd3pXQk1BRUZXWXFFQkoxbFRvT0RFQ2JqeHU3cEl1aDUtWjQ1cVFvSUNLeWh0elgxVThPSklOVFBKQ1VhMm85bXVoLTVZVi13QTh5OTVhbGQta25SS1dtSg?oc=5",
+          "publisher": "Sportsnet.ca"
+        },
+        {
+          "title": "IIHF Statement Jerseys",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRV1NzLW5VaWlNOV90NnlyV3ctWllvX0Z6eVF4eVNzWGtCckp6WHhuSm1BVS1vR3hvQ0pERG5ScWVuODZkd3k0UDd6N3dJcTBITTYxVWZCeFUya2hoOUJId1BwanZWQ2pXWUkteWtLNkg?oc=5",
+          "publisher": "IIHF"
+        }
+      ],
+      "market": "CA",
+      "keyword": null,
+      "feed": "CBC Top Stories",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-7a276a050f",
+      "lang": "en",
+      "title": "ASIC goes offline over Christmas to avoid risk of cyber attack",
+      "category": "world",
+      "published_at": "2026-12-23T04:01:44+00:00",
+      "summary": "Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.",
+      "sources": [
+        {
+          "title": "ASIC goes offline over Christmas to avoid risk of cyber attack",
+          "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
+          "publisher": "ABC News Australia",
+          "feed_timestamp": "2026-12-23T04:01:44+00:00",
+          "rss_excerpt": "Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low."
+        },
+        {
+          "title": "ASIC goes offline over Christmas to avoid risk of cyber attack",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlZQUFZWYm5oeWZlZmlpWHJiaERvUGJNcWFfU21ZZ3RMTVQtUjAwQ2QtdXdYdzczbVRhRWc4d29SOWtwaTZFZ0RScHdoYmdHSXRVcWxSa202VzhTNFVObTEwbTVjZS05dFEwOHFQdWpiZURFM2JxN3lhWTRVVDhmZ3RUemNpLThXMUtGM3pTUUFqbUdSeEdKWFk4RWxuOXRWUGxCbg?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "feed_timestamp": "2026-12-23T04:01:44+00:00"
+        },
+        {
+          "title": "GOVERNMENT WARNING: Travellers told they may ‘lose access to money’",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVDdieC11c3M5a29ZRjhzeERzZ3J4YTg1UGxXdVdpa0N2cXJ2UXc3d2pfbkd3UjVGempZenlRQmhwQ2FJTE1ic3JYZVZTRzMwVDEyejAwWWNUVS0yMU5LUVA3TXBBc3hSM0pSZkhoTXo0YVhGRHRSdEZPMnVvTzBxMDNmOFFBN21rSk1ReHExNnVQUVo0dmhhc241eW5faEkzalo0d0Q3ei15TzZ3dXFzUVJ2d2g?oc=5",
+          "publisher": "News.com.au"
+        },
+        {
+          "title": "Banks and super funds work overtime to fight the cybercrime wave",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdy1ZaUN4b2I0UkdYRnJHZ050TUg5X2QtM3V3NU5tNzNpUGx3Y2t0bVlkdkNjZnVtNFpuT1JxZFU0TzdrTkRmUGE0aGZjX1lZelZNUUY0M0pOMmVYV0N0OFUyRERWVkc1NktYcnlRU2RVeTBRQ2M4ZmxmVTJvR0wwWWxtNjJIR1BGSUo3ZnN0M19SRUxTakxfWUxGUWlfUXNWWHhYb3JVanQ2eHZVUU5sTHg1c1IyOG1uS0NOd1UweW1STmdQQWJqNUJOT3MyaHJaT2hz?oc=5",
+          "publisher": "SMH.com.au"
+        },
+        {
+          "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHp0M0NXdXB5UkQzQVRPaU5lZE9PWkczZFZJWC1pVzlCY3ZOU0R4bVVrdjYwVmVxaVJZNVJfUHQ1d1RfTHRaOU03aF9rYnlMQkRCMjVhR1didDRhMEZzWk5wU0plSDZWMkRLNktET3lsblRyaFRFNmp1TFowVm1wb3QySUlIajlKSlJaWmNua3d6WVhqYVJ6NWpCY1lNdzUyMW9QMXU3OWxOeE56XzhVYldWNTNTSkhLTEhuYWdMQ0EtM2tPdHFkbEJ3UUlPazJESUNoN2tZNHk5TWR6UkJRUGtjckhqS2YtMm1XeUdvRVZyTnVaN2c?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Dams, trains, cars: Hackers to unleash summer ‘hell’",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVE1fSkNIc2QwSWdIS1pXcFZHdFVsWEk4MHhGWndYZFV2Z0dTZUhudDdvekhwTEhlVG5hbkhxcVV5bHhCcE1mc2JnVmZiWldEX2xKN3I1Tk1kc2JjaFdqUDhMRDNJVWxBNmRiV2VFYWExbktLandxTkxGQ1VHV0dSWDFHTy1kejY5MnVsWkNUM2F3VkNGcXpjZFRNRDNQYkY2TkhSQTBKVE9IT1NRODRnZE5WN1Y5VlV0QkJSZHJGTmszLW1BRlVFNXZHZnR3Ml9xeFU3VUI2RWpRaER5RUdoTGhEY3RHb19WNU8zSzBvMkZKajlDOW9HNjdMZndxVUgzTFFOdWF6UDFuLTQ?oc=5",
+          "publisher": "The Courier Mail"
+        }
+      ],
+      "market": "AU",
+      "keyword": null,
+      "feed": "ABC News Australia Top Stories",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-23T11:21:36.034180+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
