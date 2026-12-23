@@ -28,7 +28,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:url" content="https://trendpulseindia.com/intelligence/">
 <meta property="og:locale" content="en_IN">
 <link rel="stylesheet" href="../assets/global-intelligence.css">
-<script src="../assets/global-globe.js?v=3" defer></script>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.module.js","three/":"https://cdn.jsdelivr.net/npm/three@0.128.0/"}}
+</script>
+<script type="module" src="../assets/global-globe.js?v=4"></script>
 <script src="../assets/global-intelligence.js" defer></script>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Global Intelligence Lab | Premium Market Research &amp; Strategy | TrendPulse India">
@@ -80,7 +83,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="gi-visual gi-reference-visual" role="img" aria-label="Illustrative holographic global market globe with USA, Dubai and India opportunity markers">
       <div class="gi-city-skyline gi-skyline-back"></div><div class="gi-city-skyline gi-skyline-front"></div>
       <div class="gi-orbit gi-orbit-one"></div><div class="gi-orbit gi-orbit-two"></div>
-      <div class="gi-globe" aria-hidden="true"><canvas class="gi-globe-canvas" width="720" height="720"></canvas><div class="gi-globe-shine"></div></div>
+      <div class="gi-globe gi-three-globe" aria-hidden="true"><div class="gi-three-globe-stage"></div><div class="gi-globe-shine"></div><span class="gi-globe-fallback"></span></div>
       <div class="gi-map-label gi-label-usa"><span>🇺🇸</span><b>USA</b><small>Market Trends</small></div>
       <div class="gi-map-label gi-label-dubai"><span>🇦🇪</span><b>Dubai</b><small>Business Hub</small></div>
       <div class="gi-map-label gi-label-india"><span>🇮🇳</span><b>India</b><small>Growth Opportunities</small></div>
