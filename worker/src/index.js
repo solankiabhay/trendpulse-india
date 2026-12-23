@@ -54,6 +54,36 @@ async function notifyOwner(lead, env) {
   }
 }
 
+
+const ADMIN_HTML = `<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrendPulse | Private Enquiry Desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071321;color:#edf4fc;font:15px system-ui,sans-serif}
+main{max-width:1180px;margin:36px auto;padding:0 18px}h1{font-size:clamp(1.8rem,4vw,2.7rem);margin:0 0 8px}
+p{color:#a8b8ca}.panel{padding:20px;border:1px solid #29425d;border-radius:12px;background:#0b1b2d;margin:20px 0}
+input,select,textarea,button{font:inherit;border-radius:7px;padding:10px;border:1px solid #34506b;background:#10243a;color:#edf4fc}
+button{background:#d9bb78;color:#101a27;font-weight:700;cursor:pointer;border:0}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap}.toolbar input{min-width:260px;flex:1}
+#status{color:#e6c47a}.lead{border-top:1px solid #29425d;padding:16px 0;display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:12px}
+small{display:block;color:#90a5bd;margin-top:4px}.lead strong{color:#e6c47a}.lead textarea{width:100%;min-height:64px}
+@media(max-width:760px){.lead{grid-template-columns:1fr 1fr}}@media(max-width:480px){.lead{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>Private Enquiry Desk</h1><p>Review incoming Global Intelligence research enquiries and track each lead through your sales pipeline.</p>
+<section class="panel"><div class="toolbar"><input id="token" type="password" autocomplete="off" placeholder="Admin access token" aria-label="Admin access token">
+<select id="filter"><option value="">All enquiries</option><option>new</option><option>contacted</option><option>qualified</option><option>proposal_sent</option><option>won</option><option>lost</option><option>spam</option></select><button id="load">Load enquiries</button></div><p id="status" role="status">Enter your admin token to view leads. The token is kept in this page's memory only.</p></section>
+<section class="panel"><div id="leads"></div></section>
+</main><script>
+(() => {
+ const token=document.getElementById("token"), filter=document.getElementById("filter"), status=document.getElementById("status"), list=document.getElementById("leads");
+ const states=["new","contacted","qualified","proposal_sent","won","lost","spam"];
+ const node=(tag,value)=>{const el=document.createElement(tag);if(value!==undefined)el.textContent=value;return el;};
+ async function request(path,options={}){const r=await fetch(path,{...options,headers:{"Authorization":"Bearer "+token.value,"Content-Type":"application/json",...(options.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||"Request failed");return d;}
+ async function load(){if(!token.value.trim()){status.textContent="Enter the admin token first.";return;}status.textContent="Loading enquiries…";list.replaceChildren();try{const q=filter.value?"?status="+encodeURIComponent(filter.value):"";const d=await request("/api/admin/leads"+q);status.textContent=(d.leads||[]).length+" enquiries loaded.";for(const lead of d.leads||[]){const card=node("article");card.className="lead";const details=node("div");details.append(node("strong",lead.name),node("small",lead.email),node("small",lead.company||"Company not provided"),node("small",new Date(lead.created_at+"Z").toLocaleString()));const brief=node("div");brief.append(node("b",lead.service+" · "+lead.region),node("p",lead.brief),node("small","Source: "+(lead.page_url||"Not recorded")));const controls=node("div");const select=node("select");states.forEach(s=>{const o=node("option",s);o.value=s;select.append(o);});select.value=lead.status;const notes=node("textarea");notes.placeholder="Internal follow-up notes";notes.value=lead.notes||"";const save=node("button","Save status & notes");save.addEventListener("click",async()=>{save.disabled=true;try{await request("/api/admin/leads/"+lead.id,{method:"PATCH",body:JSON.stringify({status:select.value,notes:notes.value})});status.textContent="Lead updated."; }catch(e){status.textContent=e.message;}finally{save.disabled=false;}});controls.append(select,notes,save);card.append(details,brief,controls);list.append(card);}}catch(e){status.textContent=e.message;}}
+ document.getElementById("load").addEventListener("click",load);filter.addEventListener("change",load);
+})();
+</script></body></html>`;
+
 export default {
   async fetch(request, env) {
     const cors = corsHeaders(request, env);
@@ -63,7 +93,7 @@ export default {
       return new Response(null, { status: 204, headers: cors });
     }
 
-    if (url.pathname === "/health" && request.method === "GET") {
+    if (url.pathname === "/admin" && request.method === "GET") {\n      return new Response(ADMIN_HTML, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } });\n    }\n\n    if (url.pathname === "/health" && request.method === "GET") {
       return json({ ok: true, service: "trendpulse-enquiry-api" }, 200, cors);
     }
 
