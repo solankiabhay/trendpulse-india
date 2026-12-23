@@ -4,8 +4,9 @@ This is the first operating workflow for the Global Intelligence Lab. It intenti
 
 ## Current system boundary
 
-- Website enquiries are sent to the configured inbox by the email-only Cloudflare Worker and Resend.
-- The Worker does not persist enquiry records. The inbox thread is the working record.
+- Website enquiries are submitted to the Google Apps Script Web App configured in `config.json`; Apps Script sends them to the configured Gmail inbox using MailApp.
+- No database or lead dashboard is used. The inbox thread is the working record.
+- The public form endpoint uses basic validation and a honeypot, not robust rate limiting; avoid collecting sensitive client information.
 - Quotations, payment confirmation, research production and delivery are handled manually.
 - No payment gateway, automated invoice, customer portal, download token or report storage service is integrated.
 - Do not describe an enquiry as paid, a report as ready, or a delivery as complete until the relevant action has actually happened.
