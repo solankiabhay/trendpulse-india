@@ -4124,14 +4124,14 @@ def global_intelligence_page(cfg) -> str:
       <div class="gi-form-trap" aria-hidden="true"><label for="gi-website">Leave this field empty</label><input id="gi-website" name="website" tabindex="-1" autocomplete="off"></div>
       <div class="gi-form-title"><b>▥</b><h2>Request a Research</h2></div>
       <p>Tell us your business requirement and get a customized research proposal.</p>
-      <label for="gi-name">Full Name *</label><input id="gi-name" name="name" autocomplete="name" required placeholder="Your full name">
-      <label for="gi-email">Business Email *</label><input id="gi-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
-      <label for="gi-company">Company Name</label><input id="gi-company" name="company" autocomplete="organization" placeholder="Your company">
-      <label for="gi-service">Select Research Type</label><select id="gi-service" name="service" required><option value="">Select Research Type</option><option>Global market intelligence</option><option>Competitor intelligence</option><option>Market entry strategy</option><option>Investment & feasibility</option><option>City & location analysis</option><option>Executive research mandate</option></select>
-      <label for="gi-brief">Your Requirement Details...</label><textarea id="gi-brief" name="brief" rows="3" required placeholder="Describe your business decision and research needs"></textarea>
-      <label class="gi-market-label" for="gi-region">Target Market</label><select id="gi-region" name="region" required><option value="">Select target market</option><option>Dubai / UAE</option><option>United States</option><option>India</option><option>Dubai vs USA vs India</option><option>Multi-country / Global</option><option>Other</option></select>
+      <label for="gi-name">Full Name *</label><input id="gi-name" name="name" autocomplete="name" maxlength="120" required placeholder="Your full name">
+      <label for="gi-email">Business Email *</label><input id="gi-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@company.com">
+      <label for="gi-company">Company Name</label><input id="gi-company" name="company" autocomplete="organization" maxlength="160" placeholder="Your company">
+      <label for="gi-service">Select Research Type</label><select id="gi-service" name="service" maxlength="120" required><option value="">Select Research Type</option><option>Global market intelligence</option><option>Competitor intelligence</option><option>Market entry strategy</option><option>Investment & feasibility</option><option>City & location analysis</option><option>Executive research mandate</option></select>
+      <label for="gi-brief">Your Requirement Details...</label><textarea id="gi-brief" name="brief" rows="3" maxlength="4000" required placeholder="Describe your business decision and research needs"></textarea>
+      <label class="gi-market-label" for="gi-region">Target Market</label><select id="gi-region" name="region" maxlength="120" required><option value="">Select target market</option><option>Dubai / UAE</option><option>United States</option><option>India</option><option>Dubai vs USA vs India</option><option>Multi-country / Global</option><option>Other</option></select>
       <button class="gi-button gi-button-primary gi-submit" type="submit">Submit Your Inquiry <span>→</span></button>
-      <p class="gi-form-note">♙ Your enquiry is handled securely. Do not include confidential or sensitive information in this form.</p>
+      <p class="gi-form-note">♙ Your enquiry is sent by email. Please do not include confidential or sensitive information.</p>
       <p class="gi-form-status" id="gi-form-status" role="status" aria-live="polite"></p>
     </form>
   </section>
@@ -4361,8 +4361,10 @@ def build_site(root, dest) -> None:
     dest.mkdir(parents=True)
     for name in ("index.html", "sitemap.xml", "news-sitemap.xml", "robots.txt"):
         shutil.copy2(root / name, dest / name)
-    for d in ("en", "hi", "assets"):
-        shutil.copytree(root / d, dest / d)
+    for d in ("en", "hi", "assets", "intelligence"):
+        source = root / d
+        if source.is_dir():
+            shutil.copytree(source, dest / d)
 
 
 # ---------------------------------------------------------------- pipeline
