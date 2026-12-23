@@ -285,3 +285,21 @@
 .gi-form-status[data-state="success"] { color:#83dfb5; }
 .gi-form-status[data-state="error"], .gi-form-status[data-state="warning"] { color:#f0b28f; }
 .gi-submit:disabled { opacity:.7; cursor:wait; transform:none; }
+
+
+/* Slow, continuous 3D rotation for the Global Intelligence hero globe. */
+.gi-reference-visual .gi-globe {
+  transform-style: preserve-3d;
+  animation: gi-globe-rotation 28s linear infinite;
+  will-change: transform;
+}
+@keyframes gi-globe-rotation {
+  from { transform: translate(-50%,-53%) rotateX(13deg) rotateY(-18deg); }
+  to { transform: translate(-50%,-53%) rotateX(13deg) rotateY(342deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gi-reference-visual .gi-globe {
+    animation: none;
+    will-change: auto;
+  }
+}
