@@ -303,3 +303,21 @@
     will-change: auto;
   }
 }
+
+/* True spherical globe: the canvas projects geographic outlines onto a rotating sphere. */
+.gi-reference-visual .gi-globe {
+  transform: translate(-50%,-53%) rotateX(13deg);
+  animation: none;
+  overflow: hidden;
+  isolation: isolate;
+}
+.gi-reference-visual .gi-globe-canvas {
+  position:absolute; inset:0; display:block; width:100%; height:100%;
+  border-radius:50%; z-index:1;
+}
+.gi-reference-visual .gi-globe-shine { z-index:2; pointer-events:none; }
+.gi-reference-visual .gi-globe::before,
+.gi-reference-visual .gi-globe::after { z-index:3; pointer-events:none; }
+@media (prefers-reduced-motion: reduce) {
+  .gi-reference-visual .gi-globe { animation:none; }
+}
