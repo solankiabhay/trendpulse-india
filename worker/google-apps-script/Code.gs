@@ -1,57 +1,71 @@
 /**
  * TrendPulse Intelligence enquiry mailer.
- * Add ENQUIRY_SHARED_SECRET and ENQUIRY_TO under Apps Script > Project Settings > Script Properties.
+ * Set ENQUIRY_TO under Apps Script > Project Settings > Script Properties.
+ * This endpoint is called directly by the website using a hidden form iframe.
  */
 function doPost(e) {
+  var success = false;
+  var message = "Unable to send enquiry. Please try again.";
   try {
-    var payload = JSON.parse((e && e.postData && e.postData.contents) || "{}");
-    var props = PropertiesService.getScriptProperties();
-    var expected = props.getProperty("ENQUIRY_SHARED_SECRET") || "";
-    var recipient = props.getProperty("ENQUIRY_TO") || "";
-    if (!expected || !recipient || payload.secret !== expected) {
-      return output({ success: false, error: "Unauthorized or not configured." });
-    }
+    var item = (e && e.parameter) || {};
+    var recipient = PropertiesService.getScriptProperties().getProperty("ENQUIRY_TO") || "";
 
-    var item = payload.enquiry || {};
+    // Reject the hidden honeypot field used to filter basic automated spam.
+    if (clean(item.website, 200)) {
+      return response(false, "Submission rejected.");
+    }
     var name = clean(item.name, 120);
     var email = clean(item.email, 254).toLowerCase();
     var company = clean(item.company, 160);
     var region = clean(item.region, 120);
     var service = clean(item.service, 120);
     var brief = clean(item.brief, 4000);
-    if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !service || !region || !brief) {
-      return output({ success: false, error: "Invalid enquiry details." });
+
+    if (!recipient) {
+      message = "The enquiry mailbox is not configured.";
+    } else if (!name || !/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email) || !service || !region || !brief) {
+      message = "Please check the enquiry details and try again.";
+    } else {
+      var body = [
+        "New Global Intelligence research enquiry", "",
+        "Name: " + name, "Email: " + email,
+        "Company: " + (company || "Not provided"),
+        "Research type: " + service, "Target market: " + region, "",
+        "Research brief:", brief, "",
+        "Website page: " + clean(item.page_url, 1000),
+        "Referrer: " + clean(item.referrer, 1000),
+        "Language: " + clean(item.language, 12)
+      ].join("\\n");
+
+      MailApp.sendEmail({
+        to: recipient,
+        subject: "New Global Intelligence enquiry — " + service,
+        body: body,
+        replyTo: email,
+        name: "TrendPulse Intelligence"
+      });
+      success = true;
+      message = "Your enquiry email has been sent.";
     }
-
-    var body = [
-      "New Global Intelligence research enquiry", "",
-      "Name: " + name, "Email: " + email,
-      "Company: " + (company || "Not provided"),
-      "Research type: " + service, "Target market: " + region, "",
-      "Research brief:", brief, "",
-      "Website page: " + clean(item.page_url, 1000),
-      "Referrer: " + clean(item.referrer, 1000),
-      "Language: " + clean(item.language, 12)
-    ].join("\n");
-
-    MailApp.sendEmail({
-      to: recipient,
-      subject: "New Global Intelligence enquiry — " + service,
-      body: body,
-      replyTo: email,
-      name: "TrendPulse Intelligence"
-    });
-    return output({ success: true });
   } catch (error) {
-    return output({ success: false, error: "Unable to send enquiry email." });
+    message = "Unable to send enquiry. Please try again.";
   }
+  return response(success, message);
 }
 
 function clean(value, maxLength) {
   return String(value || "").trim().slice(0, maxLength);
 }
 
-function output(value) {
-  return ContentService.createTextOutput(JSON.stringify(value))
-    .setMimeType(ContentService.MimeType.JSON);
+function response(success, message) {
+  var payload = JSON.stringify({
+    type: "trendpulse-enquiry-result",
+    success: success,
+    message: message
+  });
+  var html = '<!doctype html><html><head><meta charset="utf-8"></head><body>' +
+    '<script>window.parent.postMessage(' + payload + ', "*");</script>' +
+    '</body></html>';
+  return HtmlService.createHtmlOutput(html)
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
 }
