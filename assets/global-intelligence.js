@@ -53,7 +53,7 @@
         throw new Error(result.error || "The enquiry could not be submitted.");
       }
       form.reset();
-      setStatus("Thank you. Your enquiry has been recorded. Our research team will review it and follow up.", "success");
+      setStatus("Thank you. Your enquiry email has been sent to our research team. We will review it and follow up.", "success");
     } catch (error) {
       setStatus(error && error.message ? error.message : "Submission failed. Please try again or contact us directly.", "error");
     } finally {
