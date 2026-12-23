@@ -1,57 +1,28 @@
-# TrendPulse Intelligence — Gmail enquiry delivery
+# TrendPulse Intelligence — enquiry email
 
-The Global Intelligence enquiry form sends each submission to your Gmail inbox using **Google Apps Script MailApp**. No Resend account, database, D1 binding, or lead dashboard is required.
+## Current implementation: Google Apps Script
 
-## 1. Create the Google Apps Script mail endpoint
+The Global Intelligence enquiry form posts directly to the Google Apps Script Web App URL configured as `lead_api_url` in the repository's `config.json`.
 
-1. Sign in to the Google account that should send the enquiry notifications.
-2. Open https://script.google.com/home and create a project named `TrendPulse Enquiry Mailer`.
-3. Copy `google-apps-script/Code.gs` from this repository into the Apps Script editor.
-4. Open **Project Settings → Script Properties** and add:
-   - `ENQUIRY_SHARED_SECRET`: a long random secret (at least 32 characters).
-   - `ENQUIRY_TO`: the Gmail inbox that should receive enquiries.
-5. Deploy → **New deployment** → choose **Web app**:
-   - Execute as: **Me**
-   - Who has access: **Anyone**
-6. Authorize the mail permission and copy the deployed Web app URL ending in `/exec`.
+The Apps Script handler is in `google-apps-script/Code.gs`. It validates the submitted fields, rejects a filled honeypot field and sends the enquiry using `MailApp.sendEmail()` to the address stored in Apps Script **Project Settings → Script Properties → ENQUIRY_TO**.
 
-Keep the shared secret private. Do not put it in the website, repository, or chat.
+Required setup:
 
-## 2. Configure the Cloudflare Worker
+1. Create/open the `TrendPulse Enquiry Mailer` project at https://script.google.com/home.
+2. Paste the current `google-apps-script/Code.gs` into the editor and save.
+3. Set Script Property `ENQUIRY_TO` to the inbox that should receive enquiries.
+4. Deploy as a **Web app**, executing as **Me**, with access set to **Anyone**.
+5. Copy the deployed URL ending in `/exec` into `config.json` as `lead_api_url`.
+6. After changing Apps Script code, deploy a **New version** of the existing Web App deployment.
 
-Deploy from this directory:
+No database, Cloudflare Worker, Resend account, D1 binding or shared secret is required for the current direct-submission flow. Do not add credentials or Script Properties to the website.
 
-```sh
-npx wrangler deploy
-```
+## Verification
 
-Add these Worker secrets:
+Run the Apps Script test function (if present) to verify the mail permission and recipient configuration. Then test the actual website form on a preview of the feature branch. A successful Apps Script-only test does not prove that the browser form-to-iframe integration works.
 
-```sh
-npx wrangler secret put GOOGLE_APPS_SCRIPT_URL
-npx wrangler secret put GOOGLE_APPS_SCRIPT_SECRET
-```
+The public Web App endpoint has basic field validation and a honeypot, but no robust rate limiting. Monitor unexpected submissions and Google's account-specific MailApp quotas. Do not ask visitors to submit confidential or sensitive information.
 
-Set `GOOGLE_APPS_SCRIPT_URL` to the Apps Script Web app URL and `GOOGLE_APPS_SCRIPT_SECRET` to the exact same value as `ENQUIRY_SHARED_SECRET`.
+## Legacy Worker files
 
-Set this non-secret Worker variable:
-
-- `ALLOWED_ORIGINS`: `https://trendpulseindia.com,https://www.trendpulseindia.com`
-
-## 3. Connect the website
-
-Set `lead_api_url` in website `config.json` to the deployed Worker origin:
-
-```json
-"lead_api_url": "https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev"
-```
-
-The website posts to `/api/leads`. The Worker validates and forwards the enquiry to Apps Script. Apps Script sends the email through the Google account that deployed the script, with the visitor's email set as Reply-To.
-
-## Privacy and security
-
-- No enquiry is written to a database or persistent lead store.
-- The recipient and shared secret stay in Apps Script Script Properties; the shared secret is also stored as a Cloudflare Worker secret.
-- The Worker enforces an origin allowlist, validates fields, and honours the honeypot field.
-- Never put the shared secret or Google credentials in website JavaScript or `config.json`.
-- Google applies account-specific Apps Script email quotas. Actual delivery begins only after Apps Script deployment and Worker configuration are completed.
+`src/index.js`, `wrangler.toml` and the `intelligence-worker.yml` workflow are retained as legacy code/history only. They are not part of the current website enquiry path and should not be deployed or enabled unless the architecture is deliberately changed later.
