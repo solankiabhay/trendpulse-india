@@ -807,5 +807,6 @@
   "max_hindi_translation_candidates_per_run": 24,
   "review_hindi_aggregator_candidates": true,
   "image_backfill_per_run": 4,
-  "lead_api_url": "https://script.google.com/macros/s/AKfycbwbnrse1aVNcb3w4z37cfwHdz2ZbRWIIUnGN2krSyshhVef2OCr18v3Sy8WaT-aeqg4/exec"
+  "lead_api_url": "https://script.google.com/macros/s/AKfycbwbnrse1aVNcb3w4z37cfwHdz2ZbRWIIUnGN2krSyshhVef2OCr18v3Sy8WaT-aeqg4/exec",
+  "min_index_words": 120
 }
