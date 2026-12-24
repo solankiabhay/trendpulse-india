@@ -343,3 +343,76 @@
 @media (max-width: 760px) {
   .gi-reference-visual .gi-three-globe { width:min(72vw,330px); }
 }
+
+
+/* Real photography for featured intelligence report cards */
+.gi-report-section .gi-report-photo {
+  position: relative;
+  display: flex;
+  min-height: 220px;
+  align-items: stretch;
+  overflow: hidden;
+  isolation: isolate;
+  background: #071321;
+}
+.gi-report-section .gi-report-photo::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 35% 0 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 0%, rgba(3,12,23,.72) 100%);
+}
+.gi-report-section .gi-report-photo > img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  min-height: 220px;
+  object-fit: cover;
+  object-position: center;
+}
+.gi-report-section .gi-report-photo-triptych { gap: 3px; }
+.gi-report-section .gi-report-photo-triptych figure {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 220px;
+  margin: 0;
+  overflow: hidden;
+}
+.gi-report-section .gi-report-photo-triptych figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.gi-report-section .gi-report-photo-triptych figure figcaption {
+  position: absolute;
+  z-index: 2;
+  right: 5px;
+  bottom: 10px;
+  left: 5px;
+  color: #fff;
+  font-size: .66rem;
+  font-weight: 850;
+  letter-spacing: .08em;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0,0,0,.9);
+  text-transform: uppercase;
+}
+.gi-report-section .gi-report-photo .gi-report-tag { z-index: 3; }
+.gi-report-section .gi-report-photo-single .gi-report-city {
+  position: absolute;
+  z-index: 2;
+  bottom: 0;
+  left: 17px;
+  align-self: auto;
+  margin: 0 0 12px;
+}
+@media (max-width: 640px) {
+  .gi-report-section .gi-report-photo,
+  .gi-report-section .gi-report-photo > img,
+  .gi-report-section .gi-report-photo-triptych figure { min-height: 190px; height: 190px; }
+  .gi-report-section .gi-report-photo-triptych figure figcaption { font-size: .58rem; }
+}
