@@ -2536,7 +2536,7 @@ def market_pages(cfg, market, posts, now=None) -> dict:
             body = (f'<article class="post market-page market-detail"><header class="market-detail-hero">'
                     f'<nav aria-label="breadcrumb"><a href="markets.html">← {esc(M["all_markets"])}</a></nav>'
                     f'<p class="market-eyebrow">MARKET INTELLIGENCE</p><h1>{esc(h1)}</h1>'
-                    f'<p class="market-detail-updated">{esc(M["latest"])} · {esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time></p>'
+                    f'<p class="market-detail-updated">{esc(freshness_badge)} · {esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time></p>'
                     f'<ul class="market-latest-list">{latest_html}</ul></header>'
                     f'{freshness_html}<p class="notice market-disclosure">{esc(M["disclaimer"])}</p><section class="market-data-section"><h2>{esc(M["recent"])}</h2>'
                     f'<div class="table-wrap market-data-table"><table><thead><tr><th scope="col">{esc(M["date"])}</th>{head}</tr></thead><tbody>{trs}</tbody></table></div></section>'
