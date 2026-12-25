@@ -240,6 +240,23 @@ class MarketPages(unittest.TestCase):
         self.assertEqual(sorted(files), ["en/markets.html", "hi/markets.html"])
         self.assertTrue(all("noindex" in h.split("</head>")[0] for h in files.values()))
 
+    def test_stale_market_data_is_labelled_and_noindexed(self):
+        market = {"series": {key: [{"date": "2026-12-02", "value": 100.0, "change_pct": None}]
+                             for key in ("XAU.24K.INR.G", "XAU.22K.INR.G", "XAG.INR.KG",
+                                         "SENSEX.INR.IDX", "NIFTY50.INR.IDX", "NIFTYBANK.INR.IDX")}}
+        files = engine.market_pages(CFG, market, POSTS, now=datetime(2026, 12, 25, tzinfo=timezone.utc))
+        for lang in ("en", "hi"):
+            hub = files[f"{lang}/markets.html"]
+            gold = files[f"{lang}/gold-price-today.html"]
+            self.assertIn("noindex", hub.split("</head>")[0])
+            self.assertIn("noindex", gold.split("</head>")[0])
+            if lang == "en":
+                self.assertIn("STALE DATA", hub)
+                self.assertIn("last available reference values", hub)
+            else:
+                self.assertIn("पुराना डेटा", hub)
+                self.assertIn("अंतिम उपलब्ध संदर्भ दरें", hub)
+
     def test_pages_with_data_are_complete_unique_and_in_sitemap(self):
         d = tmp_root()
         engine.update_market(d, CFG, market_fetcher(MOCK_PAYLOAD))
