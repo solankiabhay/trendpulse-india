@@ -2455,6 +2455,22 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
             self.assertEqual(feeds[market]["lang"], "en")
             self.assertEqual(feeds[market]["category"], "trending")
 
+    def test_balanced_rotation_includes_every_configured_trend_market(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        markets = {
+            feed.get("market")
+            for feed in cfg["feeds"]
+            if feed.get("name", "").startswith("Google Trends ")
+        }
+        candidates = [
+            {"market": market, "lang": "en", "score": 100 - index, "title": market}
+            for index, market in enumerate(sorted(markets))
+        ]
+        ordered = engine.balanced_candidates(candidates)
+        self.assertEqual({item["market"] for item in ordered}, markets)
+        self.assertEqual(len(ordered), len(markets))
+
+
     def test_feed_urls_are_ascii_encoded_for_urllib(self):
         cfg = engine.load_config(ROOT / "config.json")
         for feed in cfg["feeds"]:
