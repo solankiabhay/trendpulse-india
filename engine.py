@@ -1618,7 +1618,7 @@ def is_duplicate(c, known: list, threshold: float) -> bool:
 # ---------------------------------------------------------------- post model
 T = {
     "en": {
-        "home": "Home", "english": "English", "hindi": "हिंदी", "categories": "Categories", "about": "About",
+        "home": "Home", "english": "English", "hindi": "हिंदी", "categories": "Categories", "business_finance": "Business & Finance", "about": "About",
         "contact": "Contact", "privacy": "Privacy Policy", "editorial": "Editorial Policy", "skip": "Skip to main content",
         "search": "Search", "search_ph": "Search topics", "all": "All", "read_more": "Read the digest",
         "sources": "Sources", "latest": "Latest articles", "trending": "Trending now", "top_stories": "Today’s Pulse", "pulse_note": "Selected by freshness and publisher coverage — not by page views or popularity.", "caught_up": "You’re caught up with the featured stories. Check back as coverage develops.", "related": "Related topics", "digest_updated": "Digest last updated",
@@ -1665,7 +1665,7 @@ T = {
         "cats_label": "Filter by category", "locale": "en_IN", "tagline": "Trending topics from India, with sources",
     },
     "hi": {
-        "home": "होम", "english": "English", "hindi": "हिंदी", "categories": "श्रेणियाँ", "about": "हमारे बारे में",
+        "home": "होम", "english": "English", "hindi": "हिंदी", "categories": "श्रेणियाँ", "business_finance": "बिज़नेस और वित्त", "about": "हमारे बारे में",
         "contact": "संपर्क", "privacy": "गोपनीयता नीति", "editorial": "संपादकीय नीति", "skip": "मुख्य सामग्री पर जाएँ",
         "search": "खोजें", "search_ph": "विषय खोजें", "all": "सभी", "read_more": "पूरा सार पढ़ें",
         "sources": "स्रोत", "latest": "ताज़ा लेख", "trending": "अभी चर्चा में", "top_stories": "आज की अहम खबरें", "pulse_note": "ताज़गी और प्रकाशक कवरेज के आधार पर चुनी गईं — पेज व्यू या लोकप्रियता के आधार पर नहीं।", "caught_up": "आपने प्रमुख खबरें देख ली हैं। नई जानकारी आने पर फिर देखें।", "related": "संबंधित विषय", "digest_updated": "डाइजेस्ट आख़िरी बार अपडेट हुआ",
@@ -3411,7 +3411,8 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
         f'<h1 id="home-hero-title">{esc(L["hero_title"])}</h1>'
         f'<p class="hero-lead">{esc(L["hero_text"])}</p>'
         f'<div class="hero-actions"><a class="hero-cta hero-cta-primary" href="{up}{("hi" if lang == "hi" else "en")}/index.html">{esc("ताज़ा खबरें पढ़ें" if lang == "hi" else "Explore the latest")}</a>'
-        f'<a class="hero-cta hero-cta-secondary" href="{up}{("en" if lang == "hi" else "hi")}/index.html">{esc("English edition" if lang == "hi" else "हिंदी संस्करण")}</a></div>'
+        f'<a class="hero-cta hero-cta-secondary" href="{up}{("en" if lang == "hi" else "hi")}/index.html">{esc("English edition" if lang == "hi" else "हिंदी संस्करण")}</a>'
+        f'<a class="hero-cta hero-cta-secondary" href="{up}{lang}/business-finance.html">{esc(L["business_finance"])}</a></div>'
         f'<p class="hero-proof"><span>✓</span> {esc("मूल स्रोतों के लिंक" if lang == "hi" else "Original source links")} <span aria-hidden="true">·</span> {esc("अंग्रेज़ी और हिंदी" if lang == "hi" else "English and Hindi")} <span aria-hidden="true">·</span> {esc("नियमित अपडेट" if lang == "hi" else "Scheduled updates")}</p></div>'
         f'<div class="hero-aside" aria-label="{esc("देशों और TrendPulse की विशेषताओं को देखें" if lang == "hi" else "Explore countries and TrendPulse features")}">'
         f'<div class="hero-country-panel"><p class="hero-panel-kicker">{esc("वैश्विक कवरेज" if lang == "hi" else "GLOBAL COVERAGE")}</p>{country_strip}</div>'
@@ -4270,6 +4271,100 @@ def global_intelligence_report_pages(cfg) -> dict:
     return files
 
 
+def business_finance_pages(cfg, posts):
+    """Bilingual business and finance hub built only from existing, quality-approved stories."""
+    files = {}
+    base = cfg["site_url"]
+    copy = {
+        "en": {
+            "title": "Business & Finance Intelligence | TrendPulse India",
+            "desc": "Business news, company developments, stock markets, the economy and financial services, with source links and India-focused context.",
+            "h1": "Business & Finance Intelligence",
+            "lead": "Follow the business decisions, company developments and financial forces shaping India and global markets. Explore source-linked coverage with clear context.",
+            "topics": "Explore business and finance",
+            "business": "Business & companies",
+            "business_text": "Corporate announcements, company developments, earnings and industry news.",
+            "markets": "Stock markets & economy",
+            "markets_text": "Market developments, economic policy, listed companies and financial trends.",
+            "reference": "Daily market reference",
+            "reference_text": "Gold, silver, Sensex and Nifty reference data, with freshness notices and historical context.",
+            "latest": "Latest business and finance coverage",
+            "empty": "No qualifying business or finance stories are available yet. Check back as new coverage passes our editorial quality checks.",
+            "note": "We link readers to original publishers and distinguish reported developments from official filings, company announcements and market data. Reference rates are not live trading quotes or investment advice.",
+            "business_link": "Browse business news",
+            "markets_link": "Browse market and economy news",
+            "reference_link": "View market reference data",
+        },
+        "hi": {
+            "title": "बिज़नेस और वित्तीय इंटेलिजेंस | TrendPulse India",
+            "desc": "व्यापार समाचार, कंपनियों के घटनाक्रम, शेयर बाज़ार, अर्थव्यवस्था और वित्तीय सेवाएँ — स्रोत लिंक और भारत-केंद्रित संदर्भ के साथ।",
+            "h1": "बिज़नेस और वित्तीय इंटेलिजेंस",
+            "lead": "भारत और वैश्विक बाज़ारों को प्रभावित करने वाले कारोबारी फैसलों, कंपनियों के घटनाक्रम और वित्तीय बदलावों को समझें। मूल स्रोतों के लिंक और स्पष्ट संदर्भ के साथ खबरें पढ़ें।",
+            "topics": "बिज़नेस और वित्त के विषय",
+            "business": "बिज़नेस और कंपनियाँ",
+            "business_text": "कंपनी घोषणाएँ, कॉर्पोरेट घटनाक्रम, नतीजे और उद्योग समाचार।",
+            "markets": "शेयर बाज़ार और अर्थव्यवस्था",
+            "markets_text": "बाज़ार के घटनाक्रम, आर्थिक नीतियाँ, सूचीबद्ध कंपनियाँ और वित्तीय रुझान।",
+            "reference": "दैनिक बाज़ार संदर्भ",
+            "reference_text": "सोना, चाँदी, सेंसेक्स और निफ्टी के संदर्भ आँकड़े, अपडेट की स्थिति और पुराने रिकॉर्ड के साथ।",
+            "latest": "बिज़नेस और वित्त की ताज़ा कवरेज",
+            "empty": "अभी गुणवत्ता-जाँच पास करने वाली बिज़नेस या वित्तीय खबरें उपलब्ध नहीं हैं। नई कवरेज आने पर फिर देखें।",
+            "note": "हम पाठकों को मूल प्रकाशकों की रिपोर्ट तक पहुँचाते हैं और खबरों को आधिकारिक फाइलिंग, कंपनी घोषणाओं तथा बाज़ार आँकड़ों से अलग रखते हैं। संदर्भ दरें लाइव ट्रेडिंग भाव या निवेश सलाह नहीं हैं।",
+            "business_link": "बिज़नेस खबरें देखें",
+            "markets_link": "बाज़ार और अर्थव्यवस्था की खबरें देखें",
+            "reference_link": "बाज़ार संदर्भ आँकड़े देखें",
+        },
+    }
+    for lang in LANGS:
+        c = copy[lang]
+        path = f"{lang}/business-finance.html"
+        latest = []
+        for original in posts:
+            if original.get("lang") != lang:
+                continue
+            post = editorial_category_post(original)
+            if post.get("category") in ("business", "markets") and indexable(post, cfg):
+                latest.append(post)
+        latest.sort(key=lambda p: p.get("published_at", ""), reverse=True)
+        latest = latest[:6]
+        topic_cards = (
+            f'<article class="card"><h2>{esc(c["business"])}</h2><p>{esc(c["business_text"])}</p>'
+            f'<a class="more" href="category/business.html">{esc(c["business_link"])}</a></article>'
+            f'<article class="card"><h2>{esc(c["markets"])}</h2><p>{esc(c["markets_text"])}</p>'
+            f'<a class="more" href="category/markets.html">{esc(c["markets_link"])}</a></article>'
+            f'<article class="card"><h2>{esc(c["reference"])}</h2><p>{esc(c["reference_text"])}</p>'
+            f'<a class="more" href="markets.html">{esc(c["reference_link"])}</a></article>'
+        )
+        story_cards = "".join(card(p, "../", True) for p in latest)
+        if not story_cards:
+            story_cards = f'<p class="empty">{esc(c["empty"])}</p>'
+        body = (
+            '<article class="country-page business-finance-hub">'
+            f'<header class="country-hub-hero"><p class="country-hub-kicker">TRENDPULSE INDIA · INTELLIGENCE</p>'
+            f'<h1>{esc(c["h1"])}</h1><p>{esc(c["lead"])}</p></header>'
+            f'<section aria-labelledby="business-finance-topics"><h2 id="business-finance-topics">{esc(c["topics"])}</h2>'
+            f'<div class="grid">{topic_cards}</div></section>'
+            f'<section aria-labelledby="business-finance-latest"><h2 id="business-finance-latest">{esc(c["latest"])}</h2>'
+            f'<div class="grid">{story_cards}</div></section>'
+            f'<p class="notice">{esc(c["note"])}</p></article>'
+        )
+        item_urls = [{"@type": "ListItem", "position": i, "url": f'{base}/{p["url"]}'} for i, p in enumerate(latest, 1)]
+        graph = {"@context": "https://schema.org", "@graph": [
+            org_node(cfg), website_node(cfg),
+            {"@type": "CollectionPage", "name": c["title"], "description": c["desc"],
+             "url": f"{base}/{path}", "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
+             "isPartOf": {"@id": f"{base}/#website"},
+             "mainEntity": {"@type": "ItemList", "numberOfItems": len(latest), "itemListElement": item_urls}},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": T[lang]["home"], "item": f"{base}/{lang}/"},
+                {"@type": "ListItem", "position": 2, "name": c["h1"], "item": f"{base}/{path}"}]},
+        ]}
+        files[path] = page(cfg, lang, path, c["title"], c["desc"], body,
+                           [("en", "en/business-finance.html"), ("hi", "hi/business-finance.html")],
+                           jsonld=graph)
+    return files
+
+
 def render_site(root, cfg, posts, write=True, now=None) -> dict:
     """Return {relative_path: content}; write only changed files when write=True."""
     posts = sorted([p for p in posts if valid_post(p)], key=lambda p: p["published_at"])
@@ -4281,6 +4376,8 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files["intelligence/index.html"] = global_intelligence_page(cfg)
     files.update(global_intelligence_report_pages(cfg))
     files.update(category_files)
+    business_finance_files = business_finance_pages(cfg, posts)
+    files.update(business_finance_files)
     for lang in LANGS:
         for pg in INFO_PAGES:
             title, desc, parts = INFO[lang][pg]
@@ -4302,6 +4399,9 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     files.update(country_files)
     latest_day = max((ist_date(p.get("generated_at") or p["published_at"]) for p in posts if indexable(p, cfg)), default=None)
     country_urls = [(path, latest_day) for path, html in sorted(country_files.items()) if "noindex" not in html.split("</head>")[0]]
+    finance_posts = [p for p in posts if p.get("category") in ("business", "markets") and indexable(p, cfg)]
+    finance_lastmod = max((ist_date(p.get("generated_at") or p["published_at"]) for p in finance_posts), default=latest_day)
+    country_urls.extend((f"{lang}/business-finance.html", finance_lastmod) for lang in LANGS)
     country_urls.append(("intelligence/", now.date().isoformat()))
     market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
     files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls + [(('intelligence/reports/' + slug + '.html'), now.date().isoformat()) for slug in ('dubai-usa-india', 'pune-business-opportunity', 'global-market-outlook')])
