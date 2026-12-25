@@ -2449,11 +2449,27 @@ class GlobalTrendDiscoveryTests(unittest.TestCase):
     def test_global_google_trends_feeds_cover_target_markets(self):
         cfg = engine.load_config(ROOT / "config.json")
         feeds = {feed.get("market"): feed for feed in cfg["feeds"] if feed.get("name", "").startswith("Google Trends ")}
-        self.assertEqual(set(feeds), {"IN", "US", "GB", "CA", "AU", "AE"})
-        for market in ("US", "GB", "CA", "AU", "AE"):
+        self.assertEqual(set(feeds), {"IN", "US", "GB", "CA", "AU", "AE", "DE", "CH", "SG", "NZ", "NL", "IE", "FR"})
+        for market in ("US", "GB", "CA", "AU", "AE", "DE", "CH", "SG", "NZ", "NL", "IE", "FR"):
             self.assertIn("geo=" + market, feeds[market]["url"])
             self.assertEqual(feeds[market]["lang"], "en")
             self.assertEqual(feeds[market]["category"], "trending")
+
+    def test_balanced_rotation_includes_every_configured_trend_market(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        markets = {
+            feed.get("market")
+            for feed in cfg["feeds"]
+            if feed.get("name", "").startswith("Google Trends ")
+        }
+        candidates = [
+            {"market": market, "lang": "en", "score": 100 - index, "title": market}
+            for index, market in enumerate(sorted(markets))
+        ]
+        ordered = engine.balanced_candidates(candidates)
+        self.assertEqual({item["market"] for item in ordered}, markets)
+        self.assertEqual(len(ordered), len(markets))
+
 
     def test_feed_urls_are_ascii_encoded_for_urllib(self):
         cfg = engine.load_config(ROOT / "config.json")

@@ -574,7 +574,7 @@ def candidate_source_priority(candidate):
 
 def balanced_candidates(candidates):
     """Interleave candidates by market and language, prioritising publishable native Hindi sources."""
-    markets = ("IN", "US", "GB", "CA", "AU", "AE")
+    markets = ("IN", "US", "GB", "CA", "AU", "AE", "DE", "CH", "SG", "NZ", "NL", "IE", "FR")
     grouped = {}
     for candidate in candidates:
         market = candidate.get("market", "IN")
