@@ -239,13 +239,19 @@ def indexability_reasons(p, cfg) -> list[str]:
     summary = tidy(raw_summary)
     if len(summary) < cfg["min_summary_chars"]:
         reasons.append("summary_below_minimum_length")
-    if content_context_needs_refresh(summary, p.get("article_body", "")):
+    # Preserve the established 60-word fallback for callers using DEFAULTS;
+    # production config can explicitly raise this threshold.
+    min_index_words = int(cfg.get("min_index_words", 60))
+    if content_context_needs_refresh(summary, p.get("article_body", ""), min_words=min_index_words):
         reasons.append("summary_needs_refresh")
     if (headline_rollup_needs_refresh(raw_summary, p.get("title", ""), p.get("sources", []))
             and not p.get("article_body")):
         reasons.append("headline_rollup_without_article_body")
-    measured_length = p.get("article_length_chars")
-    if measured_length is not None and measured_length < cfg.get("min_article_chars", 1500):
+    # Recalculate from the content actually rendered on the page. Older stored
+    # posts may not carry article_length_chars; a missing cached metric must not
+    # silently bypass the minimum-content gate.
+    measured_length = len(tidy(summary + "\n\n" + tidy(p.get("article_body", ""))))
+    if measured_length < cfg.get("min_article_chars", 1500):
         reasons.append("article_below_minimum_length")
     # Avoid indexing a page in the wrong language when its digest is clearly dominated by another script.
     lang = p.get("lang")
@@ -1577,7 +1583,7 @@ def check_quality(c, cfg, now) -> list:
     summary = tidy(raw_summary)
     if (c.get("boilerplate_summary")
             or len(summary) < cfg["min_summary_chars"]
-            or content_context_needs_refresh(summary, c.get("article_body", ""))
+            or content_context_needs_refresh(summary, c.get("article_body", ""), min_words=int(cfg.get("min_index_words", 60)))
             or (headline_rollup_needs_refresh(raw_summary, t, c.get("sources", []))
                 and not c.get("article_body"))):
         r.append("insufficient_value")
