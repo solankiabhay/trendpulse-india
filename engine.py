@@ -2484,7 +2484,8 @@ def market_pages(cfg, market, posts, now=None) -> dict:
         series_names = [(en_l, hi_l)[li] for _i, (en_l, hi_l, _u, _s) in MARKET_IDS.items() if market["series"].get(_i)]
         first_day = min(r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[:1])
         graph = [org_node(cfg), website_node(cfg),
-                 {"@type": "Dataset", "name": M["hub_title"], "description": M["hub_lead"] + " " + M["disclaimer"], "url": f"{base}/{canon_path(hub_path)}",
+                 {"@type": "Dataset", "name": M["hub_title"], "description": M["hub_lead"] + " " + M["disclaimer"] + (" Original TrendPulse compilation and analysis are licensed under CC BY 4.0; underlying third-party market data remains subject to its provider terms." if lang == "en" else " TrendPulse की मूल संकलित सामग्री और विश्लेषण CC BY 4.0 के अंतर्गत लाइसेंस प्राप्त हैं; तृतीय-पक्ष बाज़ार डेटा पर उसके प्रदाता की शर्तें लागू होती हैं।"), "url": f"{base}/{canon_path(hub_path)}",
+                  "creator": {"@id": f"{base}/#organization"}, "license": "https://creativecommons.org/licenses/by/4.0/",
                   "inLanguage": "hi-IN" if lang == "hi" else "en-IN", "isBasedOn": "https://snapdata.dev/docs/",
                   "temporalCoverage": f"{first_day}/{newest}", "variableMeasured": series_names,
                   "publisher": {"@id": f"{base}/#organization"}},
