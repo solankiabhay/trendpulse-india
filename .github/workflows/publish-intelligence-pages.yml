@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f intelligence/index.html intelligence/reports/
+          git add -f intelligence/index.html intelligence/reports/ en/business-finance.html hi/business-finance.html index.html en/index.html hi/index.html sitemap.xml en/build-info.json
           if git diff --cached --quiet; then
             echo "Generated Intelligence pages are already current."
             exit 0
