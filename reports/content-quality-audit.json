@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:05:36.964662+00:00",
+  "generated_at": "2026-12-25T07:37:28.490354+00:00",
   "methodology": {
     "purpose": "Mechanical triage signals for editorial review; not a fact-check or quality certification.",
     "context_threshold_words": 60,
@@ -13,7 +13,7 @@
     ]
   },
   "summary": {
-    "total_articles": 1306,
+    "total_articles": 1308,
     "by_language": {
       "en": {
         "articles": 1050,
@@ -32,14 +32,14 @@
         }
       },
       "hi": {
-        "articles": 256,
+        "articles": 258,
         "average_quality_score": 80.7,
         "thin_context": 0,
-        "single_or_zero_source_domain": 247,
+        "single_or_zero_source_domain": 249,
         "noindex": 104,
-        "pipeline_indexable": 152,
+        "pipeline_indexable": 154,
         "pipeline_blocked": 104,
-        "in_sitemap": 152,
+        "in_sitemap": 154,
         "indexability_reasons": {
           "article_below_minimum_length": 104,
           "headline_rollup_without_article_body": 40,
@@ -48,7 +48,7 @@
       }
     },
     "flag_counts": {
-      "fewer_than_2_distinct_source_domains": 612,
+      "fewer_than_2_distinct_source_domains": 614,
       "page_is_noindex": 934,
       "published_over_7_days_ago": 1069,
       "thin_context_under_60_words": 340
@@ -3457,7 +3457,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4557,7 +4557,7 @@
         "telegraph.co.uk",
         "theguardian.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -7590,7 +7590,7 @@
         "telegraphindia.com",
         "thehindu.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8374,7 +8374,7 @@
         "icicidirect.com",
         "kitco.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -8783,7 +8783,7 @@
         "si.com",
         "teamtalk.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -10805,7 +10805,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12825,7 +12825,7 @@
         "sbs.com.au",
         "theaustralian.com.au"
       ],
-      "published_age_days": 3,
+      "published_age_days": 4,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -14535,7 +14535,7 @@
         "espn.in",
         "sportstar.thehindu.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -15547,7 +15547,7 @@
       "distinct_source_domains": [
         "news.sky.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16196,7 +16196,7 @@
         "ndtv.com",
         "thehindu.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16291,7 +16291,7 @@
         "scroll.in",
         "thehindu.com"
       ],
-      "published_age_days": 57,
+      "published_age_days": 58,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -16951,7 +16951,7 @@
         "play.google.com",
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21684,7 +21684,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25367,7 +25367,7 @@
         "saamtv.esakal.com",
         "sportstar.thehindu.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25506,7 +25506,7 @@
         "ndtv.com",
         "newindianexpress.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -26564,7 +26564,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -27077,7 +27077,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -27370,6 +27370,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/2d9b21b41f.html",
+      "language": "hi",
+      "title": "अखिलेश यादव बोले- मित्र वही, जो कमी बता दे:बिना सारथी युद्ध नहीं जीत सकते; राहुल ने कहा था- गद्दार बोलूंगा, बुरा लगे तो लगे",
+      "quality_score": 80,
+      "context_word_count": 826,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/3-1f24b7a5f7.html",
       "language": "hi",
       "title": "मर्डर केस में गिरफ्तार एक्टर दर्शन-पवित्रा का वीडियो आया:कोर्ट में चलाया, दोनों पार्टी करते दिखे; फैन को 3 दिन टॉर्चर किया, फिर शव मिला",
@@ -27565,7 +27585,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 3,
+      "published_age_days": 4,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -27585,7 +27605,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 3,
+      "published_age_days": 4,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -28621,6 +28641,26 @@
         "bhaskar.com"
       ],
       "published_age_days": 3,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/7-8-7fb93536e5.html",
+      "language": "hi",
+      "title": "भास्कर अपडेट्स:डल झील में आग से 7 हाउसबोट और 8 शेड जले, कई सिलेंडर फटे; टूरिस्ट्स को सुरक्षित निकाला गया",
+      "quality_score": 80,
+      "context_word_count": 867,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -29750,7 +29790,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
