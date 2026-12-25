@@ -5,7 +5,7 @@
   "timeout_seconds": 15,
   "retries": 2,
   "retry_backoff_seconds": 2,
-  "max_new_posts_per_run": 8,
+  "max_new_posts_per_run": 12,
   "max_age_hours": 72,
   "duplicate_similarity": 0.6,
   "min_title_chars": 12,
@@ -795,6 +795,132 @@
       "market": "IN",
       "publisher": "Business Standard Hindi",
       "country": "IN"
+    },
+    {
+      "name": "Google Trends Germany",
+      "url": "https://trends.google.com/trending/rss?geo=DE",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "DE",
+      "country": "DE"
+    },
+    {
+      "name": "Google News Germany national, business & technology",
+      "url": "https://news.google.com/rss/search?q=Germany%20OR%20German%20economy%20OR%20German%20technology%20OR%20German%20business&hl=en-DE&gl=DE&ceid=DE:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "DE",
+      "country": "DE"
+    },
+    {
+      "name": "Google Trends Switzerland",
+      "url": "https://trends.google.com/trending/rss?geo=CH",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "CH",
+      "country": "CH"
+    },
+    {
+      "name": "Google News Switzerland national, business & technology",
+      "url": "https://news.google.com/rss/search?q=Switzerland%20OR%20Swiss%20economy%20OR%20Swiss%20technology%20OR%20Swiss%20business&hl=en-CH&gl=CH&ceid=CH:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "CH",
+      "country": "CH"
+    },
+    {
+      "name": "Google Trends Singapore",
+      "url": "https://trends.google.com/trending/rss?geo=SG",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "SG",
+      "country": "SG"
+    },
+    {
+      "name": "Google News Singapore national, business & technology",
+      "url": "https://news.google.com/rss/search?q=Singapore%20OR%20Singapore%20economy%20OR%20Singapore%20technology%20OR%20Singapore%20business&hl=en-SG&gl=SG&ceid=SG:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "SG",
+      "country": "SG"
+    },
+    {
+      "name": "Google Trends New Zealand",
+      "url": "https://trends.google.com/trending/rss?geo=NZ",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "NZ",
+      "country": "NZ"
+    },
+    {
+      "name": "Google News New Zealand national, business & technology",
+      "url": "https://news.google.com/rss/search?q=New%20Zealand%20OR%20NZ%20economy%20OR%20NZ%20technology%20OR%20NZ%20business&hl=en-NZ&gl=NZ&ceid=NZ:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "NZ",
+      "country": "NZ"
+    },
+    {
+      "name": "Google Trends Netherlands",
+      "url": "https://trends.google.com/trending/rss?geo=NL",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "NL",
+      "country": "NL"
+    },
+    {
+      "name": "Google News Netherlands national, business & technology",
+      "url": "https://news.google.com/rss/search?q=Netherlands%20OR%20Dutch%20economy%20OR%20Dutch%20technology%20OR%20Dutch%20business&hl=en-NL&gl=NL&ceid=NL:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "NL",
+      "country": "NL"
+    },
+    {
+      "name": "Google Trends Ireland",
+      "url": "https://trends.google.com/trending/rss?geo=IE",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "IE",
+      "country": "IE"
+    },
+    {
+      "name": "Google News Ireland national, business & technology",
+      "url": "https://news.google.com/rss/search?q=Ireland%20OR%20Irish%20economy%20OR%20Irish%20technology%20OR%20Irish%20business&hl=en-IE&gl=IE&ceid=IE:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "IE",
+      "country": "IE"
+    },
+    {
+      "name": "Google Trends France",
+      "url": "https://trends.google.com/trending/rss?geo=FR",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "FR",
+      "country": "FR"
+    },
+    {
+      "name": "Google News France national, business & technology",
+      "url": "https://news.google.com/rss/search?q=France%20OR%20French%20economy%20OR%20French%20technology%20OR%20French%20business&hl=en-FR&gl=FR&ceid=FR:en",
+      "lang": "en",
+      "category": "world",
+      "weight": 4,
+      "market": "FR",
+      "country": "FR"
     }
   ],
   "max_review_items_per_run": 20,
