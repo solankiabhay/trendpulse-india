@@ -4121,7 +4121,7 @@ def global_intelligence_page(cfg) -> str:
     <div class="gi-visual gi-reference-visual" role="img" aria-label="Illustrative holographic global market globe with USA, Dubai and India opportunity markers">
       <div class="gi-city-skyline gi-skyline-back"></div><div class="gi-city-skyline gi-skyline-front"></div>
       <div class="gi-orbit gi-orbit-one"></div><div class="gi-orbit gi-orbit-two"></div>
-      <div class="gi-globe"><div class="gi-globe-grid"></div><div class="gi-globe-shine"></div><span class="gi-globe-core"></span><span class="gi-globe-land gi-land-americas"></span><span class="gi-globe-land gi-land-asia"></span></div>
+      <div class="gi-globe gi-three-globe" aria-hidden="true"><div class="gi-three-globe-stage"></div><div class="gi-globe-shine"></div><span class="gi-globe-fallback"></span></div>
       <div class="gi-map-label gi-label-usa"><span>🇺🇸</span><b>USA</b><small>Market Trends</small></div>
       <div class="gi-map-label gi-label-dubai"><span>🇦🇪</span><b>Dubai</b><small>Business Hub</small></div>
       <div class="gi-map-label gi-label-india"><span>🇮🇳</span><b>India</b><small>Growth Opportunities</small></div>
@@ -4183,6 +4183,8 @@ def global_intelligence_page(cfg) -> str:
             {"@type": "ListItem", "position": 2, "name": "Global Intelligence Lab", "item": f"{base}/intelligence/"}]}
     ]}
     extra_head = ('<link rel="stylesheet" href="../assets/global-intelligence.css">\n'
+                  '<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.module.js","three/":"https://cdn.jsdelivr.net/npm/three@0.128.0/"}}</script>\n'
+                  '<script type="module" src="../assets/global-globe.js?v=5"></script>\n'
                   '<script src="../assets/global-intelligence.js" defer></script>\n')
     return page(cfg, "en", "intelligence/index.html", title, desc, body,
                 alternates=(), jsonld=graph, active="intelligence", extra_head=extra_head)
