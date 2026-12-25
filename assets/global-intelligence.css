@@ -416,3 +416,33 @@
   .gi-report-section .gi-report-photo-triptych figure { min-height: 190px; height: 190px; }
   .gi-report-section .gi-report-photo-triptych figure figcaption { font-size: .58rem; }
 }
+
+
+/* Intelligence globe sizing and compact market labels */
+.gi-reference-visual .gi-three-globe {
+  width: min(29vw, 370px);
+  max-width: 100%;
+}
+.gi-reference-visual .gi-map-label {
+  width: 116px;
+  min-width: 116px;
+  padding: 8px 10px;
+  z-index: 5;
+}
+.gi-reference-visual .gi-label-usa {
+  left: 2%;
+  right: auto;
+  top: 24%;
+}
+.gi-reference-visual .gi-label-dubai {
+  right: 1%;
+  top: 43%;
+}
+.gi-reference-visual .gi-label-india {
+  right: 1%;
+  bottom: 19%;
+}
+@media (max-width: 760px) {
+  .gi-reference-visual .gi-three-globe { width: min(65vw, 300px); }
+  .gi-reference-visual .gi-map-label { transform: scale(.78); transform-origin: center; }
+}
