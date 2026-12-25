@@ -4327,11 +4327,14 @@ def business_finance_pages(cfg, posts):
                 latest.append(post)
         latest.sort(key=lambda p: p.get("published_at", ""), reverse=True)
         latest = latest[:6]
+        available_categories = category_groups(cfg, posts)
+        business_href = "category/business.html" if (lang, "business") in available_categories else "../en/category/business.html"
+        markets_href = "category/markets.html" if (lang, "markets") in available_categories else "../en/category/markets.html"
         topic_cards = (
             f'<article class="card"><h2>{esc(c["business"])}</h2><p>{esc(c["business_text"])}</p>'
-            f'<a class="more" href="category/business.html">{esc(c["business_link"])}</a></article>'
+            f'<a class="more" href="{business_href}">{esc(c["business_link"])}</a></article>'
             f'<article class="card"><h2>{esc(c["markets"])}</h2><p>{esc(c["markets_text"])}</p>'
-            f'<a class="more" href="category/markets.html">{esc(c["markets_link"])}</a></article>'
+            f'<a class="more" href="{markets_href}">{esc(c["markets_link"])}</a></article>'
             f'<article class="card"><h2>{esc(c["reference"])}</h2><p>{esc(c["reference_text"])}</p>'
             f'<a class="more" href="markets.html">{esc(c["reference_link"])}</a></article>'
         )
