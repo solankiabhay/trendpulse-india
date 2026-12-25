@@ -416,3 +416,15 @@
   .gi-report-section .gi-report-photo-triptych figure { min-height: 190px; height: 190px; }
   .gi-report-section .gi-report-photo-triptych figure figcaption { font-size: .58rem; }
 }
+
+
+/* Keep the USA market label compact on wide desktop layouts. */
+@media (min-width: 761px) {
+  .gi-reference-visual .gi-label-usa {
+    left: 1%;
+    right: auto;
+    width: max-content;
+    max-width: 155px;
+    grid-template-columns: 26px auto;
+  }
+}
