@@ -277,6 +277,39 @@ class MarketPages(unittest.TestCase):
         self.assertIn("en/markets.html", (ROOT / "index.html").read_text(encoding="utf-8"))
 
 
+
+class BusinessFinancePages(unittest.TestCase):
+    def test_bilingual_hubs_have_unique_metadata_and_topic_routes(self):
+        files = engine.render_site(tmp_root(), CFG, POSTS, write=False,
+                                   now=datetime(2026, 12, 25, tzinfo=timezone.utc))
+        for lang in ("en", "hi"):
+            path = f"{lang}/business-finance.html"
+            self.assertIn(path, files)
+            html_page = files[path]
+            self.assertIn("business-finance.html", html_page)
+            self.assertIn("category/business.html", html_page)
+            self.assertIn("category/markets.html", html_page)
+            self.assertIn("markets.html", html_page)
+            self.assertIn('rel="canonical"', html_page)
+            self.assertIn('hreflang="en"', html_page)
+            self.assertIn('hreflang="hi"', html_page)
+        self.assertIn("Business &amp; Finance Intelligence", files["en/business-finance.html"])
+        self.assertIn("बिज़नेस और वित्तीय इंटेलिजेंस", files["hi/business-finance.html"])
+
+    def test_homepages_link_to_the_new_hub(self):
+        files = engine.render_site(tmp_root(), CFG, POSTS, write=False,
+                                   now=datetime(2026, 12, 25, tzinfo=timezone.utc))
+        self.assertIn("business-finance.html", files["index.html"])
+        self.assertIn("business-finance.html", files["en/index.html"])
+        self.assertIn("business-finance.html", files["hi/index.html"])
+
+    def test_bilingual_hubs_are_in_the_sitemap(self):
+        files = engine.render_site(tmp_root(), CFG, POSTS, write=False,
+                                   now=datetime(2026, 12, 25, tzinfo=timezone.utc))
+        self.assertIn("/en/business-finance.html", files["sitemap.xml"])
+        self.assertIn("/hi/business-finance.html", files["sitemap.xml"])
+
+
 class SitemapHygiene(unittest.TestCase):
     def test_sitemap_has_no_noindex_pages(self):
         base = CFG["site_url"] + "/"
