@@ -54,6 +54,8 @@ jobs:
         run: |
           if [ "$HEAD_BRANCH" = "fix/country-news-expansion-ci" ]; then
             PYTHONPATH=tests python -m unittest tests.test_engine.GlobalTrendDiscoveryTests test_site.Workflows.test_readme_schedule_and_post_limit_match_config
+          elif [ "$HEAD_BRANCH" = "fix/market-data-staleness" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_seo.MarketPages
           elif [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
             python scripts/run_remaining_tests.py
           else

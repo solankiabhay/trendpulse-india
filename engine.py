@@ -2455,6 +2455,7 @@ def market_pages(cfg, market, posts, now=None) -> dict:
     """
     base, files = cfg["site_url"], {}
     has_data = any(market["series"].get(i) for i in MARKET_IDS)
+    today = (now or datetime.now(timezone.utc)).date()
     for lang in LANGS:
         L, M = T[lang], MARKET_TEXT[lang]
         li = 1 if lang == "hi" else 0
@@ -2469,6 +2470,15 @@ def market_pages(cfg, market, posts, now=None) -> dict:
             files[hub_path] = page(cfg, lang, hub_path, M["hub_title"], M["hub_lead"], body, alternates_hub, noindex=True, active="markets")
             continue
         newest = max(r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[-1:])
+        newest_day = datetime.strptime(newest, "%Y-%m-%d").date()
+        # Allow a week for weekends/holidays/provider delays; older observations must not look current.
+        market_stale = (today - newest_day) > timedelta(days=7)
+        stale_notice = (
+            "Market data is delayed. These are the last available reference values, not current rates."
+            if lang == "en" else
+            "बाज़ार डेटा अपडेट नहीं है। ये अंतिम उपलब्ध संदर्भ दरें हैं, वर्तमान दरें नहीं।"
+        )
+        freshness_label = ("STALE DATA · LAST AVAILABLE" if lang == "en" else "पुराना डेटा · अंतिम उपलब्ध")
         rows = ""
         for inst, (en_l, hi_l, _u, slug) in MARKET_IDS.items():
             last = _market_latest(market, inst)
@@ -2477,11 +2487,13 @@ def market_pages(cfg, market, posts, now=None) -> dict:
                          f'<td>{esc(_fmt_change(last))}</td><td><time datetime="{esc(last["date"])}">{esc(last["date"])}</time></td></tr>')
         market_kicker = "बाज़ार की नब्ज़ • भारत" if lang == "hi" else "INDIA MARKET INTELLIGENCE"
         market_updated = f'{esc(M["as_of"])} {esc(newest)}'
+        freshness_html = f'<p class="notice market-stale-notice" role="status">{esc(stale_notice)}</p>' if market_stale else ""
+        freshness_badge = freshness_label if market_stale else M["latest"]
         body = (f'<article class="post market-page market-hub">'
                 f'<header class="market-hub-hero"><p class="market-eyebrow">{esc(market_kicker)}</p>'
                 f'<h1>{esc(M["hub_h1"])}</h1><p>{esc(M["hub_lead"])}</p>'
-                f'<div class="market-hero-meta"><span>{esc(M["as_of"])} · {esc(newest)}</span><span class="market-data-badge">● {esc(M["latest"])}</span></div></header>'
-                f'<section class="market-data-section" aria-label="{esc(M["instrument"])}">'
+                f'<div class="market-hero-meta"><span>{esc(M["as_of"])} · {esc(newest)}</span><span class="market-data-badge">● {esc(freshness_badge)}</span></div></header>'
+                f'{freshness_html}<section class="market-data-section" aria-label="{esc(M["instrument"])}">'
                 f'<div class="market-section-heading"><div><p class="market-section-kicker">MARKET WATCH</p><h2>{esc(M["latest"])}</h2></div>'
                 f'<span class="market-section-count">{len(rows.split("<tr>")) - 1} {("assets" if lang == "en" else "एसेट")}</span></div>'
                 f'<div class="table-wrap market-data-table"><table><thead><tr><th scope="col">{esc(M["instrument"])}</th><th scope="col">{esc(M["latest"])}</th>'
@@ -2498,7 +2510,7 @@ def market_pages(cfg, market, posts, now=None) -> dict:
                  {"@type": "BreadcrumbList", "itemListElement": [crumbs_home, {"@type": "ListItem", "position": 2, "name": M["hub_h1"], "item": f"{base}/{canon_path(hub_path)}"}]}]
         desc = trim_text(f'{M["hub_lead"]} {M["desc_tail"]}', 158)
         files[hub_path] = page(cfg, lang, hub_path, M["hub_title"], desc, body, alternates_hub,
-                               jsonld={"@context": "https://schema.org", "@graph": graph}, active="markets")
+                               jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=market_stale, active="markets")
         for slug, spec in MARKET_PAGES.items():
             ids = [i for i in spec["ids"] if market["series"].get(i)]
             if not ids:
@@ -2524,9 +2536,9 @@ def market_pages(cfg, market, posts, now=None) -> dict:
             body = (f'<article class="post market-page market-detail"><header class="market-detail-hero">'
                     f'<nav aria-label="breadcrumb"><a href="markets.html">← {esc(M["all_markets"])}</a></nav>'
                     f'<p class="market-eyebrow">MARKET INTELLIGENCE</p><h1>{esc(h1)}</h1>'
-                    f'<p class="market-detail-updated">{esc(M["latest"])} · {esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time></p>'
+                    f'<p class="market-detail-updated">{esc(freshness_badge)} · {esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time></p>'
                     f'<ul class="market-latest-list">{latest_html}</ul></header>'
-                    f'<p class="notice market-disclosure">{esc(M["disclaimer"])}</p><section class="market-data-section"><h2>{esc(M["recent"])}</h2>'
+                    f'{freshness_html}<p class="notice market-disclosure">{esc(M["disclaimer"])}</p><section class="market-data-section"><h2>{esc(M["recent"])}</h2>'
                     f'<div class="table-wrap market-data-table"><table><thead><tr><th scope="col">{esc(M["date"])}</th>{head}</tr></thead><tbody>{trs}</tbody></table></div></section>'
                     f'<section class="market-related"><h2>{esc(M["related"])}</h2>{rel_html}</section>'
                     f'<section class="market-about"><h2>{esc(M["about"])}</h2><p class="market-source">{source_html}</p></section></article>')
@@ -2538,7 +2550,7 @@ def market_pages(cfg, market, posts, now=None) -> dict:
                          {"@type": "ListItem", "position": 2, "name": M["hub_h1"], "item": f"{base}/{canon_path(hub_path)}"},
                          {"@type": "ListItem", "position": 3, "name": h1, "item": f"{base}/{canon_path(path)}"}]}]
             files[path] = page(cfg, lang, path, title, desc, body, [("en", f"en/{slug}.html"), ("hi", f"hi/{slug}.html")],
-                               jsonld={"@context": "https://schema.org", "@graph": graph}, active="markets")
+                               jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=market_stale, active="markets")
     return files
 
 
