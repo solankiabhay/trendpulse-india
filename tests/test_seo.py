@@ -250,6 +250,7 @@ class MarketPages(unittest.TestCase):
             gold = files[f"{lang}/gold-price-today.html"]
             self.assertIn("noindex", hub.split("</head>")[0])
             self.assertIn("noindex", gold.split("</head>")[0])
+            self.assertIn("market-stale-notice", gold)
             if lang == "en":
                 self.assertIn("STALE DATA", hub)
                 self.assertIn("last available reference values", hub)
