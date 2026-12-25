@@ -1595,3 +1595,59 @@ article > nav[aria-label="breadcrumb"] { margin-bottom: .6rem; color: var(--mute
 }
 @media(max-width:420px) { .market-page .market-latest-list { grid-template-columns:1fr; } }
 @media(prefers-reduced-motion:reduce) { .market-page .market-data-table tbody tr { transition:none; } }
+
+
+/* Homepage Business & Finance feature */
+.business-finance-promo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid #b8c9e2;
+  border-left: 5px solid #d6a84b;
+  border-radius: 1.1rem;
+  background: linear-gradient(115deg, #0b1f3a 0%, #173b67 68%, #1d4ed8 140%);
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(11, 31, 58, .14);
+}
+.business-finance-promo-copy { max-width: 48rem; }
+.business-finance-promo-kicker {
+  margin: 0 0 .35rem;
+  color: #f4cf7a;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.business-finance-promo h2 {
+  margin: 0 0 .35rem;
+  color: #fff;
+  font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+  line-height: 1.2;
+}
+.business-finance-promo-copy > p:last-child {
+  margin: 0;
+  color: #e2eaf5;
+  max-width: 42rem;
+}
+.business-finance-promo-link {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: .55rem;
+  min-height: 2.9rem;
+  padding: .7rem 1.05rem;
+  border-radius: .7rem;
+  background: #f4cf7a;
+  color: #142b49;
+  font-weight: 800;
+  text-decoration: none;
+}
+.business-finance-promo-link:hover { background: #ffe3a0; }
+@media (max-width: 640px) {
+  .business-finance-promo { align-items: flex-start; flex-direction: column; }
+  .business-finance-promo-link { width: 100%; }
+}
