@@ -328,6 +328,27 @@ class BusinessFinancePages(unittest.TestCase):
         self.assertIn("/hi/business-finance.html", files["sitemap.xml"])
 
 
+class ExplainerDiscovery(unittest.TestCase):
+    def test_bilingual_about_pages_link_to_the_explainer(self):
+        files = engine.render_site(tmp_root(), CFG, POSTS, write=False,
+                                   now=datetime(2026, 12, 26, tzinfo=timezone.utc))
+        self.assertIn('href="explainers/uk-civil-service-pension-crisis.html"', files["en/about.html"])
+        self.assertIn('href="../en/explainers/uk-civil-service-pension-crisis.html"', files["hi/about.html"])
+
+    def test_explainer_is_in_the_generated_sitemap(self):
+        files = engine.render_site(tmp_root(), CFG, POSTS, write=False,
+                                   now=datetime(2026, 12, 26, tzinfo=timezone.utc))
+        self.assertIn("/en/explainers/uk-civil-service-pension-crisis.html", files["sitemap.xml"])
+
+    def test_explainer_has_valid_language_and_matching_social_metadata(self):
+        html = (ROOT / "en/explainers/uk-civil-service-pension-crisis.html").read_text(encoding="utf-8")
+        self.assertIn('<html lang="en">', html)
+        description = re.search(r'<meta name="description" content="([^"]+)"', html).group(1)
+        self.assertIn(f'<meta property="og:description" content="{description}">', html)
+        self.assertIn(f'<meta name="twitter:description" content="{description}">', html)
+        self.assertIn('<meta name="twitter:image" content="https://trendpulseindia.com/assets/og-default.png">', html)
+
+
 class SitemapHygiene(unittest.TestCase):
     def test_sitemap_has_no_noindex_pages(self):
         base = CFG["site_url"] + "/"
