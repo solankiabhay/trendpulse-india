@@ -1720,6 +1720,8 @@ INFO = {
             "<h2>News and intelligence</h2>",
             "<p>Explore trending news and developments across India, business, stock markets, the economy, technology and artificial intelligence in English and Hindi. Our source-linked digests help readers discover topics, compare publisher coverage and continue to original reports. Financial and technology coverage is designed to make important developments easier to follow.</p>",
             "<p>Our news digests are a discovery and aggregation service, not original journalism. We summarise publicly available publisher feeds and link readers to original publisher reports. Please consult the linked source for the full report and any updates.</p>",
+            "<h2>Original explainers</h2>",
+            "<p>Read our evidence-led explainers for deeper context beyond daily headlines, including the <a href=\"explainers/uk-civil-service-pension-crisis.html\">UK Civil Service Pension Crisis: What Happened?</a>.</p>",
             "<h2>Technology and business solutions</h2>",
             "<p>Alongside our news and intelligence platform, we provide practical software development and technology services for individuals, retailers, traders, startups and businesses.</p>",
             "<h3>Custom web application development</h3>",
@@ -1761,6 +1763,8 @@ INFO = {
             "<h2>समाचार और इंटेलिजेंस</h2>",
             "<p>भारत, कारोबार, शेयर बाज़ार, अर्थव्यवस्था, तकनीक और आर्टिफ़िशियल इंटेलिजेंस से जुड़ी ट्रेंडिंग खबरें अंग्रेज़ी और हिंदी में पढ़ें। स्रोतों से जुड़े हमारे डाइजेस्ट पाठकों को विषय खोजने, अलग-अलग प्रकाशकों की कवरेज देखने और मूल रिपोर्ट तक पहुँचने में मदद करते हैं। हमारा वित्तीय और तकनीकी कवरेज महत्वपूर्ण घटनाक्रम को आसानी से समझने में मदद करने के लिए है।</p>",
             "<p>यहाँ प्रस्तुत न्यूज़ डाइजेस्ट खोज और संकलन की सुविधा है, मूल पत्रकारिता नहीं। हम प्रकाशकों की सार्वजनिक फ़ीड का सार प्रस्तुत करते हैं और पाठकों को मूल प्रकाशक की रिपोर्ट तक पहुँचने का लिंक देते हैं। पूरी जानकारी और नए अपडेट के लिए संबंधित मूल स्रोत पढ़ें।</p>",
+            "<h2>विशेष व्याख्यात्मक लेख</h2>",
+            "<p>दैनिक सुर्खियों से आगे विषय को समझने के लिए हमारे स्रोत-आधारित लेख पढ़ें, जैसे <a href=\"../en/explainers/uk-civil-service-pension-crisis.html\">यूके सिविल सर्विस पेंशन संकट: क्या हुआ?</a>।</p>",
             "<h2>टेक्नोलॉजी और बिज़नेस समाधान</h2>",
             "<p>न्यूज़ और इंटेलिजेंस प्लेटफ़ॉर्म के साथ, हम व्यक्तियों, रिटेलर्स, ट्रेडर्स, स्टार्टअप्स और व्यवसायों के लिए व्यावहारिक सॉफ़्टवेयर डेवलपमेंट और टेक्नोलॉजी सेवाएँ भी प्रदान करते हैं।</p>",
             "<h3>कस्टम वेब एप्लिकेशन डेवलपमेंट</h3>",
@@ -4439,7 +4443,7 @@ def render_site(root, cfg, posts, write=True, now=None) -> dict:
     country_urls.extend((f"{lang}/business-finance.html", finance_lastmod) for lang in LANGS)
     country_urls.append(("intelligence/", now.date().isoformat()))
     market_urls = [(path, market_day) for path, html in sorted(market_files.items()) if "noindex" not in html.split("</head>")[0]]
-    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls + [(('intelligence/reports/' + slug + '.html'), now.date().isoformat()) for slug in ('dubai-usa-india', 'pune-business-opportunity', 'global-market-outlook')])
+    files["sitemap.xml"] = sitemap_xml(cfg, posts, market_urls, market_day, country_urls + category_urls + [(('intelligence/reports/' + slug + '.html'), now.date().isoformat()) for slug in ('dubai-usa-india', 'pune-business-opportunity', 'global-market-outlook')] + [('en/explainers/uk-civil-service-pension-crisis.html', '2026-12-26')])
     files["news-sitemap.xml"] = news_sitemap_xml(cfg, posts, now=now)
     files["robots.txt"] = f"User-agent: *\nAllow: /\n\nSitemap: {cfg['site_url']}/sitemap.xml\nSitemap: {cfg['site_url']}/news-sitemap.xml\n"
     files[BUILD_INFO] = _build_info(now)
