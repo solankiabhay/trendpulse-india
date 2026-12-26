@@ -16,7 +16,18 @@ on:
         default: ""
   push:
     branches: [main]
-    paths-ignore: ["posts.json", "published.json", "review.json", "README.md"]
+    paths-ignore:
+      - "posts.json"
+      - "published.json"
+      - "review.json"
+      - "README.md"
+      - "sitemap.xml"
+      - "news-sitemap.xml"
+      - "*.html"
+      - "**/*.html"
+      - ".github/workflows/auto-blog.yml"
+      - ".github/workflows/ci.yml"
+      - ".github/workflows/publish-intelligence-pages.yml"
 concurrency:
   group: trendpulse-pipeline
   cancel-in-progress: false
