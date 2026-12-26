@@ -15,6 +15,7 @@ on:
       - '**/*.woff2'
       - '.github/workflows/ci.yml'
       - '.github/workflows/auto-blog.yml'
+      - '.github/workflows/deploy-pages.yml'
       - 'sitemap.xml'
       - 'news-sitemap.xml'
   pull_request:
