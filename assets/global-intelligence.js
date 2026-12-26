@@ -78,6 +78,15 @@
       submitting = false;
       setBusy(false);
       if (ok) {
+        // Emit a conversion only after the delivery endpoint confirms success.
+        // Never pass names, email addresses, company names or free-text briefs to analytics.
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: "research_enquiry_submit",
+          research_type: payload.service,
+          target_market: payload.region,
+          language: payload.language
+        });
         form.reset();
         setStatus("Thank you. Your enquiry has been emailed to our research team. We will review it and follow up.", "success");
       } else {
