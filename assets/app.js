@@ -13,6 +13,27 @@
   if (typeof document === 'undefined') { return; }
 
   document.addEventListener('DOMContentLoaded', function () {
+    // Track only external links in an article's source list; do not track internal navigation.
+    document.addEventListener('click', function (event) {
+      var sourceLink = event.target && event.target.closest
+        ? event.target.closest('main article.post > ul a[href]')
+        : null;
+      if (!sourceLink) { return; }
+      var destination;
+      try { destination = new URL(sourceLink.href, window.location.href); }
+      catch (error) { return; }
+      if ((destination.protocol !== 'http:' && destination.protocol !== 'https:') ||
+          destination.origin === window.location.origin) { return; }
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'outbound_source_click',
+        source_url: destination.href,
+        source_domain: destination.hostname,
+        link_text: (sourceLink.textContent || '').trim().slice(0, 160),
+        page_path: window.location.pathname
+      });
+    });
+
     var menu = document.getElementById('primary-navigation');
     var menuToggle = document.querySelector('.menu-toggle');
     var menuClose = document.querySelector('.menu-close');

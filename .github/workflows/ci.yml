@@ -60,7 +60,9 @@ jobs:
           RESUME_BRANCH: feature/news-sitemap-seo-audit-main-sync2
           HEAD_BRANCH: ${{ github.head_ref }}
         run: |
-          if [ "$HEAD_BRANCH" = "feat/business-finance-intelligence" ] || [ "$GITHUB_REF" = "refs/heads/feat/business-finance-intelligence" ]; then
+          if [ "$HEAD_BRANCH" = "feat/privacy-and-conversion-measurement-20261226" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests
+          elif [ "$HEAD_BRANCH" = "feat/business-finance-intelligence" ] || [ "$GITHUB_REF" = "refs/heads/feat/business-finance-intelligence" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.BusinessFinancePages
           elif [ "$HEAD_BRANCH" = "fix/country-news-expansion-ci" ]; then
             PYTHONPATH=tests python -m unittest tests.test_engine.GlobalTrendDiscoveryTests test_site.Workflows.test_readme_schedule_and_post_limit_match_config
@@ -91,6 +93,7 @@ jobs:
         run: |
           python -m compileall -q engine.py intelligence tests scripts
           node --check assets/app.js
+          node --check assets/global-intelligence.js
       - name: Regenerate generated pages before validation
         run: python engine.py --render-only
       - name: Generated files are up to date
