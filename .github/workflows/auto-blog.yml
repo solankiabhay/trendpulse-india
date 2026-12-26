@@ -28,6 +28,7 @@ on:
       - ".github/workflows/auto-blog.yml"
       - ".github/workflows/ci.yml"
       - ".github/workflows/publish-intelligence-pages.yml"
+      - ".github/workflows/deploy-pages.yml"
 concurrency:
   group: trendpulse-pipeline
   cancel-in-progress: false
