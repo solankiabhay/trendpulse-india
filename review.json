@@ -3542,169 +3542,45 @@
       ]
     },
     {
-      "id": "hi-e82e0b3602",
+      "id": "hi-eea5c973b9",
       "lang": "hi",
-      "title": "चीन को अमेरिकी एआई चिप्स की बिक्री पर और सख्ती करेंगे ट्रंप",
-      "category": "world",
-      "published_at": "2026-12-25T06:36:44+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "चीन को अमेरिकी एआई चिप्स की बिक्री पर और सख्ती करेंगे ट्रंप",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZDVSZGNJb3puUmxmejQxVlE3enQzUXVCSml2ZFY4MkEyM19aaUxwa0NVWDFtWWtXNkdOTmZKMWtoU1ZuWEVWTWFLNG41R0YwNHkzR0I0VmY1eGZHUWd1SVBSYmg0R2lLNlowNFI0d1ZCQUlFeFBLZDl3dDkwRjVFTTlNSQ?oc=5",
-          "publisher": "DW.com",
-          "feed_timestamp": "2026-12-25T06:36:44+00:00"
-        }
-      ],
-      "market": "US",
-      "keyword": null,
-      "feed": "Google News Hindi United States coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-25T09:11:59.472340+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-158e63e4c9",
-      "lang": "en",
-      "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
-      "category": "world",
-      "published_at": "2026-12-25T08:00:00+00:00",
-      "summary": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to \"large-scale and structural\" privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal.",
-      "sources": [
-        {
-          "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
-          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-          "publisher": "PBS"
-        },
-        {
-          "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
-          "url": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl",
-          "publisher": "CNN"
-        },
-        {
-          "title": "Meta to Appeal Dutch Ban on Smartglasses Sale",
-          "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95",
-          "publisher": "WSJ"
-        },
-        {
-          "title": "Dutch court bans sale of Meta glasses in the Netherlands over privacy concerns",
-          "url": "https://www.cbc.ca/news/business/dutch-court-bans-meta-glasses-9.7474401?cmp=rss",
-          "publisher": "CBC News",
-          "feed_timestamp": "2026-12-24T18:47:39+00:00",
-          "rss_excerpt": "A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to \"large-scale and structural\" privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal."
-        },
-        {
-          "title": "Dutch court bans sale of Meta glasses in the Netherlands over privacy concerns",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IaGdJSnhweUdQLXRQV0I1UHh4YXdDZjN1aFlNMXhHb3VUb1RWdk9hUjBsaGJETVZ0UmMyYWg4VFJURzd0TTJBTUVnbnR3TWNtbFUyS1pyQmlfaExHQTFEbDhUanhSSGhyOEtpYTBVanpDWWpyUW1YWklHeXQ?oc=5",
-          "publisher": "CBC",
-          "feed_timestamp": "2026-12-25T04:20:15+00:00"
-        },
-        {
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5",
-          "publisher": "BBC"
-        },
-        {
-          "title": "Factbox-Smart glasses face growing global privacy pushback",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY2Y4RFNLU1p1ODJFNlJuaXEyeFVtaDRiaWlLWFVDdHc4NkdkTTI0dVhHNDJuUnlOMzZIWXQ3cVJ2eUYxUUNKUlJxYkpCU1FDTi0xLVA5Z1hrOEkxWTN5RXZ2QlBxckZyOXBUcWo0bnpVNkxjNFBOZXRSUVNfamxsSkd2MDNYODI2ck1v?oc=5",
-          "publisher": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02amlUTnM4U0JNR09reU5iTDZWRHY1VGVwalBUbmh3OExZeVJ5T3pOSmVWejY4NDFmUkVGeXRLS2p6eDU0TzcyWWY0NmJuaG9IbzBuZ1RXYmRGLTY1UXFNbnZ4M2d6LXh1TUhVd1JqbkNZQzd2eG93V3lsNFYxUQ?oc=5",
-          "publisher": "CNN"
-        }
-      ],
-      "market": "US",
-      "keyword": "meta glasses",
-      "feed": "Google Trends United States",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-25T09:11:59.472340+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-73553fd868",
-      "lang": "hi",
-      "title": "एनगिडी इंग्लैंड के खिलाफ बाकी टेस्ट सीरीज से बाहर हुए: वायरल इंफेक्शन के बाद मैच फिट नहीं; साउथ अफ्रीका 0-1...",
-      "category": "world",
-      "published_at": "2026-12-25T08:03:45+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "एनगिडी इंग्लैंड के खिलाफ बाकी टेस्ट सीरीज से बाहर हुए: वायरल इंफेक्शन के बाद मैच फिट नहीं; साउथ अफ्रीका 0-1...",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkpreHd0XzhlU0dFSUY1N1FWWXFkQml1NTdMdFNPRGpra1pEYkduaFNsVzJGdzdTRE1qandhajNHYVVsd1ZRcnE4WTNsVXItNGRRV3hVWFlSUDNNLVp6TzdBTlBtM2J2bjhLa09QeGVRZEh5bDUwb0dDdGJBb2pRVDBsUDRQeERBLU1ldHZqVG9rTEttSThpTFJJQVN5WHNOYWNuWl9WUFNuTWdYQzl4ZFh2MDFXQnNLR0o0aGxB0gHDAUFVX3lxTE9XTmRyNXpoY1RQa1YwWlhUd2xDSXF0Z19fSndBWl9wNXNDcnpLZF9HRHNzSzRNM2s5Ykpxb3NYS2llc1hFSWNQQnZRWjZvclFpSWVSTEhCSW9fUUplRFVycGxfeVNmdzh5QndQdWczLWlhVkU0SGJqY3hBUkpsNnF5LWxwaEQwOGZQc2pRQW44RF9pZTM1MmRZRzdocGR5M29fX3gzbV9zTVM4SXZLVnZha3FjQWxHbHRUMDhXZHhnVHExRQ?oc=5",
-          "publisher": "Dainik Bhaskar",
-          "feed_timestamp": "2026-12-25T08:03:45+00:00"
-        }
-      ],
-      "market": "GB",
-      "keyword": null,
-      "feed": "Google News Hindi United Kingdom coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-25T09:11:59.472340+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-02f2590277",
-      "lang": "hi",
-      "title": "रक्षा क्षेत्र में ऐतिहासिक कदम: 15,000 करोड़ के AMCA प्रोजेक्ट पर मुहर, भारत फोर्ज समूह बनाएगा स्टील्थ फाइटर",
+      "title": "नीट पीजी-2026 की करीब 20 हजार सीटें खाली: अब परीक्षा में बैठे सभी स्टूडेंट्स को काउंसलिंग में बुलाने की हो ...",
       "category": "india",
-      "published_at": "2026-12-25T20:37:30+00:00",
-      "summary": "भारत के रक्षा क्षेत्र में एक ऐतिहासिक बदलाव देखने को मिला है। देश के महत्वाकांक्षी 15,000 करोड़ रुपये के पांचवीं पीढ़ी के स्टील्थ फाइटर एयरक्राफ्ट प्रोग्राम (एएमसीए) के निर्माण के लिए भारत फोर्ज लिमिटेड के नेतृत्व वाले कंसोर्टियम को सबसे कम बोली लगाने वाले (एल1...",
+      "published_at": "2026-12-26T04:22:23+00:00",
+      "summary": "देशभर के सरकारी व निजी मेडिकल कॉलेजों में नीट पीजी-2026 की करीब 20 हजार सीटें खाली पड़ी हैं। काउंसलिंग के दो राउंड पूरे हो चुके हैं। 12 हजार सीटें ऑल इंडिया कोटे की, जबकि 8 हजार स्टेट कोटे की हैं। सरकार के लिए चिंता की बड़ी वजह ये भी है कि एनेस्थीसिया, जनरल सर्जरी, मेडिसिन, गाइनोकोलॉजी और पीडियाट्रिक जैसे हाई-डिमांड वाले विषयों की सीटें भी खाली हैं। अब परीक्षा में बैठे सभी छात्रों को काउंसलिंग में बुलाने की तैयारी है। नेशनल मेडिकल कमीशन (एनएमसी) ने स्वास्थ्य मंत्रालय को प्रस्ताव भेजा है, जिस पर जल्द फैसला संभव है। ऐसा हुआ तो पेपर में बैठे हर छात्र को दाखिले के लिए काउंसलिंग में जाने का मौका मिल सकता है। कमेटी ने फैसले तक तीसरे राउंड की काउंसलिंग होल्ड की स्वास्थ्य मंत्रालय से मिली जानकारी के अनुसार, मेडिकल काउंसलिंग कमेटी ने फैसले तक तीसरे राउंड की काउंसलिंग होल्ड कर दी है। एक्सपर्ट्स के अनुसार, जिस तरह से मेडिकल पीजी की सीटें बढ़ाई जा रही हैं, वह क्वालिटी मेडिकल एजुकेशन के लिहाज से ठीक नहीं। इंफ्रास्ट्रक्चर की कमी है। ऐसे सीटें बढ़ती रहीं तो बीडीएस जैसी स्थिति हो सकती है। एक अधिकारी के अनुसार, मेडिकल कॉलेज की कमियां दूर करने के लिए एनएमसी समय-समय पर नोटिस भेजता है और कार्रवाई भी करता है। 1 से 3 साल का सर्विस बॉन्ड, उल्लंघन पर सख्त जुर्माना अधिकांश राज्यों के सरकारी मेडिकल कॉलेज पीजी छात्रों से 1 से 3 वर्ष का सर्विस बॉन्ड भरवाते हैं। इसके तहत उन्हें ग्रामीण इलाकों के प्राथमिक स्वास्थ्य केंद्रों में सेवा देनी होती है, जहां उनकी विशेषज्ञता का उपयोग नहीं हो पाता। बॉन्ड तोड़ने पर भारी जुर्माने का प्रावधान होता है। उत्तराखंड में तो इसके लिए 2 करोड़ रुपए का जुर्माना है।",
       "sources": [
         {
-          "title": "रक्षा क्षेत्र में ऐतिहासिक कदम: 15,000 करोड़ के AMCA प्रोजेक्ट पर मुहर, भारत फोर्ज समूह बनाएगा स्टील्थ फाइटर",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkI5ckRuOWhJQ3lBei1yTzBQZXNJLUJsQ3EwSE81RXJISkhNak9KOElYbXRCaktDZDJvZWctanBvWmJtWlNqTnR0QThLYnFhS0ZjZENsaURBNVhlbjVBZ25Ta0NIRVlEdklhZERVQ3YyZi1vTDAtdXp2dUIxQnBFTUs4WmVvQnhFbG5wZDd4eERNTkdBOV8yTkhYR0JiUUNydTBiWGlpS2FoX1FJ?oc=5",
-          "publisher": "Jagran",
-          "feed_timestamp": "2026-12-25T18:26:00+00:00"
+          "title": "नीट पीजी-2026 की करीब 20 हजार सीटें खाली: अब परीक्षा में बैठे सभी स्टूडेंट्स को काउंसलिंग में बुलाने की हो ...",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaGtaa2NPWFJhMl9kNnVFNEhmWWRWWW5hemFaSkVUUmtLNFEwNHgwMVlGSW1HVmE0VkdvQlBtV3lLNWd5NmI5b1AtNkZvNFRLWFl4ZjBRZVNzcmVIWXFGeVlWd2FFaC0tb3pMQnpjVUlkc3FkVW95WGFjcFRJaEhjSy1iLWg1Y2c4NURsbGo0LUEwcEkxOVlWRDU0b1haWHRuaU1ZU2RITHJVWjZQVldJMlZB0gG3AUFVX3lxTE9Zb1k5RzBxaG5DV2lFeXhWZW9oemlTcS1sUTJhLUplWVV6azZjZEh6UDFqdE1OU0tlZDRvQ0R4VF95VjZZaWh6NjFyaWF5Y2hCNWZwUGRMVy1LUkVkTjU4bWI0N2ZBcEZXb2FaWUVBUnR3QjRFUGJxUVU4SEVMTGxlWnJsQ2xCODFvRTVGTF9ELUFmTU4xeDRJdTZfbkNSRUtGeGFVdzhKOW5JNUFuV2lsa2dteGZvUQ?oc=5",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-26T04:22:23+00:00"
         },
         {
-          "title": "AMCA Bharat Forge: भारत के स्वदेशी स्टेल्थ फाइटर AMCA को मिली नई रफ्तार, भारत फोर्ज की अगुवाई वाला समूह बनाएगा 5 प्रोटोटाइप",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZDZLV2JaYzk4eC1fSGVKbzRkNGVtaW4tZmZWTHEtdzJwOTJsQWNuU1VaSXIxZ2tfTTdYSmdHLVJaZ3VaQW5MMWpPSHk4aXJLd3Q5dGpsRGxwUnMybEpOMncxaGVtTEZFdWJVaHI4LWFGMUQzT2ptUHR2Vm9uVEh3S0taSEg5ay1tS1BZa3pqd1JnUW1WWk0yNXltWDNscnY5Qm81ZUhNQ2pINjhvem96QVlVeGdITmlzVTVkdEVocnJkb0pwcElzWTBwQ3MzMHhvLUFYV0NOWHJYUdIB3wFBVV95cUxOZGZBNUNobEU0aEZOOGUwZ2JmVjdfTmlFZ0p4Z2d3b1hKaGUzUFYwVk1FbWw3QTFqaWFUYnJhalFSTDM4cHRJdExtYVNtTE9QWFpBYjdaeWtxbEdKeW91MExkODZmc3Q1VUd2NTU0c0ZuWkJCejU3LU9WdUkwbHNUYUJkZ2FVNDh5dnZTd3l3a2dqV2VPNmdnZjlydThfOVRQV0J2TlFQNzJ0VjllVHZtNTkxbEJXVElpRGdta3ZJWXA1cjRhNW95S3BQdXlNREY3OWtiWHZ4Y0FFUHl1Ni1n?oc=5",
-          "publisher": "AajTak"
+          "title": "NEET PG काउंसलिंग पर कांग्रेस का हमला, डॉ. राकेश गुप्ता बोले- विद्यार्थियों के भविष्य से खिलवाड़ कर रही सरकार",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFhPRVgzMlFHQ3liTTR0ZzJROEkxOW5oM2dPOVFOMWFoYm9FWmJmYW5PUFRJLUtYb2RnMWEwUEdBT2lzRXlEd0FDcFdUNUxDS3gyU0hlZFVLZzFRVXJIUXhoV0tPVDJUUS1SYllmZk1FXzYzWGthbDltalNPdzYyTkhIM2d3ZWJDNVJ2Y2Y2MmI4Z9IBnwFBVV95cUxNSjVuVTM1TUdlbVhoUFo5eHFTTExwZVpJVFltU3lPN1JQc2lOV0s5bjdTZ2l5VkVhRGNrSXBWbXhzZTFzUnRPMzVzVEktY1ViVmFXM1ZtVzRUQVhXZ0J1cXdCQkM4b040UkoxODhVZ1U3eFNBaTBaMFJQUWllMWVWcFpjbEF1VVdKN0ZudG1UN19wR05tbHVFanR5RmQ0MVE?oc=5",
+          "publisher": "Navbharat Live"
         },
         {
-          "title": "AMCA बनाने की जिम्मेदारी भारत फोर्ज के नेतृत्व वाले समूह को, मार्च अंत तक मिल सकता है खरीद ऑर्डर",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNUlnSFBtcl9nQTVZLU50UERaWnZJM2RvLVc2UkdWX2Q0M3ozU0VKbHl2ZVNHRV9MQVVqclRTSVFFYWc2Q2UxcHRaTmhBR25fSUxjUnIzQ3NUNzJ3OEV3bDhIUEtEUDJTVFhXSDJ4bVkzNm5GZ3RXQlJPVVFKS0Z4bXkyOGlSRWk2djdCVTJMVndNMUJLdWo1dWFXYVVxWXFENWp1NklVUkp1b1dNQmNOVEVaWTFQRzVMX1V1TXkwcXlfNXhzZm1IdExIWdIB0AFBVV95cUxNdUdVQXdDdVFNZ0VZZHdINmZCSDV2cERJcl82WnZvQkh6aHFkWnFjaEhvMGE0dEF5cVh0eFdaQlVKNlplQmZFcDF5WGM3bUJwUW9Jc0FmVjdxM0JJdlJsQVI5Nk91S0lJdWlxZ2Z2ejlWTC1aX1F2THR3X3JDNl83V1JvbzdsYjV5SWY0NnQ2MXh3VFZna205RHJMNWdtTUFZNnFzNnliclEzUnNSX0piV2xQQS1LY3Vzel80LXRTOVBpaU1lcGo0eVBaZHp3eUlU?oc=5",
+          "title": "NEET PG में जीरो नंबर लाने पर भी मिलेगा एडमिशन? 20 हजार खाली सीटों के बाद परसेंटाइल घटाने की तैयारी",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT2pWRmtSVkdXZFJyTlJfSmhPSE8xMVRZZVl3NThsZ1F3Mm9TRWVGdWt4Rm5JSEVxQ3RPaFhqaUxNanJwZEcwYWJZWjJHTTd2VXZ0bHpLQnpFVlJHejg1SmZsbHA5X2x3VXFyUGFnV0Z3V055NTBqa0xPbXpTczdRQXVIQmlGZVRtZjlCVTZES2hwcjhHM3hNTS1EWmdPODVjbjlva21rTEUtbUFlblhrVzJJZVNoVW9lUmpRdTducC04dVk?oc=5",
+          "publisher": "NDTV India"
+        },
+        {
+          "title": "सरकार 20 हजार सीटें खाली रहने के कारण नीट-पीजी पात्रता ‘पर्सेंटाइल’ को कम करने पर विचार कर रही",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMFM1VWVZVEdjREhVNzJRaXNrQXJ3MHFJOHBZWUJfOEZzX1NhbHNTVlp0dm5qUDJCS3BZaWtjUlJ1Q29INERySmxKWWo2eFZEMGNfYktnWmk2d19wbF9SWmt3akdLT2NrSVpvRVNFYmlFTjc5MjB0Z3UyOTl3akpQdzhaNFcyU3RrcDRIMUcwOFdEUkNfcndiTkxhbHF0RDNFUzhLNU92MWhOTWZaVE41SklMc2VvNjc3RHpfTUlvbE1XcTFyd2dpTHUwNjdSQkI4aEpvNTZXY9IB3AFBVV95cUxQRDRrT0lkZlFFTXlGb25QOW81TUM4TDFDcnI5UUUzOE53ekxvXy1sbGFLaG1sWXBJU1ZtUVNfTkloQS1wZl9uMlNiX2NKVU9sakc0SFdXT2lKZy1keFNrYUgzWmFXT0FjamVoa0U3N3poTWg1MWIzZGt1NVFJY0l5eWhnbW5faGdObUZQMkg0V213SlVkcWczNjNBMzVaRy04OEZZV09tZFduU1ZOVWRaSDVoR1NqQW9YSDBseUpORVRBWllJME8xc01LUEx4YU9LS1FRamx6SGpCRDRM?oc=5",
           "publisher": "ThePrint Hindi"
         },
         {
-          "title": "एएमसीए प्रोजेक्ट: कौन बना रहा पांचवीं पीढ़ी का स्वदेशी लड़ाकू विमान? भारत फोर्ज के गठबंधन को मिली जिम्मेदारी",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ2VoNUVKX3Y4MnJVMFNtdTMxWTFSbjV5cVRpLXRfeHdqNmkxdU5qQTZxRDd2aU9lR0c4LVlMOFJTUGY0TkZySjEzSDhLV1BRcVVTTFI2S3VNR2FNSVhkZnZXVndlaFN0c19zS2pBRER4WVNzRVYwXzI2S2hjQVRwUTl2VmgwRlpDZ3lEb0lIUGhGS0FDcEVOanpLQTBZZjZVWS1sdTlEcTFNU1ZOREttTjdyV2hrTjNwS3VCTS02NlVOSjJpeFY4QWd6UU9NTzZRZnp1S1BVc1FPTGZ6TUx4ZUZEX3B4dlXSAewBQVVfeXFMT0VqQ0FQZ3ltZVBqdHVFN0RpdW1OUFhaMTg1OE1neVVVOTZYZE5odDY2eTNtR0d0SjZCdTNlOWxqWDlsZ0N0N2dCZU5xWHFBZnVWeGZnS2p4ci11VUZYMDhiMEE3UVdNWFhGbGRvWHVfSnVkQms0cjQzSUc5d0pkRGVEdy1XZTd0MXRKeEhVbHRSX01TQ29UdkVmeE1yd1FUblhzVzBRODlLT1FCeG1KaktMeVQwMHkzOHVGUFVsR3FfR3dFSHRQNzJXZDJFZ0Jpc3JBblNHdVVGZUFOOUFCRDlRekhndXVSSEM4SDY?oc=5",
-          "publisher": "Amar Ujala"
+          "title": "NEET PG: मेडिकल कॉलेजों में 20 हजार पीजी सीटें खाली; माइनस अंकों पर भी मिलेगा एमडी-एमएस में दाखिला",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUh0VHI4bVdLV1RVMlhVR2Jmd0VvM2paLUJNcTFseWtvYlNJTWNTX3cwWmZWb2JvVzJNcHk4MHk1SU9hT1pCYnFZdkJkOURaRGQ1YmJoeFFmc09fb001UVR5eno4cFZJdDFRXzV6a0o3TDczMFVNRDc3WlhYOGd0TmVNRVdYTkJFRTZPVHpyQkpjSU1Nd1BSOFY5V3RlWE1yR29kcXN1c2JSQU9GUEdlbk9xTTZNdjNwQmJ3Ym1rbmkwekRnWm11RE5VWnc4MFRZMXlpUg?oc=5",
+          "publisher": "Nai Dunia"
         },
         {
-          "title": "भारत बनाएगा 5वीं पीढ़ी का फाइटर जेट, बाजार में लिस्ट 3 कंपनियों को जिम्मेदारी, Business Hindi News - हिन्दुस्तान",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRGNDdUZhbElZX044UWc0WmVpLURmYVdaa0lmVFVocEU2YlNhVEJEQzVObDRMU2hqUmJqcnM3LTRQemVVMS1fSDdjTDVkM3VyMEd6RHpEc1BRN2VFNTJkdFZzazJyYjN3aW9VSjhjWF9zWjRicHAzNlduS3diWHJkMmJyS3l4SERNU241dHpHeGdfWVRzc1daOUpJd2Z2cndKelczUzBfTEU3eHBtbGcwcmJjNVA1aThtN2FWQ29vamc4RnRTc0ZjUllCWHJaekoxNUUzQWo0dEhqMzhpU2FVaVZvejRzMUwxalpzWVFB?oc=5",
-          "publisher": "Hindustan"
-        },
-        {
-          "title": "रक्षा क्षेत्र में ऐतिहासिक कदम: 15,000 करोड़ के AMCA प्रोजेक्ट पर मुहर, भारत फोर्ज समूह बनाएगा स्टील्थ फाइटर",
-          "url": "https://www.jagran.com/news/national-bharat-forge-led-consortium-wins-15000-crore-amca-project-40481332.html",
-          "publisher": "Dainik Jagran",
-          "feed_timestamp": "2026-12-25T20:37:30+00:00",
-          "rss_excerpt": "भारत के रक्षा क्षेत्र में एक ऐतिहासिक बदलाव देखने को मिला है। देश के महत्वाकांक्षी 15,000 करोड़ रुपये के पांचवीं पीढ़ी के स्टील्थ फाइटर एयरक्राफ्ट प्रोग्राम (एएमसीए) के निर्माण के लिए भारत फोर्ज लिमिटेड के नेतृत्व वाले कंसोर्टियम को सबसे कम बोली लगाने वाले (एल1 बिडर) के रूप में चुना गया है।"
+          "title": "नीट पीजी-2026 की करीब 20 हजार सीटें खाली:अब परीक्षा में बैठे सभी स्टूडेंट्स को काउंसलिंग में बुलाने की हो रही तैयारी",
+          "url": "https://www.bhaskar.com/g/national/news/neet-pg-counseling-vacant-seats-update-medical-admissions-140090498.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-24T21:48:28+00:00",
+          "rss_excerpt": "देशभर के सरकारी व निजी मेडिकल कॉलेजों में नीट पीजी-2026 की करीब 20 हजार सीटें खाली पड़ी हैं। काउंसलिंग के दो राउंड पूरे हो चुके हैं। 12 हजार सीटें ऑल इंडिया कोटे की, जबकि 8 हजार स्टेट कोटे की हैं। सरकार के लिए चिंता की बड़ी वजह ये भी है कि एनेस्थीसिया, जनरल सर्जरी, मेडिसिन, गाइनोकोलॉजी और पीडियाट्रिक जैसे हाई-डिमांड वाले विषयों की सीटें भी खाली हैं। अब परीक्षा में बैठे सभी छात्रों को काउंसलिंग में बुलाने की तैयारी है। नेशनल मेडिकल कमीशन (एनएमसी) ने स्वास्थ्य मंत्रालय को प्रस्ताव भेजा है, जिस पर जल्द फैसला संभव है। ऐसा हुआ तो पेपर में बैठे हर छात्र को दाखिले के लिए काउंसलिंग में जाने का मौका मिल सकता है। कमेटी ने फैसले तक तीसरे राउंड की काउंसलिंग होल्ड की स्वास्थ्य मंत्रालय से मिली जानकारी के अनुसार, मेडिकल काउंसलिंग कमेटी ने फैसले तक तीसरे राउंड की काउंसलिंग होल्ड कर दी है। एक्सपर्ट्स के अनुसार, जिस तरह से मेडिकल पीजी की सीटें बढ़ाई जा रही हैं, वह क्वालिटी मेडिकल एजुकेशन के लिहाज से ठीक नहीं। इंफ्रास्ट्रक्चर की कमी है। ऐसे सीटें बढ़ती रहीं तो बीडीएस जैसी स्थिति हो सकती है। एक अधिकारी के अनुसार, मेडिकल कॉलेज की कमियां दूर करने के लिए एनएमसी समय-समय पर नोटिस भेजता है और कार्रवाई भी करता है। 1 से 3 साल का सर्विस बॉन्ड, उल्लंघन पर सख्त जुर्माना अधिकांश राज्यों के सरकारी मेडिकल कॉलेज पी"
         }
       ],
       "market": "IN",
@@ -3715,77 +3591,80 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
+      "reasons": [
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-fdd6cb820d",
+      "lang": "en",
+      "title": "Finland Says Object Shot Down By Fighter Jets Was Russian Cruise Missile",
+      "category": "world",
+      "published_at": "2026-12-26T04:35:16+00:00",
+      "summary": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.",
+      "sources": [
+        {
+          "title": "Finland Says Object Shot Down By Fighter Jets Was Russian Cruise Missile",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUnl5S2Q0THFMUVUzU09yOEF6bWdWT2RmTFlTcUlNZG1PakI0MDFPUmExUnlXTjhxOVQ3bEx2aUs0RmtvdFktRW9VSmZRTU9vSGlfa0FQRmRHUnpjM2NwbEJycHVRbVlYN0hzd082bUlfclBIMWI4UU8tYlRFNHlLNm9leWZCSEh3eUd2OWhDR2lMeWs0VUo0U3I1blYxOVJpNmc0ZlJaOE83b2E3TEl1WkxlMNIBuwFBVV95cUxNOE55Zl9fMXlwbmVnbDJDR0dwZERpRUlQOXVoa19CQ3hweTFYOUZYdHRKYWpVVmNtX0EzbG9PMm45eHZILTFOLUdXcWVLYkd5b2p1Q3VRNWhwUFJORjRKRmdUam03RnJVV3BJbUN4UFd6SW54YU9ESGVubURXU011UVlmRUF2enhUSW1GZTR2WGF5VlgyUDFWcmtMUHBwX3o0eFk4dXdkb2I5ajVXUWl5dk8xemdtSWEtbTVn?oc=5",
+          "publisher": "NDTV",
+          "feed_timestamp": "2026-12-25T15:57:36+00:00"
+        },
+        {
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "Finland downed suspected Russian cruise missile, Stubb says",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMGpnX200eV9zSWlDTHM3Tk44amhYbzNSWFk3UTluNEdWRHhaXzh0WG8ydnNrNUNNVmdFajc1S3NibldwR3BJenNPS2V5VWVvZmg3d1lhRlpmNEFpS29jd0tfS01GbXBOSWpyMHdYeWQ2UXNWM3hCeUEtNmtiVV81ZHgxS3M5VFNEYXNMOXpuMEZ4aXRXS3fSAZYBQVVfeXFMTm9PeklBOHJzczdyQ19pYjdRMU82cU01RzczUVVaVnZ5bWV5cVVhR2Fsb0ZaUnJ1blBjaTUtMHBVQ0hYeENLbXJkTUE0TDJheENMTFNtUi16UkRyWXZXd1NaUUhQdXVab2Q4cXRWdmxSZEhTNWFUc0c2YVE3QU1ReHJmVXc2T3BiNzZ2Z2JFR3R1S2hCcWtR?oc=5",
+          "publisher": "DW.com"
+        },
+        {
+          "title": "Object shot down likely a Russian cruise missile, Finland says",
+          "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+          "publisher": "ABC News Australia",
+          "feed_timestamp": "2026-12-26T04:35:16+00:00",
+          "rss_excerpt": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine."
+        }
+      ],
+      "market": "IN",
+      "keyword": null,
+      "feed": "Google News WORLD (en)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-4d2129f79d",
-      "lang": "en",
-      "title": "MCG could be a defining Test for New Zealand, and Australia",
-      "category": "trending",
-      "published_at": "2026-12-25T23:20:00+00:00",
-      "summary": "cricket.com.au: Follow live updates from the third Test between Australia and New Zealand at the MCG\n\nBluefield Daily Telegraph: Australia's Mitchell Swepson reacts after he was dismissed during play on the final day of the second cricket test between Australia and New Zealand in Adelaide, Australia, Monday, Dec. 21, 2026.\n\nThe Guardian: Merry happy holidaymas to all, wherever you are in the world. If you are in Australia, like me, that means we’ve already done the massive Christmas lunch, the lie around in a daze, the life-saving dog-walk around the block, the subsequent Christmas dinner that we…",
-      "sources": [
-        {
-          "title": "MCG could be a defining Test for New Zealand, and Australia",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-3rd-test-2026-27-mcg-could-be-a-defining-test-for-new-zealand-and-australia-1568204",
-          "publisher": "Cricinfo"
-        },
-        {
-          "title": "LIVE BLOG: MCG set for crunch Boxing Day clash",
-          "url": "https://www.cricket.com.au/news/4628041/live-blog-scores-video-highlights-wicket-replays-updates-latest-news-australia-new-zealand-third-test-xi-mcg-melbourne",
-          "publisher": "cricket.com.au"
-        },
-        {
-          "title": "New Zealand back at MCG for grander Boxing Day Test memories",
-          "url": "https://www.cricbuzz.com/cricket-news/141432/new-zealand-return-to-mcg-for-grander-boxing-day-test-memories-cricbuzzcom",
-          "publisher": "Cricbuzz"
-        },
-        {
-          "title": "Australia New Zealand Cricket",
-          "url": "https://www.bdtonline.com/sports/national_sports/australia-new-zealand-cricket/image_2ab352b7-395c-5310-8fde-1ea04674724b.html",
-          "publisher": "Bluefield Daily Telegraph"
-        },
-        {
-          "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Quick Take | New year, new tradition",
-          "url": "https://www.newindianexpress.com/editorial/quick-take/2026/Dec/25/quick-take-new-year-new-tradition",
-          "publisher": "The New Indian Express"
-        }
-      ],
-      "market": "IN",
-      "keyword": "aus vs nz",
-      "feed": "Google Trends India (daily)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "cricket.com.au: “Your No.1 destination for live cricket scores, match coverage, breaking news, video highlights and in‐depth feature stories.”\n\nBluefield Daily Telegraph: “Australia's Mitchell Swepson reacts after he was dismissed during play on the final day of the second cricket test between Australia and New Zealand in Adelaide, Australia, Monday, Dec.”\n\nThe Guardian: “Merry happy holidaymas to all, wherever you are in the world.”\n\nThe Guardian (additional detail): “If you are in Australia, like me, that means we’ve already done the massive Christmas lunch, the lie around in a daze, the life-saving dog-walk around the block, the subsequent…”\n\nThe Guardian (additional detail): “If you are in the UK, you are in the previous evening part of that run.”",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-0808f81b38",
+      "id": "hi-cfd07b26ff",
       "lang": "hi",
-      "title": "ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर भी होगा असर",
+      "title": "मालदीव में क्रिसमस बैन पर भड़का अमेरिका! अपने नागरिकों को दी ये सलाह",
       "category": "world",
-      "published_at": "2026-12-25T23:45:59+00:00",
+      "published_at": "2026-12-26T05:26:30+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "ट्रंप के निशाने पर भारत से काम करने वाले पेशेवर: 23 लाख नौकरियों पर संकट; जीसीसी और आईटी सेक्टर पर भी होगा असर",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWxNNUNaMTVoamZOdWZhSkwxcjVHR2tFQzlLbXNOYUZ6Mk1rM0dsM1JPRUp3TGRfMnlRUUN6aERUd2ExcjVHanlYa1NPOTZteDl0UVdReTBpMTFKWG5BZ3V3ckRjcGppN2FJNmhvODBndnpvNnRxQkZjVkRaSTN0RUxMXzhBcXY4aHNScHZ4NzE1b1A3MW9MR2IzT3U0d0xzQnp5OWc2RGxqWkFNVFVfd0ZtQzhLdF84S1dmaEZtUDRJZWw5LVg4UktOeXpCY3FmaGQwV0NB0gHbAUFVX3lxTE0zWGJBbjJRMXN0SHY1elRpbzlpVzJEMjRsb08zbW1BaXFFMUhwYnR1dkowbG9mVDBGSUYwb29pbHUwZDJNZmlNM0QyZFpIcDRRN3lkQVdRMkc1Tm1QaG52RlNYY2I2allLblR3ZXhQU256cS10SkJBNXhLRnpKcjF2XzZkRTFpclNodWY1cERnLXNTckVyV2Jwd0hzMzlZV0cyLVJqakNkcTMwaVh0SnhvVDhpOFd6czBUVnpFYzhwWEJNWEZQWnJfdlBrOEl6MmRSYmVHSERfR0xVaw?oc=5",
-          "publisher": "Amar Ujala",
-          "feed_timestamp": "2026-12-25T23:45:59+00:00"
+          "title": "मालदीव में क्रिसमस बैन पर भड़का अमेरिका! अपने नागरिकों को दी ये सलाह",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeWM4TjFMZnRRS0Y1S3hxSmFSTnlPTFVaMGY3bGdIT0NLX2V2TlNxdlRnVWlrZUhabWVmRG5fLU5ZZzFxUUdHNFdpRW9YX0tUaXQ2OXlkcUdFcEZaWjhpeVBQejVxR2VZSGJ6dmxXelZPUmx3Q3JRSW9lYU14ZUZHbXlBMGpjeGNwUmpjOGZXTExXVUtQazJjVWg5U3MtQW1nbVRvY2ZPZTdUc2FsbHczd0F1QThxckc2T3VqYk56cVhMS3BzaGd1NGhR0gHPAUFVX3lxTE5oeHRIOXp1V3h2MGEzWHA4WE5MbTRPM2xrM091VUVvY19OQTM0SktmYVZXN0hlY1NTMDVXdXpvUUNXQlNKR1pSdFNkQXdxNVVFaTdhSkxGWFR3VzVTTGJ4QktVT0lZczJ5Z3BpSWN6TDFlWlBaWWQ0OTBCNzc1RjZoR1VIV0pMdGZmMm95RHp1MVlrUjE3dm9nYk0xcG5nWHI3V0t1a2xRanBtQkFXajRVM1ZRT0VJMVIxeUFteTdTdndSMkJLS2NWZEZLMl8yRQ?oc=5",
+          "publisher": "ABP News",
+          "feed_timestamp": "2026-12-26T05:26:30+00:00"
         }
       ],
       "market": "US",
@@ -3796,120 +3675,149 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-5f939e643b",
+      "id": "en-b37da7e7e2",
       "lang": "en",
-      "title": "Wembanyama scores 41 as Spurs edge Knicks while Celtics rout Heat on Christmas Day",
-      "category": "world",
-      "published_at": "2026-12-25T20:12:19+00:00",
-      "summary": "Spurs win 93-91 in rematch of June’s NBA finalsDefending champs below .500 after fourth straight lossCeltics thrash Heat by 46 for 11th straight league winVictor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Friday in the first meeting between the teams since the NBA finals.The 7ft 4in superstar from France wouldn’t let the Knicks complete the kind of comeback they made repeatedly while beating the Spurs in five games in June. He made the biggest basket of the game with the Spurs protecting a one-point lead with just over a minute remaining, hitting a three-pointer while drawing Karl-Anthony Towns’ sixth foul. He added the free throw for an 85-80 lead with 1:03 to play.",
+      "title": "Anya Taylor-Joy’s 3-Part Thrilling Miniseries Is Perfect From Start to Finish",
+      "category": "trending",
+      "published_at": "2026-12-26T05:00:00+00:00",
+      "summary": "",
       "sources": [
         {
-          "title": "Wembanyama scores 41 as Spurs edge Knicks while Celtics rout Heat on Christmas Day",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-25T20:12:19+00:00",
-          "rss_excerpt": "Spurs win 93-91 in rematch of June’s NBA finalsDefending champs below .500 after fourth straight lossCeltics thrash Heat by 46 for 11th straight league winVictor Wembanyama had 41 points and 13 rebounds to lead the San Antonio Spurs to a 93-91 victory over the New York Knicks on Friday in the first meeting between the teams since the NBA finals.The 7ft 4in superstar from France wouldn’t let the Knicks complete the kind of comeback they made repeatedly while beating the Spurs in five games in June. He made the biggest basket of the game with the Spurs protecting a one-point lead with just over a minute remaining, hitting a three-pointer while drawing Karl-Anthony Towns’ sixth foul. He added the free throw for an 85-80 lead with 1:03 to play."
+          "title": "Anya Taylor-Joy’s 3-Part Thrilling Miniseries Is Perfect From Start to Finish",
+          "url": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
+          "publisher": "Collider"
         },
         {
-          "title": "Wembanyama scores 41 as Spurs edge Knicks, Celtics thrash Heat in NBA",
-          "url": "https://www.straitstimes.com/sport/basketball/wembanyama-scores-41-as-spurs-edge-knicks-celtics-thrash-heat-in-nba",
-          "publisher": "The Straits Times"
+          "title": "Anya Taylor-Joy Leads The Miniaturist Historical Thriller",
+          "url": "https://www.limapagi.id/en/anya-taylor-joy-miniaturist-thriller",
+          "publisher": "Limapagi"
         },
         {
-          "title": "Game Preview: San Antonio Spurs vs. New York Knicks",
-          "url": "https://www.poundingtherock.com/spurs-game-previews/112674/game-preview-san-antonio-spurs-vs-new-york-knicks",
-          "publisher": "Pounding The Rock"
-        },
-        {
-          "title": "\"He loves the bright lights\" – Tim MacMahon makes bold Victor Wembanyama prediction for Christmas",
-          "url": "https://sports.yahoo.com/nba/articles/loves-bright-lights-tim-macmahon-094400896.html",
-          "publisher": "Yahoo Sports"
+          "title": "5 Netflix Miniseries As Good As The Queen's Gambit",
+          "url": "https://screenrant.com/netflix-miniseries-as-good-the-queens-gambit/",
+          "publisher": "ScreenRant"
         }
       ],
       "market": "US",
-      "keyword": null,
-      "feed": "The Guardian US",
+      "keyword": "anya taylor-joy",
+      "feed": "Google Trends United States",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
+        "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-d2b26581d6",
-      "lang": "en",
-      "title": "Russian ​military aircraft suspected ‌of violating ​Finnish airspace",
+      "id": "hi-6c6f4364d6",
+      "lang": "hi",
+      "title": "आंख की सर्जरी के बाद आसा ट्राइब सीरीज से बाहर: साउथ अफ्रीका के खिलाफ डेब्यू टेस्ट में फिफ्टी लगाई थी; जेमी ...",
       "category": "world",
-      "published_at": "2026-12-25T22:18:45+00:00",
-      "summary": "A Russian ​military aircraft ​is suspected ‌of violating ​Finnish airspace, according to the country's defence ministry.",
+      "published_at": "2026-12-26T04:36:55+00:00",
+      "summary": "",
       "sources": [
         {
-          "title": "Russian ​military aircraft suspected ‌of violating ​Finnish airspace",
-          "url": "https://news.sky.com/story/russian-military-aircraft-suspected-of-violating-finnish-airspace-13624507",
-          "publisher": "Sky News",
-          "feed_timestamp": "2026-12-16T15:10:00+00:00",
-          "rss_excerpt": "A Russian ​military aircraft ​is suspected ‌of violating ​Finnish airspace, according to the country's defence ministry."
-        },
-        {
-          "title": "A Russian ​military aircraft ​is suspected ‌of violating ​Finnish airspace, according to the country's defence ministry.",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXo4LXlaeTJmQk5sOE9zSmNyWUxTSFZCRWVudUQxVHV1SXpoc0sxYXQ0YldGN0xUSGltLWNfTXBHZUgwRWJkbE00U2FhbW0tMEZQcHZMcFZkTXBMcFZrQ0lXeHFLRV9CRFMwOEtrcFBOb05pZjBRV2xDci1GTXE1OThucXNkTDJqM3hwSHdEYkNpcjFsdDdBU2wwZUdhaHR5VVY0?oc=5",
-          "publisher": "Sky News",
-          "feed_timestamp": "2026-12-25T22:18:45+00:00"
-        },
-        {
-          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVzVhQjVlWUdBeDIzc05sbWxmZGQ4eHR2Sm0xOElPZnNpS0haXzZEQ0g0SWlIM2JOM3FDbDUwdFc5MzhvNl9ULXlxUmswSnFBcU9WdWJwdW5vQ3AxcUJjYWdHdElTU2Q5eWF4WXFpakkxOUkyaHRTbmJNRWJQXzU4Qk50eGM2VzdJM2JRelF0T08wMWRpMUFoQk45eGtGQjl4VHBtS2NVVGxUZmF1czBzN3VaZ3RrRDhoZUozMDlJbjJKVnNVS21SMU1JMVlTamhKSVhZdVVYQWJ2bEky?oc=5",
-          "publisher": "CTV News"
-        },
-        {
-          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "publisher": "Reuters"
-        },
-        {
-          "title": "UK statement in support of Finland",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ajM4dXg0V01zNzhTZDhiQ1VsQlM1VjJ5TTc2M1UzMklldG5uN0hLQVgxajlDV3pJQVpldDhvQ3JiMjUwOFh1b25WSWdPUkFvczlWb2ljdk9xdlpzNzZpZUZrandrMjVURVlTRTlnNnZaeEFO?oc=5",
-          "publisher": "GOV.UK"
+          "title": "आंख की सर्जरी के बाद आसा ट्राइब सीरीज से बाहर: साउथ अफ्रीका के खिलाफ डेब्यू टेस्ट में फिफ्टी लगाई थी; जेमी ...",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNDJUQTJvZmNwQTdKcVJYZjhYRkJwTHFhVFZWeC1LRDg0eXpoZEpLaE45aWdRb3NxTk82bGlsQlk4UUE4bTBCX0RmOGZCUktWTFlKd21UajNUTW9vRDh0T0RKTVlLWWNzMjNhRVR2Yzk5Y0FUQWt0aF95TE92MHl2VTdPMnhlU0dwcHY2STFqMURGeGxPRU0yZnVzdnpTZWxNMjIzTUYyV0VWUmo1RERUV0IwQ05sc28xT055V2pXNNIBxAFBVV95cUxQX21fMXFUVVJaZHpvanNiYThZVmhTOVJqSFBHVVNCbGxVbVNiVi0xa2FkZUh3eUJWdVJMU2ZIYjltYlJLRDFnVnpncm5YbEtOWndwc1ZSRkFkaHlOZWgzQ051MDBzVHUwOFp4NVJ1Sm1yeVZYNnA2MG0zdTFhZHFSUk9hMEtLeWlJa0wwNEdRYTlEbXUwR1A0U1JjYk90QTE5SkloaEZQbTFDWUlHc0w1eEhPcmZuWThTaEFqQUZWVDRrazNJ?oc=5",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-26T04:36:55+00:00"
         }
       ],
       "market": "GB",
       "keyword": null,
-      "feed": "Sky News World",
+      "feed": "Google News Hindi United Kingdom coverage",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-0dfe8b116d",
-      "lang": "hi",
-      "title": "कनाडा सरकार ने दी भारतीय नागरिकों को भारत विरोधी प्रदर्शनों में हिस्सा न लेने की सलाह",
+      "id": "en-40d74741fb",
+      "lang": "en",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
       "category": "world",
-      "published_at": "2026-12-25T11:30:00+00:00",
-      "summary": "",
+      "published_at": "2026-12-26T05:10:34+00:00",
+      "summary": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and UkraineThe Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters.The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time on Friday, just over an hour ⁠before Vitali Klitschko reported the attack.",
       "sources": [
+        {
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-26T05:10:34+00:00",
+          "rss_excerpt": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and UkraineThe Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay in shelters.The first ⁠of three ​planned holiday pauses in Russia-Ukraine fighting ended at 11.01pm local time on Friday, just over an hour ⁠before Vitali Klitschko reported the attack."
+        },
+        {
+          "title": "Russia attacks Kyiv with missiles after Christmas ceasefire ends, mayor says",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5",
+          "publisher": "CBS News",
+          "feed_timestamp": "2026-12-26T01:29:00+00:00"
+        },
+        {
+          "title": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWlFa0xLYkN0ejhkMDNIaGJfUmdVcVZtaXJ4Wmo5TktiWXQtdkJjUzQ3RE9zQ2NDQ2xzdmtOWVRtdWlEUHFqOXNWNFB1M0ZwaDdsNkYtZTFuZVZmYWRDSmVIcWFQQmFUYVhIZ196RW44S0lkM2kyQU85OVdwd3BmNDJ6Y3o?oc=5",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONk1LWUhTeVBoVnU4ckpPczhkQm1PZFNDT0Nfd0o5bFJySS1UUkpzM0prY1lObW5tVkRrVkNRNklTRmcwaTEydFI4WE04T3N5UktJTE1fekNYU0lOcGJkT1k1Nm5sT0pQdFFLTzd2YmFtY0psd2syTXVJcDAxSTI4dmptdmdXbGdHelk1enAtNDJJOWtZd3pLaUlpdi1sUktpUkY4aWY4NE9IQm1BbFZpTzhyMzJZTUpxbGp2aTcwdG13cVlaR0RRQzhybldwM1pITG9menYtOUV1NnpMcXAySjJrNnludmdQQ0RvQmFaZVUzM3IxQjVpemJNTk9hbVVvNEl2RzJXcjU3RFlYdlNlNDN2bzYyTGNLZkFn?oc=5",
+          "publisher": "Council, European Union"
+        }
+      ],
+      "market": "GB",
+      "keyword": null,
+      "feed": "The Guardian World",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-91d1565b3f",
+      "lang": "hi",
+      "title": "भारत में सरकार विरोधी प्रदर्शनों से रहें दूर, कनाडा ने नागरिकों को दी चेतावनी",
+      "category": "world",
+      "published_at": "2026-12-26T03:44:25+00:00",
+      "summary": "कनाडा ने अपने नागरिकों और ओसीआई कार्डधारकों को भारत में सरकार विरोधी प्रदर्शनों से दूर रहने की सलाह दी है। इसमें हिस्सा लेने पर उन्हें भारत से निर्वासित किया जा सकता है",
+      "sources": [
+        {
+          "title": "भारत में सरकार विरोधी प्रदर्शनों से रहें दूर, कनाडा ने नागरिकों को दी चेतावनी",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUlsODJvTHpicHg4Z0FveGp2cUZ3SDNwT0ViSUxjUDBmTVhrT0pvblFpTV9GWXRxcDNiSjBIR3VvWFRFMVZURHp1cVpKTE5Tb3JfWl9JejhJRENjZzRIWThYOWJTRHY4RG83cmRlSEx3bWtJN1FrMVY0TF9QczFVWEhGVTluODFpMGN1VnM1cm92ZnkyZlIwZWJoR01NYWhmdllOcHUtYW8?oc=5",
+          "publisher": "Jagran",
+          "feed_timestamp": "2026-12-25T11:30:00+00:00"
+        },
         {
           "title": "कनाडा सरकार ने दी भारतीय नागरिकों को भारत विरोधी प्रदर्शनों में हिस्सा न लेने की सलाह",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSnVHTVladXV4enFxbENRZVd1blp4T1JJQUV0TkVmdmxhc1cwMVRnRFhsbHV2TlhlcE5uNUw0WnE2eU54dXF0c08yXzg3YTl5RjhQVGs0aXRNZ2JwMWlKVnl3LTRLU2RTNWsyRVlFeGZHUTVheTNpRGstWFlUOFI3VjRRYm5IWkF5QzlzT1c3OVBqWXVLdFFOdm9yWHphOEU5ZENSNXI5amFla0xISjhiSUg5ZGdnTTQ4b0pQRlNQQQ?oc=5",
@@ -3917,10 +3825,11 @@
           "feed_timestamp": "2026-12-25T03:06:00+00:00"
         },
         {
-          "title": "भारत में सरकार विरोधी प्रदर्शनों से रहें दूर, कनाडा ने नागरिकों को दी चेतावनी",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUlsODJvTHpicHg4Z0FveGp2cUZ3SDNwT0ViSUxjUDBmTVhrT0pvblFpTV9GWXRxcDNiSjBIR3VvWFRFMVZURHp1cVpKTE5Tb3JfWl9JejhJRENjZzRIWThYOWJTRHY4RG83cmRlSEx3bWtJN1FrMVY0TF9QczFVWEhGVTluODFpMGN1VnM1cm92ZnkyZlIwZWJoR01NYWhmdllOcHUtYW8?oc=5",
-          "publisher": "Jagran",
-          "feed_timestamp": "2026-12-25T11:30:00+00:00"
+          "title": "'भारत में सरकार विरोधी प्रदर्शनों से दूर रहें', कनाडा ने अपने नागरिकों और OCI कार्डधारकों को चेताया",
+          "url": "https://hindi.business-standard.com/economy/international/canada-india-travel-advisory-oci-cardholders-government-protests-id-17950538110/",
+          "publisher": "बिज़नेस स्टैंडर्ड",
+          "feed_timestamp": "2026-12-26T03:44:25+00:00",
+          "rss_excerpt": "कनाडा ने अपने नागरिकों और ओसीआई कार्डधारकों को भारत में सरकार विरोधी प्रदर्शनों से दूर रहने की सलाह दी है। इसमें हिस्सा लेने पर उन्हें भारत से निर्वासित किया जा सकता है"
         }
       ],
       "market": "CA",
@@ -3931,52 +3840,51 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-d3e6f98a81",
+      "id": "en-246491cf67",
       "lang": "en",
-      "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
+      "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
       "category": "world",
-      "published_at": "2026-12-25T21:23:47+00:00",
-      "summary": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
+      "published_at": "2026-12-25T23:45:15+00:00",
+      "summary": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.",
       "sources": [
         {
-          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss",
+          "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
+          "url": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss",
           "publisher": "CBC News",
-          "feed_timestamp": "2026-12-25T12:11:28+00:00",
-          "rss_excerpt": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce."
+          "feed_timestamp": "2026-12-14T09:02:48+00:00"
         },
         {
-          "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RW84cWp0bG5Ba3FnVGVxcGxFOVZTSnd4VFNIMElTdllqM05pQkZ3amNFR19wMHplQTRtT1JkMTJ3VzZYOWFyMFdoVTdEdWxyeTNfWS1MZDhzcDlOSjZlYUg4ZzRTbGJDUGszTFUtNmhSNklQXy1jWlJOSXlRd2M?oc=5",
+          "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYYjlYSG56TWluY3VNdXp1UGthNWhYS2pGcHctdHc3bm80VzJHekFXQ3pMdzFGVnRCNlJWM05VT1ViZkRmRGlhUkswQVZPREpvZVpza3QxSy1aRjUxRWRyaHFVNWFvVC1zTU9qUks5eVVKWFJRV0swdA?oc=5",
           "publisher": "CBC",
-          "feed_timestamp": "2026-12-25T21:23:47+00:00"
+          "feed_timestamp": "2026-12-25T23:45:15+00:00"
         },
         {
-          "title": "Russian missiles target Kyiv after Christmas truce ends",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXVKelUtYjJ3QzJIeEVVLW80WFUwaHNVRWZSYzZyRUZxcmkyUXRYRmtnMVlnczhCencyRGZydDNTU3o4YmhBclBVTFlWQURqdVRVMmp6REJEN0pxZjZmdTZfZGZBSUJsM3JEaWZaVlZneVkyQVdiUlB1eVRkOElaV0hNalpibm40WkV3V19mLWpHX3gwbGVna2Q1bFJzWGdQdV9nLTdHaHRsUVZRbngzeGZ3?oc=5",
+          "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVzVhQjVlWUdBeDIzc05sbWxmZGQ4eHR2Sm0xOElPZnNpS0haXzZEQ0g0SWlIM2JOM3FDbDUwdFc5MzhvNl9ULXlxUmswSnFBcU9WdWJwdW5vQ3AxcUJjYWdHdElTU2Q5eWF4WXFpakkxOUkyaHRTbmJNRWJQXzU4Qk50eGM2VzdJM2JRelF0T08wMWRpMUFoQk45eGtGQjl4VHBtS2NVVGxUZmF1czBzN3VaZ3RrRDhoZUozMDlJbjJKVnNVS21SMU1JMVlTamhKSVhZdVVYQWJ2bEky?oc=5",
           "publisher": "CTV News"
         },
         {
-          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSEtnYlhrd195NG9TNzRnT29jM3RPSGN1eUN0U2NsTUhoZ0dob3pKZE5oVkpRcUUxYThoQWk4MTBUVHJFMjJfb1ZJNWNwZ3NnbThETkZmX0FaanYtcjk0cGs2WGpFSGR1NXFWa19fbzlZbXdwTFdYVDZtSW9LMVAtTzVsZ19YT2llOGk3WkI0X21SQk13a3ktN1RobDlPbzRtX09HODUxSUw5NTN0U2dZN1VBeHNIUmVPdUhici1iTkluSk1WWURGWVNB?oc=5",
-          "publisher": "CityNews Winnipeg"
+          "title": "Putin Gets Brutal Christmas Rebuke From Neighbors",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWc0U0ROTzBWaHVDUEJzaWRZVGtMRzB4aWQ1ek81THhYOXpEOFkwam9tVC1ud3Jka0JabVBlSDZJc0M1M0JGSVJuT1NUeEVXQlRBWTZvZ3FVd3JpYWxnUHE2NjFTNlVPX2JTai11YWxFejlmREVvTGxkX3RWVExKeg?oc=5",
+          "publisher": "Yahoo News Canada"
         },
         {
-          "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTWpQTzdLOTRXZ1VjckpoMTM0NzMwMEtBLUpPbnBhc3pDNFBZXzJtWjNqeUw4VE1EbkVtOVJtZkNDcXc0QVNvRnlmaHJrcDQ3VS05bWRPLVFyOERrSVJ2OE9ZM2JJT1d2cnVkSV8zVVA5QlBfN3lfd1VOcEdKUVFhS1RpdWpzMzFGSGJ4X0JjYngwTk1sajRsTjl5bHZiNC1CenU5M3BySnlrR21aaGY2ODRnWUhiMmFycEJDVndDeDlJOGVvZ1kxeF9B?oc=5",
-          "publisher": "France 24"
+          "title": "Finnish Air Force chief: Missile was shot down because it was heading towards arms depot",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GZXpnOUNzMUhhaHBzUl9ibjZMbFlIT0EyOEd0R0t5dTF4UEw3X3pDTFdlU2xnOC1MeVd1VGw0MFdydWU1N0k2bm1CSDRNVkJSVUxtOW1tRmdxZHlpT0ZzOVNQQ0TSAXBBVV95cUxQRVkwMW9HRGpqMmh3WFBNdFJjTl9CTkw3ZTA2Q1RxZGZQVjFyNVRDOG9qSnlrMS1wN3dPTU14SHZmajhXNDk0WnB5TlFuazZ3aGw5RmIzb0lMYlpfbVZBT1ItaDNidTVKUjZSV3lEZzRH?oc=5",
+          "publisher": "Українська правда"
         },
         {
-          "title": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5",
-          "publisher": "The Kyiv Independent"
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "publisher": "Reuters"
         }
       ],
       "market": "CA",
@@ -3987,104 +3895,168 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-4b7e1334b6",
-      "lang": "en",
-      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "id": "hi-9215b0e9c9",
+      "lang": "hi",
+      "title": "बॉक्सिंग डे टेस्ट शुरू: 1 लाख दर्शकों की एक आवाज से गूंजा मेलबर्न, राष्ट्रगान का ऐतिहासिक पल कैद, देखें वीडियो",
       "category": "world",
-      "published_at": "2026-12-25T22:54:57+00:00",
-      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursionNato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday.",
+      "published_at": "2026-12-26T03:41:58+00:00",
+      "summary": "",
       "sources": [
         {
-          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Finland says it shot down ‘likely’ Russian cruise missile, reports new airspace violation",
-          "url": "https://www.theage.com.au/world/europe/downed-object-was-likely-russian-cruise-missile-finnish-president-says-20261226-p61osq.html",
-          "publisher": "The Age"
-        },
-        {
-          "title": "Finland summons Russian envoy over airspace violation",
-          "url": "https://www.canberratimes.com.au/story/9414098/finland-summons-russian-envoy-over-airspace-violation/",
-          "publisher": "The Canberra Times"
-        },
-        {
-          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-25T22:54:00+00:00"
-        },
-        {
-          "title": "Finland says it shot down ‘likely’ Russian cruise missile, reports new airspace violation",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSHUxOFoydFJxa1BEY05qSkREMlVzWlFwRlY3WDhacE9Mal9QVktlV1JPZ2lOSEs5Z3cxTm9xVmF6X3NOY3F2a1JEZjFCSGxGZU1UU190bzIyd1pPUzhDV1FZbnBpcmpmWG5SclNEVHF2TFBwZXJKMGQtbk1BeF8tV2xEZ2RjMEhmckN1NjRKS3lyWXJQRlg0UHpBVkdLYktCV0hfamFpSXBPOWhsZjhjeDA2eXR3LU5WMnlfQm5BcW1hQUdvYmc?oc=5",
-          "publisher": "SMH.com.au"
-        },
-        {
-          "title": "Finland says it likely shot down an armed Russian cruise missile",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXdfZEEtWDRUR2JNZzlZZGdsSVdhWDd6azl4X2MxWlEyTXRySUtBLVlFM0NJaEFRTUtXQnZURmdEbnUwd3p3N1ZZZ09FWU9VODVFR3hERHFiRlJWYVZIVEZfbjh4VldTemR0MjVqOUhBYmJZQjVYd0xuX3FxaVhuTTMzcjFxWUhfbnlNc1hpbURSVnNXRG52blZvbTB3dkNULUdidHNYNlpId9IBrwFBVV95cUxNc04wcERMVzRyMk5VOVNtQmZORENxdTAtSkxyem5ycnFUaTVfdEwyMU5hT0NuVG1Jbk5BTG1ZMVVsV2JDNFNDLUIwV2NSVHNucGl6ME95WmxmU1lWZkFYLW1xWmJ5TG91MlEzS1l3eWtObWFhclNsR3dIeWhwOG1NQzhxTXY3ZTUtSjByUUVsQmdQMk1scDZrUEh5X0s5NU1YMXVDWWFPWHIxXzZXUkpB?oc=5",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "title": "Finland summons Russian envoy over airspace violation",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3F6R3hmUnoyZW5JYnIyLVNrcTZjZUI2d3dHMmh2Sm9yclduajJ0eldNVm8xd1JKNTlEU1BLZURLWU81V2x0bTZIVGx1RjRDTFAyTVhvb0ZramxFMzVhcS1ZSlJ6dk1ES2tRaE1udE5HWGFkNmo3alQtWDZsWVVsYmhDcU1VLVMxNVlXenNraExvYU9iODJuY1M4UmtvSkRIbnJV?oc=5",
-          "publisher": "The Canberra Times"
-        },
-        {
-          "title": "EU and NATO rally behind Finland after it shot down Russian missile",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV2RXOWJDeXZjb1JQZEphRGJ5Vko0OV9pOWhldWJNT21Zd29wcjZpZ0FUN25lSW5zWHVzeGNjR3pwNHV1cmRZVXNuWlhCdkowc1ZZMm0xRFZiQlc1ZW93NGVlNGlYRzhlVnEwbkE1dGJSOVR0SzBxTmQyc1huSFZ6bVVpTUY4NW56S2xhYUV0bXFJMVZDLTd6ZmxZSDdueE41VjMtZmh1VWROb0FsSTNVUFVSNk1ieGt6algwWDZGcw?oc=5",
-          "publisher": "POLITICO.eu"
+          "title": "बॉक्सिंग डे टेस्ट शुरू: 1 लाख दर्शकों की एक आवाज से गूंजा मेलबर्न, राष्ट्रगान का ऐतिहासिक पल कैद, देखें वीडियो",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTRqMnhpWFVyM1pxczd4bldyYVRsYVJ2V2FHWWFOOURJTHBwVlVGWnplZEZqYTVKQnRvU1Rhc1ZnSTZkOFhGNmpwZUQxSzdRMWZPVGNxdjlxUWRlTEdsYWw2Q0RpS2Myd0xxRnRucG53MENXWFRaZmg2SlI5aEx5Vkd2UjZTdDZxTVBHT2dyeEZDVnVhSFBOX1ZpM0tpNk9rV01nbjhLb2Utd3dQcFHSAbsBQVVfeXFMUHNEUy1BTk40enpTZDFGMFc1dzJ4QUNsRTR4Rmc3a2VaVDZtLWlIZ2RwRmN4ZER3OG91VlIyUTRlbVBxM0Z1QnhtOHpFc2VqTGYzc3NpaHpfcXdTdDZqZVRQTVNNOHd4cXNHaTROS2xnNTFUdHV5NHo5RENwN2lFeXlSbU5JMzNlSGlZVzdSRWFQVGJkWU5XS3NoVVpGZDJOY19Ea0Z4WVhwamg5N2p4UlJIUnJjYlFQVmlkUQ?oc=5",
+          "publisher": "Navbharat Live",
+          "feed_timestamp": "2026-12-26T03:41:58+00:00"
         }
       ],
       "market": "AU",
-      "keyword": "missile",
+      "keyword": null,
+      "feed": "Google News Hindi Australia coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-dd17e79d5e",
+      "lang": "en",
+      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends",
+      "category": "world",
+      "published_at": "2026-12-26T03:30:00+00:00",
+      "summary": "The 48-hour US-brokered ceasefire was the first of three that Russia and Ukraine have agreed for Christmas and New Year's Day.",
+      "sources": [
+        {
+          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends",
+          "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "url": "https://www.bbc.com/news/articles/c6eww2r589vzo",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+          "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
+          "publisher": "The Kyiv Independent"
+        },
+        {
+          "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire ends",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdk5rbTROWWRJOXJ0MVktYjllSVBlODVaQmREc1YzOUhqSnc0ZXhqSXlWU0FvZUhXc0RBbkV3bW5RRHhHVTR4azRpYW9jVXJYelFQMWE3TWNDZm9HR1k2S1N3VlpPVC1pZWptX1NoN21sazU3NHAzNWxDSDMxWmFxaXh1VjFXMWNuUFludzR4cXZpNFg1YUs0SzA5bXBvUQ?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "feed_timestamp": "2026-12-26T00:52:28+00:00"
+        },
+        {
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Watch 9News Latest Stories - Season 2026 - Russia and Ukraine's Christmas truce tested",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdkI4SGotelNxYUhnLUpaOFE1dnlTdHRfYW1pYUdhMm9DOTQ4aEJaUi1oczlPTXVKYlY0VWFLLWxNWDltbVV6N2IxRk1seUtzYmY4SFoxWEpJTU5OZ29jYWpUVTEtVFZXajFJQkdCZTlZZGl0OExINGxGUVgzMGxoWHY2SlZ5eGs3ZEdxTA?oc=5",
+          "publisher": "9Now"
+        },
+        {
+          "title": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUFd3SldoMTFmZVZIaGRtMkxwOG9UYTEyRGxNSmpxRXh1SkNMREhRcUNWXzBzREZPemZZMDBPTDdiZmMxLVJLVDRMbHdPc1ltRHdrS21tTDZtWGpMM1VkOU5Wc2tNMmhlYzV2WVFSb0xobnFSSnhhOGdVN0hRaFhNQ0dFajE3YTI3T1Jaa0stQ1hvZTFjZ1B0T2xVc0Y0dElMMXRsVDVZWEw2OWFkc1Y3aVhkaWZYNVczWE9PMS1uaGE?oc=5",
+          "publisher": "The Kyiv Independent"
+        }
+      ],
+      "market": "AU",
+      "keyword": "ceasefire",
       "feed": "Google Trends Australia",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-869c4621f6",
-      "lang": "en",
-      "title": "Bills vs. Broncos live updates, inactives, where to watch: Josh Allen, Bo Nix face off in divisional-round playoff rematch",
+      "id": "hi-ed1ede4d78",
+      "lang": "hi",
+      "title": "Abu Dhabi Latest News, Updates in Hindi | अबू धाबी के समाचार और अपडेट",
       "category": "world",
-      "published_at": "2026-12-25T23:36:41+00:00",
+      "published_at": "2026-12-25T05:44:50+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "Bills vs. Broncos live updates, inactives, where to watch: Josh Allen, Bo Nix face off in divisional-round playoff rematch",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlBiUXFLMUtseGNaSTdzYWJMc19ZSGctS3h4OUlkS2x1aTFiSk9hXzZyT0U5SE96S1JSMDYyOGlaVWhlYmViUl9VYk4tbmhDcEdUOTB4ZmZ2UmZCZHV2dXFDVDYzUURNazludFRfSERBc19rS05uTGVjZzB5bTRqYVF0Ym52dGctSlZxNWNmckVMallDYmJuLVM2QkNodFN6ZXRCQUVlcFNRbU1jaGFQVWxMRnRoNjBUTFFMZWxn?oc=5",
+          "title": "Abu Dhabi Latest News, Updates in Hindi | अबू धाबी के समाचार और अपडेट",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jZzBtUVFYMzJzWUxLSzJ1TzhqWHhPNjlLdllxVm1xVTFpUGh2bFVkcFNkOHM4NDVJNFA0TXlWQlA2UU8tWnVEeV9jS2M2dw?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-25T05:44:50+00:00"
+        },
+        {
+          "title": "Abu Dhabi Knight Riders Latest News, Updates in Hindi | अबू धाबी नाइट राइडर्स के समाचार और अपडेट",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqYTVUUmkxQmtaYXdJakt5X1lybGI5VUpPLVZUa04zUmVzMXNjU1gxZlFKSDZlc3ZTTGV1YWdKbFhyckhmY1RKbDVvUkNGNWdfeVA1MmV1WnFhcmZtVl8wWg?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-21T10:21:04+00:00"
+        }
+      ],
+      "market": "AE",
+      "keyword": null,
+      "feed": "Google News Hindi UAE coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-d65c2ab6d4",
+      "lang": "en",
+      "title": "Jaxon Smith-Njigba, Emanuel Wilson help Seahawks move closer to playoffs, put Rams' postseason hopes on life support",
+      "category": "world",
+      "published_at": "2026-12-26T05:15:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Jaxon Smith-Njigba, Emanuel Wilson help Seahawks move closer to playoffs, put Rams' postseason hopes on life support",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3pURHZyUHpueWJrbDB0TFE2Yy1VLXFjVTR2VlJMdV96WUduYW85ZXg0TkxFUlRhMDRERk55ekJ6S0hmX085OE02VkN4dklRSUdmaEtKWFZQb0FCX3kwaVp0ckUyeWQ4ZTUwQnlwSXJxTmVyMEZDWDBraDFLa284YmM5VHJKNDRNUVNzeVdxS2lheG02RnExUDRsVEk1ZGtIWGJGM2JjcFRwa2JrbnphNjI3bl9Oa0E?oc=5",
           "publisher": "Yahoo Sports",
-          "feed_timestamp": "2026-12-25T23:36:41+00:00"
+          "feed_timestamp": "2026-12-26T05:15:00+00:00"
         },
         {
-          "title": "Denver Broncos vs. Buffalo Bills: Watch on 9NEWS on Christmas Day",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLUR2RVh1aF90V1NDOWxKR3pHbGFpcG9HeHVOeVcwUTJTVjBvdkNET3VoaVk2UjhZTFUycXlkc1FGdmlqb3ZuZl9oNjRwVFl3WV9pNE5PTGE1RzhOWjh2VkhzY29kelR6cUYtV05ONFVCV3BUSTBhY3A3dXllQlN1aTZKckRCb01Yek14TDFQaWM1d3lHdFAxRmZtQmpLMl9NaWxsRUJmR0RKNlhOaGFTRHVfV0RwX2xHRHpraHFPR3JLZV9Wb1Btdlh4Mk1xYW0wN2EwOGpYVkZqUmVuQmFCUTJOREt4YmZCTXYzcHdCaXk?oc=5",
-          "publisher": "9News"
-        },
-        {
-          "title": "Best bets and top prop plays for Bills-Broncos on Christmas Day",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeUdYUjhIcFNPd0JCNG1OeHdUdEtBbG1jSGswRDRoNUlpQmFhS3BweV8tNkw2dFZGUXNPcU5odW9oM3Ixck5EeEtGYkVnTGx6SHAydU1fcHg0VVNKbUE4WWZocWlzcjlBbXhPalphNXU0NF9GWXpIYjBLRUdsTW1OVGo0U2NNUGk1WDRnTG9qbmNYaThRRUZVNXZqMDI4V2c5WVlXLWtMWUlPakk?oc=5",
+          "title": "Seahawks 20-13 Rams (Dec 25, 2026) Game Recap",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0S09QdzEzSVB1bXJvZldrX3FrcEJGNVl6YUxGck5uS3BVbU9xaktVTUhqZWZhMEZac1JKQkYtTVBjQ1ctOUl5WFZTYi01VDdqWHZ0UGtraUlUZUE?oc=5",
           "publisher": "ESPN"
         },
         {
-          "title": "Game Preview: Bo Nix, Broncos set for Christmas Day clash with Josh Allen, Bills",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG5rZEdLYTVhUENVMjVRdVp3U3Mtb25KQ3RhTjdXdWdlSVRuMVlGT2s1eU9fYXNGUC1DMnRtLW9yQU1nRGttQXJSQUV2d1hmbFV3N0JPTm93SEtqU3lLY3VVSENEM3hzdDlIbGwxQVBZUGkwTUpfR2dtYS1wX3QxRE84R3JiVUV1S2NTN2lVMXMtOWtCdmN3R0lnWWR4cGpRUVo2c2UxX1ZZVFZWUW9PMXZR?oc=5",
-          "publisher": "Denver Broncos"
+          "title": "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnFub1R6UWNJRFR0X1h3LWVMNi0xMklIRTRMT0dwOVJhXzl3c1dtY2YxOXhveks1TGZIOHgtbWhMVnpMZUdnaHZtVExkZ0E1MUxTRkZ4eUsyWHlEQklUQjQwMS1VTkk1eWVmYTdIQVFpQ21NZVJkdWI1bnRaVjJSMTFtYjBPVGRYejVqbU81bFl6STRVTlVwZ3h3?oc=5",
+          "publisher": "Fox News"
+        },
+        {
+          "title": "Picks And Predictions For Week 16 vs. the Los Angeles Rams",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdUh1MFVUYkU2dnV4S3ZUVjhCcTlHWUxlVzBvSTg1dFUtVDRtNWQ0TGc4eUw5UWZGTnFDcDNrbmg4azlGOUtndDJBMVFPeUZfS1JFUWZUYXdFcDNJMkZsdkgwVlU1MzhaZGRsZlZtVXp4NFRHWVRlOTdLaDVaRFBBaXY2dDdUNWRLaDJpUE5HeEJmbjZGRUpOSg?oc=5",
+          "publisher": "Seattle Seahawks"
+        },
+        {
+          "title": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeDV1S29zbXdlNXlTVkNxRzl0by03QUhPMFp6UGpGUHlFNmRVa2V2bE9UNlRwLUF4Ykpzd0kxRU5YdlE3SkJWRWpRREFSOUs5XzliSTg3QXdjdXVqRHZ0ZUNaYVpEMTN6dlFIYTlaSlRKb1RwNlVGUnRCd2RicjA5d2lOeVJWVzJzM0I1RFFJRl85TW5TOHM2N2c1WXhUYTEzekkzWFkxOTlxbDR3MDYxQ3ZQV19hZDYzeHhvVVJxdTRyakxuMjRJcW1UUWVkSG1xSlRLZ2ZySU1qdw?oc=5",
+          "publisher": "NBC Sports"
         }
       ],
       "market": "AE",
@@ -4095,331 +4067,336 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-a19ab4e8c2",
-      "lang": "hi",
-      "title": "एमसीजी न्यूजीलैंड और ऑस्ट्रेलिया के लिए एक निश्चित टेस्ट हो सकता है",
+      "id": "en-3adcd28431",
+      "lang": "en",
+      "title": "NBA on Christmas Day Spotlight: Nuggets vs. Warriors, two franchise icons close out today's action",
       "category": "trending",
-      "published_at": "2026-12-25T23:20:00+00:00",
+      "published_at": "2026-12-26T04:30:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "MCG could be a defining Test for New Zealand, and Australia",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-3rd-test-2026-27-mcg-could-be-a-defining-test-for-new-zealand-and-australia-1568204",
-          "publisher": "Cricinfo"
-        },
-        {
-          "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Quick Take | New year, new tradition",
-          "url": "https://www.newindianexpress.com/editorial/quick-take/2026/Dec/25/quick-take-new-year-new-tradition",
-          "publisher": "The New Indian Express"
-        }
-      ],
-      "market": "DE",
-      "keyword": "बनाम nz",
-      "feed": "Google Trends Germany [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "MCG could be a defining Test for New Zealand, and Australia",
-      "image_search_title": "MCG could be a defining Test for New Zealand, and Australia",
-      "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-654576fcb1",
-      "lang": "hi",
-      "title": "गेम को विजुअलाइज़ करना: लेब्रोन जेम्स ऐतिहासिक क्रिसमस डे नंबर",
-      "category": "trending",
-      "published_at": "2026-12-25T22:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Visualizing the Game: LeBron James' historic Christmas Day numbers",
-          "url": "https://www.nba.com/news/visualizing-the-game-lebron-christmas-stats",
+          "title": "NBA on Christmas Day Spotlight: Nuggets vs. Warriors, two franchise icons close out today's action",
+          "url": "https://www.nba.com/news/christmas-day-spotlight-warriors-nuggets",
           "publisher": "NBA.com"
         },
         {
-          "title": "✦ CHRISTMAS BASKETBALL ✦ 76ers vs Lakers Live Strea",
-          "url": "https://steady.page/en/bce17578-7732-4436-9e4d-feeb857643c2/posts/183a85c8-0087-4d4f-a48f-e6d890b45766/",
+          "title": "WATCH GSW vs DEN Live Free Score Updates, Stats and NBA Play-by-Play 2026",
+          "url": "https://steady.page/en/nflgamepass/posts/ed93e254-c93c-441d-a578-054755e3058a",
           "publisher": "Steady"
         },
         {
-          "title": "Sixers vs. Lakers live updates, injury news, where to watch: LeBron James heads back to L.A., Luka Dončić to miss Christmas showdown",
-          "url": "https://www.aol.com/articles/sixers-vs-lakers-live-updates-210000000.html",
-          "publisher": "AOL.com"
+          "title": "NBA Prop Bets: Nuggets at Warriors Best Bets for Friday 12/25/26",
+          "url": "https://dknetwork.draftkings.com/2026/12/25/nba-prop-bets-nuggets-at-warriors-best-bets-for-friday-12-25-26/",
+          "publisher": "DraftKings Network"
         },
         {
-          "title": "Checking in on 2 former Sixers before Lakers matchup",
-          "url": "https://thesixersense.com/checking-in-2-former-sixers-before-lakers-matchup",
-          "publisher": "The Sixer Sense"
+          "title": "Nuggets vs Warriors Prediction Market Odds & Pick (Christmas Night, Dec 25, 2026)",
+          "url": "https://washingtoncitypaper.com/article/800168/nuggets-vs-warriors-prediction-market-odds-december-25-2026/",
+          "publisher": "Washington City Paper"
+        }
+      ],
+      "market": "DE",
+      "keyword": "warriors – nuggets",
+      "feed": "Google Trends Germany",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-30079215b8",
+      "lang": "en",
+      "title": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
+      "category": "trending",
+      "published_at": "2026-12-26T00:50:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
+          "url": "https://apnews.com/article/lebron-bronny-lakers-76ers-40e0a9f5cfe681cf467e7e4b54dd42e4",
+          "publisher": "AP News"
+        },
+        {
+          "title": "TST Images: 76ers defeat Lakers, 126-104, at Crypto.com Arena",
+          "url": "https://sports.yahoo.com/nba/articles/tst-images-76ers-defeat-lakers-010847309.html",
+          "publisher": "Yahoo Sports"
+        },
+        {
+          "title": "#TSRDaddyDuties: History made on Christmas Day! 👏🏾 #LeBronJames and his son, #BronnyJames, have officially become the first father-son duo to face off against each other in NBA history. 🏀❤️ (📸: @gettyimages) ✍🏾: #TSRStaffLG",
+          "url": "https://www.instagram.com/p/DhZUEN4B-Iw/",
+          "publisher": "Instagram"
+        },
+        {
+          "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
+          "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+          "publisher": "ESPN"
+        },
+        {
+          "title": "Licensable video: 76ers defeat Lakers 126–104 on Christmas Day",
+          "url": "https://www.reutersconnect.com/item/76ers-defeat-lakers-126104-on-christmas-day/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzU3OTYwMDAx",
+          "publisher": "Reuters Connect"
         }
       ],
       "market": "CH",
       "keyword": "lakers – 76ers",
-      "feed": "Google Trends Switzerland [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Visualizing the Game: LeBron James' historic Christmas Day numbers",
-      "image_search_title": "Visualizing the Game: LeBron James' historic Christmas Day numbers",
-      "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-908ac7f56f",
-      "lang": "en",
-      "title": "Meryl Streep’s Aslan Voice Draws Backlash, and Greta Gerwig Responds",
-      "category": "trending",
-      "published_at": "2026-12-25T22:30:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Meryl Streep’s Aslan Voice Draws Backlash, and Greta Gerwig Responds",
-          "url": "https://parade.com/news/meryl-streeps-aslan-voice-draws-backlash-and-greta-gerwig-responds",
-          "publisher": "Parade Magazine"
-        },
-        {
-          "title": "Christian imagination through the wardrobe",
-          "url": "https://baptistnews.com/article/christian-imagination-through-the-wardrobe/",
-          "publisher": "Baptist News Global"
-        },
-        {
-          "title": "The Magician’s Nephew Trailer 2 Breakdown – 14 Things You May Have Missed",
-          "url": "https://www.narniaweb.com/2026/12/the-magicians-nephew-trailer-2-breakdown-14-things-you-may-have-missed/",
-          "publisher": "NarniaWeb"
-        }
-      ],
-      "market": "CH",
-      "keyword": "meryl streep",
       "feed": "Google Trends Switzerland",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-e77be82d9a",
+      "id": "hi-5a9b63043b",
       "lang": "hi",
-      "title": "न्यूजीलैंड ने तीसरे टेस्ट बनाम ऑस्ट्रेलिया में फील्ड करने के लिए टॉस जीता",
+      "title": "माउंट अल्वेर्निया अस्पताल ने 'आईटी सुरक्षा घटना' की जांच की",
       "category": "trending",
-      "published_at": "2026-12-25T23:40:00+00:00",
+      "published_at": "2026-12-26T05:20:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "New Zealand win toss, to field in third test v Australia",
-          "url": "https://www.channelnewsasia.com/sport/new-zealand-win-toss-field-in-third-test-v-australia-6737246",
+          "title": "Mount Alvernia Hospital investigating 'IT security incident'",
+          "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371",
           "publisher": "CNA"
         },
         {
-          "title": "MCG could be a defining Test for New Zealand, and Australia",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-3rd-test-2026-27-mcg-could-be-a-defining-test-for-new-zealand-and-australia-1568204",
-          "publisher": "Cricinfo"
+          "title": "Mount Alvernia Hospital experiencing IT security incident",
+          "url": "https://www.straitstimes.com/singapore/mount-alvernia-hospital-experiencing-it-security-incident",
+          "publisher": "The Straits Times"
         },
         {
-          "title": "Boxing Day cricket schedule 2026: Complete list of matches on Dec 26, timings, TV channels & live streaming",
-          "url": "https://sports.yahoo.com/cricket/articles/boxing-day-cricket-schedule-2026-074337494.html",
-          "publisher": "Yahoo Sports"
+          "title": "Mt Alvernia Hospital hit by cybersecurity 'incident', currently investigating",
+          "url": "https://mothership.sg/2026/12/mt-alvernia-cybersecurity/",
+          "publisher": "Mothership"
         }
       ],
       "market": "SG",
-      "keyword": "Australia बनाम नई zealand",
+      "keyword": "अल्वेर्निया अस्पताल",
       "feed": "Google Trends Singapore [local Hindi edition]",
       "machine_translated": true,
       "translated_from": "en",
-      "source_title": "New Zealand win toss, to field in third test v Australia",
-      "image_search_title": "New Zealand win toss, to field in third test v Australia",
+      "source_title": "Mount Alvernia Hospital investigating 'IT security incident'",
+      "image_search_title": "Mount Alvernia Hospital investigating 'IT security incident'",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-d199658cc4",
+      "id": "en-9d6b565c6f",
       "lang": "en",
-      "title": "NFL Christmas Gameday Final Score: Holiday Doubleheader Sleighs Live on Netflix",
+      "title": "Mount Alvernia Hospital investigating 'IT security incident'",
       "category": "trending",
-      "published_at": "2026-12-25T21:30:00+00:00",
+      "published_at": "2026-12-26T05:20:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "NFL Christmas Gameday Final Score: Holiday Doubleheader Sleighs Live on Netflix",
-          "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026",
-          "publisher": "Netflix"
+          "title": "Mount Alvernia Hospital investigating 'IT security incident'",
+          "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371",
+          "publisher": "CNA"
         },
         {
-          "title": "NFL Christmas Day on Prediction Markets: Game Lines and Props",
-          "url": "https://wtop.com/news/2026/12/nfl-christmas-day-on-prediction-markets-game-lines-and-props/",
-          "publisher": "WTOP News"
+          "title": "Mount Alvernia Hospital experiencing IT security incident",
+          "url": "https://www.straitstimes.com/singapore/mount-alvernia-hospital-experiencing-it-security-incident",
+          "publisher": "The Straits Times"
         },
         {
-          "title": "NFL Fans Urged To 'Fight Back' Against Christmas Day Schedule",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-fans-urged-fight-back-193000844.html",
-          "publisher": "Yahoo Sports"
-        },
-        {
-          "title": "Who’s Performing at Halftime and Singing the National Anthem at This Year’s NFL Christmas Day Games?",
-          "url": "https://americansongwriter.com/whos-performing-at-halftime-and-singing-the-national-anthem-at-this-years-nfl-christmas-day-games/",
-          "publisher": "American Songwriter"
-        },
-        {
-          "title": "Christmas Day Live Game Thread and Discussion",
-          "url": "https://www.thephinsider.com/miami-dolphins-discussion/126575/christmas-day-live-game-thread-and-discussion",
-          "publisher": "The Phinsider"
+          "title": "Mt Alvernia Hospital hit by cybersecurity 'incident', currently investigating",
+          "url": "https://mothership.sg/2026/12/mt-alvernia-cybersecurity/",
+          "publisher": "Mothership"
         }
       ],
       "market": "SG",
-      "keyword": "nfl",
+      "keyword": "mount alvernia hospital",
       "feed": "Google Trends Singapore",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-25866daf34",
+      "id": "hi-122ad85244",
       "lang": "hi",
-      "title": "मेलबर्न सूखे को समाप्त करने के प्रयास में ब्लैक कैप्स का पक्ष लेने वाली संख्या",
+      "title": "अमेरिकी युद्धपोत ने क्यूबा तट को हड़ताल बढ़ने के डर के रूप में देखा",
       "category": "trending",
-      "published_at": "2026-12-25T23:20:00+00:00",
+      "published_at": "2026-12-26T04:50:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "The numbers that favour Black Caps in effort to end Melbourne drought",
-          "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/boxing-day-test-black-caps-chance-to-end-mcg-drought-after-historic-adelaide-win/premium/UNK2QJ3PN5AINGDWSFMXZXAEEU/",
-          "publisher": "NZ Herald"
+          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+          "publisher": "Al Jazeera"
         },
         {
-          "title": "Commentator Ian Smith on Black Caps' victory: 'It meant so much'",
-          "url": "https://www.rnz.co.nz/news/sport/3320210/commentator-ian-smith-on-black-caps-victory-it-meant-so-much",
-          "publisher": "RNZ"
+          "title": "US warship spotted off Cuba as fears of military strike mount",
+          "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+          "publisher": "Reuters"
         },
         {
-          "title": "Fisher provides the fire New Zealand have long sought",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-2nd-test-matthew-fisher-provides-the-fire-new-zealand-have-long-sought-1567993",
-          "publisher": "Cricinfo"
+          "title": "US Navy warship spotted off the coast of Cuba",
+          "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+          "publisher": "The Hill"
         }
       ],
       "market": "NZ",
-      "keyword": "ब्लैककैप्स",
+      "keyword": "क्यूबा",
       "feed": "Google Trends New Zealand [local Hindi edition]",
       "machine_translated": true,
       "translated_from": "en",
-      "source_title": "The numbers that favour Black Caps in effort to end Melbourne drought",
-      "image_search_title": "The numbers that favour Black Caps in effort to end Melbourne drought",
+      "source_title": "US warship spotted off Cuban coast as fears of strike grow",
+      "image_search_title": "US warship spotted off Cuban coast as fears of strike grow",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-370985acf0",
-      "lang": "en",
-      "title": "The numbers that favour Black Caps in effort to end Melbourne drought",
+      "id": "hi-74e458846f",
+      "lang": "hi",
+      "title": "bet365 बोनस कोड: Bet $10, Spurs बनाम Knicks और NBA क्रिसमस डे गेम्स के लिए बोनस बेट्स में $ 200 प्राप्त करें",
       "category": "trending",
-      "published_at": "2026-12-25T23:20:00+00:00",
+      "published_at": "2026-12-26T02:30:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "The numbers that favour Black Caps in effort to end Melbourne drought",
-          "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/boxing-day-test-black-caps-chance-to-end-mcg-drought-after-historic-adelaide-win/premium/UNK2QJ3PN5AINGDWSFMXZXAEEU/",
-          "publisher": "NZ Herald"
+          "title": "bet365 Bonus Code: Bet $10, Get $200 in Bonus Bets for Spurs vs. Knicks & NBA Christmas Day Games",
+          "url": "https://www.si.com/betting-promo/bet365-bonus-code-bet-10-get-200-in-bonus-bets-for-spurs-vs-knicks-nba-christmas-day-games-01madhvttwy5",
+          "publisher": "Sports Illustrated"
         },
         {
-          "title": "Commentator Ian Smith on Black Caps' victory: 'It meant so much'",
-          "url": "https://www.rnz.co.nz/news/sport/3320210/commentator-ian-smith-on-black-caps-victory-it-meant-so-much",
-          "publisher": "RNZ"
+          "title": "NFL Prediction Market Promos: Best Offers for Trading on 2026 Season",
+          "url": "https://elitesportsny.com/2026/12/22/nfl-prediction-market-promos/",
+          "publisher": "Elite Sports NY"
         },
         {
-          "title": "Fisher provides the fire New Zealand have long sought",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-2nd-test-matthew-fisher-provides-the-fire-new-zealand-have-long-sought-1567993",
-          "publisher": "Cricinfo"
-        }
-      ],
-      "market": "NZ",
-      "keyword": "blackcaps",
-      "feed": "Google Trends New Zealand",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-ebec30dab0",
-      "lang": "en",
-      "title": "Hilary Swank Welcomes Baby No. 3 with Husband Philip Schneider: ‘Best Christmas Gift Ever’",
-      "category": "trending",
-      "published_at": "2026-12-25T21:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Hilary Swank Welcomes Baby No. 3 with Husband Philip Schneider: ‘Best Christmas Gift Ever’",
-          "url": "https://people.com/hilary-swank-welcomes-third-baby-best-christmas-gift-12199359",
-          "publisher": "People.com"
-        },
-        {
-          "title": "Hilary Swank Gives Birth at 52",
-          "url": "https://www.tmz.com/2026/12/25/hilary-swank-gives-birth/",
-          "publisher": "TMZ"
-        },
-        {
-          "title": "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas ahead of baby No. 3’s arrival",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/pregnant-hilary-swank-52-shares-183653381.html",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Pregnant Hilary Swank, 52, shares rare photo of twins celebrating Christmas as she announces birth of baby No. 3",
-          "url": "https://pagesix.com/2026/12/25/celebrity-news/pregnant-hilary-swank-52-shares-rare-photo-of-twins-celebrating-christmas-ahead-of-baby-no-3s-arrival/",
-          "publisher": "Page Six"
+          "title": "bet365 Bonus Code: $200 Bonus for Texans vs. Eagles Christmas Eve NFL",
+          "url": "https://www.actionnetwork.com/news/bet365-bonus-code-claim-200-bonus-for-texans-eagles-on-christmas-eve",
+          "publisher": "Action Network"
         }
       ],
       "market": "NL",
-      "keyword": "hilary swank",
-      "feed": "Google Trends Netherlands",
+      "keyword": "शर्त365",
+      "feed": "Google Trends Netherlands [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "bet365 Bonus Code: Bet $10, Get $200 in Bonus Bets for Spurs vs. Knicks & NBA Christmas Day Games",
+      "image_search_title": "bet365 Bonus Code: Bet $10, Get $200 in Bonus Bets for Spurs vs. Knicks & NBA Christmas Day Games",
+      "article_body": "",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-7cde85b88f",
+      "lang": "hi",
+      "title": "दक्षिणी कैलिफोर्निया की अगली वायुमंडलीय नदी घटना चार दिनों तक चल सकती है",
+      "category": "trending",
+      "published_at": "2026-12-26T02:50:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Southern California’s next atmospheric river event could last four days",
+          "url": "https://ktla.com/news/california/southern-california-atmospheric-river/",
+          "publisher": "KTLA"
+        },
+        {
+          "title": "Rain on the Rose Parade is likely again, with major storm expected next week",
+          "url": "https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week",
+          "publisher": "Los Angeles Times"
+        },
+        {
+          "title": "Southern California will remain dry through the weekend before storm arrives",
+          "url": "https://www.cbsnews.com/losangeles/video/southern-california-will-remain-dry-through-the-weekend-before-storm-arrives/",
+          "publisher": "CBS News"
+        }
+      ],
+      "market": "IE",
+      "keyword": "आगामी",
+      "feed": "Google Trends Ireland [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "Southern California’s next atmospheric river event could last four days",
+      "image_search_title": "Southern California’s next atmospheric river event could last four days",
+      "article_body": "",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-8deca46f91",
+      "lang": "en",
+      "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+      "category": "trending",
+      "published_at": "2026-12-26T03:30:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "WATCH: JSN shakes Trent McDuffie for 29-yard TD on Christmas",
+          "url": "https://sports.yahoo.com/nfl/articles/watch-jsn-shakes-trent-mcduffie-040912457.html",
+          "publisher": "Yahoo Sports"
+        },
+        {
+          "title": "Rams, Seahawks tied 10-10 at halftime on Christmas night",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night",
+          "publisher": "NBC Sports"
+        },
+        {
+          "title": "New $70 Polymarket Referral Code “CUSE” unlocked for Rams-Seahawks on Christmas night",
+          "url": "https://www.syracuse.com/prediction-markets/2026/12/polymarket-referral-code-cuse-free-70-bonus-unlocked-for-rams-seahawks.html",
+          "publisher": "Syracuse.com"
+        },
+        {
+          "title": "Stafford, Rams get nothing going in loss to SEA",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-25/stafford-rams-get-nothing-going-in-loss-to-sea",
+          "publisher": "NBC Sports"
+        }
+      ],
+      "market": "IE",
+      "keyword": "seahawks vs rams",
+      "feed": "Google Trends Ireland",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-25T23:50:58.513168+00:00",
+      "queued_at": "2026-12-26T05:30:41.999754+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
