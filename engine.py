@@ -2191,7 +2191,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
     L, name, base = T[lang], cfg["site_name"], cfg["site_url"]
     canonical = f"{base}/{canon_path(path)}"
     # Listing titles already include the brand; avoid repeating it in SERP titles.
-    full_title = title if title == name or title.startswith(name + " — ") or title.startswith(name + " | ") else f"{title} | {name}"
+    full_title = title if (title == name or title.startswith(name + " — ") or title.startswith(name + " | ") or title.endswith(" — " + name) or title.endswith(" | " + name)) else f"{title} | {name}"
     alt = "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(base + "/" + canon_path(p))}">\n' for h, p in alternates)
     feeds = "".join(f'<link rel="alternate" type="application/rss+xml" title="{esc(name)} — {esc(T[l]["english"] if l == "en" else "हिंदी")} RSS" href="{esc(base)}/{l}/feed.xml">\n' for l in LANGS)
     social_image = safe_url(og_image or "")
