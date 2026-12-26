@@ -36,7 +36,7 @@ permissions:
   contents: read
 jobs:
   generate:
-    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
+    if: github.event_name != 'push' || (github.actor != 'github-actions[bot]' && !contains(github.event.head_commit.message, '[skip-auto-blog]'))
     runs-on: ubuntu-latest
     # The pipeline is split into visible steps; allow slow feed/translation cycles
     # enough time while retaining a bounded job duration.
