@@ -340,6 +340,14 @@ class ExplainerDiscovery(unittest.TestCase):
                                    now=datetime(2026, 12, 26, tzinfo=timezone.utc))
         self.assertIn("/en/explainers/uk-civil-service-pension-crisis.html", files["sitemap.xml"])
 
+    def test_explainer_has_valid_language_and_matching_social_metadata(self):
+        html = (ROOT / "en/explainers/uk-civil-service-pension-crisis.html").read_text(encoding="utf-8")
+        self.assertIn('<html lang="en">', html)
+        description = re.search(r'<meta name="description" content="([^"]+)"', html).group(1)
+        self.assertIn(f'<meta property="og:description" content="{description}">', html)
+        self.assertIn(f'<meta name="twitter:description" content="{description}">', html)
+        self.assertIn('<meta name="twitter:image" content="https://trendpulseindia.com/assets/og-default.png">', html)
+
 
 class SitemapHygiene(unittest.TestCase):
     def test_sitemap_has_no_noindex_pages(self):
