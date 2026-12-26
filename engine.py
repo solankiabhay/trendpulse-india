@@ -3436,6 +3436,26 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
         if scope in ("all", "en", "hi") else
         f'<section class="hero"><h1>{esc(L["hero_title"])}</h1><p>{esc(L["hero_text"])}</p></section>'
     )
+    business_finance_promo = ""
+    if scope in ("all", "en", "hi"):
+        promo_kicker = "व्यापार · बाज़ार · अर्थव्यवस्था" if lang == "hi" else "BUSINESS · MARKETS · ECONOMY"
+        promo_title = "बिज़नेस और वित्त की जानकारी" if lang == "hi" else "Business & Finance Intelligence"
+        promo_text = (
+            "भारत को प्रभावित करने वाली कंपनियों, बाज़ार की चाल और आर्थिक फैसलों को एक जगह समझें।"
+            if lang == "hi" else
+            "Follow the companies, market moves and economic decisions shaping India and the wider world."
+        )
+        promo_link = "बिज़नेस और वित्त देखें" if lang == "hi" else "Explore Business & Finance"
+        business_finance_promo = (
+            '<section class="business-finance-promo" aria-labelledby="business-finance-promo-title">'
+            '<div class="business-finance-promo-copy">'
+            f'<p class="business-finance-promo-kicker">{esc(promo_kicker)}</p>'
+            f'<h2 id="business-finance-promo-title">{esc(promo_title)}</h2>'
+            f'<p>{esc(promo_text)}</p>'
+            '</div>'
+            f'<a class="business-finance-promo-link" href="{up}{lang}/business-finance.html">{esc(promo_link)} <span aria-hidden="true">→</span></a>'
+            '</section>'
+        )
     market_snapshot = ""
     if scope in ("all", "en", "hi"):
         # One shared ticker is rendered on the root, English and Hindi homepages.
@@ -3465,7 +3485,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
             f'<a href="https://snapdata.dev/docs/" target="_blank" rel="noopener noreferrer">{esc(market_source)}</a>.</p>'
             f'<script src="{market_script}" defer></script>'
         )
-    body = f"""{market_snapshot}{hero}
+    body = f"""{market_snapshot}{hero}{business_finance_promo}
 {multi_country}
 <section class="tools category-tools" aria-label="{esc(L['cats_label'])}">
   <div class="category-heading"><span class="category-kicker">TRENDPULSE</span><strong>{esc(L['categories'])}</strong><span class="category-hint">{esc(L['cats_label'])}</span></div>
