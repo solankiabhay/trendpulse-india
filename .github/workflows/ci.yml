@@ -92,7 +92,8 @@ jobs:
       - name: Static checks
         run: |
           python -m compileall -q engine.py intelligence tests scripts
-          node --check assets/app.js\n          node --check assets/global-intelligence.js
+          node --check assets/app.js
+          node --check assets/global-intelligence.js
       - name: Regenerate generated pages before validation
         run: python engine.py --render-only
       - name: Generated files are up to date
