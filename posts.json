@@ -1612,7 +1612,7 @@
           "publisher": "Vietnam.vn"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T07:12:21.818569+00:00",
+      "summary_refresh_attempted_at": "2026-12-26T12:47:57.560337+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -3937,7 +3937,7 @@
           "publisher": "Jansatta"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T07:12:21.818569+00:00",
+      "summary_refresh_attempted_at": "2026-12-26T12:47:57.560337+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4VEN5aHk5dG5LOHh2NXhUQk9zRnkzWFZLWjVRRVQtMDFKOEpNTlhjalVEdlAxODFmdUtHYlZKbmR3bEZucG1Zdl9xRjVEcjg2U1FWRVpRUE8ycnpx0gFiQVVfeXFMTUJvZXdSZm8xdkVRakZtWjdmQ1FJOVAyZERjeWpXNFh4WTBLYml5MWVOMmlOUVpONm82UlRiVUtfemp1OFp4SC1pYjEtczlPSVdvX1dsaFFGenItWlhkWWdMbFE?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
@@ -41891,7 +41891,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-13T00:17:14+00:00",
-      "generated_at": "2026-12-25T07:12:21.818569+00:00",
+      "generated_at": "2026-12-26T12:47:57.560337+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 88.53,
@@ -41939,7 +41939,7 @@
       "translation_reviewed": false,
       "image_lookup_version": 1,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-25T07:12:21.818569+00:00",
+      "summary_refresh_attempted_at": "2026-12-26T12:47:57.560337+00:00",
       "summary_refresh_version": 21,
       "image_path": "assets/news-images/41b82a6bdff84fd722d4.svg"
     },
@@ -68477,6 +68477,245 @@
       "image_lookup_attempted_at": "2026-12-26T12:05:41.732460+00:00",
       "image_lookup_version": 2,
       "image_path": "assets/news-images/e4529f76ce8887bc3a84.jpg"
+    },
+    {
+      "id": "en-f768dc2749",
+      "lang": "en",
+      "slug": "100-per-cent-ready-ex-test-opener-backs-morris-for-baggy-gre-f768dc2749",
+      "url": "en/posts/100-per-cent-ready-ex-test-opener-backs-morris-for-baggy-gre-f768dc2749.html",
+      "title": "'100 per cent ready': Ex-Test opener backs Morris for Baggy Green",
+      "summary": "Khel Now: Dream11 fantasy XI tips and guide for Match 7 of the Big Bash League 2026-27 between SCO vs HUR to be played in Perth. The current champion, Perth Scorchers, started the BBL 2026-27 with a…",
+      "source_summary": "Khel Now: Dream11 fantasy XI tips and guide for Match 7 of the Big Bash League 2026-27 between SCO vs HUR to be played in Perth. The current champion, Perth Scorchers, started the BBL 2026-27 with a 4-wicket win over Melbourne Renegades in Chennai. They earned two…\n\nFox Sports: Perth star Lance Morris has sent Australian selectors a timely reminder with his historic five-wicket haul helping the Scorchers defeat Hobart on Sunday night. The only place to watch every game of The KFC BBL Live & ad-break free during play is on Fox Cricket…\n\nNine.com.au: “I don’t know if you can take Big Bash form into Test cricket – it’s two very different games – but I’d be lying to say I don’t have one eye on that baggy green for sure.",
+      "article_body": "Khel Now: “Dream11 fantasy XI tips and guide for Match 7 of the Big Bash League 2026-27 between SCO vs HUR to be played in Perth.”\n\nKhel Now (additional detail): “The current champion, Perth Scorchers, started the BBL 2026-27 with a 4-wicket win over Melbourne Renegades in Chennai.”\n\nKhel Now (additional detail): “They earned two important points and will be in action for their second match on Sunday.”\n\nFox Sports: “Perth star Lance Morris has sent Australian selectors a timely reminder with his historic five-wicket haul helping the Scorchers defeat Hobart on Sunday night.”\n\nFox Sports (additional detail): “The only place to watch every game of The KFC BBL Live & ad-break free during play is on Fox Cricket, available on Kayo Sports | Don't miss the Summer…”\n\nFox Sports (additional detail): “Get 50% off Kayo Premium for 3 months.”\n\nNine.com.au: “But in a timely reminder to George Bailey and company, Morris produced a stellar performance with the ball for the Perth Scorchers on Sunday night.”\n\nNine.com.au (additional detail): “Speaking after the Scorchers’ six-wicket victory, Morris admitted finally getting to don the baggy green remained a goal moving forward.”",
+      "article_length_chars": 1895,
+      "category": "trending",
+      "published_at": "2026-12-26T12:10:00+00:00",
+      "generated_at": "2026-12-26T12:47:57.560337+00:00",
+      "kind": "digest",
+      "keyword": "lance morris",
+      "score": 99.65,
+      "market": "IN",
+      "feed_country": "",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "AU": [
+          "cricket.com.au",
+          "Nine.com.au"
+        ],
+        "IN": [
+          "Cricbuzz",
+          "Khel Now"
+        ],
+        "US": [
+          "Fox Sports"
+        ]
+      },
+      "trending_in": [
+        "IN",
+        "AU"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "AU",
+          "feed": "Google Trends Australia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "'100 per cent ready': Ex-Test opener backs Morris for Baggy Green",
+          "url": "https://www.cricket.com.au/news/4627869/zak-crawley-lance-morris-glowing-endorsement-perth-scorchers-bbl-16-australia-test-baggy-green-big-bash-league",
+          "publisher": "cricket.com.au"
+        },
+        {
+          "title": "Lance Morris bags five in Perth Scorchers' big win",
+          "url": "https://www.cricbuzz.com/cricket-news/141373/lance-morris-bags-five-in-perth-scorchers-big-win-cricbuzzcom",
+          "publisher": "Cricbuzz"
+        },
+        {
+          "title": "SCO vs HUR Dream11 Prediction, Dream11 Playing XI, Today Match 7, Big Bash League 2026-27",
+          "url": "https://khelnow.com/cricket/sco-vs-hur-dream11-prediction-bbl-202612",
+          "publisher": "Khel Now"
+        },
+        {
+          "title": "Perth star's epic Test reminder as historic haul dismantles Hobart",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl16-perth-scorchers-vs-hobart-hurricanes-scores-highlights-videos-blog-match-report/fm3ro2p8tmrt14h7qbdb6ednq",
+          "publisher": "Fox Sports"
+        },
+        {
+          "title": "Forgotten man’s timely reminder amid Aussie injury crisis",
+          "url": "https://www.nine.com.au/sport/cricket/news-lance-morris-five-wickets-big-bash-perth-scorchers-australian-test-debut-selection-hopes-injury-crisis-20261221-p61nvq.html",
+          "publisher": "Nine.com.au"
+        }
+      ],
+      "image_url": "https://assets.khelnow.com/news/uploads/2026/12/IMG_2571.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-26T13:00:43.276689+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/d48812906fe91564972b.jpg"
+    },
+    {
+      "id": "en-3dbce65178",
+      "lang": "en",
+      "slug": "the-black-people-preparing-for-the-end-of-the-world-3dbce65178",
+      "url": "en/posts/the-black-people-preparing-for-the-end-of-the-world-3dbce65178.html",
+      "title": "The Black people preparing for the end of the world",
+      "summary": "For these doomsday preppers, institutional racism and neglect frame self-reliance as a necessity more than a lifestyle choiceIn November, Americans to bank and email accounts, flight information and…",
+      "source_summary": "For these doomsday preppers, institutional racism and neglect frame self-reliance as a necessity more than a lifestyle choiceIn November, Americans to bank and email accounts, flight information and Apple Pay over the span of six days. These outages would cause anyone to panic, but Tenesha Lewis and her partner, Jeremiah Tautges, remained calm. They had already shielded themselves from technological mishaps. Lewis and Tautges live off the grid in a camper van, meaning that they are not connected to any power lines and do not pay utility bills. Instead, they use their own collection of solar panels, inverters and batteries as an alternative energy source. They split their time between Sun Valley, a rural, unincorporated town in Navajo county, Arizona, and West Point, Mississippi, where they grow their own cantaloupe, maintain livestock, and store canned goods.Lewis is a prepper, an individual who stockpiles food and water, gadgets, and/or weapons to protect themselves from economic or societal collapse. Lewis says that her identity as a Black woman informs her preparedness. When she learned about prepping, she’d spend her nights watching YouTube videos on the subculture, but she said the talking heads were overwhelmingly white male veterans. “Then I realized that my experiences as a Black person are in alignment with someone who’s been to war,” Lewis told the Guardian. “We aren’t as safe as I thought we were.” For some Black Americans, their pursuit of self-sufficiency through prepping is shaped by racial exclusion and institutional neglect.",
+      "article_body": "",
+      "article_length_chars": 1566,
+      "category": "world",
+      "published_at": "2026-12-26T12:00:23+00:00",
+      "generated_at": "2026-12-26T12:47:57.560337+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 73.56,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "The Black people preparing for the end of the world",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/black-preppers",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-26T12:00:23+00:00"
+        },
+        {
+          "title": "lost access",
+          "url": "https://fortune.com/2026/12/01/us-system-outages-microsoft-faa-chase-nsa-ai-patching/",
+          "publisher": "fortune.com"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/294f3b7f7c614b0023c922b6a2f195ca16241293/333_0_3333_2668/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=288913cde84b1ec02547cfb267417c99",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/us-news/2026/dec/26/black-preppers",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-26T13:00:43.276689+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "hi-9603227f80",
+      "lang": "hi",
+      "slug": "34-18-12-aap-14-9603227f80",
+      "url": "hi/posts/34-18-12-aap-14-9603227f80.html",
+      "title": "एक महीने पहले बना भाजपा-अकाली गठबंधन चंडीगढ़ निगम चुनाव जीता:34 में से 18 सीटों पर कब्जा; कांग्रेस को 12, AAP 14 से दो सीटों पर सिमटी",
+      "summary": "पंजाब में 2027 के विधानसभा चुनाव से पहले चंडीगढ़ नगर निगम चुनाव के नतीजों में बड़ा उलटफेर हो गया। करीब एक महीने पहले 24 नवंबर को दोबारा गठबंधन करने वाले भाजपा और अकाली दल ने निगम चुनाव जीत लिया है।…",
+      "source_summary": "पंजाब में 2027 के विधानसभा चुनाव से पहले चंडीगढ़ नगर निगम चुनाव के नतीजों में बड़ा उलटफेर हो गया। करीब एक महीने पहले 24 नवंबर को दोबारा गठबंधन करने वाले भाजपा और अकाली दल ने निगम चुनाव जीत लिया है। गठबंधन ने 18 सीटें जीतीं, भाजपा के खाते में 17 शिरोमणि अकाली दल के खाते में एक सीट आई। बहुमत के लिए 35 में 18 सीटों की जरूरत है। 35 में से 34 वार्डों के ही नतीजे घोषित हुए हैं। कांग्रेस को 12 और आप को दो वार्डों में जीत मिली है। रोचक बात ये है कि AAP व कांग्रेस को मिलाकर 52% वोट मिले, फिर भी वह बहुमत नहीं पा सकी और भाजपा 32% वोटों के साथ जीत गई। वहीं AAP की बढ़त वाले एक वार्ड में EVM खराब होने के कारण मतगणना रुकी थी। इस पर रविवार को दोबारा मतदान होगा। इस वार्ड की एक ईवीएम मशीन सर्विस मोड में चली गई है। जिसको टेक्नीशियन की तरफ से रिस्टोर नहीं किया जा सका है। कांग्रेस को वोट ज्यादा मिले, भाजपा से 5 वार्ड कम जीते निगम चुनाव में कांग्रेस को सबसे ज्यादा 33.87% वोट शेयर मिला है, इसके बावजूद वह 34 वार्डों में से 12 ही वार्ड जीत सके। वहीं भाजपा को 32.78% वोट शेयर मिला लेकिन वह कांग्रेस से 5 ज्यादा यानी 17 वार्ड जीतने में कामयाब रहे। AAP को 18.25% वोट शेयर मिला लेकिन सिर्फ 2 ही वार्ड जीत सकी। अगर कांग्रेस और AAP साथ मिलकर चुनाव लड़ते तो उनका वोट शेयर 52.15% हो जाता। वह ज्यादा सीटें जीत सकते थे। AAP को झटका, 2 पर ही सिमटी पंजाब की सत्ताधारी आम आदमी पार्टी को बड़ा झटका लगा है। 2021 के नगर निगम चुनाव में 14 सीटें जीतकर सबसे बड़ी पार्टी बनी। इस बार महज 2 सीटों पर सिमट गई है। कांग्रेस ने 2021 में जीती 8 सीटों के मुकाबले इस बार 12 वार्डों में जीत दर्ज की है। 2021 में AAP सबसे बड़ी पार्टी, अगले साल सरकार बनाई चंडीगढ़ नगर निगम चुनाव के नतीजों के साथ एक राजनीतिक संयोग भी जुड़ा है। 2021 में AAP ने 14 सीटें जीतकर चंडीगढ़ में सबसे बड़ी पार्टी के रूप में जगह बनाई थी। इसके अगले साल 2022 में हुए पंजाब विधानसभा चुनाव में भी पार्टी ने जीत दर्ज कर राज्य में सरकार बनाई थी।",
+      "article_body": "",
+      "article_length_chars": 1769,
+      "category": "india",
+      "published_at": "2026-12-25T23:56:45+00:00",
+      "generated_at": "2026-12-26T12:47:57.560337+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 55.86,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "एक महीने पहले बना भाजपा-अकाली गठबंधन चंडीगढ़ निगम चुनाव जीता:34 में से 18 सीटों पर कब्जा; कांग्रेस को 12, AAP 14 से दो सीटों पर सिमटी",
+          "url": "https://www.bhaskar.com/local/chandigarh/news/chandigarh-municipal-corporation-election-results-live-counting-140098304.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-25T23:56:45+00:00"
+        }
+      ],
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/26/dbgifmagic_-_2026-12-26t144200_034_1798276331906.gif",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.bhaskar.com/local/chandigarh/news/chandigarh-municipal-corporation-election-results-live-counting-140098304.html",
+      "image_credit": "Dainik Bhaskar",
+      "image_lookup_attempted_at": "2026-12-26T13:00:43.276689+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/379e3fdc1e8ba7333464.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "hi-e2f7f9a78b",
+      "lang": "hi",
+      "slug": "9-22-10-e2f7f9a78b",
+      "url": "hi/posts/9-22-10-e2f7f9a78b.html",
+      "title": "कश्मीर-लद्दाख में एवलांच, 9 मौतें:घर से 22 लोग बचाए गए; सोनमर्ग में 10 फीट बर्फ, कारें दबीं; श्रीनगर में एयरपोर्ट-हाईवे बंद",
+      "summary": "जम्मू-कश्मीर में बर्फीले तूफान के बाद एवलांच और भूस्खलन की घटनाओं में 7 लोगों की मौत हो गई। गुरेज में 15 घंटे के अंदर 4 एवलांच आए। आर्मी कैंप इसकी चपेट में आ गया, 2 जवानों को सुरक्षित निकाला गया।…",
+      "source_summary": "जम्मू-कश्मीर में बर्फीले तूफान के बाद एवलांच और भूस्खलन की घटनाओं में 7 लोगों की मौत हो गई। गुरेज में 15 घंटे के अंदर 4 एवलांच आए। आर्मी कैंप इसकी चपेट में आ गया, 2 जवानों को सुरक्षित निकाला गया। सोनमर्ग में 3 दिन के अंदर 10 फीट तक बर्फ जम गई। कारें दब गईं। कुलगाम में एक घर बर्फ से क्षतिग्रस्त हो गया। 22 लोग बचाए गए। खराब मौसम से श्रीनगर एयरपोर्ट पर लगातार दूसरे दिन सभी फ्लाइट्स कैंसिल रहीं, हाईवे बंद रहे। इस बीच रेलवे ने 1100 यात्रियों के लिए श्रीनगर से कटरा के लिए स्पेशल ट्रेन चलाई। कोहरे के कारण दिल्ली एयरपोर्ट पर 116 उड़ानें लेट और 46 रद्द हुईं। वहीं, लद्दाख के द्रास जिले में एवलांच से दो लोगों की मौत हो गई, जबकि 19 लोगों को बचाया गया। जम्मू-कश्मीर और लद्दाख को जोड़ने वाला जोजिला मार्ग पर बर्फबारी के कारण करीब 15 दिनों से सैकड़ों ट्रक ड्राइवर और यात्री फंसे हुए हैं। इधर, उत्तर प्रदेश समेत 12 राज्यों में घना कोहरा है। पंजाब में भी विजिबिलिटी जीरो रही। यूपी, राजस्थान, पंजाब और उत्तराखंड में अगले 24 घंटे में बारिश का अलर्ट है। जम्मू-कश्मीर में बर्फबारी की 6 तस्वीरें 27 और 28 दिसंबर के मौसम का अनुमान 27 दिसंबर- जम्मू-कश्मीर और उत्तराखंड में कुछ जगहों पर भारी बारिश और बर्फबारी का अलर्ट है। उत्तराखंड में ओले गिरने की भी संभावना है। वहीं, उत्तर प्रदेश में घना कोहरा छा सकता है। राजस्थान के कुछ इलाकों में बारिश के साथ ओले गिरने का अनुमान है। 28 दिसंबर- हिमाचल प्रदेश और उत्तराखंड में कुछ जगहों पर भारी बारिश और बर्फबारी की संभावना है। दोनों राज्यों में भीषण ठंड पड़ सकती है। वहीं, पंजाब, हरियाणा, चंडीगढ़ और दिल्ली में घने से बहुत घने कोहरे का अलर्ट है। बिहार, पूर्वी उत्तर प्रदेश और राजस्थान में भी घना कोहरा छा सकता है। देशभर में सर्दी का हाल मैप से समझिए दिल्ली में हवा का स्तर बेहद खराब दिल्ली की एयर क्वालिटी में शुक्रवार को मामूली सुधार हुआ, लेकिन यह अब भी ‘बेहद खराब’ श्रेणी में बनी हुई है। शुक्रवार को दिल्ली का 24 घंटे का औसत AQI 344 रहा। 59 मॉनिटरिंग स्टेशन में से 10 पर एयर क्वालिटी गंभीर श्रेणी में, 37 पर बेहद खराब, 11 पर खराब और एक केंद्र पर मध्यम श्रेणी में रही। देशभर में प्रदूषण की स्थिति नोट: CPCB के मुताबिक, 0-50 AQI अच्छा, 51-100 संतोषजनक, 101-200 मध्यम, 201-300 खराब, 301-400 बहुत खराब और 401-500 गंभीर श्रेणी में आता है। देशभर से मौसम की तस्वीरें... देशभर का तापमान, एक टेबल में राज्यों में मौसम का हाल... 1. राजस्थान: 6 शहरों में आज बारिश का ऑरेंज-यलो अलर्ट, कई जिलों में घना कोहरा उत्तर भारत में ​एक्टिव वेस्टर्न डिर्स्टबेंस के कारण आज 2 जिलों में बारिश का ऑरेंज और 4 जिलों में यलो अलर्ट है। शनिवार सुबह दौसा, करौली सहित कई जिलों में सुबह कोहरा रहा। पूरी खबर प",
+      "article_body": "",
+      "article_length_chars": 4326,
+      "category": "india",
+      "published_at": "2026-12-25T23:26:58+00:00",
+      "generated_at": "2026-12-26T12:47:57.560337+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 55.58,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "कश्मीर-लद्दाख में एवलांच, 9 मौतें:घर से 22 लोग बचाए गए; सोनमर्ग में 10 फीट बर्फ, कारें दबीं; श्रीनगर में एयरपोर्ट-हाईवे बंद",
+          "url": "https://www.bhaskar.com/national/news/jammu-kashmir-himachal-snowfall-alert-sonamarg-road-closures-update-140098923.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-25T23:26:58+00:00"
+        }
+      ],
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/26/comp_1_2__11_1798281863575.gif",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.bhaskar.com/national/news/jammu-kashmir-himachal-snowfall-alert-sonamarg-road-closures-update-140098923.html",
+      "image_credit": "Dainik Bhaskar",
+      "image_lookup_attempted_at": "2026-12-26T13:00:43.276689+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/5ce00649776cc06465ac.svg",
+      "image_kind": "generated-fallback"
     }
   ]
 }
