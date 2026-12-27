@@ -2110,14 +2110,21 @@ def approve(root, item_id, now=None) -> dict:
         raise KeyError(f"no review item with id {item_id}")
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     c = {"title": it["title"], "keyword": it.get("keyword"), "published": parse_date(it["published_at"]), "summary": it["summary"],
-         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": 0,
-         "market": it.get("market", "IN"), "machine_translated": bool(it.get("machine_translated")),
+         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": it.get("score", 0),
+         "market": it.get("market", "IN"), "feed_country": it.get("feed_country", ""),
+         "feed": it.get("feed", ""), "trend_markets": list(it.get("trend_markets", [])),
+         "machine_translated": bool(it.get("machine_translated")),
          "translation_reviewed": bool(it.get("machine_translated")),
          "translated_from": it.get("translated_from", ""), "source_title": it.get("source_title", ""),
          "image_search_title": it.get("image_search_title", ""),
          "article_body": it.get("article_body", "")}
     if len(tidy(c.get("summary", "") + "\n\n" + c.get("article_body", ""))) < cfg.get("min_article_chars", 1500):
         raise ValueError("article is below the 1,500-character minimum; add source-backed detail before approval")
+    # Recheck freshness, language, sourcing and substance at approval time too;
+    # an old queued topic must not be published just because it was once eligible.
+    approval_reasons = check_quality(c, cfg, now)
+    if approval_reasons:
+        raise ValueError("approval blocked by quality checks: " + ", ".join(approval_reasons))
     if is_duplicate(c, known_entries(posts_doc, pub_doc), cfg["duplicate_similarity"]):
         raise ValueError("already published or near-duplicate of a published topic")
     post = build_post(c, now)
@@ -4926,7 +4933,14 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     root = Path(root)
     cfg = load_config(root / "config.json")
     if queue_only:
+        # Radar polls only Google Trends country feeds, not the full publisher
+        # digest feed set. This keeps the 15-minute scan focused and lightweight.
         cfg["approval_mode"] = True
+        cfg["feeds"] = [
+            feed for feed in cfg.get("feeds", [])
+            if feed.get("enabled", True)
+            and "trends.google.com/trending/rss" in feed.get("url", "")
+        ]
     now = now or datetime.now(timezone.utc)
     live_fetcher = fetcher is None
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
@@ -4945,7 +4959,10 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         # English RSS item made each scheduled run spend minutes on stories that
         # could never be published in this batch.
         translated = []
-        translation_sources = hindi_translation_sources(
+        # The 15-minute radar focuses on country-level trend discovery. The
+        # regular two-hour Auto Blog run retains the existing Hindi translation
+        # and bilingual editorial-review flow.
+        translation_sources = [] if queue_only else hindi_translation_sources(
             cands, cfg.get("max_hindi_translation_candidates_per_run", 24)
         )
         for source_candidate in translation_sources:
