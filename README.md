@@ -2,7 +2,7 @@
 
 Bilingual (English / हिंदी) trending-topics site. A Python pipeline reads public RSS feeds, applies a
 content-quality gate, and writes **source-linked digests** as static HTML. Hosted on GitHub Pages;
-GitHub Actions checks enabled feeds every 15 minutes (GitHub may delay scheduled runs). New candidates that pass the existing quality and duplicate checks are held in the approval queue; they are not published until a reviewer explicitly approves them. The workflow can use a free offline Argos English→Hindi
+GitHub Actions runs the full content refresh every two hours. A separate lightweight Trend Radar workflow checks feeds every 15 minutes and only updates the private approval queue; it does not rebuild or publish public pages. New candidates that pass the existing quality and duplicate checks are held for explicit human approval. The workflow can use a free offline Argos English→Hindi
 model to prepare Hindi editions of stories discovered in India and international feeds. Because machine
 translation can distort names, context or meaning, translated editions are now held in the manual review
 queue and are never auto-published. Native Hindi feed stories continue through the normal publication
@@ -55,7 +55,7 @@ Exit codes: `0` ok · `2` every feed failed (nothing written; workflow fails vis
 4. Actions → **Auto Blog** → *Run workflow*. This runs tests, the pipeline, commits any new posts, and deploys.
 5. After the run, check the GitHub Pages `pages build and deployment` workflow. If no digest from the last 72 hours passes the quality gate, the page explains that and shows older qualifying coverage separately.
 
-Schedule: `*/15 * * * *` checks feeds every 15 minutes in UTC (GitHub may delay or coalesce scheduled runs). This is a best-effort discovery cadence, not a guaranteed real-time alert.
+Schedule: `auto-blog.yml` runs every two hours. `trend-radar.yml` checks feeds every 15 minutes in UTC using the queue-only mode (GitHub may delay or coalesce scheduled runs). This is a best-effort discovery cadence, not a guaranteed real-time alert.
 GitHub may delay scheduled runs, and disables schedules on repos with no activity for 60 days (re-enable under Actions).
 A normal push to `main` refreshes stored summaries; the scheduled run fetches feeds every two hours. Generated content is committed to `main`, and GitHub Pages' built-in deployment workflow publishes it. Workflow-bot commits use `[skip ci]` to avoid CI loops. The home and language listings show only items published in the last 72 hours. Older qualifying digests remain under a separately labelled “Earlier coverage” archive, rather than being presented as current news.
 
