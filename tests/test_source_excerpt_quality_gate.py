@@ -11,7 +11,7 @@ import engine
 
 class SourceExcerptQualityGateTests(unittest.TestCase):
     def test_flags_publisher_labelled_quote_rollup(self):
-        body = "\\n\\n".join([
+        body = "\n\n".join([
             'cricket.com.au: “Daniel Sams scored an important half-century.”',
             'cricket.com.au (additional detail): “His bowling will be important.”',
             'Sydney Thunder: “Reiley Mark comes into the squad.”',
@@ -20,7 +20,7 @@ class SourceExcerptQualityGateTests(unittest.TestCase):
         self.assertTrue(engine.source_excerpt_rollup_needs_refresh(body))
 
     def test_does_not_flag_editorial_analysis_with_source_attribution(self):
-        body = "\\n\\n".join([
+        body = "\n\n".join([
             "Sydney Thunder's selection change gives the side another spin option.",
             "The key tactical question is whether Sams can restrict the Renegades' powerplay scoring.",
             "Fraser-McGurk's recent scoring rate makes early control especially important.",
@@ -38,7 +38,7 @@ class SourceExcerptQualityGateTests(unittest.TestCase):
             "to watch, but the match may also turn on how Thunder manage the powerplay and middle "
             "overs. The confirmed squad change gives Thunder another spin option."
         )
-        body = "\\n\\n".join([
+        body = "\n\n".join([
             'cricket.com.au: “Daniel Sams scored an important half-century in the last match.”',
             'cricket.com.au (additional detail): “His left-arm bowling will be important.”',
             'cricket.com.au: “Jake Fraser-McGurk scored a rapid century two games ago.”',
