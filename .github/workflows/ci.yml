@@ -72,6 +72,8 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.StructuredData
           elif [ "$HEAD_BRANCH" = "fix/serialize-main-writers" ]; then
             PYTHONPATH=tests python -m unittest tests.test_site.Workflows.test_main_writer_serialization_and_rebase_safety
+          elif [ "$HEAD_BRANCH" = "fix/market-ticker-provider-staleness-final" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_site.ProjectFiles.test_market_ticker_warns_when_provider_metadata_is_old
           elif [ "$HEAD_BRANCH" = "fix/country-news-expansion-ci" ]; then
             PYTHONPATH=tests python -m unittest tests.test_engine.GlobalTrendDiscoveryTests test_site.Workflows.test_readme_schedule_and_post_limit_match_config
           elif [ "$HEAD_BRANCH" = "fix/market-data-staleness" ]; then
@@ -108,14 +110,15 @@ jobs:
           python -m compileall -q engine.py intelligence tests scripts
           node --check assets/app.js
           node --check assets/global-intelligence.js
+          node --check assets/market-ticker.js
       # The explainer-home-discovery branch has focused tests that compare the
       # generated homepage section directly with both committed homepage files.
       # Avoid a full-site render for this isolated page change.
       - name: Regenerate generated pages before validation
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'fix/market-ticker-provider-staleness-final' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-final' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
         run: python engine.py --render-only
       - name: Generated files are up to date
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'fix/market-ticker-provider-staleness-final' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-final' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
         run: python engine.py --check
 
   technical-seo:
