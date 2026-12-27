@@ -4,6 +4,25 @@
 
   var DATA_ENDPOINT = 'https://snapdata.dev/api/v1/all/in/latest.json';
   var META_ENDPOINT = 'https://snapdata.dev/api/v1/meta.json';
+  // The provider publishes every three hours; flag metadata older than 72 hours.
+  var MAX_META_AGE_MS = 72 * 60 * 60 * 1000;
+
+  function freshnessLabel(meta) {
+    var generatedAt = Date.parse(meta && meta.generated_at);
+    if (!isFinite(generatedAt)) return 'Provider freshness unknown · check dates';
+    var age = Date.now() - generatedAt;
+    if (age < -5 * 60 * 1000) return 'Provider timestamp invalid · check dates';
+    if (age > MAX_META_AGE_MS) {
+      return 'STALE DATA · provider snapshot ' + new Date(generatedAt).toISOString().slice(0, 10);
+    }
+    if (!meta || meta.status !== 'ok') {
+      return 'Provider status: ' + (meta && meta.status ? meta.status : 'unknown') + ' · check dates';
+    }
+    if (Array.isArray(meta.stale_datasets) && meta.stale_datasets.length) {
+      return 'Provider reports stale datasets · check dates';
+    }
+    return 'Daily snapshot · not live';
+  }
   var ITEMS = [
     ['XAU.24K.INR.G', 'GOLD 24K', '₹', '/g'],
     ['XAU.22K.INR.G', 'GOLD 22K', '₹', '/g'],
@@ -98,12 +117,7 @@
     ticker.appendChild(track.cloneNode(true));
     ticker.lastChild.setAttribute('aria-hidden', 'true');
 
-    if (dateLabel) {
-      var providerStatus = meta && typeof meta.status === 'string' ? meta.status : 'unknown';
-      dateLabel.textContent = providerStatus === 'ok'
-        ? 'Daily snapshot · not live'
-        : 'Provider status: ' + providerStatus + ' · check dates';
-    }
+    if (dateLabel) dateLabel.textContent = freshnessLabel(meta);
   }
 
   function load() {
