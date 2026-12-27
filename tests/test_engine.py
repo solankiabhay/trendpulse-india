@@ -2779,3 +2779,87 @@ class EnrichmentShortlistTests(unittest.TestCase):
         self.assertEqual(engine.enrichment_shortlist(candidates, cfg), set())
 
 
+
+
+class TrendApprovalModeTests(unittest.TestCase):
+    def test_google_trends_candidates_are_held_until_approval_while_regular_news_keeps_existing_flow(self):
+        root = make_root()
+        cfg_path = root / "config.json"
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+        cfg["trend_approval_mode"] = True
+        cfg["max_review_items_per_run"] = 10
+        cfg_path.write_text(json.dumps(cfg), encoding="utf-8")
+
+        trend_feed = {
+            "url": "https://trends.google.com/trending/rss?geo=IN",
+            "lang": "en", "category": "trending", "name": "Google Trends India", "market": "IN",
+        }
+        trend_summary = " ".join([
+            "The report describes the latest development, the institutions involved and the public context.",
+            "It sets out the timeline, the available evidence and the next steps stated by the sources.",
+            "Readers can compare the original reports and check the dates and details before drawing conclusions.",
+            "The development may affect technology adoption, business planning and public discussion across India.",
+            "The source material explains what has been announced and which details remain subject to confirmation.",
+        ] * 8)
+        trend_xml = (
+            '<item><title>AI policy India</title>'
+            '<pubDate>Sat, 17 Oct 2026 04:00:00 GMT</pubDate>'
+            f'<description>{trend_summary}</description>'
+            '<ht:news_item><ht:news_item_title>India announces a new artificial intelligence policy framework</ht:news_item_title>'
+            '<ht:news_item_url>https://policy.example/ai-framework</ht:news_item_url>'
+            '<ht:news_item_source>Policy Desk</ht:news_item_source></ht:news_item>'
+            '<ht:news_item><ht:news_item_title>Technology industry responds to India AI policy framework</ht:news_item_title>'
+            '<ht:news_item_url>https://technology.example/ai-response</ht:news_item_url>'
+            '<ht:news_item_source>Technology Desk</ht:news_item_source></ht:news_item></item>'
+        )
+        normal_xml = item(
+            "Parliament budget session to begin next week",
+            related=[
+                ("Parliament budget session to begin next week", "https://news.example/a1", "The Hindu"),
+                ("Budget session dates announced by ministry", "https://other.example/b2", "Mint"),
+            ],
+        )
+        fetcher = fetcher_for({
+            trend_feed["url"]: rss([trend_xml]),
+            FEED_EN["url"]: rss([normal_xml]),
+            FEED_HI["url"]: rss([]),
+        })
+        cfg["feeds"] = [trend_feed, FEED_EN, FEED_HI]
+        cfg_path.write_text(json.dumps(cfg), encoding="utf-8")
+
+        stats = engine.run(root, fetcher=fetcher, now=NOW)
+        posts = json.loads((root / "posts.json").read_text(encoding="utf-8"))["posts"]
+        review = json.loads((root / "review.json").read_text(encoding="utf-8"))["items"]
+
+        self.assertEqual([post["title"] for post in posts], ["Parliament budget session to begin next week"])
+        self.assertEqual(len(review), 1)
+        self.assertTrue(review[0]["trend_candidate"])
+        self.assertEqual(review[0]["keyword"], "AI policy India")
+        self.assertEqual(review[0]["trend_markets"][0]["country"], "IN")
+        self.assertIn("trend_topic_requires_editorial_approval", review[0]["reasons"])
+        self.assertEqual(stats["trend_topics_queued"], 1)
+        self.assertEqual(stats["published"], [posts[0]["id"]])
+
+    def test_trending_candidate_detection_uses_trends_provenance_not_headline_words(self):
+        self.assertTrue(engine.is_trending_candidate({
+            "keyword": "AI India", "trend_markets": [], "title": "An ordinary article",
+        }))
+        self.assertTrue(engine.is_trending_candidate({
+            "keyword": None, "trend_markets": [{"country": "IN"}],
+        }))
+        self.assertFalse(engine.is_trending_candidate({
+            "keyword": None, "trend_markets": [], "title": "A trending technology headline",
+        }))
+
+    def test_trend_review_item_keeps_score_and_market_signals_for_approval(self):
+        candidate = {
+            "lang": "en", "title": "AI policy update", "category": "technology",
+            "published": NOW, "summary": "A source-backed summary.",
+            "sources": [{"publisher": "Source", "url": "https://source.example/story"}],
+            "keyword": "AI policy India", "trend_markets": [{"country": "IN", "feed": "Google Trends India"}],
+            "score": 82.5, "merged_feeds": ["Google Trends India"],
+        }
+        queued = engine.review_item(candidate, NOW, ["trend_topic_requires_editorial_approval"])
+        self.assertEqual(queued["trend_score"], 82.5)
+        self.assertEqual(queued["trend_markets"][0]["country"], "IN")
+        self.assertTrue(queued["trend_candidate"])
