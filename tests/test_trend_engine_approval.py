@@ -46,6 +46,47 @@ class TrendApprovalQueueTests(unittest.TestCase):
         self.assertFalse(held)
         self.assertEqual(queue, [])
 
+
+    def test_queue_only_run_persists_candidates_without_rendering_public_pages(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "config.json").write_text(json.dumps({
+                "site_name": "TrendPulse India",
+                "site_url": "https://trendpulseindia.com",
+                "contact_email": "editor@example.com",
+                "feeds": [],
+                "approval_mode": True,
+                "max_new_posts_per_run": 4,
+                "max_review_items_per_run": 12,
+                "max_review_items": 100,
+                "min_article_chars": 1500,
+            }), encoding="utf-8")
+            candidate = dict(self.candidate)
+            candidate["summary"] = "Evidence-backed story context. " * 70
+            with patch.object(engine, "collect", return_value=[candidate]), \\
+                 patch.object(engine, "score", return_value=91), \\
+                 patch.object(engine, "hindi_translation_sources", return_value=[]), \\
+                 patch.object(engine, "cluster_candidates", side_effect=lambda items, cfg: items), \\
+                 patch.object(engine, "balanced_candidates", side_effect=lambda items: items), \\
+                 patch.object(engine, "is_duplicate", return_value=False), \\
+                 patch.object(engine, "check_quality", return_value=[]), \\
+                 patch.object(engine, "render_site") as render_site, \\
+                 patch.object(engine, "update_market") as update_market:
+                stats = engine.run(
+                    root, fetcher=lambda _url: b"", now=self.now, queue_only=True
+                )
+            saved = json.loads((root / "review.json").read_text(encoding="utf-8"))
+            self.assertEqual(stats["published"], [])
+            self.assertEqual(stats["queued_for_review"], 1)
+            self.assertEqual(saved["items"][0]["reasons"], ["approval_required"])
+            render_site.assert_not_called()
+            update_market.assert_not_called()
+
     def test_review_queue_limit_is_respected_without_auto_publishing(self):
         queue = [{"id": "existing"}]
         held = engine.queue_for_approval(
