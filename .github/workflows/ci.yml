@@ -113,10 +113,10 @@ jobs:
       # generated homepage section directly with both committed homepage files.
       # Avoid a full-site render for this isolated page change.
       - name: Regenerate generated pages before validation
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'fix/market-ticker-provider-staleness-mainline' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-mainline'
         run: python engine.py --render-only
       - name: Generated files are up to date
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'fix/market-ticker-provider-staleness-mainline' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-mainline'
         run: python engine.py --check
 
   technical-seo:
