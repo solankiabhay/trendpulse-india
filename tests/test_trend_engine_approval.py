@@ -1,5 +1,9 @@
+import json
+import tempfile
 import unittest
 from datetime import datetime, timezone
+from pathlib import Path
+from unittest.mock import patch
 
 import engine
 
@@ -46,13 +50,7 @@ class TrendApprovalQueueTests(unittest.TestCase):
         self.assertFalse(held)
         self.assertEqual(queue, [])
 
-
     def test_queue_only_run_persists_candidates_without_rendering_public_pages(self):
-        import json
-        import tempfile
-        from pathlib import Path
-        from unittest.mock import patch
-
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "config.json").write_text(json.dumps({
@@ -68,15 +66,17 @@ class TrendApprovalQueueTests(unittest.TestCase):
             }), encoding="utf-8")
             candidate = dict(self.candidate)
             candidate["summary"] = "Evidence-backed story context. " * 70
-            with patch.object(engine, "collect", return_value=[candidate]), \\
-                 patch.object(engine, "score", return_value=91), \\
-                 patch.object(engine, "hindi_translation_sources", return_value=[]), \\
-                 patch.object(engine, "cluster_candidates", side_effect=lambda items, cfg: items), \\
-                 patch.object(engine, "balanced_candidates", side_effect=lambda items: items), \\
-                 patch.object(engine, "is_duplicate", return_value=False), \\
-                 patch.object(engine, "check_quality", return_value=[]), \\
-                 patch.object(engine, "render_site") as render_site, \\
-                 patch.object(engine, "update_market") as update_market:
+            with (
+                patch.object(engine, "collect", return_value=[candidate]),
+                patch.object(engine, "score", return_value=91),
+                patch.object(engine, "hindi_translation_sources", return_value=[]),
+                patch.object(engine, "cluster_candidates", side_effect=lambda items, cfg: items),
+                patch.object(engine, "balanced_candidates", side_effect=lambda items: items),
+                patch.object(engine, "is_duplicate", return_value=False),
+                patch.object(engine, "check_quality", return_value=[]),
+                patch.object(engine, "render_site") as render_site,
+                patch.object(engine, "update_market") as update_market,
+            ):
                 stats = engine.run(
                     root, fetcher=lambda _url: b"", now=self.now, queue_only=True
                 )
