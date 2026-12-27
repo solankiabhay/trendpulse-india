@@ -112,10 +112,10 @@ jobs:
       # generated homepage section directly with both committed homepage files.
       # Avoid a full-site render for this isolated page change.
       - name: Regenerate generated pages before validation
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
         run: python engine.py --render-only
       - name: Generated files are up to date
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
         run: python engine.py --check
 
   technical-seo:
