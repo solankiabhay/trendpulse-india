@@ -543,6 +543,21 @@ class Workflows(unittest.TestCase):
         self.assertIn('`0 */2 * * *`', readme)
         self.assertIn(f"At most {cfg['max_new_posts_per_run']} new posts per run", readme)
 
+    def test_main_writer_serialization_and_rebase_safety(self):
+        workflows = [
+            ROOT / ".github/workflows/auto-blog.yml",
+            ROOT / ".github/workflows/publish-intelligence-pages.yml",
+            ROOT / ".github/workflows/competitor-intelligence.yml",
+        ]
+        for path in workflows:
+            with self.subTest(workflow=path.name):
+                self.assertIn("group: trendpulse-main-writer", path.read_text(encoding="utf-8"))
+        self.assertIn('conflicts="$(git diff --name-only --diff-filter=U)"', self.ab)
+        self.assertIn('if [ "$conflicts" = "en/build-info.json" ]', self.ab)
+        self.assertIn("git checkout --ours -- en/build-info.json", self.ab)
+        self.assertIn("GIT_EDITOR=true git rebase --continue", self.ab)
+        self.assertIn("git rebase --abort", self.ab)
+
     def test_concurrency_permissions_and_tests(self):
         self.assertIn("cancel-in-progress: false", self.ab); self.assertIn("group: trendpulse-pipeline", self.ab)
         self.assertIn("permissions:\n  contents: read", self.ab); self.assertNotIn("write-all", self.ab + self.ci)
