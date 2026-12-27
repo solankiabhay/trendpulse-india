@@ -4922,9 +4922,11 @@ def backfill_missing_images(posts, cfg, root, limit=12):
 
 
 
-def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_only=False) -> dict:
+def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_only=False, queue_only=False) -> dict:
     root = Path(root)
     cfg = load_config(root / "config.json")
+    if queue_only:
+        cfg["approval_mode"] = True
     now = now or datetime.now(timezone.utc)
     live_fetcher = fetcher is None
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
@@ -5041,6 +5043,24 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                     log.exception("candidate failed (%s): %s", c.get("title"), e)
     if dry_run:
         stats["published"] = [p["id"] for p in new_posts]
+        return stats
+    if queue_only:
+        # The fast radar worker only writes the private review queue. It does not
+        # render pages, refresh old posts, backfill images or update market pages.
+        rev = load_review(root / "review.json")
+        have = {i["id"] for i in rev["items"]} | {k["id"] for k in known_entries(posts_doc, pub_doc)}
+        fresh = [q for q in queue if q["id"] not in have]
+        fresh.sort(key=lambda item: (item.get("score", 0), item.get("queued_at", "")), reverse=True)
+        fresh = fresh[:cfg.get("max_review_items_per_run", 20)]
+        cutoff = (now - timedelta(days=7)).isoformat()
+        kept = [i for i in rev["items"] if i.get("queued_at", cutoff) >= cutoff]
+        kept.sort(key=lambda item: (item.get("queued_at", ""), item.get("score", 0)), reverse=True)
+        combined = (fresh + kept)[:cfg.get("max_review_items", 100)]
+        if fresh or len(combined) != len(rev["items"]):
+            write_json(root / "review.json", {"version": 1, "items": combined})
+        stats["queued_for_review"] = len(fresh)
+        stats["published"] = []
+        log.info("trend radar queued %d candidate(s); no public pages were rendered", len(fresh))
         return stats
     # Refresh thin published posts fairly. Failed attempts are cooled down for 24 hours
     # so a blocked publisher does not prevent later posts from being tried on future runs.
@@ -5199,6 +5219,7 @@ def main(argv=None) -> int:
     ap.add_argument("--render-only", action="store_true", help="regenerate pages without fetching feeds")
     ap.add_argument("--refresh-only", action="store_true", help="refresh thin stored articles without collecting or publishing new stories")
     ap.add_argument("--dry-run", action="store_true", help="fetch and evaluate, write nothing")
+    ap.add_argument("--queue-only", action="store_true", help="discover and queue candidates without rendering or publishing public pages")
     ap.add_argument("--check", action="store_true", help="verify generated files are up to date")
     ap.add_argument("--build-site", metavar="DIR", help="copy deployable files to DIR")
     ap.add_argument("--list-review", action="store_true", help="show items waiting for manual review")
@@ -5230,7 +5251,7 @@ def main(argv=None) -> int:
                 log.error("cannot approve: %s", e); return 4
         if a.check:
             return 0 if check_generated(a.root) else 1
-        stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only)
+        stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only, queue_only=a.queue_only)
         write_feed_health_summary(stats)
     except ConfigError as e:
         log.error("configuration error: %s", e); return 3
