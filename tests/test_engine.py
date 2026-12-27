@@ -2864,3 +2864,32 @@ class TrendApprovalModeTests(unittest.TestCase):
         self.assertEqual(queued["trend_score"], 82.5)
         self.assertEqual(queued["trend_markets"][0]["country"], "IN")
         self.assertTrue(queued["trend_candidate"])
+
+    def test_manual_approval_publishes_trend_draft_and_preserves_market_provenance(self):
+        root = make_root()
+        summary = (
+            "Officials described the policy timeline, the institutions responsible and the evidence "
+            "released with the announcement. The source reports explain the scope, the intended "
+            "implementation steps and the areas that remain subject to further clarification. "
+        ) * 12
+        candidate = {
+            "lang": "en", "title": "India AI policy framework details explained",
+            "category": "technology", "published": NOW, "summary": summary,
+            "article_body": "",
+            "sources": [
+                {"publisher": "Policy Desk", "title": "Policy framework", "url": "https://policy.example/framework"},
+                {"publisher": "Technology Desk", "title": "Industry response", "url": "https://technology.example/response"},
+            ],
+            "keyword": "AI policy India",
+            "trend_markets": [{"country": "IN", "feed": "Google Trends India"}],
+            "score": 77.0,
+        }
+        queued = engine.review_item(candidate, NOW, ["trend_topic_requires_editorial_approval"])
+        engine.write_json(root / "review.json", {"version": 1, "items": [queued]})
+
+        published = engine.approve(root, queued["id"], now=NOW)
+
+        self.assertEqual(published["trend_markets"][0]["country"], "IN")
+        self.assertEqual(published["score"], 77.0)
+        self.assertTrue((root / published["url"]).exists())
+        self.assertEqual(engine.load_review(root / "review.json")["items"], [])
