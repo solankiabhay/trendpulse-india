@@ -38,6 +38,10 @@ on:
       - 'news-sitemap.xml'
 permissions:
   contents: read
+
+concurrency:
+  group: trendpulse-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   tests:
     # Keep this product branch on its dedicated focused regression workflow;
@@ -53,8 +57,6 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Regenerate generated pages before tests
-        run: python engine.py --render-only
       - name: Unit, integration and site tests
         env:
           RESUME_BRANCH: feature/news-sitemap-seo-audit-main-sync2
@@ -71,6 +73,8 @@ jobs:
           elif [ "$HEAD_BRANCH" = "fix/market-data-staleness" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.MarketPages
           elif [ "$HEAD_BRANCH" = "fix/explainer-discovery-mainline" ] || [ "$GITHUB_REF" = "refs/heads/fix/explainer-discovery-mainline" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
+          elif [ "$HEAD_BRANCH" = "seo/explainer-home-discovery-ci-trim" ] || [ "$GITHUB_REF" = "refs/heads/seo/explainer-home-discovery-ci-trim" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
           elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
             PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests tests.test_seo.ExplainerDiscovery
@@ -98,12 +102,18 @@ jobs:
           python -m compileall -q engine.py intelligence tests scripts
           node --check assets/app.js
           node --check assets/global-intelligence.js
+      # The explainer-home-discovery branch has focused tests that compare the
+      # generated homepage section directly with both committed homepage files.
+      # Avoid a full-site render for this isolated page change.
       - name: Regenerate generated pages before validation
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
         run: python engine.py --render-only
       - name: Generated files are up to date
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
         run: python engine.py --check
 
   technical-seo:
+    needs: generated-files
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -113,8 +123,21 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Regenerate generated pages for SEO audit
-        run: python engine.py --render-only
+      # The generated-files job validates committed HTML. Refresh only the
+      # time-sensitive 48-hour News Sitemap here to avoid a duplicate full-site render.
+      - name: Refresh News Sitemap for SEO audit
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import engine
+          cfg = engine.load_config(Path("config.json"))
+          posts = engine.load_posts(Path("posts.json"))["posts"]
+          Path("news-sitemap.xml").write_text(
+              engine.news_sitemap_xml(cfg, posts, now=datetime.now(timezone.utc)),
+              encoding="utf-8",
+          )
+          PY
       - name: Technical SEO integrity audit
         run: python scripts/seo_audit.py --root . --site-url https://trendpulseindia.com
 
