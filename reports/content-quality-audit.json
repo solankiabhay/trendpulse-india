@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:40:29.210518+00:00",
+  "generated_at": "2026-12-27T09:14:22.156021+00:00",
   "methodology": {
     "purpose": "Mechanical triage signals for editorial review; not a fact-check or quality certification.",
     "context_threshold_words": 60,
@@ -13,17 +13,17 @@
     ]
   },
   "summary": {
-    "total_articles": 1369,
+    "total_articles": 1373,
     "by_language": {
       "en": {
-        "articles": 1056,
+        "articles": 1057,
         "average_quality_score": 81.8,
         "thin_context": 340,
         "single_or_zero_source_domain": 365,
         "noindex": 830,
-        "pipeline_indexable": 226,
+        "pipeline_indexable": 227,
         "pipeline_blocked": 830,
-        "in_sitemap": 226,
+        "in_sitemap": 227,
         "indexability_reasons": {
           "article_below_minimum_length": 830,
           "english_summary_script_mismatch": 1,
@@ -32,14 +32,14 @@
         }
       },
       "hi": {
-        "articles": 313,
+        "articles": 316,
         "average_quality_score": 80.6,
         "thin_context": 0,
-        "single_or_zero_source_domain": 303,
+        "single_or_zero_source_domain": 306,
         "noindex": 104,
-        "pipeline_indexable": 209,
+        "pipeline_indexable": 212,
         "pipeline_blocked": 104,
-        "in_sitemap": 209,
+        "in_sitemap": 212,
         "indexability_reasons": {
           "article_below_minimum_length": 104,
           "headline_rollup_without_article_body": 40,
@@ -48,7 +48,7 @@
       }
     },
     "flag_counts": {
-      "fewer_than_2_distinct_source_domains": 668,
+      "fewer_than_2_distinct_source_domains": 671,
       "page_is_noindex": 934,
       "published_over_7_days_ago": 1156,
       "thin_context_under_60_words": 340
@@ -1772,7 +1772,7 @@
         "cricket.com.au",
         "thehindu.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2392,7 +2392,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 3,
+      "published_age_days": 4,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -2531,7 +2531,7 @@
         "latimes.com",
         "nytimes.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3770,7 +3770,7 @@
       "distinct_source_domains": [
         "npr.org"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8660,7 +8660,7 @@
       "distinct_source_domains": [
         "cbc.ca"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8834,7 +8834,7 @@
         "indiatoday.in",
         "telegraphindia.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -9155,7 +9155,7 @@
       "distinct_source_domains": [
         "cbc.ca"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -9404,7 +9404,7 @@
         "lavercup.com",
         "tennisworldusa.org"
       ],
-      "published_age_days": 70,
+      "published_age_days": 71,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -9429,7 +9429,7 @@
       "distinct_source_domains": [
         "cbc.ca"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -9877,7 +9877,7 @@
         "reuters.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 45,
+      "published_age_days": 46,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10403,7 +10403,7 @@
         "sports.yahoo.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -10767,7 +10767,7 @@
         "livemint.com",
         "ndtvprofit.com"
       ],
-      "published_age_days": 47,
+      "published_age_days": 48,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11360,7 +11360,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11560,7 +11560,7 @@
         "cricbuzz.com",
         "cricinfo.com"
       ],
-      "published_age_days": 70,
+      "published_age_days": 71,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12494,7 +12494,7 @@
         "khaleejtimes.com",
         "mid-day.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -12516,7 +12516,7 @@
         "bloomberg.com",
         "businessinsider.com"
       ],
-      "published_age_days": 53,
+      "published_age_days": 54,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14454,7 +14454,7 @@
         "finance.yahoo.com",
         "wsj.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14824,7 +14824,7 @@
         "crictracker.com",
         "indiatoday.in"
       ],
-      "published_age_days": 44,
+      "published_age_days": 45,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14849,7 +14849,7 @@
         "thehindu.com",
         "thewire.in"
       ],
-      "published_age_days": 70,
+      "published_age_days": 71,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -20226,6 +20226,27 @@
       "flags": []
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/sydney-thunder-v-melbourne-renegades-match-preview-2a29dc4a46.html",
+      "language": "en",
+      "title": "Sydney Thunder v Melbourne Renegades: match preview",
+      "quality_score": 100,
+      "context_word_count": 239,
+      "context_paragraph_count": 1,
+      "source_link_count": 4,
+      "distinct_source_domains": [
+        "betting.betfair.com",
+        "cricket.com.au",
+        "foxsports.com.au",
+        "sydneythunder.com.au"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": []
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/syed-modi-depth-of-home-talent-in-focus-68c215ea91.html",
       "language": "en",
       "title": "Syed Modi: Depth of Home Talent in Focus",
@@ -20282,7 +20303,7 @@
         "espn.in",
         "hindustantimes.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20382,7 +20403,7 @@
         "kansascity.com",
         "nypost.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22618,7 +22639,7 @@
         "thehindu.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 70,
+      "published_age_days": 71,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23332,7 +23353,7 @@
         "news.sky.com",
         "theguardian.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24176,7 +24197,7 @@
         "cbsnews.com",
         "wlwt.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29149,7 +29170,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30055,6 +30076,26 @@
       "flags": []
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/92-12-9-57-1-113-8c5c517487.html",
+      "language": "hi",
+      "title": "पुणे में 92 करोड़ के बैंक फ्रॉड में पति-पत्नी गिरफ्तार:घर से कैश, 12 कार्ड और 9 मोबाइल जब्त; 57 बैंकों में 1,113 ट्रांजैक्शन किए",
+      "quality_score": 80,
+      "context_word_count": 778,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/943865aeb6.html",
       "language": "hi",
       "title": "कुमार विश्वास की छोटी बेटी संग दिखा खास दोस्त, फोटो वायरल",
@@ -30395,7 +30436,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30860,7 +30901,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31011,7 +31052,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31051,7 +31092,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31879,7 +31920,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32478,6 +32519,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/rld-8ae45dcd3d.html",
+      "language": "hi",
+      "title": "RLD प्रमुख जयंत बोले- मोहम्मद शमी हमारी टीम में शामिल:पार्टी के निशान वाली गेंद सौंपी; शमी बोले- नई शुरुआत, देखते हैं कितनी स्विंग मिलती है",
+      "quality_score": 80,
+      "context_word_count": 832,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/robert-kiyosaki-f7df613d98.html",
       "language": "hi",
       "title": "'सच हो रही भविष्यवाणी...', Robert Kiyosaki बोले- आ गया इतिहास का सबसे बड़ा क्रैश",
@@ -32638,6 +32699,26 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/up-blo-pm-10-c0be6cbcde.html",
+      "language": "hi",
+      "title": "UP चुनाव से पहले बिहार से वोटर्स शिफ्टिंग पर एक्शन:BLO से वोटर्स लिस्ट तलब; राहुल बोले-बिहार के बाद यूपी में भी वोट डालिए,PM आवास-₹10 हजार कैश लीजिए",
+      "quality_score": 80,
+      "context_word_count": 890,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "bhaskar.com"
+      ],
+      "published_age_days": 0,
+      "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+      "is_indexable_by_pipeline": true,
+      "indexability_reasons": [],
+      "in_sitemap": true,
+      "flags": [
+        "fewer_than_2_distinct_source_domains"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/upcoming-maruti-suzuki-cars-wagonr-ev-2027-033617d3ac.html",
       "language": "hi",
       "title": "Upcoming Maruti Suzuki Cars: नई WagonR से सस्ती EV तक, 2027 में मारुति ला रही आधी दर्जन कारें",
@@ -32718,7 +32799,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],

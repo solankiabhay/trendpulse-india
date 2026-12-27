@@ -4152,38 +4152,216 @@
       ]
     },
     {
-      "id": "en-5793dacbe0",
+      "id": "hi-47636958a2",
+      "lang": "hi",
+      "title": "Moto G88 : आ रहा मोटोरोला का नया फोन, मिलेगा 50MP सेल्फी कैमरा और 6500mAh की बैटरी",
+      "category": "technology",
+      "published_at": "2026-12-27T07:59:17+00:00",
+      "summary": "मोटोराला एक नया स्मार्टफोन लेकर आ रहा है, जिसका नाम Moto G88 होगा. इस स्मार्टफन के अंदर दो 50 मेगापिक्सल के कैमरा और 6500mAh की बैटरी दी जाएगी. साथ ही इसमें कई कमाल के फीचर्स देखने को मिलेंगे.",
+      "sources": [
+        {
+          "title": "Moto G88 : आ रहा मोटोरोला का नया फोन, मिलेगा 50MP सेल्फी कैमरा और 6500mAh की बैटरी",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdXRVSm9iNWpUY001RW9sRk4tcVo3Nm1HM3hFWFBXYlNzbDAxY2s3RzVDQU1UYTFzUVdzT2lnNzBZUU9LY21vd3B5RkJGTkw3bmt4cGxJZG5vSGxZSVdObGluRTF1TE1rREg5d3FsRTB2Rm5FVXJsMjdKQnJrVENmeU11eU5qTHhuUk0zSmxISF9VNXZDMHVpaU9JOHBYVWJXRzhsRHprLUE5WVVtOWFobGZWTjJwMWUwYkFKX2lxQlh2RzdpeFHSAcsBQVVfeXFMTkpYclNLR3J4NG5hVERFTl9kaXlfWklPamNDRlNycm52SVdvQmczRGoyODRNTlBsUUZQT2VoQTdSNTBFUkZQWi1oLThPd1NqdFVIYzh3QVpCYWxPNlhhTXNmZUlhVmExNTlleDZiUXV0SWF4TWtGajBMYVpwVnFhUmhvU1BoU3NoaU9mbXBXc2JCWXFCVEhQUHhUcUNDV0owekV6cTlRSnBnUDA3cjFzSHBXaXBOWUN0c2J1OU1yZVpEQlY1R1lXX1NvWDA?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-27T07:59:17+00:00"
+        },
+        {
+          "title": "Moto G68 (संभावित) Geekbench पर हुआ स्पॉट, Snapdragon 6 Gen 5 चिप और Android 17 के साथ हो सकता है लॉन्च",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV1pzMWZlTzkwcWhUVTJBYXE2ZHo4WWEwb0dMX3hFcnRIOE1PZDcwVUg5QTNYcWg5YzdFRDE5RlJTTnhJT3lQdEVSdFVYOFVTSUtkNW9DUlhnLU10LW5UejRRSFJCY1hremtPTnZGVzBLam5FY2U3am5aNWlHQ1I2YUlsWlg1OC1VYVE4bTZuSVRqeVpRQUIxRnNR0gGfAUFVX3lxTE5Oa0lGMmh5LVA3eWE4NW1RbXBCR1laREtXLWZseElNd0c4RENRZTVScDJMUDFRbzJlYkJGbFp4OUsyQTVDT2NHbzZMclMxVldadllVenpLcEpMd0xvdEtTRGFXeWVKYXU2cnVHMFpNb01selN1eEgxQlR3OVVvYjgtUE9ibFBYajFtUVQxdEdvQ09hSlRIOTlqSEg5VVg0Zw?oc=5",
+          "publisher": "91Mobiles"
+        },
+        {
+          "title": "Motorola लॉन्च करेगा किफायती 5G फोन, मिलेगा 50MP Sony कैमरा और 120Hz डिस्प्ले",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObk5YZXJkV1EtUVVoXzU1TUJpWmpVazE2aTNZOERtUTNXbTZlZkwxczZPdnlPQ0E4Y1ZNR0I0d05XOWRVVkU5YVVlWWFKMkdWcVA3SGlFclRuTmdEbGluUE1GUmQxRVMwamdmbVNVZkZSNDVqTzdEQUVEQnE3X3d4UHhMTnFkbkpaMlY3RjM4ZS1OVHZOZ1kwX1pUcXRaVEVoTXF5aUdrdF9YVWtGN21Qc0VmRWc1UHVrMEt1OERmcV9Ma2t3Vlk0UDZ2NVNocjF5amJz?oc=5",
+          "publisher": "Jagran"
+        },
+        {
+          "title": "Moto G के मेटल कैमरा मॉड्यूल का डिज़ाइन लीक हो गया है, Snapdragon 6 Gen 5 चिप Geekbench पर दिखाई दी है।",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT0U0NlpZX29VNnBPajRwdzhTMVZRQ0NJWFN6NkVvMmVvcmxfVGZSMDNndWtTNng4bHBZdm5SVklaY080V21oVTFfUTk3WV9Zc1NOVjdPZW9vM3h6UjlxMHZ0Y0tVbzZGRUZfNHpEVVdIX3dRMkgwTEFDLWNOVW01Y1V1eDJCWkloZzhsTEJUdkRFcjRJRlZKbGludzlCRUhud0JrR2F0SDJZcE9DT2hmSUVTNEZnOWI0?oc=5",
+          "publisher": "Vietnam.vn"
+        },
+        {
+          "title": "Moto G88 में मिल सकता है स्क्वेयर कैमरा मॉड्यूल, जल्द लॉन्च की तैयारी",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTGV2M2t5cG5nVkVEaE0tVk1MeDBPQ3FjNG1BQWZDTGJyell5QTc5TXpZWThBVkVsdG9rTWloMV9KSGRHQ1VwX2l6aGJmc3QtM0hpb1RwVFFsNGlybU1rUGNkNjlCY0JwYzVkVWRNcHN5MXd6SWYweGlkQVloYzAyREk0Y0VZY1JoYUlTOE1mbFZZekI0WnZ0d2ZnTGRCX1JGVWhJNXlvQ3RsOGPSAbMBQVVfeXFMT0U0eVAycjdsYTFhcTVZQmNBYzByRDlBNEJFRjRZNk5Zck1lOFdScDBMdVdJb3hNSDdwYXNHVjlET2VhTUZvejlyaV9vMFhQYVFqbk9MSGVQMm93RnBtVVFPV25kWi1hT2VjOGJnaXh2akJFMUt5U1NsQ20tVEVQVlRHLV92ZmUxeWJtbnFnVUpqQndQOEhfc3RNaUtmOU1oblRHYm0zNGlYNl9lY2dma2ZVZDg?oc=5",
+          "publisher": "Gadgets 360"
+        },
+        {
+          "title": "आ रहा मोटोरोला का नया फोन, मिलेगा 50MP फ्रंट कैमरा",
+          "url": "https://www.aajtak.in/technology/tech-news/story/motorola-moto-g88-specifications-features-leaked-ttecr-dskc-2731772-2026-12-27",
+          "publisher": "Aaj Tak",
+          "feed_timestamp": "2026-12-27T07:59:17+00:00",
+          "rss_excerpt": "मोटोराला एक नया स्मार्टफोन लेकर आ रहा है, जिसका नाम Moto G88 होगा. इस स्मार्टफन के अंदर दो 50 मेगापिक्सल के कैमरा और 6500mAh की बैटरी दी जाएगी. साथ ही इसमें कई कमाल के फीचर्स देखने को मिलेंगे."
+        }
+      ],
+      "market": "IN",
+      "keyword": null,
+      "feed": "Google News TECHNOLOGY (hi)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-5b3a29d1c6",
       "lang": "en",
-      "title": "China threatens retaliation over US AI chip export bill",
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
       "category": "world",
-      "published_at": "2026-12-27T06:46:05+00:00",
+      "published_at": "2026-12-27T06:21:25+00:00",
+      "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s westGet our , or Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week.Meteorologist Jonathan How said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday.",
+      "sources": [
+        {
+          "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-27T06:21:25+00:00",
+          "rss_excerpt": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s westGet our , or Queenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week.Meteorologist Jonathan How said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday."
+        },
+        {
+          "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZVNXT3F4N25ONS1MZkxiSUoxZ3FJTVp1aHhQYVExWV92c1FkVXdpS0NaSzRmUC02aGVmTmZ6ZDNZS3VXX2gwakM5c25ZWXFlZ19La1IyUVlKWWhVTzFYalFVcVdiZG5DNVBuOUVPQW82aG9wLVE0ODlWdVF3RjFVellqS3NCTWxOelNyOElaVWNaR1l0dkpyTmhNdnk4VkhCcVd6ZFJQRFpRbXZnbVAyNV92b05pYnVxMlIyenJfSmhwWFBQRkNTeWNRRDBnR3gzNndIamdZR2NHd0czd0FPMk51X2tHTm1mRlFjSlVmc251eUk?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-27T01:28:00+00:00"
+        },
+        {
+          "title": "Cyclone threat builds as heat surges",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlRoekRoYWw0RjUyel9ISGxVZEFhOVNQTHVhWUhqZTJYV2I2X2RGYXBxR0d2dDRyYXBaY24zcVFHUFF1LUE1cW5EUVlJRXNndzlZZ0Vib0szR3ByVW0yay04UFZ0dnkxZEVhSmxWM0VIR1NwUkg4R2YzVVdISHItVVgyZ3RrMWpFdnFtSDFPZ0hfN0d1c3dkYTVwampRakVOWUM1ZVlYWnNLYlI2ZHlVWHd4UUgwU1h5Z3R0MUhwY1lsTmNPRFBsbFd0Qjk5S1J4V1VfV2NqcGV3X3ZMMmRHSGtIazdEYXBIUkhwYk1RN0E0Zw?oc=5",
+          "publisher": "News.com.au"
+        },
+        {
+          "title": "Tropical low expected to reach category one off Far North Queensland",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN2ZsYTcwVHhWZEdta1JuZ3B1anZpSERXUmFCSTZ4MG1TQktRV2Z0OW05NWhoTHZmcDloRU1LZkFjWDhjelcyYWptbVJhZXFvSVVEUmtaQ05lY1RpRHdjOWwtLUVvQmsyTDNYRnRaSURma1VYd0FuWDFSTE5rLW9oWEVXa0hFRzRLUE9fc2RYY09VU2hjbEZSbXZtek1hZVZXSTNnSU9uSUx0QQ?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Far North Qld braces as Cyclone Owen develops",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNE9JQVNJdlJBb1ZJbUxMM204VmVTRlFreS1Ibk9JZ1VrQXI4b0FkYXJsSVByQW5yS0EzWnIwQWpvRFJSVEtwU3FRUV9CeEdrN3VqQUwxZmhvaWYxRkpjenhlTUpoVDJOQlVwd0VOUVRSU1EtNl8zU3hJMC1pRUpOTlF2WDMzV0pDc3dWUXdNRkpIbGNkNFlhTTlQS2JqSW5GVXhZcGRWV1c0cVV4QlIxQUIzcVp4YW5VQmpZM3ppYkI1WmVkdTR5dC1lQTRnUUZCZmw2anQ3MUc1dVEwemlQNzJFalVrSm5uMmVodFJ5U0dGU0NJdE5jd1VOUHVsanc?oc=5",
+          "publisher": "The Australian"
+        },
+        {
+          "title": "Cyclone watch issued for Queensland coast as tropical low intensifies",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaS00R1F0YzVETXJYWlczMWxPSWx5dG44T2xLQ2JKYXk1YzR1aGsyVDBubklKVmVkUmVubW12U1RQYnl0UjVEYjNGdHNFaHRLXzFpVkxQTTYyV3h1Z3pwWU1ENHZHT29fSEpnR1JlRU5Da3V2UDBpdGxQcGstVGNvVzhsUVpkLWp4aXowMDJpRHFXdHp0c0otYWdCdUREaXZNd1RQWVAzS3JuNU9jLVVEYTBtTndOcmlDaEl1QW8yRjRERjhDanlhODlNYWhWdW9lMHc?oc=5",
+          "publisher": "The Age"
+        }
+      ],
+      "market": "GB",
+      "keyword": null,
+      "feed": "The Guardian World",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-0af5e05130",
+      "lang": "en",
+      "title": "'Break a leg': Nathan Cleary and Mary Fowler announce engagement",
+      "category": "world",
+      "published_at": "2026-12-27T04:50:00+00:00",
+      "summary": "Fowler has posted a series of photos to her Instagram, with text that says: \"Hi, this is my fiancé.\"",
+      "sources": [
+        {
+          "title": "'Break a leg': Nathan Cleary and Mary Fowler announce engagement",
+          "url": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
+          "publisher": "ABC News Australia",
+          "feed_timestamp": "2026-12-26T22:08:50+00:00",
+          "rss_excerpt": "Fowler has posted a series of photos to her Instagram, with text that says: \"Hi, this is my fiancé.\""
+        },
+        {
+          "title": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMzR0UmUtcmdjMWhMOTc5dDliMEhsdDlyVWlTLUpBc2d2OXRsQU9DUlhvLXl4Y2NOU0xDaWJZZGU2d3F5c2VRaVpIQjRWcVA4aUJKMHlMbDl3eUNBXzRzUXA2SC13WVhFRTNMc3loY3p2V0RHc25XY0xkNVk3aUFSWWk2SW1vUVVVaVhmLTdNUERrQWZyNG1KQUpkWUpDTms4WmhWdGJHZTJSZVN6WGZIV0JwV2QwelhCOUVKMFZRY3pISWc?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-26T23:31:00+00:00"
+        },
+        {
+          "title": "'Break a leg': Nathan Cleary and Mary Fowler announce engagement",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGJZa3FPdUx0R2YzZmkzYlE4ZnFuejFLWkdaeDNOdEZTR1JtWGpuRnlZNFdqbmZSOVVlUXlxVFBGSDBrUEVoTnNtT2dMQmp3OFZ6NFI0Z0hjYXhxYTdWYUIzT2RFTjl2WFZOTmFfVl9paGpBakZzUnNaSFZORkoxYjVJNGM3OFZHczRmTWF2SkhjdGxuRVN3SWdsd1pNanc?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Sporting power couple Mary Fowler and Nathan Cleary announce engagement",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLU1xVVd1T0YyV29LaDlpRkF2UDVYTjZITE1VblpHUjA5enNBcUJ2aElteWpEMXZZSUxMb3dJN0NSeFBJX2ZkU1JFWnFYb0VFWVU2YW1jMnVCc2VuSWctbVBSTmYwT0lJZEt6QnZlU2xNVlJlaF9OVGNSMzNzNktMMERmXzh5ZEtFM1NnWg?oc=5",
+          "publisher": "9Now"
+        },
+        {
+          "title": "‘This is my fiance’: Kisses in the snow, diamond sparkles as sports royalty celebrates",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd3UxU01LRkNRUVhuSWpOaVpvaVdFblhvaEtYV1pMdDFzbUpucm8xbkduSXhzXzlRZG1VOXRyYlFVdFZBd3cyblptLUNhOVBsZkxETnZWYzNHTWZYZTR2UjViYVZ6RUV5TURVd1U1emdBcXJtNFNZclJUUVdHREY5anJrZW9jNDVCVTQwN0xaOGVWZ1dHMGM2MGZka2RDNmFBQ0l1R09XOTQtTFRKUE92ZzlWQUVIY1AzaEk1aQ?oc=5",
+          "publisher": "SMH.com.au"
+        },
+        {
+          "title": "‘This is my fiance’: Nathan Cleary and Mary Fowler engaged",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWjBpejcwNnFYYlBKMXlTbXZobnBfVnlEclJGSjJNU19PVWNaelNHWnZ4Zll0clZubVpNRHl5X09nR05weDVkLTFsZ1BMYzNUTDQ2THlpd0pFNXlDQ3kwNU5DZVJBV2FrVDhBWEM0LXliUFVPOG9tT1BGajBRc0FpSXk0bVdtRFZzSmJJa09MZDdnbXJtSHZ1QlhrM2hZVXIzOURFZzg4VzNxd3p6RmpuNUg2WEU3WXplNDBhVFA1SEgwTUFpOVFfeWU5RzVCMEhMUnBkWElZYTBBQW91TjdWNnI3WlV0M0o1UjVvdzNBLUd6Ty1wWU1OMw?oc=5",
+          "publisher": "The Daily Telegraph"
+        },
+        {
+          "title": "Australian sports stars Mary Fowler and Nathan Cleary announce their engagement",
+          "url": "https://www.stuff.co.nz/sport/361074950/australian-sports-stars-mary-fowler-and-nathan-cleary-announ",
+          "publisher": "Stuff"
+        },
+        {
+          "title": "Australian sport power couple Mary Fowler and Nathan Cleary announce engagement",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/australian-sport-power-couple-mary-fowler-and-nathan-cleary-announce-engagement",
+          "publisher": "The Guardian"
+        }
+      ],
+      "market": "AU",
+      "keyword": null,
+      "feed": "ABC News Australia Top Stories",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-3f75529947",
+      "lang": "en",
+      "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
+      "category": "world",
+      "published_at": "2026-12-27T06:51:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "China threatens retaliation over US AI chip export bill",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-          "publisher": "NewsNation",
-          "feed_timestamp": "2026-12-27T06:46:05+00:00"
+          "title": "Northern California forecast: Storms bring heavy rain, Sierra snow, gusty winds starting Saturday",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkVTYTZQdkdsMzR5RjdOcEl5Q2lheG85Y3Fodkw5Y0hvcDZpbS1GaUdUSE9ZdVRiNnRzNkNBU3ZKMVBJX1FJN28zRkxnbDJnWU9lZUlONDNzWTR2Ui1tV1U2d1hJZVRsM29ESXQxVkVzRXVnZ0YwMFBfa2VxRmdsYUY3ZmFNWjRKZE9DTU9tM05EOWY5Qk93Rk9MM1FzNHlqeF85bnJpZEhKX09TaHc0?oc=5",
+          "publisher": "KCRA",
+          "feed_timestamp": "2026-12-27T06:51:00+00:00"
         },
         {
-          "title": "China warns of \"chaos\" if Trump signs chip exports bill",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
-          "publisher": "Axios"
+          "title": "Tracking a strong weekend storm and its impacts in the valley and the Sierra | NevadaWX 2Go | 2news.com",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR2lPck1HSWtPRGNJWEt1Q2pYYThYUXNZYzNuOE1ocm1QUWFUMWw1eW1oOFR5bXJHbEpZam9fUjlPY19jVUZCYkhjMlpmZ1NOQ1FjYXluYjUwbDRZWXYzMEtHcTRNZ05tcmtaTUE4TW82dE0wUzJtWDNGVFBYcm5HSnV1WEdjblNuWTR3dDdDamNodlBaaEdRSzUwUlA3bnE3T3d3X01aSkhWVFMyZHp3OG9rckVRN2VTN243S2FqOW5IWFdsQzlDbE1VX3JUQVBSbUZvZG9lSF94b3ZpR3dhR05FSUFWTDd1OGx6RVMtaVFFYTBEazVvZlhRLWh4UQ?oc=5",
+          "publisher": "KTVN"
         },
         {
-          "title": "‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbTlvNkx6QVBVaW9Lc3FiVkNQWmZ5Zl9zeE5ONE8yS3QwZlRubnhncXBYMjhtLV9BWGNYbVUzcDNjOFlXWnY0WjNYX0ZoeHItdDRkb29pdEltUGd0TmRHQU5EX0RiMzlYVXA1ZGd4eXN0N3YzVVowSVBiQ3Z1UWk1VV9VU0xNM3lDY3c?oc=5",
-          "publisher": "The New York Times"
+          "title": "Winter storms could disrupt Reno and Sierra travel through New Year’s Day",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDFjNHdfbllsRE12SF9oMnVHdDljd3JVRkowZVVGOEtNaG9OUDMyUlNKUmxCMlh1NEM2WGJGTEZmMy05d095eWFMZHNuZEVIWUF4bjJHZ2NzOFNTbk9lUkZvbU1fQS1VMUowcThLZXFRUDFULWpsS2VncFVOUWE3UHJ1Rk9WY1ZMQ3FFT0ZWSmx6eGMweEFlVzdhZlVOWTRYSTBPVDln0gG6AUFVX3lxTE1qTnk2dDVzeTJHREJPdXY1VU50cDhRRFY5WElSb0I5V25pMVpSbjE5aTQtSkJIY1U4aV95a1FURGFvQVo1ZGkyQ1l5MjBJTmVHT1p4T0VRQnlMbkFKakREQ3pHcGZaOGwzX2daZ1hHRmFjYUxYOEh4aHhYelo2aXNZWnJ5Y3NURVVTX1dpRXdHb0ozRDhyODRnellQNmlNRkhwWkhIZkJpbU9HYWY0el9sSXlKckNrV1VPZw?oc=5",
+          "publisher": "KOLO | 8 News Now"
         },
         {
-          "title": "Export controls can help prevent war in Asia",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QQUNrd1VLV1F2bF80UjBIaFUtRnJzcDhYQkNKWVB3RGt6cHdtZ0Vwc1dpbV9EYU5aVnRwZ3JnZUlpZHV3YTR6ckZMSVAtVm9QTWtnV191TlNrbmEyOG5DU2lSMmVJX2F3V2l1OXFyMA?oc=5",
-          "publisher": "Noahpinion"
+          "title": "Tahoe to see absolutely epic amount of snow through next week. Here is a timeline",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DLXFwak5VajNYMjFZUXBfX2MxWXU1TGpJLUFmVFZWM0ZWSzN6VlBYMHkyMFVCMmszLUJSemlBN0FJM0t5VUotNzZFSEhycFpndDF3X3V0ZUlEaG9NQXRfdE1reFpBc1JjNzZyQUVWUVl0MFZaN3VIN2FfQWNnRWs?oc=5",
+          "publisher": "San Francisco Chronicle"
         },
         {
-          "title": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVllNlNmRlJKeVBaSkxUVXNpSEdHM2Y4OVNNWUZaeWh4bG9nUlVRd1FkYmtsUWN1c1VyZWZuUEJfMVoxMW5ZZ1JhMkItTDNwenotSTc5dkdVbFlvUVJZUVFYaEg1WWZvNXNsMGFQelk2bEhRSW9PcGRkWlF4Ul8wY09wMDlJa21QaGNBbjJON2NwQzgwanp3bXVpYlVaUE94UkFib1FXcFpBVzdaS01uT0d3?oc=5",
-          "publisher": "Bloomberg.com"
+          "title": "California’s Sierra Nevada could see more than 10 feet of snow in coming days",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaUNWMmJDcFYzeXk2dzlYVDFoNUZlT1h1UmV6RTNkV2JtNUU5aFpTVzZFRF9yakt3RXdFNXpBZUp5M1U0VXNPRndISE9LYTFfWWw4M0pqbERmbExBQnhaR2ZHUHRXcFFPN2JSdF9ha2xDM3BjU0htNlI4LU9MODhrbkU0M204bS1RcWlQX1RpWnBZZV9QS3hnNmZIS2tmWHJiN2dFUtIBqgFBVV95cUxPN0xfQ2lERkFOVmV5dzBRbWc0Q3hQa1pnR1VwYTFqSHZXUjNsY0o5ei0yRE45cU1BVEhrNDNVNUtkS0lEdG5oVVpuRUhMQ3RKbTZ4X3pJZ01QczU3c3U1ZkdOeWRzcGtUaXk2bHFrU0FWVTdiUHdPUGJsTWpFR0R3ZXJqb0JpQTlWQlBnT2xZWXdlcnRuWDBYQjU4Q25lZWJETlpucFVrSkZHQQ?oc=5",
+          "publisher": "KTLA"
         }
       ],
       "market": "AE",
@@ -4194,186 +4372,186 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-77abb1b043",
+      "id": "hi-eda12ee258",
       "lang": "hi",
-      "title": "मेहर अल 3200 जहारे अल्ते सरकोफेज झूठी नीउ स्पोर zum Sohn Ramses द्वितीय।",
+      "title": "बैकस्टेज आई टीवी - Sendung",
       "category": "trending",
-      "published_at": "2026-12-27T08:00:00+00:00",
+      "published_at": "2026-12-27T08:30:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "Mehr als 3200 Jahre alte Sarkophage liefern neue Spur zum Sohn Ramses’ II.",
-          "url": "https://www.geo.de/wissen/forschung-und-technik/sakkara--sarkophage-aus-ramses--familie-gefunden-38733650.html",
-          "publisher": "Geo.de"
+          "title": "Backstage im TV - Sendung",
+          "url": "https://www.tvspielfilm.de/tv-programm/sendung/backstage,6b16e2fd328b063a1f901d1d.html",
+          "publisher": "TV Spielfilm"
         },
         {
-          "title": "Ägypten: Grabkammer von Pharao Ramses II entdeckt – Sensationsfund nach 3200 Jahren",
-          "url": "https://www.rtl.de/news/videos/aegypten-grabkammer-von-pharao-ramses-ii-entdeckt-sensationsfund-nach-3200-jahren-6b2cf31bb4e790bb81096564.html",
-          "publisher": "RTL.de"
+          "title": "Wichtiger TV-Termin für über 4 Millionen Krimi-Zuschauer: Das ZDF lüftet die letzten Geheimnisse der \"Rosenheim-Cops\"",
+          "url": "https://www.watson.de/unterhaltung/tv/239250260-wichtiger-tv-termin-fuer-ueber-4-millionen-krimi-zuschauer-das-zdf-lueftet-die-letzten-geheimnisse-der-rosenheim-cops",
+          "publisher": "Watson.de"
         },
         {
-          "title": "Sensationsfund in Ägypten: Archäologen stoßen in elf Metern Tiefe auf Spuren einer Pharaonenfamilie",
-          "url": "https://www.hna.de/welt/sensationsfund-grab-der-familie-von-ramses-ii-entdeckt-zr-94654024.html",
-          "publisher": "HNA"
+          "title": "ZDF blickt hinter die Kulissen seiner Krimi-Dauerbrenner",
+          "url": "https://www.quotenmeter.de/n/178636/zdf-blickt-hinter-die-kulissen-seiner-krimi-dauerbrenner",
+          "publisher": "Quotenmeter"
         }
       ],
       "market": "DE",
-      "keyword": "हथकड़ी",
+      "keyword": "die rosenheim-cops",
       "feed": "Google Trends Germany [local Hindi edition]",
       "machine_translated": true,
       "translated_from": "en",
-      "source_title": "Mehr als 3200 Jahre alte Sarkophage liefern neue Spur zum Sohn Ramses’ II.",
-      "image_search_title": "Mehr als 3200 Jahre alte Sarkophage liefern neue Spur zum Sohn Ramses’ II.",
+      "source_title": "Backstage im TV - Sendung",
+      "image_search_title": "Backstage im TV - Sendung",
       "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-9a8e7f7464",
+      "id": "en-4cdf6c73c3",
       "lang": "en",
-      "title": "Opinion | The Year 2026, in 10 Charts",
+      "title": "Backstage im TV - Sendung",
       "category": "trending",
-      "published_at": "2026-12-27T08:00:00+00:00",
+      "published_at": "2026-12-27T08:30:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "Opinion | The Year 2026, in 10 Charts",
-          "url": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
-          "publisher": "The New York Times"
+          "title": "Backstage im TV - Sendung",
+          "url": "https://www.tvspielfilm.de/tv-programm/sendung/backstage,6b16e2fd328b063a1f901d1d.html",
+          "publisher": "TV Spielfilm"
         },
         {
-          "title": "2026 in review – did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon",
-          "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/2026-in-review-did-it-suck-massively-yes-were-there-good-bits-yes",
-          "publisher": "The Guardian"
+          "title": "Wichtiger TV-Termin für über 4 Millionen Krimi-Zuschauer: Das ZDF lüftet die letzten Geheimnisse der \"Rosenheim-Cops\"",
+          "url": "https://www.watson.de/unterhaltung/tv/239250260-wichtiger-tv-termin-fuer-ueber-4-millionen-krimi-zuschauer-das-zdf-lueftet-die-letzten-geheimnisse-der-rosenheim-cops",
+          "publisher": "Watson.de"
         },
         {
-          "title": "Democrats sweep, Trump flops: 6 biggest political stories of 2026",
-          "url": "https://www.nydailynews.com/2026/12/26/biggest-political-stories-nyc-2026/",
-          "publisher": "New York Daily News"
+          "title": "ZDF blickt hinter die Kulissen seiner Krimi-Dauerbrenner",
+          "url": "https://www.quotenmeter.de/n/178636/zdf-blickt-hinter-die-kulissen-seiner-krimi-dauerbrenner",
+          "publisher": "Quotenmeter"
         }
       ],
       "market": "DE",
-      "keyword": "2026",
+      "keyword": "die rosenheim-cops",
       "feed": "Google Trends Germany",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-52de1a0811",
+      "id": "hi-84b1136bba",
       "lang": "hi",
-      "title": "भारतीय कश्मीर में भारी बर्फबारी में सात लोग मारे गए",
+      "title": "रायटर टर्नअराउंड कार्यक्रम के साथ दीर्घकालिक वसूली की तलाश करता है",
       "category": "trending",
-      "published_at": "2026-12-27T07:50:00+00:00",
+      "published_at": "2026-12-27T08:30:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "Seven killed in heavy snowfall in Indian Kashmir",
-          "url": "https://www.cnn.com/2026/12/26/asia/india-kashmir-deaths-snow-intl",
-          "publisher": "CNN"
+          "title": "Rieter seeks long-term recovery with turnaround programme",
+          "url": "https://www.fibre2fashion.com/news/textile-news/rieter-seeks-long-term-recovery-with-turnaround-programme-316170-newsdetails.htm",
+          "publisher": "Fibre2Fashion"
         },
         {
-          "title": "Avalanche Hits Badugam Village in Gurez; Six People Trapped, One Rescued",
-          "url": "https://theglobalkashmir.com/avalanche-hits-badugam-village-in-gurez-six-people-trapped-one-rescued/",
-          "publisher": "The Global Kashmir"
+          "title": "Spuhler Announces Closure of Rieter Plant in Germany",
+          "url": "https://www.bluewin.ch/en/news/spuhler-announces-closure-of-rieter-plant-in-germany-li.3729110",
+          "publisher": "blue News"
         },
         {
-          "title": "Inclement weather batters Jammu region; 4 killed as boulder crushes cab on NH-44 at Banihal",
-          "url": "https://www.dailyexcelsior.com/inclement-weather-batters-jammu-region-4-killed-as-boulder-crushes-cab-on-nh-44-at-banihal/",
-          "publisher": "Daily Excelsior"
+          "title": "Peter Spuhler kritisiert Bundesratswahl: Aeschi wäre besser gewesen als Chiesa",
+          "url": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
+          "publisher": "NZZ"
         }
       ],
       "market": "CH",
-      "keyword": "avalanche",
+      "keyword": "rieter",
       "feed": "Google Trends Switzerland [local Hindi edition]",
       "machine_translated": true,
       "translated_from": "en",
-      "source_title": "Seven killed in heavy snowfall in Indian Kashmir",
-      "image_search_title": "Seven killed in heavy snowfall in Indian Kashmir",
+      "source_title": "Rieter seeks long-term recovery with turnaround programme",
+      "image_search_title": "Rieter seeks long-term recovery with turnaround programme",
       "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-2b12713df5",
+      "id": "en-8bb89050db",
       "lang": "en",
-      "title": "«C’était le chaos, comme à la guerre»",
+      "title": "Rieter seeks long-term recovery with turnaround programme",
       "category": "trending",
-      "published_at": "2026-12-27T07:40:00+00:00",
+      "published_at": "2026-12-27T08:30:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "«C’était le chaos, comme à la guerre»",
-          "url": "https://www.20min.ch/fr/video/drame-de-crans-montana-c-etait-le-chaos-comme-a-la-guerre-103692115",
-          "publisher": "20 Minuten"
+          "title": "Rieter seeks long-term recovery with turnaround programme",
+          "url": "https://www.fibre2fashion.com/news/textile-news/rieter-seeks-long-term-recovery-with-turnaround-programme-316170-newsdetails.htm",
+          "publisher": "Fibre2Fashion"
         },
         {
-          "title": "A Crans-Montana, le mémorial de l'incendie du Constellation est achevé",
-          "url": "https://www.rts.ch/play/tv/19h30/video/a-crans-montana-le-memorial--de-lincendie-du-constellation-est-acheve?urn=urn%3Arts%3Avideo%3A809d9688-54d7-3411-b892-aa973e95d894",
-          "publisher": "rts.ch"
+          "title": "Spuhler Announces Closure of Rieter Plant in Germany",
+          "url": "https://www.bluewin.ch/en/news/spuhler-announces-closure-of-rieter-plant-in-germany-li.3729110",
+          "publisher": "blue News"
         },
         {
-          "title": "«Avec un peu de chance, il y aura une mise en accusation en 2028»",
-          "url": "https://www.blick.ch/fr/suisse/romande/crans-montana-des-avocats-de-victimes-se-penchent-sur-la-procedure/13rhyr2",
-          "publisher": "Blick"
+          "title": "Peter Spuhler kritisiert Bundesratswahl: Aeschi wäre besser gewesen als Chiesa",
+          "url": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
+          "publisher": "NZZ"
         }
       ],
       "market": "CH",
-      "keyword": "crans-montana",
+      "keyword": "rieter",
       "feed": "Google Trends Switzerland",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "hi-90207edfce",
+      "id": "hi-1fa8996949",
       "lang": "hi",
-      "title": "LEGO Settles कॉपीराइट मुकदमा ओवर 'क्वायर आई' स्टार जैकेट",
+      "title": "Resident sue डेवलपर GLP जापान डाटा सेंटर परियोजना को रोकने के लिए",
       "category": "trending",
       "published_at": "2026-12-27T06:50:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "LEGO Settles Copyright Lawsuit Over ‘Queer Eye’ Star’s Jacket",
-          "url": "https://www.lawcommentary.com/articles/lego-queer-eye-antoni-porowski-jacket-copyright-settlement",
-          "publisher": "Law Commentary"
+          "title": "Residents sue developer GLP Japan to halt data centre project",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
+          "publisher": "South China Morning Post"
         },
         {
-          "title": "A five-year LEGO Queer Eye copyright dispute has come to an end",
-          "url": "https://qnews.com.au/a-five-year-lego-queer-eye-copyright-dispute-has-come-to-an-end/",
-          "publisher": "QNews"
+          "title": "Tokyo Residents File First Lawsuit to Halt Data Center Construction",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/27/SBG5O6JYFBGGRIYIVHJP5ZK7E4/",
+          "publisher": "조선일보"
         },
         {
-          "title": "Lego, ‘Queer Eye’ Jacket Designer Agree to End Copyright Dispute",
-          "url": "https://news.bloomberglaw.com/litigation/lego-queer-eye-jacket-designer-agree-to-end-copyright-dispute",
-          "publisher": "Bloomberg Law News"
+          "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+          "url": "https://www.channelnewsasia.com/business/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-6736911",
+          "publisher": "CNA"
         }
       ],
       "market": "SG",
@@ -4381,37 +4559,37 @@
       "feed": "Google Trends Singapore [local Hindi edition]",
       "machine_translated": true,
       "translated_from": "en",
-      "source_title": "LEGO Settles Copyright Lawsuit Over ‘Queer Eye’ Star’s Jacket",
-      "image_search_title": "LEGO Settles Copyright Lawsuit Over ‘Queer Eye’ Star’s Jacket",
+      "source_title": "Residents sue developer GLP Japan to halt data centre project",
+      "image_search_title": "Residents sue developer GLP Japan to halt data centre project",
       "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
       ]
     },
     {
-      "id": "en-71960e9b57",
+      "id": "en-8ec175166a",
       "lang": "en",
-      "title": "LEGO Settles Copyright Lawsuit Over ‘Queer Eye’ Star’s Jacket",
+      "title": "Residents sue developer GLP Japan to halt data centre project",
       "category": "trending",
       "published_at": "2026-12-27T06:50:00+00:00",
       "summary": "",
       "sources": [
         {
-          "title": "LEGO Settles Copyright Lawsuit Over ‘Queer Eye’ Star’s Jacket",
-          "url": "https://www.lawcommentary.com/articles/lego-queer-eye-antoni-porowski-jacket-copyright-settlement",
-          "publisher": "Law Commentary"
+          "title": "Residents sue developer GLP Japan to halt data centre project",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project",
+          "publisher": "South China Morning Post"
         },
         {
-          "title": "A five-year LEGO Queer Eye copyright dispute has come to an end",
-          "url": "https://qnews.com.au/a-five-year-lego-queer-eye-copyright-dispute-has-come-to-an-end/",
-          "publisher": "QNews"
+          "title": "Tokyo Residents File First Lawsuit to Halt Data Center Construction",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/27/SBG5O6JYFBGGRIYIVHJP5ZK7E4/",
+          "publisher": "조선일보"
         },
         {
-          "title": "Lego, ‘Queer Eye’ Jacket Designer Agree to End Copyright Dispute",
-          "url": "https://news.bloomberglaw.com/litigation/lego-queer-eye-jacket-designer-agree-to-end-copyright-dispute",
-          "publisher": "Bloomberg Law News"
+          "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+          "url": "https://www.channelnewsasia.com/business/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-6736911",
+          "publisher": "CNA"
         }
       ],
       "market": "SG",
@@ -4422,83 +4600,7 @@
       "source_title": "",
       "image_search_title": "",
       "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-6910680598",
-      "lang": "hi",
-      "title": "लुडविग क्रिसमस विशेष समीक्षा - यहां तक कि डेविड सुचेत भी इस कमजोर को बचा सकता है, इस तरह के उत्सव को अलग करेगा।",
-      "category": "trending",
-      "published_at": "2026-12-27T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Poirot fans urged to watch 'best-in-class' drama as it makes BBC comeback",
-          "url": "https://www.express.co.uk/showbiz/tv-radio/2274636/poirot-fans-urged-watch-best-class-drama-makes-bbc-comeback",
-          "publisher": "Daily Express"
-        },
-        {
-          "title": "Ludwig’s Christmas Mystery, ‘Animal Oddballs,’ Six Kings Slam, ‘Voices of Hope’",
-          "url": "https://www.imdb.com/news/ni66168099/?ref_=nwc_art_perm",
-          "publisher": "IMDb"
-        }
-      ],
-      "market": "NZ",
-      "keyword": "ludwig",
-      "feed": "Google Trends New Zealand [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
-      "image_search_title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
-      "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-8ef54facb5",
-      "lang": "en",
-      "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
-      "category": "trending",
-      "published_at": "2026-12-27T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Poirot fans urged to watch 'best-in-class' drama as it makes BBC comeback",
-          "url": "https://www.express.co.uk/showbiz/tv-radio/2274636/poirot-fans-urged-watch-best-class-drama-makes-bbc-comeback",
-          "publisher": "Daily Express"
-        },
-        {
-          "title": "Ludwig’s Christmas Mystery, ‘Animal Oddballs,’ Six Kings Slam, ‘Voices of Hope’",
-          "url": "https://www.imdb.com/news/ni66168099/?ref_=nwc_art_perm",
-          "publisher": "IMDb"
-        }
-      ],
-      "market": "NZ",
-      "keyword": "ludwig",
-      "feed": "Google Trends New Zealand",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T08:15:16.274057+00:00",
+      "queued_at": "2026-12-27T08:42:31.414574+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
