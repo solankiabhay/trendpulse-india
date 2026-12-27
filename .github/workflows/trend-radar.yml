@@ -27,6 +27,15 @@ jobs:
           python-version: "3.12"
       - name: Discover emerging topics into the approval queue
         run: python engine.py --queue-only
+      - name: Summarise country-wise topics awaiting approval
+        run: |
+          {
+            echo "## TrendPulse Trend Radar — approval queue"
+            echo
+            echo "Review the country, score and source links in `review.json`. Copy selected IDs into **Auto Blog → Run workflow → approve_ids** to publish after review."
+            echo
+            python engine.py --list-review
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit private review queue
         run: |
           git config user.name "trendpulse-bot"
