@@ -2165,6 +2165,9 @@ def trim_text(text: str, max_chars: int) -> str:
 
 def digest_description(cfg, p) -> str:
     """Build a unique, language-matched description led by the actual story headline."""
+    explicit = normalize_text(p.get("seo_description", ""))
+    if explicit:
+        return trim_text(explicit, 155)
     lang = p.get("lang", "en")
     title = normalize_text(p.get("title", ""))
     # A headline-first snippet keeps two reports about the same event distinct
@@ -4086,7 +4089,7 @@ def article_page(cfg, p, posts, cat_index=None):
              f'<meta property="article:modified_time" content="{esc(modified)}">\n'
              f'<meta property="article:section" content="{esc(section)}">\n')
     alternates = article_alternates(p, posts)
-    return page(cfg, lang, path, p["title"], description, body, alternates=alternates, jsonld=ld, og_type="article",
+    return page(cfg, lang, path, p.get("seo_title") or p["title"], description, body, alternates=alternates, jsonld=ld, og_type="article",
                 noindex=not indexable(p, cfg),
                 og_image=(f"{base}/{hero_path}" if has_hero else None),
                 og_image_alt=p["title"], extra_head=extra)
