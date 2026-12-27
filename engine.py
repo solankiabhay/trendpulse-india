@@ -1929,8 +1929,18 @@ def review_item(c, now, reasons) -> dict:
             "translated_from": c.get("translated_from", ""),
             "source_title": c.get("source_title", ""),
             "image_search_title": c.get("image_search_title", ""),
-            "article_body": c.get("article_body", ""),
+            "article_body": c.get("article_body", ""), "score": c.get("score", 0),
+            "trend_markets": c.get("trend_markets", []),
             "queued_at": now.isoformat(), "reasons": reasons}
+
+
+def queue_for_approval(candidate, now, cfg, queue) -> bool:
+    """Hold an otherwise publishable candidate for explicit human approval."""
+    if not cfg.get("approval_mode", False):
+        return False
+    if len(queue) < cfg.get("max_review_items_per_run", 20):
+        queue.append(review_item(candidate, now, ["approval_required"]))
+    return True
 
 
 
@@ -5012,6 +5022,9 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         stats["duplicates"] += 1
                         record_market_outcome(stats, c.get("market", "IN"), "duplicates")
                         continue
+                    if queue_for_approval(c, now, cfg, queue):
+                        record_market_outcome(stats, c.get("market", "IN"), "approval_required", ["approval_required"])
+                        continue
                     post = build_post(c, now)
                     if not valid_post(post):
                         stats["rejected"].append({"title": c["title"], "reasons": ["invalid_generated_post"]})
@@ -5162,13 +5175,17 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     if queue:
         rev = load_review(root / "review.json")
         have = {i["id"] for i in rev["items"]} | {k["id"] for k in known_entries(posts_doc, pub_doc)} | {p["id"] for p in new_posts}
-        fresh = [q for q in queue if q["id"] not in have][:cfg.get("max_review_items_per_run", 20)]
+        fresh = [q for q in queue if q["id"] not in have]
+        fresh.sort(key=lambda item: (item.get("score", 0), item.get("queued_at", "")), reverse=True)
+        fresh = fresh[:cfg.get("max_review_items_per_run", 20)]
         cutoff = (now - timedelta(days=7)).isoformat()
         kept = [i for i in rev["items"] if i.get("queued_at", cutoff) >= cutoff]  # stale queue entries expire after 7 days
-        # Bound the committed review file as well as the per-run additions.
-        kept = kept[:max(0, cfg.get("max_review_items", 100) - len(fresh))]
-        if fresh or len(kept) != len(rev["items"]):
-            write_json(root / "review.json", {"version": 1, "items": kept + fresh})
+        # Keep the newest, highest-opportunity candidates first so a full review
+        # queue cannot permanently block fresh breaking topics.
+        kept.sort(key=lambda item: (item.get("queued_at", ""), item.get("score", 0)), reverse=True)
+        combined = (fresh + kept)[:cfg.get("max_review_items", 100)]
+        if fresh or len(combined) != len(rev["items"]):
+            write_json(root / "review.json", {"version": 1, "items": combined})
         stats["queued_for_review"] = len(fresh)
     stats["published"] = [p["id"] for p in new_posts]
     log.info("market outcomes: %s", json.dumps(stats["market_outcomes"], sort_keys=True))
