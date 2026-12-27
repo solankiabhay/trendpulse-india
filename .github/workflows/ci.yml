@@ -76,7 +76,7 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
           elif [ "$HEAD_BRANCH" = "seo/explainer-home-discovery-ci-trim" ] || [ "$GITHUB_REF" = "refs/heads/seo/explainer-home-discovery-ci-trim" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
-          elif [ "$HEAD_BRANCH" = "fix/market-data-per-instrument-freshness" ] || [ "$GITHUB_REF" = "refs/heads/fix/market-data-per-instrument-freshness" ]; then
+          elif [ "$HEAD_BRANCH" = "fix/market-data-per-instrument-freshness" ] || [ "$GITHUB_REF" = "refs/heads/fix/market-data-per-instrument-freshness" ] || [ "$HEAD_BRANCH" = "fix/market-data-freshness-mainline" ] || [ "$GITHUB_REF" = "refs/heads/fix/market-data-freshness-mainline" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.MarketPages
           elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
             PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests tests.test_seo.ExplainerDiscovery
