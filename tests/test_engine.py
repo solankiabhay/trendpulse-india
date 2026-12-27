@@ -56,6 +56,7 @@ def make_root(feeds=None):
     # Most pipeline tests validate native feed behaviour; the dedicated Hindi
     # translation tests cover the optional local model without changing fixtures.
     cfg["translate_english_to_hindi"] = False
+    cfg["trend_approval_mode"] = False  # Individual tests opt in when exercising the production approval setting.
     cfg["feeds"] = feeds if feeds is not None else [FEED_EN, FEED_HI]
     (d / "config.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
     shutil.copytree(ROOT / "assets", d / "assets")
