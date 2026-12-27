@@ -5220,7 +5220,7 @@ def main(argv=None) -> int:
             if not review_items:
                 print("No pending editorial approvals.")
             for i in review_items:
-                trend_label = f" | TREND score={i.get('trend_score', 0)} markets={','.join(t.get('country', '') for t in i.get('trend_markets', []))}" if i.get("trend_candidate") else ""
+                trend_label = f" | TREND priority={i.get('trend_score', 0)} markets={','.join(t.get('country', '') for t in i.get('trend_markets', []))}" if i.get("trend_candidate") else ""
                 print(i["id"], "|", i["lang"], "|", i["title"], trend_label, "|", ", ".join(s["publisher"] for s in i["sources"]))
             return 0
         if a.unpublish:
