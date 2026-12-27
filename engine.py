@@ -239,11 +239,11 @@ def source_excerpt_rollup_needs_refresh(text: str) -> bool:
     independently useful preview or explainer. Require at least three such
     paragraphs and a 70% share to avoid flagging ordinary source attribution.
     """
-    parts = [tidy(part) for part in re.split(r"\\n\\s*\\n", text or "") if tidy(part)]
+    parts = [tidy(part) for part in re.split(r"\n\s*\n", text or "") if tidy(part)]
     if len(parts) < 3:
         return False
     attributed = sum(
-        bool(re.match(r"^[^:\\n]{2,100}(?:\\s+\\(additional detail\\))?:\\s*[“\"']", part))
+        bool(re.match(r"^[^:\n]{2,100}(?:\s+\(additional detail\))?:\s*[“\"']", part))
         for part in parts
     )
     return attributed >= 3 and attributed / len(parts) >= 0.70
