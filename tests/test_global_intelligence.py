@@ -73,5 +73,40 @@ class GlobalIntelligenceTests(unittest.TestCase):
         self.assertIn("@media (prefers-reduced-motion: reduce)", css)
 
 
+    def test_privacy_policy_discloses_live_analytics_and_research_form(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "config.json").write_text(json.dumps(self.cfg), encoding="utf-8")
+            files = engine.render_site(
+                root, self.cfg, [], write=False,
+                now=datetime(2026, 12, 26, tzinfo=timezone.utc),
+            )
+        english = files["en/privacy.html"]
+        hindi = files["hi/privacy.html"]
+        self.assertIn("Google Analytics 4", english)
+        self.assertIn("_ga", english)
+        self.assertIn("Research Enquiry", english)
+        self.assertNotIn("no analytics tools", english)
+        self.assertIn("Google Analytics 4", hindi)
+        self.assertIn("रिसर्च पूछताछ", hindi)
+
+    def test_source_click_event_hook_tracks_only_external_article_links(self):
+        app_script = (ROOT / "assets/app.js").read_text(encoding="utf-8")
+        self.assertIn("outbound_source_click", app_script)
+        self.assertIn("main article.post > ul a[href]", app_script)
+        self.assertIn("destination.origin === window.location.origin", app_script)
+        self.assertIn("source_domain", app_script)
+
+    def test_research_conversion_event_is_emitted_only_after_delivery_confirmation(self):
+        form_script = (ROOT / "assets/global-intelligence.js").read_text(encoding="utf-8")
+        self.assertIn('finish(data.success === true, data.message)', form_script)
+        success_branch = form_script.split("if (ok) {", 1)[1].split("} else {", 1)[0]
+        self.assertIn("research_enquiry_submit", success_branch)
+        self.assertIn("research_type: payload.service", success_branch)
+        self.assertIn("target_market: payload.region", success_branch)
+        for personal_field in ("payload.name", "payload.email", "payload.company", "payload.brief"):
+            self.assertNotIn(personal_field, success_branch)
+
+
 if __name__ == "__main__":
     unittest.main()

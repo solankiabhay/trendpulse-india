@@ -62,6 +62,8 @@ jobs:
         run: |
           if [ "$HEAD_BRANCH" = "seo/pension-explainer-internal-links" ] || [ "$GITHUB_REF" = "refs/heads/seo/pension-explainer-internal-links" ]; then
             echo "Static HTML-only SEO link change; no unit tests required."
+          elif [ "$HEAD_BRANCH" = "feat/privacy-and-conversion-measurement-mainline" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests
           elif [ "$HEAD_BRANCH" = "feat/business-finance-intelligence" ] || [ "$GITHUB_REF" = "refs/heads/feat/business-finance-intelligence" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.BusinessFinancePages
           elif [ "$HEAD_BRANCH" = "fix/country-news-expansion-ci" ]; then
@@ -93,6 +95,7 @@ jobs:
         run: |
           python -m compileall -q engine.py intelligence tests scripts
           node --check assets/app.js
+          node --check assets/global-intelligence.js
       - name: Regenerate generated pages before validation
         run: python engine.py --render-only
       - name: Generated files are up to date

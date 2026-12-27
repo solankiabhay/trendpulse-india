@@ -1743,12 +1743,19 @@ INFO = {
         "contact": ("Contact", "How to report an error or contact TrendPulse India.", [
             "<p>To report an error, request a correction or removal, or ask a question, email <a href=\"mailto:{email}\">{email}</a>.</p>",
             "<p>Please include the page address and a short description of the issue.</p>"]),
-        "privacy": ("Privacy Policy", "How TrendPulse India handles visitor data.", [
-            "<ul><li>The site has no accounts, comments or forms.</li>",
-            "<li>At present it sets no cookies and uses no analytics tools.</li>",
-            "<li>The hosting provider may keep technical logs such as IP addresses under its own policy.</li>",
-            "<li>Articles link to external sites that have their own privacy policies.</li>",
-            "<li>If advertising or analytics is added in future, this policy will be updated before it goes live, including cookies and third-party vendors.</li></ul>"]),
+        "privacy": ("Privacy Policy", "How TrendPulse India handles visitor data, analytics and research enquiries.", [
+            "<h2>Data collected when you browse</h2>",
+            "<p>We use Google Analytics 4 through Google Tag Manager to understand how visitors use this site. Depending on tag and browser settings, Google Analytics may process page views, interaction events, approximate location, browser and device details, session information and pseudonymous identifiers. It may use first-party cookies such as <code>_ga</code> and <code>_ga_*</code> to distinguish browsers and sessions. Read <a href=\"https://support.google.com/analytics/answer/11397207\">Google's explanation of Analytics cookies</a> and <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses information from partner sites</a>.</p>",
+            "<h2>Research enquiries and email</h2>",
+            "<p>If you submit the Research Enquiry form, we collect the name and email address you provide, plus any optional company name, selected research service, target market and requirement details. The form also sends the page address, referring page and language to help us respond. Submissions are delivered to our research team by email. Do not include passwords, payment details, health information or other confidential or sensitive information. If you email us directly, we use your message and reply address to respond.</p>",
+            "<h2>Service providers and technical logs</h2>",
+            "<ul><li>Google provides Google Tag Manager and Google Analytics 4. Your browser may send page and device information to Google when these services load. Google's own privacy terms apply to its processing.</li>",
+            "<li>Our hosting provider may keep technical logs, such as IP addresses and request details, for security and service operation.</li>",
+            "<li>The research enquiry delivery service processes form information so it can be sent to our team.</li>",
+            "<li>Articles link to publisher websites and other external services, which have their own privacy policies.</li></ul>",
+            "<h2>Your choices and contact</h2>",
+            "<p>You can manage or delete cookies through your browser settings. Google also provides a <a href=\"https://tools.google.com/dlpage/gaoptout\">Google Analytics opt-out browser add-on</a>. Blocking cookies may affect measurement and some site functions. To ask about information you submitted, contact <a href=\"mailto:{email}\">{email}</a> and include the relevant page or enquiry date. Do not send sensitive personal information by email.</p>",
+            "<p>Advertising scripts are not currently enabled. This policy will be updated when our analytics, advertising or enquiry tools change.</p>"]),
         "editorial": ("Editorial Policy", "How TrendPulse India selects and compiles its digests.", [
             "<p>Articles here are not original research. They are digests compiled automatically from headlines and summaries in public RSS feeds.</p>",
             "<ul><li>Every digest links to the original reports.</li>",
@@ -1786,12 +1793,19 @@ INFO = {
         "contact": ("संपर्क", "गलती की सूचना देने या TrendPulse India से संपर्क करने का तरीका।", [
             "<p>किसी गलती की सूचना देने, सुधार या हटाने का अनुरोध करने, या कोई सवाल पूछने के लिए <a href=\"mailto:{email}\">{email}</a> पर ईमेल करें।</p>",
             "<p>कृपया पृष्ठ का पता और समस्या का संक्षिप्त विवरण साथ भेजें।</p>"]),
-        "privacy": ("गोपनीयता नीति", "TrendPulse India आगंतुकों के डेटा को कैसे संभालता है।", [
-            "<ul><li>इस साइट पर खाते, टिप्पणियाँ या फ़ॉर्म नहीं हैं।</li>",
-            "<li>फ़िलहाल साइट कोई कुकी सेट नहीं करती और कोई एनालिटिक्स टूल इस्तेमाल नहीं करती।</li>",
-            "<li>होस्टिंग प्रदाता तकनीकी लॉग (जैसे IP पता) अपनी नीति के अनुसार रख सकता है।</li>",
-            "<li>लेख बाहरी साइटों से जुड़ते हैं, जिनकी अपनी गोपनीयता नीतियाँ हैं।</li>",
-            "<li>भविष्य में विज्ञापन या एनालिटिक्स जोड़े गए, तो उनके शुरू होने से पहले यह नीति कुकी और तृतीय-पक्ष सेवाओं की जानकारी के साथ अपडेट की जाएगी।</li></ul>"]),
+        "privacy": ("गोपनीयता नीति", "TrendPulse India आगंतुकों के डेटा, एनालिटिक्स और रिसर्च पूछताछ को कैसे संभालता है।", [
+            "<h2>वेबसाइट उपयोग के दौरान एकत्र जानकारी</h2>",
+            "<p>हम वेबसाइट के उपयोग को समझने के लिए Google Tag Manager के माध्यम से Google Analytics 4 का उपयोग करते हैं। टैग और ब्राउज़र सेटिंग के अनुसार Google Analytics पेज व्यू, इंटरैक्शन इवेंट, अनुमानित स्थान, ब्राउज़र और डिवाइस की जानकारी, सेशन डेटा तथा छद्म पहचानकर्ता प्रोसेस कर सकता है। ब्राउज़र और सेशन में अंतर करने के लिए यह <code>_ga</code> और <code>_ga_*</code> जैसी first-party कुकीज़ का उपयोग कर सकता है। <a href=\"https://support.google.com/analytics/answer/11397207\">Google Analytics कुकीज़ की जानकारी</a> और <a href=\"https://policies.google.com/technologies/partner-sites\">Google की partner websites से जानकारी के उपयोग की नीति</a> पढ़ें।</p>",
+            "<h2>रिसर्च पूछताछ और ईमेल</h2>",
+            "<p>Research Enquiry फ़ॉर्म भेजने पर आपका नाम और ईमेल पता, तथा यदि दिया गया हो तो कंपनी का नाम, चुनी गई रिसर्च सेवा, लक्ष्य बाज़ार और आवश्यकता का विवरण एकत्र किया जाता है। जवाब देने में मदद के लिए फ़ॉर्म पेज का पता, पिछला रेफ़रर पेज और भाषा भी भेजता है। पूछताछ हमारी रिसर्च टीम को ईमेल के माध्यम से पहुँचाई जाती है। पासवर्ड, भुगतान विवरण, स्वास्थ्य जानकारी या अन्य गोपनीय/संवेदनशील जानकारी न भेजें। सीधे ईमेल करने पर हम आपके संदेश और जवाब देने के लिए ईमेल पते का उपयोग करते हैं।</p>",
+            "<h2>सेवा प्रदाता और तकनीकी लॉग</h2>",
+            "<ul><li>Google, Google Tag Manager और Google Analytics 4 सेवाएँ प्रदान करता है। इन सेवाओं के लोड होने पर आपका ब्राउज़र पेज और डिवाइस की जानकारी Google को भेज सकता है। Google द्वारा जानकारी के उपयोग पर उसकी अपनी गोपनीयता शर्तें लागू होती हैं।</li>",
+            "<li>होस्टिंग प्रदाता सुरक्षा और सेवा संचालन के लिए IP पते और अनुरोध विवरण जैसे तकनीकी लॉग रख सकता है।</li>",
+            "<li>रिसर्च पूछताछ भेजने वाली सेवा फ़ॉर्म की जानकारी को हमारी टीम तक पहुँचाने के लिए प्रोसेस करती है।</li>",
+            "<li>लेख प्रकाशकों और अन्य बाहरी सेवाओं से जुड़ते हैं, जिनकी अपनी गोपनीयता नीतियाँ हैं।</li></ul>",
+            "<h2>आपके विकल्प और संपर्क</h2>",
+            "<p>आप ब्राउज़र सेटिंग से कुकीज़ को नियंत्रित या हटाकर सकते हैं। Google <a href=\"https://tools.google.com/dlpage/gaoptout\">Google Analytics opt-out browser add-on</a> भी देता है। कुकीज़ ब्लॉक करने से मापन और साइट के कुछ फ़ंक्शन प्रभावित हो सकते हैं। आपके द्वारा भेजी गई जानकारी के बारे में पूछने के लिए <a href=\"mailto:{email}\">{email}</a> पर संबंधित पेज या पूछताछ की तारीख के साथ संपर्क करें। संवेदनशील निजी जानकारी ईमेल से न भेजें।</p>",
+            "<p>वर्तमान में विज्ञापन स्क्रिप्ट सक्षम नहीं हैं। एनालिटिक्स, विज्ञापन या पूछताछ टूल बदलने पर इस नीति को अपडेट किया जाएगा।</p>"]),
         "editorial": ("संपादकीय नीति", "TrendPulse India सार कैसे चुनता और तैयार करता है।", [
             "<p>यहाँ के लेख मौलिक शोध नहीं हैं। ये सार्वजनिक RSS फ़ीड की सुर्खियों और सारांश से स्वचालित रूप से तैयार किए गए संकलन हैं।</p>",
             "<ul><li>हर सार में मूल रिपोर्टों के लिंक दिए जाते हैं।</li>",
