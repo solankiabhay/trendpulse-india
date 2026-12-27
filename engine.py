@@ -64,7 +64,7 @@ DEFAULTS = {
     "max_enrich_candidates_per_run": 10, "max_refresh_attempts_per_run": 10,
     "enrichment_priority_market": "IN", "enrichment_priority_candidates": 16,
     "max_hindi_translation_candidates_per_run": 24,
-    "max_review_items_per_run": 20, "max_review_items": 100, "feeds": [],
+    "max_review_items_per_run": 20, "max_review_items": 100, "trend_approval_mode": False, "feeds": [],
     "cluster_similarity": 0.5, "cluster_min_shared_tokens": 3, "country_page_min_items": 4,
     "market_enabled": True,
     "market_endpoint": "https://snapdata.dev/api/v1/all/in/latest.json",
@@ -1921,10 +1921,18 @@ def load_review(path):
     return load_json(path, {"version": 1, "items": []}, ok)
 
 
+def is_trending_candidate(candidate: dict) -> bool:
+    """Identify a Google Trends topic after feed clustering, without guessing from its headline."""
+    return bool(candidate.get("keyword") or candidate.get("trend_markets"))
+
+
 def review_item(c, now, reasons) -> dict:
     return {"id": make_id(c["lang"], c["title"]), "lang": c["lang"], "title": c["title"], "category": c["category"],
             "published_at": c["published"].isoformat(), "summary": c["summary"], "sources": c["sources"],
             "market": c.get("market", "IN"), "keyword": c.get("keyword"), "feed": c.get("feed", ""),
+            "trend_candidate": is_trending_candidate(c), "trend_score": c.get("score", 0),
+            "trend_markets": [dict(item) for item in c.get("trend_markets", [])],
+            "merged_feeds": list(c.get("merged_feeds", [])),
             "machine_translated": bool(c.get("machine_translated")),
             "translated_from": c.get("translated_from", ""),
             "source_title": c.get("source_title", ""),
@@ -2101,7 +2109,8 @@ def approve(root, item_id, now=None) -> dict:
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     c = {"title": it["title"], "keyword": it.get("keyword"), "published": parse_date(it["published_at"]), "summary": it["summary"],
          "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": 0,
-         "market": it.get("market", "IN"), "machine_translated": bool(it.get("machine_translated")),
+         "market": it.get("market", "IN"), "trend_markets": [dict(item) for item in it.get("trend_markets", [])],
+         "machine_translated": bool(it.get("machine_translated")),
          "translation_reviewed": bool(it.get("machine_translated")),
          "translated_from": it.get("translated_from", ""), "source_title": it.get("source_title", ""),
          "image_search_title": it.get("image_search_title", ""),
@@ -4919,7 +4928,9 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     live_fetcher = fetcher is None
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
-    stats = {"queued_for_review": 0, "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
+    stats = {"queued_for_review": 0, "trend_topics_queued": 0,
+             "trend_approval_mode": bool(cfg.get("trend_approval_mode", False)),
+             "feeds_ok": 0, "feeds_failed": 0, "candidates": 0, "published": [], "rejected": [], "duplicates": 0,
              "errors": 0, "all_feeds_failed": False, "candidate_markets": {}, "published_markets": {}, "market_outcomes": {}, "feed_health": [], "feeds_empty": 0,
              "geo_signals_added": 0, "clustered_candidates": 0,
              "enriched_candidates": 0, "enriched_candidates_by_market": {}, "enrichment_diagnostics_by_language": {}}
@@ -5011,6 +5022,16 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                             stats["geo_signals_added"] += 1
                         stats["duplicates"] += 1
                         record_market_outcome(stats, c.get("market", "IN"), "duplicates")
+                        continue
+                    if cfg.get("trend_approval_mode", False) and is_trending_candidate(c):
+                        review_reasons = ["trend_topic_requires_editorial_approval"]
+                        if len(queue) < cfg.get("max_review_items_per_run", 20):
+                            queue.append(review_item(c, now, review_reasons))
+                            stats["trend_topics_queued"] += 1
+                            record_market_outcome(stats, market, "review_only", review_reasons)
+                        else:
+                            stats["rejected"].append({"title": c["title"], "reasons": ["trend_review_queue_full"]})
+                            record_market_outcome(stats, market, "review_only", ["trend_review_queue_full"])
                         continue
                     post = build_post(c, now)
                     if not valid_post(post):
@@ -5196,7 +5217,8 @@ def main(argv=None) -> int:
             build_site(a.root, a.build_site); return 0
         if a.list_review:
             for i in load_review(Path(a.root) / "review.json")["items"]:
-                print(i["id"], "|", i["lang"], "|", i["title"], "|", ", ".join(s["publisher"] for s in i["sources"]))
+                trend_label = f" | TREND score={i.get('trend_score', 0)} markets={','.join(t.get('country', '') for t in i.get('trend_markets', []))}" if i.get("trend_candidate") else ""
+                print(i["id"], "|", i["lang"], "|", i["title"], trend_label, "|", ", ".join(s["publisher"] for s in i["sources"]))
             return 0
         if a.unpublish:
             try:
