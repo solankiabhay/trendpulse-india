@@ -2108,7 +2108,7 @@ def approve(root, item_id, now=None) -> dict:
         raise KeyError(f"no review item with id {item_id}")
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     c = {"title": it["title"], "keyword": it.get("keyword"), "published": parse_date(it["published_at"]), "summary": it["summary"],
-         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": 0,
+         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": it.get("trend_score", 0),
          "market": it.get("market", "IN"), "trend_markets": [dict(item) for item in it.get("trend_markets", [])],
          "machine_translated": bool(it.get("machine_translated")),
          "translation_reviewed": bool(it.get("machine_translated")),
@@ -5216,7 +5216,10 @@ def main(argv=None) -> int:
         if a.build_site:
             build_site(a.root, a.build_site); return 0
         if a.list_review:
-            for i in load_review(Path(a.root) / "review.json")["items"]:
+            review_items = load_review(Path(a.root) / "review.json")["items"]
+            if not review_items:
+                print("No pending editorial approvals.")
+            for i in review_items:
                 trend_label = f" | TREND score={i.get('trend_score', 0)} markets={','.join(t.get('country', '') for t in i.get('trend_markets', []))}" if i.get("trend_candidate") else ""
                 print(i["id"], "|", i["lang"], "|", i["title"], trend_label, "|", ", ".join(s["publisher"] for s in i["sources"]))
             return 0
