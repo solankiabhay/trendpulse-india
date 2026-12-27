@@ -123,6 +123,10 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
+      # GitHub Actions jobs use isolated workspaces. Regenerate here so the audit
+      # evaluates a fresh 48-hour news sitemap, not the committed snapshot.
+      - name: Regenerate generated pages for SEO audit
+        run: python engine.py --render-only
       - name: Technical SEO integrity audit
         run: python scripts/seo_audit.py --root . --site-url https://trendpulseindia.com
 
