@@ -1935,8 +1935,8 @@ def review_item(c, now, reasons) -> dict:
 
 
 def queue_for_approval(candidate, now, cfg, queue) -> bool:
-    """Hold an otherwise publishable candidate for explicit human approval."""
-    if not cfg.get("approval_mode", False):
+    """Hold only Google Trends candidates for explicit human approval."""
+    if not cfg.get("approval_mode", False) or not candidate.get("trend_markets"):
         return False
     if len(queue) < cfg.get("max_review_items_per_run", 20):
         queue.append(review_item(candidate, now, ["approval_required"]))
@@ -5251,7 +5251,11 @@ def main(argv=None) -> int:
             build_site(a.root, a.build_site); return 0
         if a.list_review:
             for i in load_review(Path(a.root) / "review.json")["items"]:
-                print(i["id"], "|", i["lang"], "|", i["title"], "|", ", ".join(s["publisher"] for s in i["sources"]))
+                markets = [signal.get("country") for signal in i.get("trend_markets", []) if isinstance(signal, dict)]
+                markets = list(dict.fromkeys(code for code in markets if code))
+                market_label = ", ".join(geo.country_name(code, i["lang"]) for code in markets) or geo.country_name(i.get("market", "IN"), i["lang"])
+                print(i["id"], "|", i["lang"], "| trend:", market_label, "| score:", i.get("score", 0),
+                      "|", i["title"], "|", ", ".join(s["publisher"] for s in i["sources"]))
             return 0
         if a.unpublish:
             try:
