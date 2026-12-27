@@ -543,6 +543,13 @@ class Workflows(unittest.TestCase):
         self.assertIn('`0 */2 * * *`', readme)
         self.assertIn(f"At most {cfg['max_new_posts_per_run']} new posts per run", readme)
 
+    def test_build_metadata_conflict_resolution_is_narrow_and_safe(self):
+        self.assertIn('conflicts="$(git diff --name-only --diff-filter=U)"', self.ab)
+        self.assertIn('if [ "$conflicts" = "en/build-info.json" ]', self.ab)
+        self.assertIn("git checkout --ours -- en/build-info.json", self.ab)
+        self.assertIn("GIT_EDITOR=true git rebase --continue", self.ab)
+        self.assertIn("git rebase --abort", self.ab)
+
     def test_concurrency_permissions_and_tests(self):
         self.assertIn("cancel-in-progress: false", self.ab); self.assertIn("group: trendpulse-pipeline", self.ab)
         self.assertIn("permissions:\n  contents: read", self.ab); self.assertNotIn("write-all", self.ab + self.ci)
