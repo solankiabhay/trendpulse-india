@@ -2490,7 +2490,10 @@ def market_pages(cfg, market, posts, now=None) -> dict:
         newest = max(r["date"] for i in MARKET_IDS for r in market["series"].get(i, [])[-1:])
         newest_day = datetime.strptime(newest, "%Y-%m-%d").date()
         # Allow a week for weekends/holidays/provider delays; older observations must not look current.
-        market_stale = (today - newest_day) > timedelta(days=7)
+        market_stale = any(
+            (today - datetime.strptime(_market_latest(market, inst)["date"], "%Y-%m-%d").date()) > timedelta(days=7)
+            for inst in MARKET_IDS if _market_latest(market, inst)
+        )
         stale_notice = (
             "Market data is delayed. These are the last available reference values, not current rates."
             if lang == "en" else
@@ -2537,6 +2540,15 @@ def market_pages(cfg, market, posts, now=None) -> dict:
             path = f"{lang}/{slug}.html"
             latest = {i: _market_latest(market, i) for i in ids}
             page_day = max(v["date"] for v in latest.values())
+            page_stale = any(
+                (today - datetime.strptime(v["date"], "%Y-%m-%d").date()) > timedelta(days=7)
+                for v in latest.values()
+            )
+            page_freshness_html = (
+                f'<p class="notice market-stale-notice" role="status">{esc(stale_notice)}</p>'
+                if page_stale else ""
+            )
+            page_freshness_badge = freshness_label if page_stale else M["latest"]
             parts = [f'{(MARKET_IDS[i][0], MARKET_IDS[i][1])[li].split(" (")[0]} {_fmt_value(i, latest[i], lang)}' for i in ids]
             desc = trim_text(f'{lead} {"; ".join(parts)} ({M["as_of"]} {page_day}). {M["desc_tail"]}', 158)
             dates, by = _market_rows(market, ids)
@@ -2554,9 +2566,9 @@ def market_pages(cfg, market, posts, now=None) -> dict:
             body = (f'<article class="post market-page market-detail"><header class="market-detail-hero">'
                     f'<nav aria-label="breadcrumb"><a href="markets.html">← {esc(M["all_markets"])}</a></nav>'
                     f'<p class="market-eyebrow">MARKET INTELLIGENCE</p><h1>{esc(h1)}</h1>'
-                    f'<p class="market-detail-updated">{esc(freshness_badge)} · {esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time></p>'
+                    f'<p class="market-detail-updated">{esc(page_freshness_badge)} · {esc(M["as_of"])} <time datetime="{esc(page_day)}">{esc(page_day)}</time></p>'
                     f'<ul class="market-latest-list">{latest_html}</ul></header>'
-                    f'{freshness_html}<p class="notice market-disclosure">{esc(M["disclaimer"])}</p><section class="market-data-section"><h2>{esc(M["recent"])}</h2>'
+                    f'{page_freshness_html}<p class="notice market-disclosure">{esc(M["disclaimer"])}</p><section class="market-data-section"><h2>{esc(M["recent"])}</h2>'
                     f'<div class="table-wrap market-data-table"><table><thead><tr><th scope="col">{esc(M["date"])}</th>{head}</tr></thead><tbody>{trs}</tbody></table></div></section>'
                     f'<section class="market-related"><h2>{esc(M["related"])}</h2>{rel_html}</section>'
                     f'<section class="market-about"><h2>{esc(M["about"])}</h2><p class="market-source">{source_html}</p></section></article>')
