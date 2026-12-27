@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       approve_ids:
-        description: "Optional: space-separated review IDs to publish after checking their sources"
+        description: "Optional: space-separated review IDs (including trend drafts) to publish after checking their sources"
         required: false
         default: ""
       unpublish_ids:
@@ -127,6 +127,8 @@ jobs:
       - name: Generate and translate news
         if: github.event_name != 'push' || !contains(github.event.head_commit.message, 'custom-domain-migration')
         run: python engine.py
+      - name: Show pending editorial and trend approvals
+        run: python engine.py --list-review
       - name: Remove orphaned news images
         run: python scripts/cleanup_orphan_news_images.py --delete
       - name: Run content quality and indexability audit
