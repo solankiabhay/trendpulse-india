@@ -30,7 +30,7 @@ on:
       - ".github/workflows/publish-intelligence-pages.yml"
       - ".github/workflows/deploy-pages.yml"
 concurrency:
-  group: trendpulse-pipeline
+  group: trendpulse-main-writer
   cancel-in-progress: false
 permissions:
   contents: read
