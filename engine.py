@@ -736,7 +736,23 @@ def load_json(path, default, validator=None):
 
 def load_posts(path):
     ok = lambda d: isinstance(d, dict) and isinstance(d.get("posts"), list)
-    return load_json(path, {"version": 1, "posts": []}, ok)
+    doc = load_json(path, {"version": 1, "posts": []}, ok)
+    overrides_path = Path(path).with_name("seo-overrides.json")
+    if overrides_path.exists():
+        try:
+            overrides_doc = json.loads(overrides_path.read_text(encoding="utf-8"))
+        except ValueError as exc:
+            raise ConfigError(f"SEO overrides are not valid JSON: {exc}")
+        articles = overrides_doc.get("articles", {}) if isinstance(overrides_doc, dict) else {}
+        if isinstance(articles, dict):
+            for post in doc["posts"]:
+                override = articles.get(post.get("url"))
+                if isinstance(override, dict):
+                    for field in ("seo_title", "seo_description"):
+                        value = override.get(field)
+                        if isinstance(value, str) and value.strip():
+                            post[field] = normalize_text(value)
+    return doc
 
 
 def load_published(path):
