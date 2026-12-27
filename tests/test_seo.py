@@ -139,14 +139,13 @@ class StructuredData(unittest.TestCase):
                         if isinstance(node.get(key), str) and node[key].startswith("http"):
                             self.assertTrue(node[key].startswith(base), f"{f}: {key}={node[key]}")
 
-    def test_news_article_schema_is_complete(self):
+    def test_news_article_schema_is_honest_and_complete(self):
         f = next(p for p in sorted(ROOT.glob("en/posts/*.html")) if "noindex" not in head_of(p))
         graph = jsonld_blocks(f)[0]["@graph"]
         types = [n["@type"] for n in graph]
-        self.assertIn("NewsArticle", types)
-        self.assertNotIn("BlogPosting", types)
-        self.assertEqual(sorted(types), ["BreadcrumbList", "NewsArticle", "Organization"])
-        art = next(n for n in graph if n["@type"] == "NewsArticle")
+        self.assertNotIn("NewsArticle", types)
+        self.assertEqual(sorted(types), ["Article", "BreadcrumbList", "Organization"])
+        art = next(n for n in graph if n["@type"] == "Article")
         for key in ("headline", "description", "url", "datePublished", "dateModified", "author", "publisher", "isBasedOn", "inLanguage"):
             self.assertIn(key, art)
         self.assertGreaterEqual(engine.parse_date(art["dateModified"]), engine.parse_date(art["datePublished"]))
