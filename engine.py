@@ -4066,7 +4066,7 @@ def article_page(cfg, p, posts, cat_index=None):
         "@context": "https://schema.org",
         "@graph": [
             org_node(cfg),
-            {"@type": "Article", "headline": p["title"][:110], "description": description, "url": canonical,
+            {"@type": "NewsArticle", "headline": p["title"][:110], "description": description, "url": canonical,
              "datePublished": published_iso, "dateModified": modified,
              "inLanguage": "hi-IN" if lang == "hi" else "en-IN",
              "articleSection": section,
