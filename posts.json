@@ -1190,7 +1190,7 @@
           "publisher": "News18 Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T07:39:53.198898+00:00",
+      "summary_refresh_attempted_at": "2026-12-26T23:31:44.855789+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -2747,7 +2747,7 @@
           "publisher": "India TV Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T07:39:53.198898+00:00",
+      "summary_refresh_attempted_at": "2026-12-26T23:31:44.855789+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -44817,7 +44817,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-14T12:17:41+00:00",
-      "generated_at": "2026-12-25T07:39:53.198898+00:00",
+      "generated_at": "2026-12-26T23:31:44.855789+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 82.37,
@@ -44863,11 +44863,10 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 2,
+      "image_lookup_version": 1,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-25T07:39:53.198898+00:00",
+      "summary_refresh_attempted_at": "2026-12-26T23:31:44.855789+00:00",
       "summary_refresh_version": 21,
-      "image_lookup_attempted_at": "2026-12-25T07:52:29.030422+00:00",
       "image_path": "assets/news-images/fe3489adaf87e5a8d54c.svg"
     },
     {
@@ -47894,7 +47893,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-16T02:17:15.977537+00:00",
+      "image_lookup_attempted_at": "2026-12-26T23:48:43.400096+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-12-16T06:01:37.830943+00:00",
       "summary_refresh_version": 21
@@ -68960,6 +68959,185 @@
       "machine_translated": false,
       "translation_reviewed": false,
       "image_path": "assets/news-images/f5ad00bdddf95fd8aa0e.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "en-8489699aa8",
+      "lang": "en",
+      "slug": "shah-rukh-khans-king-movie-box-office-day-3-film-crosses-116-8489699aa8",
+      "url": "en/posts/shah-rukh-khans-king-movie-box-office-day-3-film-crosses-116-8489699aa8.html",
+      "title": "Shah Rukh Khan’s King movie box office Day 3: Film crosses ₹116 crore in India, worldwide total nears ₹200 crore",
+      "summary": "Gulf News: It is good to be King. It is slightly better, this year, to be Ramayana.Shah Rukh Khan's return to the big screen took Rs 49.25 crore net in India on Thursday, according to trade tracker…",
+      "source_summary": "Gulf News: It is good to be King. It is slightly better, this year, to be Ramayana.Shah Rukh Khan's return to the big screen took Rs 49.25 crore net in India on Thursday, according to trade tracker Sacnilk. Most films would frame that number and hang it…\n\nVariety: A romance and melodrama extraordinaire over his nearly four-decade career, Khan has built a reputation as Bollywood’s most lovable and charismatic presence, a goodwill that makes Indian viewers feel like they’ve welcomed him into their homes. With “King,” it now feels like he’s intruding and…\n\nRediff.com: He is a wonderful actor. He is a great actor. He is a superstar. And he will always be there, doing great films. His film has shown all his guts, glory and charm. Everything is intact.IMAGE: Shah Rukh Khan in King.Key PointsShah Rukh Khans King…",
+      "article_body": "Gulf News: “It is slightly better, this year, to be Ramayana.Shah Rukh Khan's return to the big screen took Rs 49.25 crore net in India on Thursday, according to trade tracker Sacnilk.”\n\nGulf News (additional detail): “Most films would frame that number and hang it in the lobby.”\n\nGulf News (additional detail): “But 2026 has been generous with blockbusters, and at least three of them started faster.How King compares on opening day (India net)Ramayana: Rs 64.85 crore Drishyam: The Conclusion: Rs 62…”\n\nVariety: “A romance and melodrama extraordinaire over his nearly four-decade career, Khan has built a reputation as Bollywood’s most lovable and charismatic presence, a goodwill that makes Indian viewers feel like…”\n\nVariety (additional detail): “With “King,” it now feels like he’s intruding and putting his dirty shoes up on the couch, claiming ownership of the industry in repugnant ways.”\n\nVariety (additional detail): “Sure, we all agreed he’s the almighty emperor of Hindi cinema, but part of his charm was he never acted like it.”\n\nRediff.com: “And he will always be there, doing great films.”\n\nRediff.com (additional detail): “His film has shown all his guts, glory and charm.”\n\nRediff.com (additional detail): “Because it is a Shah Rukh Khan film, and it is a strong film, I had estimated that the weekend India gross would be Rs 300 crore,\" Wankhede says.”",
+      "article_length_chars": 2180,
+      "category": "entertainment",
+      "published_at": "2026-12-26T22:00:00+00:00",
+      "generated_at": "2026-12-26T23:31:44.855789+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.15,
+      "market": "IN",
+      "feed_country": "",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "Livemint",
+          "Rediff.com"
+        ],
+        "AE": [
+          "Gulf News"
+        ],
+        "US": [
+          "Variety"
+        ]
+      },
+      "trending_in": [
+        "IN",
+        "AE"
+      ],
+      "trend_markets": [
+        {
+          "country": "AE",
+          "feed": "Google Trends United Arab Emirates"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shah Rukh Khan’s King movie box office Day 3: Film crosses ₹116 crore in India, worldwide total nears ₹200 crore",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamZRTVJiVjVYaWFYRy1tOERMTkxva1FVTm1UUVJrWDE0T1BSLVhPS3lFenB5OE1pRUdlMk9EUk1jWXF2LVhPaWFUSnE5aUhmbF9UaXVkTEZFNXVBOVM5RU16bGtrREd4dDRlbWwtNGdkX00zRVhPa3U5VENMaGZ0eEVsTWxGS1hRQVg5VVEtZ1dJb0FEb1BoY19udEhUVFNPMGlOQy1ZdXVTZVAtTjBHZkdPOS1MSmgxNkJWbVNEd2NBSmM5UXJPMlhWX1NSOXl2U21SWXVOZHA1TjR0ckh6V2dKSG55STQxRDFMR0Z1Sl9GT1ptNzFPSDB6Z9IBgAJBVV95cUxNb2RpVkpiOXVDTVFmeWE2UHk3RVQyQUtDNm0welBxMGttYlhHd2hUMUZDNmNvYnRDQmtaVFVHZk5KUEEwY3pTelBxT1RlMEtaQTZtX0lYRXhLN2RDVnBZdDBGVGJ2aS01dU1yVVZIQVBhQXBEdFE2cTRIYU1vbm1KUFdrd0thLS1lTy1YaFppLUtDT2dMaUZmM2dwNEJnNHZ4ZnJlY1NtS3hXc1VZbHN6MF9YcElKZG1abkFuRUdQTmtWUG0yQ1hyOTVFU1FaY0k2ZGtsYm9aM0lUTVNfZWt4cGJXaHNKNEMtT3hsUXRRYTFnbF9MVjhsTHRlWDdGMlN0?oc=5",
+          "publisher": "Livemint",
+          "feed_timestamp": "2026-12-26T14:22:14+00:00"
+        },
+        {
+          "title": "King Day 1 worldwide box office: Shah Rukh Khan film nears Rs 1 billion, trails Ramayana, Drishyam 3 in India",
+          "url": "https://gulfnews.com/entertainment/king-day-1-worldwide-box-office-shah-rukh-khan-film-nears-rs-1-billion-trails-ramayana-drishyam-3-in-india-1.500795756",
+          "publisher": "Gulf News"
+        },
+        {
+          "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+          "url": "https://variety.com/2026/film/news/king-review-1236984165/",
+          "publisher": "Variety"
+        },
+        {
+          "title": "'Films Fail. Shah Rukh Khan Doesn't Fail'",
+          "url": "https://www.rediff.com/movies/report/films-fail-shah-rukh-khan-doesnt-fail/20261226.htm",
+          "publisher": "Rediff.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-26T23:48:43.400096+00:00"
+    },
+    {
+      "id": "hi-f240d9d408",
+      "lang": "hi",
+      "slug": "aap-f240d9d408",
+      "url": "hi/posts/aap-f240d9d408.html",
+      "title": "मॉर्निंग न्यूज ब्रीफ:हसीना बोलीं- मौत का डर नहीं; चंडीगढ़ निगम चुनाव में AAP तीसरे नंबर पर; 'किंग' से हटा दुर्गा पंडाल का सीन",
+      "summary": "नमस्कार, शेख हसीना की वापसी की खबर के कारण बांग्लादेश में हिंसा जारी हैं। चंडीगढ़ निगम चुनाव में AAP को बड़ा झटका लगा। शाहरुख की फिल्म ‘किंग’ से 7 सीन हटाए गए। ⏰आज के प्रमुख इवेंट्स... 📰 कल की बड़ी…",
+      "source_summary": "नमस्कार, शेख हसीना की वापसी की खबर के कारण बांग्लादेश में हिंसा जारी हैं। चंडीगढ़ निगम चुनाव में AAP को बड़ा झटका लगा। शाहरुख की फिल्म ‘किंग’ से 7 सीन हटाए गए। ⏰आज के प्रमुख इवेंट्स... 📰 कल की बड़ी खबरें... 1. बांग्लादेशी नेता बोले- 21 जिलों पर सरकार का कंट्रोल नहीं, हसीना ने कहा- मौत का डर नहीं बांग्लादेश की पूर्व पीएम शेख हसीना की देश वापसी 28 दिसंबर को होनी है। इस ऐलान के बाद से देश में हिंसा हो रही है। हसीना की पार्टी अवामी लीग के 20 हजार से ज्यादा कार्यकर्ता सड़कों पर हैं। हिंसा अबतक 10 लोगों की मौत हो चुकी है। बांग्लादेश में विपक्षी नेशनल सिटिजन पार्टी (NCP) ने आरोप लगाया... रहमान सरकार देश चलाने में नाकाम रही है। अवामी लीग के कार्यकर्ताओं के विरोध की वजह से 21 जिले देश के बाकी हिस्सों से कट गए हैं। हसीना भारत-बांग्लादेश संबंधों के लिए जहर हैं। हसीना बोलीं- मौत का डर नहीं, घर लौटूंगी बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने शनिवार को देश के नाम 7 पन्नों का संदेश जारी किया। उन्होंने लिखा- मैं अपने लोगों के बीच लौट रही हूं। मौत की सजा का भी डर नहीं है। पुलिस और सेना अपने ही लोगों के खिलाफ खड़ी न हों। बेनापोल-पेट्रापोल बॉर्डर से बांग्लादेश में दाखिल होंगी हसीना पूरी खबर पढ़ें... 2. भाजपा-अकाली गठबंधन चंडीगढ़ निगम चुनाव जीता, 34 में से 18 सीटों पर कब्जा; AAP तीसरे नंबर पर पंजाब विधानसभा चुनाव से पहले चंडीगढ़ नगर निगम चुनाव में बड़ा उलटफेर हुआ। एक महीने पहले गठबंधन में आए भाजपा-अकाली दल ने 34 में से 18 सीटें जीतीं। भाजपा को 17, अकाली को 1 सीट मिली। बहुमत का आंकड़ा भी 18 है। कांग्रेस को 12 और राज्य की सत्ता में काबिज आम आदमी पार्टी (AAP) 2 सीटों के साथ तीसरे नंबर पर रही। AAP और कांग्रेस को 52% वोट मिले, भाजपा 32% वोटों पाई। एक सीट पर फैसला आज AAP की बढ़त वाले एक वार्ड में EVM खराब होने के कारण मतगणना रोकी गई। इस वार्ड की एक ईवीएम मशीन सर्विस मोड में चली गई है। इसलिए इस बूथ पर आज मतदान होगा और फिर रिजल्ट घोषित किया जाएगा। पूरी खबर पढ़ें... 3. शाहरुख की फिल्म किंग से 7 सीन हटे, फिल्म 17 मिनट छोटी: दुर्गा पंडाल सीन पर विवाद के बाद बदलाव शाहरुख खान की फिल्म 'किंग' में दुर्गा पूजा पंडाल के सीन को लेकर हुए विवाद के बाद मेकर्स ने 7 सीन काटे हैं। इनमें दुर्गा पंडाल का एक्शन सीन भी शामिल है। फिल्म में दीपिका पादुकोण और सुहाना खान का रोल भी कम किया गया है। दरअसल दुर्गा पंडाल के एक्शन सीन में दुर्गा की वेशभूषा में महिलाएं त्रिशूल लेकर नजर आती हैं। शाहरुख की इनसे फाइट होती है। शाहरुख बोले- हमारा मकसद लोगों का मनोरंजन करना शाहरुख खान ने एक पोस्ट लिखा कि हमारा मकसद लोगों का मनोरंजन है, भावनाओं को चोट पहुंचाना नहीं। किंग 24 दिसंबर को रिलीज हुई थी। 2 दिन में दुनियाभर म",
+      "article_body": "",
+      "article_length_chars": 5140,
+      "category": "india",
+      "published_at": "2026-12-26T23:10:00+00:00",
+      "generated_at": "2026-12-26T23:31:44.855789+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 62.8,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "BD",
+      "event_countries": [
+        "BD"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "मॉर्निंग न्यूज ब्रीफ:हसीना बोलीं- मौत का डर नहीं; चंडीगढ़ निगम चुनाव में AAP तीसरे नंबर पर; 'किंग' से हटा दुर्गा पंडाल का सीन",
+          "url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-hasina-bjp-akali-alliance-chandigarh-shah-rukh-khan-king-film-140108587.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-26T23:10:00+00:00"
+        }
+      ],
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/26/mnb_cover_27_1798298571519.gif",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-hasina-bjp-akali-alliance-chandigarh-shah-rukh-khan-king-film-140108587.html",
+      "image_credit": "Dainik Bhaskar",
+      "image_lookup_attempted_at": "2026-12-26T23:48:43.400096+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/908dc1c744b85e4e800e.svg",
+      "image_kind": "generated-fallback"
+    },
+    {
+      "id": "hi-a1b2d18a4c",
+      "lang": "hi",
+      "slug": "21-11-a1b2d18a4c",
+      "url": "hi/posts/21-11-a1b2d18a4c.html",
+      "title": "दोस्तों ने गोली चलाने के लिए उकसाया था:पड़ोसी का दावा- मृतक को ₹21 लाख दिए थे, दिल्ली में 11वीं के छात्र की मौत का मामला",
+      "summary": "पूर्वी दिल्ली में पुलिस थाने के पास गोली लगने से 11वीं कक्षा के छात्र सक्षम की मौत के मामले में नया मोड़ आ गया है। सोशल मीडिया पर एक वीडियो सामने आया है, जिसमें दिखाई दे रहा है कि सक्षम की मौत उसके…",
+      "source_summary": "पूर्वी दिल्ली में पुलिस थाने के पास गोली लगने से 11वीं कक्षा के छात्र सक्षम की मौत के मामले में नया मोड़ आ गया है। सोशल मीडिया पर एक वीडियो सामने आया है, जिसमें दिखाई दे रहा है कि सक्षम की मौत उसके ही हाथों फायरिंग के दौरान हुई थी। इस आठ सेकंड वीडियो के बैकग्राउंड में उसके दोस्तों की आवाजें भी सुनाई दे रही हैं, जो उसे गोली चलाने के लिए उकसाते सुनाई दे रहे हैं। पुलिस ने इस मामले में मंडावली निवासी सुमित डागर को गिरफ्तार किया है, जबकि एक नाबालिग को हिरासत में लिया गया है। पड़ोसी ने 21 लाख रुपए देने का दावा किया छात्र के परिवार का आरोप है कि पास ही रहने वाले अयूब सैफी ने दावा किया है कि उसने सक्षम को 21 लाख रुपए उधार दिए थे। अयूब का बेटा मृतक छात्र का दोस्त था। वहीं, परिवार ने सवाल उठाया है कि 17 साल के लड़के को इतनी बड़ी रकम उधार कैसे दी जा सकती है? वीडियो में खुद को शूट करता दिखा सक्षम इस घटना का आठ सेकेंड का वीडियो वायरल है। इसमें घटनास्थल पर खड़ा सक्षम हाथ में पिस्टल लिए नजर आ रहा है। वहीं, वीडियो बना रहे उसके दोस्त बार-बार उसे कैमरे की ओर देखने और गोली चलाने के लिए उकसाते सुनाई दे रहे हैं। दोस्त कहते हैं- ‘इस तरफ देख, ऊपर चला, डर क्यों रहा है, चला।’ इसके बाद सक्षम पिस्टल को आसमान की ओर तानता है, लेकिन जैसे ही वह हाथ नीचे कर पिस्टल को दाहिनी कनपटी के पास लाता है, तभी गोली चल जाती है और वह गिर पड़ता है। दोस्तों के साथ किराए की थार से घूमने गया था पुलिस को 25 दिसंबर की सुबह करीब 5 बजे मैक्स अस्पताल से छात्र के घायल होने की सूचना मिली थी। मधु विहार में रहने वाले सक्षम के परिवार ने बताया कि वह क्रिसमस पर दोस्तों के साथ किराए की थार लेकर घूमने निकला था। परिवार ने यह भी सवाल उठाया है कि वीडियो किसने बनाया और सोशल मीडिया पर कैसे अपलोड हुआ। तीन दिन पहले दोस्तों के साथ देहरादून भी गया था सक्षम के भाई के मुताबिक, रेहान नाम के एक लड़के ने अपने ड्राइविंग लाइसेंस के जरिए सक्षम के लिए किराए पर एसयूवी का इंतजाम किया था। सक्षम दोस्तों के साथ 22 दिसंबर को एसयूवी से देहरादून गया था। वहां करीब दो घंटे रुकने के बाद अगले दिन दिल्ली लौट आया था। पुलिस इसकी भी जांच में जुटी है कि सक्षम दोस्तों के साथ देहरादून किस काम से गया था।",
+      "article_body": "",
+      "article_length_chars": 1938,
+      "category": "india",
+      "published_at": "2026-12-26T21:41:21+00:00",
+      "generated_at": "2026-12-26T23:31:44.855789+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 61.98,
+      "market": "IN",
+      "feed_country": "IN",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "Dainik Bhaskar"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "दोस्तों ने गोली चलाने के लिए उकसाया था:पड़ोसी का दावा- मृतक को ₹21 लाख दिए थे, दिल्ली में 11वीं के छात्र की मौत का मामला",
+          "url": "https://www.bhaskar.com/national/news/delhi-student-death-case-video-controversy-investigation-140110865.html",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-26T21:41:21+00:00"
+        }
+      ],
+      "image_url": "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/27/1_1798320666428.gif",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.bhaskar.com/national/news/delhi-student-death-case-video-controversy-investigation-140110865.html",
+      "image_credit": "Dainik Bhaskar",
+      "image_lookup_attempted_at": "2026-12-26T23:48:43.400096+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/971e29d8c9eadb38846c.svg",
       "image_kind": "generated-fallback"
     }
   ]
