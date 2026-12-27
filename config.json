@@ -923,7 +923,7 @@
       "country": "FR"
     }
   ],
-  "max_review_items_per_run": 20,
+  "max_review_items_per_run": 12,
   "max_review_items": 100,
   "max_enrich_candidates_per_run": 12,
   "enrichment_priority_market": "IN",
@@ -934,5 +934,6 @@
   "review_hindi_aggregator_candidates": true,
   "image_backfill_per_run": 4,
   "lead_api_url": "https://script.google.com/macros/s/AKfycbwbnrse1aVNcb3w4z37cfwHdz2ZbRWIIUnGN2krSyshhVef2OCr18v3Sy8WaT-aeqg4/exec",
-  "min_index_words": 120
+  "min_index_words": 120,
+  "approval_mode": true
 }
