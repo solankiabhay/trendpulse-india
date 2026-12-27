@@ -1,9 +1,9 @@
 name: Auto Blog
-# Check feeds every 15 minutes for faster trend discovery (GitHub cron is UTC and may be delayed).
+# Full content refresh runs every 2 hours; lightweight trend radar runs separately every 15 minutes.
 # This improves freshness without requiring a paid API.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
     inputs:
       approve_ids:
