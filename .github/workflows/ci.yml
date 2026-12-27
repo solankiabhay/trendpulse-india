@@ -123,10 +123,21 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
-      # GitHub Actions jobs use isolated workspaces. Regenerate here so the audit
-      # evaluates a fresh 48-hour news sitemap, not the committed snapshot.
-      - name: Regenerate generated pages for SEO audit
-        run: python engine.py --render-only
+      # The generated-files job validates committed HTML. Refresh only the
+      # time-sensitive 48-hour News Sitemap here to avoid a duplicate full-site render.
+      - name: Refresh News Sitemap for SEO audit
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import engine
+          cfg = engine.load_config(Path("config.json"))
+          posts = engine.load_posts(Path("posts.json"))["posts"]
+          Path("news-sitemap.xml").write_text(
+              engine.news_sitemap_xml(cfg, posts, now=datetime.now(timezone.utc)),
+              encoding="utf-8",
+          )
+          PY
       - name: Technical SEO integrity audit
         run: python scripts/seo_audit.py --root . --site-url https://trendpulseindia.com
 
