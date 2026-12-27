@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: competitor-intelligence
+  group: trendpulse-main-writer
   cancel-in-progress: false
 jobs:
   snapshot:
