@@ -72,6 +72,8 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.MarketPages
           elif [ "$HEAD_BRANCH" = "fix/explainer-discovery-mainline" ] || [ "$GITHUB_REF" = "refs/heads/fix/explainer-discovery-mainline" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
+          elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests tests.test_seo.ExplainerDiscovery
           elif [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
             python scripts/run_remaining_tests.py
           else
