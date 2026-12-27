@@ -40,6 +40,18 @@ class TrendApprovalQueueTests(unittest.TestCase):
         self.assertEqual(queue[0]["score"], 91)
         self.assertEqual(queue[0]["trend_markets"], self.candidate["trend_markets"])
 
+    def test_approval_mode_does_not_change_regular_news_publishing(self):
+        queue = []
+        candidate = dict(self.candidate)
+        candidate["trend_markets"] = []
+        held = engine.queue_for_approval(
+            candidate, self.now,
+            {"approval_mode": True, "max_review_items_per_run": 12},
+            queue,
+        )
+        self.assertFalse(held)
+        self.assertEqual(queue, [])
+
     def test_legacy_mode_does_not_intercept_publication(self):
         queue = []
         held = engine.queue_for_approval(
