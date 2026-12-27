@@ -736,7 +736,23 @@ def load_json(path, default, validator=None):
 
 def load_posts(path):
     ok = lambda d: isinstance(d, dict) and isinstance(d.get("posts"), list)
-    return load_json(path, {"version": 1, "posts": []}, ok)
+    doc = load_json(path, {"version": 1, "posts": []}, ok)
+    overrides_path = Path(path).with_name("seo-overrides.json")
+    if overrides_path.exists():
+        try:
+            overrides_doc = json.loads(overrides_path.read_text(encoding="utf-8"))
+        except ValueError as exc:
+            raise ConfigError(f"SEO overrides are not valid JSON: {exc}")
+        articles = overrides_doc.get("articles", {}) if isinstance(overrides_doc, dict) else {}
+        if isinstance(articles, dict):
+            for post in doc["posts"]:
+                override = articles.get(post.get("url"))
+                if isinstance(override, dict):
+                    for field in ("seo_title", "seo_description"):
+                        value = override.get(field)
+                        if isinstance(value, str) and value.strip():
+                            post[field] = normalize_text(value)
+    return doc
 
 
 def load_published(path):
@@ -2165,6 +2181,9 @@ def trim_text(text: str, max_chars: int) -> str:
 
 def digest_description(cfg, p) -> str:
     """Build a unique, language-matched description led by the actual story headline."""
+    explicit = normalize_text(p.get("seo_description", ""))
+    if explicit:
+        return trim_text(explicit, 155)
     lang = p.get("lang", "en")
     title = normalize_text(p.get("title", ""))
     # A headline-first snippet keeps two reports about the same event distinct
@@ -4086,7 +4105,7 @@ def article_page(cfg, p, posts, cat_index=None):
              f'<meta property="article:modified_time" content="{esc(modified)}">\n'
              f'<meta property="article:section" content="{esc(section)}">\n')
     alternates = article_alternates(p, posts)
-    return page(cfg, lang, path, p["title"], description, body, alternates=alternates, jsonld=ld, og_type="article",
+    return page(cfg, lang, path, p.get("seo_title") or p["title"], description, body, alternates=alternates, jsonld=ld, og_type="article",
                 noindex=not indexable(p, cfg),
                 og_image=(f"{base}/{hero_path}" if has_hero else None),
                 og_image_alt=p["title"], extra_head=extra)

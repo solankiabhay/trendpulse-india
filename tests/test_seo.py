@@ -127,6 +127,21 @@ class Metadata(unittest.TestCase):
         for needle in ("article:published_time", "article:modified_time", "article:section", 'property="og:type" content="article"'):
             self.assertIn(needle, h)
 
+    def test_targeted_search_metadata_override_preserves_editorial_headline(self):
+        post = next(p for p in POSTS if p["url"].endswith("i-feel-such-despair-public-sector-pensions-stopped-without-w-0e94a916ed.html"))
+        rendered = engine.article_page(CFG, post, POSTS)
+        head = rendered.split("</head>", 1)[0]
+        self.assertIn("<title>UK Civil Service Pensions Crisis: Retirees Left Without Payments | TrendPulse India</title>", head)
+        self.assertIn('name="description" content="UK civil service pensions crisis: Retired public servants say their payments stopped without warning amid reported administration failures."', head)
+        self.assertIn("<h1>‘I feel such despair’: public sector pensions stopped without warning amid admin chaos</h1>", rendered)
+        graph_match = re.search(r'<script type="application/ld\+json">(.*?)</script>', rendered, re.S)
+        graph = json.loads(graph_match.group(1))["@graph"]
+        article = next(node for node in graph if node["@type"] == "Article")
+        self.assertEqual(article["headline"], post["title"])
+        generated_head = head_of(ROOT / post["url"])
+        self.assertIn("<title>UK Civil Service Pensions Crisis: Retirees Left Without Payments | TrendPulse India</title>", generated_head)
+        self.assertIn('name="description" content="UK civil service pensions crisis: Retired public servants say their payments stopped without warning amid reported administration failures."', generated_head)
+
 
 class StructuredData(unittest.TestCase):
     def test_all_jsonld_parses_and_uses_site_urls(self):
