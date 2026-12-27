@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       approve_ids:
-        description: "Optional: space-separated review IDs to publish after checking their sources"
+        description: "Trend Radar review IDs (space-separated). Check review.json for each ID, country and score before approving"
         required: false
         default: ""
       unpublish_ids:
