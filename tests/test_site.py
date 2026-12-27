@@ -12,6 +12,15 @@ REQUIRED = ["index.html", "en/index.html", "hi/index.html", "assets/style.css", 
 
 
 class ProjectFiles(unittest.TestCase):
+    def test_market_ticker_warns_when_provider_metadata_is_old(self):
+        ticker = (ROOT / "assets/market-ticker.js").read_text(encoding="utf-8")
+        self.assertIn("MAX_META_AGE_MS = 72 * 60 * 60 * 1000", ticker)
+        self.assertIn("Date.parse(meta && meta.generated_at)", ticker)
+        self.assertIn("STALE DATA · provider snapshot", ticker)
+        self.assertIn("Provider freshness unknown · check dates", ticker)
+        self.assertIn("meta.stale_datasets.length", ticker)
+
+
 
     def test_generated_pages_include_google_tag_manager_once_in_head(self):
         cfg = engine.load_config(ROOT / "config.json")
