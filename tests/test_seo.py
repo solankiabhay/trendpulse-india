@@ -334,6 +334,7 @@ class ExplainerDiscovery(unittest.TestCase):
                                    now=datetime(2026, 12, 26, tzinfo=timezone.utc))
         self.assertIn('href="explainers/uk-civil-service-pension-crisis.html"', files["en/about.html"])
         self.assertIn('href="../en/explainers/uk-civil-service-pension-crisis.html"', files["hi/about.html"])
+        self.assertIn('href="explainers/uk-civil-service-pension-crisis.html"', files["en/index.html"])
 
     def test_explainer_is_in_the_generated_sitemap(self):
         files = engine.render_site(tmp_root(), CFG, POSTS, write=False,
