@@ -139,7 +139,7 @@ class StructuredData(unittest.TestCase):
                         if isinstance(node.get(key), str) and node[key].startswith("http"):
                             self.assertTrue(node[key].startswith(base), f"{f}: {key}={node[key]}")
 
-    def test_article_schema_is_honest_and_complete(self):
+    def test_news_article_schema_is_honest_and_complete(self):
         f = next(p for p in sorted(ROOT.glob("en/posts/*.html")) if "noindex" not in head_of(p))
         graph = jsonld_blocks(f)[0]["@graph"]
         types = [n["@type"] for n in graph]
@@ -159,6 +159,16 @@ class StructuredData(unittest.TestCase):
         if len(crumbs) == 3:
             self.assertIn("/category/", crumbs[1]["item"])
         self.assertTrue(all("#" not in c["item"] for c in crumbs))
+
+    def test_independent_explainer_uses_article_schema(self):
+        f = ROOT / "en/explainers/uk-civil-service-pension-crisis.html"
+        graph = jsonld_blocks(f)[0]["@graph"]
+        types = [n["@type"] for n in graph]
+        self.assertIn("Article", types)
+        self.assertNotIn("NewsArticle", types)
+        art = next(n for n in graph if n["@type"] == "Article")
+        self.assertEqual(art["inLanguage"], "en-GB")
+        self.assertEqual(art["url"], "https://trendpulseindia.com/en/explainers/uk-civil-service-pension-crisis.html")
 
     def test_home_pages_declare_website_and_organization(self):
         for p in ("index.html", "en/index.html", "hi/index.html"):
