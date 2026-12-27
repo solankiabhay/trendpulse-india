@@ -1,9 +1,9 @@
 name: Auto Blog
-# Check feeds every 2 hours (GitHub cron is UTC and may be delayed).
+# Check feeds every 15 minutes for faster trend discovery (GitHub cron is UTC and may be delayed).
 # This improves freshness without requiring a paid API.
 on:
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       approve_ids:
