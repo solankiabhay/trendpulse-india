@@ -925,6 +925,7 @@
   ],
   "max_review_items_per_run": 20,
   "max_review_items": 100,
+  "trend_approval_mode": true,
   "max_enrich_candidates_per_run": 12,
   "enrichment_priority_market": "IN",
   "enrichment_priority_candidates": 16,
