@@ -125,7 +125,7 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
-      # The generated-files job validates generated HTML. Refresh only the
+      # The generated-files job validates committed HTML. Refresh only the
       # time-sensitive 48-hour News Sitemap here to avoid a duplicate full-site render.
       - name: Refresh News Sitemap for SEO audit
         run: |
