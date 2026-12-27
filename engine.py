@@ -232,6 +232,23 @@ def headline_rollup_needs_refresh(text, title="", sources=()) -> bool:
     return matched / len(parts) >= 0.70
 
 
+def source_excerpt_rollup_needs_refresh(text: str) -> bool:
+    """Detect an article body dominated by publisher-labelled quoted snippets.
+
+    A long collection of attributed excerpts is still a source rollup, not an
+    independently useful preview or explainer. Require at least three such
+    paragraphs and a 70% share to avoid flagging ordinary source attribution.
+    """
+    parts = [tidy(part) for part in re.split(r"\n\s*\n", text or "") if tidy(part)]
+    if len(parts) < 3:
+        return False
+    attributed = sum(
+        bool(re.match(r"^[^:\n]{2,100}(?:\s+\(additional detail\))?:\s*[“\"']", part))
+        for part in parts
+    )
+    return attributed >= 3 and attributed / len(parts) >= 0.70
+
+
 def indexability_reasons(p, cfg) -> list[str]:
     """Return the exact quality gates keeping an article out of search indexes."""
     reasons = []
@@ -1606,6 +1623,8 @@ def check_quality(c, cfg, now) -> list:
     article_text = tidy(summary + "\n\n" + c.get("article_body", ""))
     if len(article_text) < cfg.get("min_article_chars", 1500):
         r.append("article_below_minimum_length")
+    if source_excerpt_rollup_needs_refresh(c.get("article_body", "")):
+        r.append("source_excerpt_rollup")
     return r
 
 
