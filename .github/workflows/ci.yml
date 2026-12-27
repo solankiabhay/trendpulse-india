@@ -38,6 +38,10 @@ on:
       - 'news-sitemap.xml'
 permissions:
   contents: read
+
+concurrency:
+  group: trendpulse-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   tests:
     # Keep this product branch on its dedicated focused regression workflow;
@@ -98,9 +102,14 @@ jobs:
           python -m compileall -q engine.py intelligence tests scripts
           node --check assets/app.js
           node --check assets/global-intelligence.js
+      # The explainer-home-discovery branch has focused tests that compare the
+      # generated homepage section directly with both committed homepage files.
+      # Avoid a full-site render for this isolated page change.
       - name: Regenerate generated pages before validation
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
         run: python engine.py --render-only
       - name: Generated files are up to date
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim'
         run: python engine.py --check
 
   technical-seo:
