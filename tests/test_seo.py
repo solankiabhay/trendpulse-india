@@ -258,6 +258,19 @@ class MarketPages(unittest.TestCase):
                 self.assertIn("पुराना डेटा", hub)
                 self.assertIn("अंतिम उपलब्ध संदर्भ दरें", hub)
 
+    def test_freshness_is_evaluated_per_instrument_page(self):
+        market = {"series": {
+            "XAU.24K.INR.G": [{"date": "2026-12-25", "value": 100.0, "change_pct": None}],
+            "XAU.22K.INR.G": [{"date": "2026-12-25", "value": 90.0, "change_pct": None}],
+            "XAG.INR.KG": [{"date": "2026-12-02", "value": 200.0, "change_pct": None}],
+        }}
+        files = engine.market_pages(CFG, market, POSTS, now=datetime(2026, 12, 27, tzinfo=timezone.utc))
+        self.assertIn("noindex", files["en/markets.html"].split("</head>")[0])
+        self.assertNotIn("noindex", files["en/gold-price-today.html"].split("</head>")[0])
+        self.assertNotIn("market-stale-notice", files["en/gold-price-today.html"])
+        self.assertIn("noindex", files["en/silver-price-today.html"].split("</head>")[0])
+        self.assertIn("market-stale-notice", files["en/silver-price-today.html"])
+
     def test_pages_with_data_are_complete_unique_and_in_sitemap(self):
         d = tmp_root()
         engine.update_market(d, CFG, market_fetcher(MOCK_PAYLOAD))
