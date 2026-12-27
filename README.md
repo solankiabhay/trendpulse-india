@@ -69,6 +69,8 @@ available, flags single-publisher topics, and flags sources whose wording differ
 "Key facts" section**: feeds do not supply them, and the pipeline will not invent them. Real background needs full-text sources
 or an optional LLM/human step, which this release does not include.
 
+Google Trends topics are held in `review.json` when `trend_approval_mode` is enabled (on by default in production); eligible trend drafts are never auto-published. Review their sources and evidence, then approve selected IDs through Actions → Auto Blog → Run workflow → `approve_ids`. The workflow prints the pending queue after each run. Normal non-Trends feed items continue through the existing quality gate and publishing rules.
+
 Topics rejected *only* for being too thin (fewer than 2 publishers and little summary text) are saved in `review.json`
 instead of being dropped. Machine-translated Hindi drafts are also saved there with the reason
 `machine_translation_review`; they are not published until a person checks the Hindi wording against the
