@@ -72,7 +72,7 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.StructuredData
           elif [ "$HEAD_BRANCH" = "fix/serialize-main-writers" ]; then
             PYTHONPATH=tests python -m unittest tests.test_site.Workflows.test_main_writer_serialization_and_rebase_safety
-          elif [ "$HEAD_BRANCH" = "fix/market-ticker-provider-staleness-final" ]; then
+          elif [ "$HEAD_BRANCH" = "fix/market-ticker-provider-staleness-final" ] || [ "$GITHUB_REF" = "refs/heads/fix/market-ticker-provider-staleness-final" ]; then
             PYTHONPATH=tests python -m unittest tests.test_site.ProjectFiles.test_market_ticker_warns_when_provider_metadata_is_old
           elif [ "$HEAD_BRANCH" = "fix/country-news-expansion-ci" ]; then
             PYTHONPATH=tests python -m unittest tests.test_engine.GlobalTrendDiscoveryTests test_site.Workflows.test_readme_schedule_and_post_limit_match_config
