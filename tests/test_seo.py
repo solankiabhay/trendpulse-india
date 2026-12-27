@@ -134,7 +134,7 @@ class Metadata(unittest.TestCase):
         self.assertIn("<title>UK Civil Service Pensions Crisis: Retirees Left Without Payments | TrendPulse India</title>", head)
         self.assertIn('name="description" content="UK civil service pensions crisis: Retired public servants say their payments stopped without warning amid reported administration failures."', head)
         self.assertIn("<h1>‘I feel such despair’: public sector pensions stopped without warning amid admin chaos</h1>", rendered)
-        graph_match = re.search(r'<script type="application/ld\\+json">(.*?)</script>', rendered, re.S)
+        graph_match = re.search(r'<script type="application/ld\+json">(.*?)</script>', rendered, re.S)
         graph = json.loads(graph_match.group(1))["@graph"]
         article = next(node for node in graph if node["@type"] == "Article")
         self.assertEqual(article["headline"], post["title"])
