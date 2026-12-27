@@ -85,7 +85,7 @@ def audit_article(path: Path, now=None, post=None, cfg=None, sitemap_urls=None):
     parser = ArticleParser()
     parser.feed(path.read_text(encoding="utf-8", errors="replace"))
     title = " ".join("".join(parser.h1 or parser.title).split()).strip()
-    context = "\\n\\n".join(parser.context_paragraphs).strip()
+    context = "\n\n".join(parser.context_paragraphs).strip()
     words = re.findall(r"\b[\w’'-]+\b", context, flags=re.UNICODE)
     domains = sorted({(urlsplit(url).hostname or "").lower().removeprefix("www.")
                       for url in parser.source_urls if urlsplit(url).hostname})
