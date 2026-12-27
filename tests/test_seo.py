@@ -336,6 +336,10 @@ class ExplainerDiscovery(unittest.TestCase):
                       (ROOT / "hi/about.html").read_text(encoding="utf-8"))
         self.assertIn('href="explainers/uk-civil-service-pension-crisis.html"',
                       (ROOT / "en/index.html").read_text(encoding="utf-8"))
+        root_home = (ROOT / "index.html").read_text(encoding="utf-8")
+        english_home = (ROOT / "en/index.html").read_text(encoding="utf-8")
+        self.assertIn(engine.opportunity_radar_section("en", "index.html"), root_home)
+        self.assertIn(engine.opportunity_radar_section("en", "en/index.html"), english_home)
 
     def test_explainer_is_in_the_generated_sitemap(self):
         self.assertIn("/en/explainers/uk-civil-service-pension-crisis.html",
