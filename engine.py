@@ -3348,6 +3348,7 @@ def opportunity_radar_section(lang: str, path: str) -> str:
         ("01", "INDIA TREND RADAR", "India’s emerging topics", "Explore Google Trends in India and discover the topics attracting attention.", "trends.html", "Explore trends"),
         ("02", "MARKET & ECONOMY WATCH", "What is moving Indian markets?", "Follow Indian market reference data and the business developments behind the numbers.", "markets.html", "Open market watch"),
         ("03", "INDIA STORY TRACKER", "India-linked coverage in one place", "Browse source-linked coverage of stories connected to India.", "country/india.html", "Explore India coverage"),
+        ("04", "ORIGINAL EXPLAINERS", "Understand the story behind the headlines", "Read evidence-led explainers with source links, context and what to watch next.", "explainers/uk-civil-service-pension-crisis.html", "Read the explainer"),
     ]
     items = "".join(
         f'<article class="radar-card"><span class="radar-index">{number}</span>'
