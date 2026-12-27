@@ -158,7 +158,20 @@ jobs:
             fi
             echo "Push race on attempt $attempt; rebasing generated changes onto latest branch."
             git fetch origin "$GITHUB_REF_NAME"
-            git rebase "origin/$GITHUB_REF_NAME"
+            if ! git rebase "origin/$GITHUB_REF_NAME"; then
+              conflicts="$(git diff --name-only --diff-filter=U)"
+              if [ "$conflicts" = "en/build-info.json" ]; then
+                echo "Only the generated build timestamp conflicted; keep the latest main-branch metadata."
+                git checkout --ours -- en/build-info.json
+                git add en/build-info.json
+                GIT_EDITOR=true git rebase --continue
+              else
+                echo "Unexpected generated-content rebase conflict(s):"
+                printf '%s\\n' "$conflicts"
+                git rebase --abort
+                exit 1
+              fi
+            fi
           done
           echo "Unable to publish after 3 push attempts."
           exit 1
