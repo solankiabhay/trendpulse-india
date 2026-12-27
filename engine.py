@@ -2580,7 +2580,7 @@ def market_pages(cfg, market, posts, now=None) -> dict:
                          {"@type": "ListItem", "position": 2, "name": M["hub_h1"], "item": f"{base}/{canon_path(hub_path)}"},
                          {"@type": "ListItem", "position": 3, "name": h1, "item": f"{base}/{canon_path(path)}"}]}]
             files[path] = page(cfg, lang, path, title, desc, body, [("en", f"en/{slug}.html"), ("hi", f"hi/{slug}.html")],
-                               jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=market_stale, active="markets")
+                               jsonld={"@context": "https://schema.org", "@graph": graph}, noindex=page_stale, active="markets")
     return files
 
 
