@@ -37,7 +37,7 @@ jobs:
           import os, re
           body = os.environ["COMMENT_BODY"].strip()
           match = re.fullmatch(
-              r"/approve\\s+((?:[a-z]{2}-[a-z0-9-]{1,80})(?:\\s+[a-z]{2}-[a-z0-9-]{1,80})*)",
+              r"/approve\s+((?:[a-z]{2}-[a-z0-9-]{1,80})(?:\s+[a-z]{2}-[a-z0-9-]{1,80})*)",
               body,
               re.IGNORECASE,
           )
@@ -47,7 +47,7 @@ jobs:
           if len(ids) > 10 or len(set(ids)) != len(ids):
               raise SystemExit("Approve 1–10 unique IDs per comment.")
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
-              output.write("ids=" + " ".join(ids) + "\\n")
+              output.write("ids=" + " ".join(ids) + "\n")
           print("Validated approval IDs:", ", ".join(ids))
           PY
 
@@ -85,7 +85,7 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
-            const ids = `${{ steps.approval.outputs.ids }}`.split(/\\s+/).filter(Boolean);
+            const ids = `${{ steps.approval.outputs.ids }}`.split(/\s+/).filter(Boolean);
             const sha = "${{ steps.commit.outputs.sha }}";
             const body = [
               "Approval workflow completed and pushed the selected article updates.",
@@ -94,7 +94,7 @@ jobs:
               `Commit: ${sha}`,
               "",
               "GitHub Pages deployment starts from this commit. Check the deployment run before treating the URLs as live."
-            ].join("\\n");
+            ].join("\n");
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
