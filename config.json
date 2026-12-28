@@ -966,6 +966,46 @@
       "weight": 2,
       "market": "GH",
       "country": "GH"
+    },
+    {
+      "name": "NSE Official Announcements",
+      "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
+      "lang": "en",
+      "category": "markets",
+      "weight": 6,
+      "market": "IN",
+      "publisher": "National Stock Exchange of India",
+      "country": "IN"
+    },
+    {
+      "name": "SEBI Press Releases, Circulars and Orders",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "lang": "en",
+      "category": "markets",
+      "weight": 6,
+      "market": "IN",
+      "publisher": "SEBI",
+      "country": "IN"
+    },
+    {
+      "name": "RBI Press Releases",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "lang": "en",
+      "category": "markets",
+      "weight": 6,
+      "market": "IN",
+      "publisher": "Reserve Bank of India",
+      "country": "IN"
+    },
+    {
+      "name": "RBI Notifications",
+      "url": "https://rbi.org.in/notifications_rss.xml",
+      "lang": "en",
+      "category": "markets",
+      "weight": 6,
+      "market": "IN",
+      "publisher": "Reserve Bank of India",
+      "country": "IN"
     }
   ],
   "max_review_items_per_run": 18,
@@ -982,5 +1022,27 @@
   "min_index_words": 120,
   "approval_mode": false,
   "trend_preferred_age_hours": 1,
-  "trend_max_age_hours": 4
+  "trend_max_age_hours": 4,
+  "fast_publish_feed_names": [
+    "Google Trends India (daily)",
+    "Google Trends United States",
+    "Google Trends United Kingdom",
+    "Google Trends Canada",
+    "Google Trends Australia",
+    "Google Trends United Arab Emirates",
+    "Google News BUSINESS (en)",
+    "Press Information Bureau English (official releases)",
+    "BBC News World",
+    "BBC News Business",
+    "The Guardian World",
+    "The Guardian Business",
+    "Sky News World",
+    "NPR News",
+    "CBC Top Stories",
+    "ABC News Australia Top Stories",
+    "NSE Official Announcements",
+    "SEBI Press Releases, Circulars and Orders",
+    "RBI Press Releases",
+    "RBI Notifications"
+  ]
 }
