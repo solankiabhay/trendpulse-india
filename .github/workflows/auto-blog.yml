@@ -1,9 +1,9 @@
 name: Auto Blog
-# Full content refresh runs every 30 minutes. Trend candidates publish automatically
+# Full content refresh runs every 6 hours. Fast breaking-news publishing runs separately every 5 minutes.
 # when they pass the same source, freshness, duplicate and content-quality gates.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       approve_ids:
@@ -22,6 +22,7 @@ on:
       - "review.json"
       - "engine.py"
       - "tests/**"
+      - "config.json"
       - "reports/content-quality-audit.json"
       - ".github/workflows/refresh-indexability.yml"
       - "README.md"
@@ -32,6 +33,7 @@ on:
       - ".github/workflows/auto-blog.yml"
       - ".github/workflows/approve-trends.yml"
       - ".github/workflows/trend-radar.yml"
+      - ".github/workflows/fast-publish.yml"
       - ".github/workflows/ci.yml"
       - ".github/workflows/publish-intelligence-pages.yml"
       - ".github/workflows/deploy-pages.yml"

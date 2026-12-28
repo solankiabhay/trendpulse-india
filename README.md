@@ -2,7 +2,7 @@
 
 Bilingual (English / हिंदी) trending-topics site. A Python pipeline reads public RSS feeds, applies a
 content-quality gate, and writes **source-linked digests** as static HTML. Hosted on GitHub Pages;
-GitHub Actions runs the full content refresh every two hours. A separate lightweight Trend Radar workflow checks feeds every 15 minutes and only updates the review queue; it does not rebuild or publish public pages. New candidates that pass the existing quality and duplicate checks are held for explicit human approval. The workflow can use a free offline Argos English→Hindi
+GitHub Actions runs a lightweight breaking-news publisher every five minutes against a bounded set of Google Trends, publisher and official market/regulator feeds. Eligible English stories publish automatically only after the existing source, freshness, duplicate and editorial quality checks. The full bilingual content refresh runs every six hours; the optional Trend Radar remains a manual review-queue scanner. The workflow can use a free offline Argos English→Hindi
 model to prepare Hindi editions of stories discovered in India and international feeds. Because machine
 translation can distort names, context or meaning, translated editions are now held in the manual review
 queue and are never auto-published. Native Hindi feed stories continue through the normal publication
@@ -55,9 +55,9 @@ Exit codes: `0` ok · `2` every feed failed (nothing written; workflow fails vis
 4. Actions → **Auto Blog** → *Run workflow*. This runs tests, the pipeline, commits any new posts, and deploys.
 5. After the run, check the GitHub Pages `pages build and deployment` workflow. If no digest from the last 72 hours passes the quality gate, the page explains that and shows older qualifying coverage separately.
 
-Schedule: `auto-blog.yml` runs every 30 minutes and automatically publishes only stories that pass source, freshness, duplicate and editorial quality checks. `trend-radar.yml` is an optional manual queue-only scanner; it does not publish. GitHub may delay or coalesce scheduled runs, so this is a best-effort cadence, not a guaranteed real-time alert.
+Schedule: `fast-publish.yml` checks selected breaking-news feeds every five minutes and publishes eligible English stories. `auto-blog.yml` runs the full bilingual refresh every six hours. `trend-radar.yml` is an optional manual queue-only scanner; it does not publish. GitHub may delay or coalesce scheduled runs, so neither cadence is a guaranteed delivery SLA.
 GitHub may delay scheduled runs, and disables schedules on repos with no activity for 60 days (re-enable under Actions).
-A normal push to `main` refreshes stored summaries; the scheduled run fetches feeds every 30 minutes. Generated content is committed to `main`, and GitHub Pages' built-in deployment workflow publishes it. Workflow-bot commits use `[skip ci]` to avoid CI loops. The home and language listings show only items published in the last 72 hours. Older qualifying digests remain under a separately labelled “Earlier coverage” archive, rather than being presented as current news.
+A normal push to `main` refreshes stored summaries; the fast publisher checks selected feeds every five minutes, while the full bilingual refresh runs every six hours. Generated content is committed to `main`, and GitHub Pages' built-in deployment workflow publishes it. Workflow-bot commits use `[skip ci]` to avoid CI loops. The home and language listings show only items published in the last 72 hours. Older qualifying digests remain under a separately labelled “Earlier coverage” archive, rather than being presented as current news.
 
 Custom domain: `trendpulseindia.com` is the production domain. The repository root `CNAME` file must contain `trendpulseindia.com`; configure the apex A/AAAA records and optional `www` CNAME at your domain registrar using GitHub Pages' current DNS instructions, then verify the domain in GitHub → Settings → Pages. DNS changes must be completed at the registrar.
 Search Console: add the property, submit `<site_url>/sitemap.xml`. Indexing and ranking are not guaranteed.
