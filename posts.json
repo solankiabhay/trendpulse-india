@@ -259,7 +259,7 @@
           "publisher": "Jagran"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T09:11:59.472340+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T05:30:08.423772+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -967,7 +967,7 @@
       "source_summary": "Dainik Bhaskar: टेस्ला ने उड़ने वाली कार दिखाई, VIDEO: हवा में पलटी और फिर जमीन पर लैंड हुई; 1 सेकेंड से भी कम में 97kmph…\n\nAajTak: Tesla Roadster: भारत में शुरू हुई 'Flying Car' की बुकिंग, जानें प्राइस और प्रोसेस की डिटेल\n\nCarDekho: टेस्ला रोडस्टर ईवी शोकेस: हवा में उड़ सकती है, बैक क्लिप भी लगा सकती है, भारत में बुकिंग हुई शुरू!\n\nIndia TV Hindi: टेस्ला की 'फ्लाइंग कार' ने हवा में मारी गुलाटी, एक्सपर्ट ने कहा – 'गाड़ियां रॉकेट के जैसे नहीं उड़ सकतीं'\n\nCarWale: टेस्ला रोडस्टर क्या है और ये कैसे उड़ सकता है?",
       "category": "business",
       "published_at": "2026-10-17T10:28:00+00:00",
-      "generated_at": "2026-12-25T09:11:59.472340+00:00",
+      "generated_at": "2026-12-28T05:30:08.423772+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 79.83,
@@ -998,11 +998,12 @@
           "publisher": "CarWale"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T09:11:59.472340+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T05:30:08.423772+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-28T05:45:03.771545+00:00",
       "image_path": "assets/news-images/3964bf956946cae2a0bd.svg"
     },
     {
@@ -42185,9 +42186,9 @@
       "translation_reviewed": false,
       "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-25T09:11:59.472340+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T05:30:08.423772+00:00",
       "summary_refresh_version": 21,
-      "image_lookup_attempted_at": "2026-12-25T09:24:38.229499+00:00",
+      "image_lookup_attempted_at": "2026-12-28T05:45:03.771545+00:00",
       "image_path": "assets/news-images/427d3d8236e3463c1a34.svg"
     },
     {
@@ -46279,7 +46280,7 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_attempted_at": "2026-12-15T10:19:41.348826+00:00",
+      "image_lookup_attempted_at": "2026-12-28T05:45:03.771545+00:00",
       "image_lookup_version": 2
     },
     {
@@ -59128,7 +59129,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-21T03:40:49.782194+00:00",
+      "image_lookup_attempted_at": "2026-12-28T05:45:03.771545+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-12-21T08:20:47.787548+00:00",
       "summary_refresh_version": 21
