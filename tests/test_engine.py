@@ -2798,6 +2798,20 @@ class ReaderVisibleBriefTests(unittest.TestCase):
         self.assertTrue(engine.reader_visible(post, cfg))
         self.assertFalse(engine.indexable(post, cfg))
 
+    def test_reader_visible_brief_does_not_count_two_urls_from_one_publisher(self):
+        cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        post = {
+            "title": "Central bank announces a new policy framework",
+            "source_summary": ("Officials announced a new policy framework after the committee meeting, with "
+                               "implementation details expected in the published notice. " * 2),
+            "article_body": "Additional context from the published official statement. " * 4,
+            "sources": [
+                {"publisher": "Publisher A", "url": "https://a.example/news-one"},
+                {"publisher": "Publisher A", "url": "https://a.example/news-two"},
+            ],
+        }
+        self.assertFalse(engine.reader_visible(post, cfg))
+
     def test_reader_visible_brief_requires_two_valid_sources_and_real_context(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
         post = {
