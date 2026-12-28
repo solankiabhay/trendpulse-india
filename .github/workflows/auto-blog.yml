@@ -1,9 +1,9 @@
 name: Auto Blog
-# Full content refresh runs every 30 minutes. Trend candidates publish automatically
+# Full content refresh runs every 6 hours. Fast breaking-news publishing runs separately every 5 minutes.
 # when they pass the same source, freshness, duplicate and content-quality gates.
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
     inputs:
       approve_ids:
