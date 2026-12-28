@@ -5074,11 +5074,11 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         if not cfg["feeds"]:
             raise ConfigError("fast_publish_feed_names did not match any enabled feeds")
         cfg["max_new_posts_per_run"] = min(int(cfg.get("max_new_posts_per_run", 2)), 2)
-        # Keep the five-minute lane bounded while enriching a small shortlist.
-        # Each publisher-page fetch has a strict 5-second timeout; eight candidates
-        # cap worst-case enrichment time while restoring article substance and
-        # independent-source evidence. All freshness and editorial gates remain.
-        cfg["max_enrich_candidates_per_run"] = 8
+        # Keep the five-minute lane bounded while enriching a meaningful shortlist.
+        # Each publisher-page fetch has a strict 5-second timeout; 24 candidates
+        # improve the chance of finding publishable source-backed stories without
+        # relaxing freshness, corroboration, or editorial quality gates.
+        cfg["max_enrich_candidates_per_run"] = 24
         cfg["max_refresh_attempts_per_run"] = 0
         cfg["image_backfill_per_run"] = 0
         cfg["max_age_hours"] = min(int(cfg.get("max_age_hours", 6)), 6)
