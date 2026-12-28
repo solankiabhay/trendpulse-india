@@ -1593,17 +1593,22 @@ FAST_PRIMARY_SOURCE_DOMAINS = {
 
 
 def fast_publish_has_corroboration(candidate) -> bool:
-    """Require two distinct publishers, or one direct primary public source, in fast mode."""
-    if len(publishers(candidate)) >= 2:
-        return True
+    """Require two independent publishers, or one direct primary public source, in fast mode."""
+    independent = set()
     for source in candidate.get("sources", []):
         url = safe_url(source.get("url", ""))
         if not url:
             continue
         host = host_of(url).casefold().split(":")[0].removeprefix("www.")
+        label = str(source.get("publisher", "")).casefold().strip()
+        if host == "news.google.com" or host.endswith(".news.google.com") or host == "trends.google.com":
+            continue
+        if label in {"google news", "google trends"}:
+            continue
+        independent.add(label or host)
         if any(host == domain or host.endswith("." + domain) for domain in FAST_PRIMARY_SOURCE_DOMAINS):
             return True
-    return False
+    return len(independent) >= 2
 
 
 def _trend_traffic_value(value) -> int:
