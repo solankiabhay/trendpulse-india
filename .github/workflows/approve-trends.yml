@@ -1,0 +1,103 @@
+name: Approve Trend Articles
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: trendpulse-main-writer
+  cancel-in-progress: false
+
+jobs:
+  approve-and-publish:
+    if: >-
+      github.event.issue.number == 231 &&
+      github.event.issue.pull_request == null &&
+      github.event.comment.user.login == github.repository_owner &&
+      startsWith(github.event.comment.body, '/approve ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out current main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Validate approval command
+        id: approval
+        env:
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        run: |
+          python - <<'PY'
+          import os, re
+          body = os.environ["COMMENT_BODY"].strip()
+          match = re.fullmatch(
+              r"/approve\\s+((?:[a-z]{2}-[a-z0-9-]{1,80})(?:\\s+[a-z]{2}-[a-z0-9-]{1,80})*)",
+              body,
+              re.IGNORECASE,
+          )
+          if not match:
+              raise SystemExit("Use exactly: /approve id-one id-two")
+          ids = match.group(1).split()
+          if len(ids) > 10 or len(set(ids)) != len(ids):
+              raise SystemExit("Approve 1–10 unique IDs per comment.")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("ids=" + " ".join(ids) + "\\n")
+          print("Validated approval IDs:", ", ".join(ids))
+          PY
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Approve selected articles with existing quality gates
+        env:
+          APPROVAL_IDS: ${{ steps.approval.outputs.ids }}
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+          for id in $APPROVAL_IDS; do
+            python engine.py --approve "$id"
+          done
+          python engine.py --render-only
+          python engine.py --check
+
+      - name: Commit approved articles and generated pages
+        id: commit
+        run: |
+          git config user.name "trendpulse-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml news-sitemap.xml robots.txt assets/news-images/
+          if git diff --cached --quiet; then
+            echo "No approved article changes were produced."
+            exit 1
+          fi
+          git commit -m "chore: publish approved trend articles [skip ci]"
+          git push origin HEAD:main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Confirm publication workflow result
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const ids = `${{ steps.approval.outputs.ids }}`.split(/\\s+/).filter(Boolean);
+            const sha = "${{ steps.commit.outputs.sha }}";
+            const body = [
+              "Approval workflow completed and pushed the selected article updates.",
+              "",
+              `Approved IDs: ${ids.map(id => "`" + id + "`").join(", ")}`,
+              `Commit: ${sha}`,
+              "",
+              "GitHub Pages deployment starts from this commit. Check the deployment run before treating the URLs as live."
+            ].join("\\n");
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: 231,
+              body
+            });
