@@ -5054,6 +5054,9 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         cfg["max_refresh_attempts_per_run"] = 0
         cfg["image_backfill_per_run"] = 0
         cfg["max_age_hours"] = min(int(cfg.get("max_age_hours", 6)), 6)
+        cfg["timeout_seconds"] = min(int(cfg.get("timeout_seconds", 8)), 8)
+        cfg["retries"] = min(int(cfg.get("retries", 1)), 1)
+        cfg["retry_backoff_seconds"] = min(int(cfg.get("retry_backoff_seconds", 1)), 1)
         cfg["max_hindi_translation_candidates_per_run"] = 0
     if queue_only:
         # The optional review scanner is intentionally separate from publishing.
