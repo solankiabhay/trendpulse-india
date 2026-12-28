@@ -15,6 +15,10 @@ ROOT = Path(__file__).resolve().parents[1]
 class FastPublishTests(unittest.TestCase):
     def test_fast_lane_requires_two_publishers_or_one_primary_source(self):
         one_secondary = {"sources": [{"publisher": "Example", "url": "https://example.com/story"}]}
+        trend_plus_one_publisher = {"sources": [
+            {"publisher": "Google Trends", "url": "https://trends.google.com/trending/rss?geo=IN"},
+            {"publisher": "Reuters", "url": "https://www.reuters.com/world/india/story/"},
+        ]}
         two_publishers = {"sources": [
             {"publisher": "Example One", "url": "https://one.example.com/story"},
             {"publisher": "Example Two", "url": "https://two.example.com/story"},
@@ -23,6 +27,7 @@ class FastPublishTests(unittest.TestCase):
             {"publisher": "NSE", "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"},
         ]}
         self.assertFalse(engine.fast_publish_has_corroboration(one_secondary))
+        self.assertFalse(engine.fast_publish_has_corroboration(trend_plus_one_publisher))
         self.assertTrue(engine.fast_publish_has_corroboration(two_publishers))
         self.assertTrue(engine.fast_publish_has_corroboration(primary_source))
 
