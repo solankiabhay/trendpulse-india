@@ -11,11 +11,11 @@ on:
       - ".github/workflows/fast-publish.yml"
   workflow_dispatch:
 
-# Share the main-writer lock with Auto Blog so two generators never overwrite
-# each other's posts.json, published.json or rendered pages.
+# Give fresh breaking-news publishing priority over a stale/long-running background writer.
+# A cancelled writer has not pushed partial content; its next scheduled cycle can retry.
 concurrency:
   group: trendpulse-main-writer
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 permissions:
   contents: read
