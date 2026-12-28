@@ -27,6 +27,53 @@ class TrendApprovalQueueTests(unittest.TestCase):
             "trend_markets": [{"country": "IN", "source": "google_trends"}],
         }
 
+    def test_trends_started_within_one_hour_get_preferred_freshness_label(self):
+        candidate = dict(self.candidate)
+        candidate["published"] = self.now - __import__("datetime").timedelta(minutes=45)
+        candidate["trend_traffic"] = "10K+"
+        queue = []
+        held = engine.queue_for_approval(candidate, self.now, {
+            "approval_mode": True, "max_review_items_per_run": 12,
+            "trend_preferred_age_hours": 1, "trend_max_age_hours": 4,
+        }, queue)
+        self.assertTrue(held)
+        self.assertEqual(queue[0]["freshness_window"], "last_hour")
+        self.assertEqual(queue[0]["trend_age_hours"], 0.75)
+        self.assertEqual(queue[0]["trend_traffic"], "10K+")
+
+    def test_trends_between_one_and_four_hours_use_fallback_window(self):
+        from datetime import timedelta
+        candidate = dict(self.candidate)
+        candidate["published"] = self.now - timedelta(hours=2)
+        queue = []
+        engine.queue_for_approval(candidate, self.now, {
+            "approval_mode": True, "max_review_items_per_run": 12,
+            "trend_preferred_age_hours": 1, "trend_max_age_hours": 4,
+        }, queue)
+        self.assertEqual(queue[0]["freshness_window"], "last_4_hours")
+
+    def test_trends_older_than_four_hours_are_dropped_not_published(self):
+        from datetime import timedelta
+        candidate = dict(self.candidate)
+        candidate["published"] = self.now - timedelta(hours=5)
+        queue = []
+        held = engine.queue_for_approval(candidate, self.now, {
+            "approval_mode": True, "max_review_items_per_run": 12,
+            "trend_preferred_age_hours": 1, "trend_max_age_hours": 4,
+        }, queue)
+        self.assertTrue(held)
+        self.assertEqual(queue, [])
+
+    def test_google_trends_traffic_bands_are_parsed_and_boosted(self):
+        self.assertEqual(engine._trend_traffic_value("5K+"), 5000)
+        self.assertEqual(engine._trend_traffic_value("1.2M+"), 1200000)
+        low = dict(self.candidate, trend_traffic="500+")
+        high = dict(self.candidate, trend_traffic="100K+")
+        self.assertGreater(
+            engine.score(high, {"max_age_hours": 72}, self.now),
+            engine.score(low, {"max_age_hours": 72}, self.now),
+        )
+
     def test_approval_mode_holds_eligible_candidate(self):
         queue = []
         held = engine.queue_for_approval(

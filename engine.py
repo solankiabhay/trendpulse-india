@@ -1011,14 +1011,16 @@ def _parse_item(it, feed):
             image_url = safe_url(child.get("url", "")) or ""
             if image_url: break
     if not image_url and d.images: image_url = d.images[0]
+    is_google_trend = bool(feed.get("market") and "trends.google.com/trending/rss" in feed["url"])
     return {"title": title, "keyword": keyword, "published": pub,
             "summary": text if len(text) >= 40 and not boilerplate_summary else "",
             "boilerplate_summary": boilerplate_summary, "image_url": image_url,
             "sources": sources[:6], "lang": feed["lang"], "category": feed["category"],
             "weight": feed.get("weight", 0), "feed": feed.get("name", feed["url"]),
             "market": feed.get("market", "IN"), "feed_country": feed.get("country", ""),
+            "trend_traffic": _text(it, "approx_traffic") if is_google_trend else "",
             "trend_markets": ([{"country": feed["market"], "feed": feed.get("name", feed["url"])}]
-                              if feed.get("market") and "trends.google.com" in feed["url"] else [])}
+                              if is_google_trend else [])}
 
 
 
@@ -1580,10 +1582,29 @@ def publishers(c) -> set:
     return {s["publisher"].casefold() for s in c["sources"]}
 
 
+def _trend_traffic_value(value) -> int:
+    """Convert Google's approximate traffic band (for example, 5K+) to a lower-bound integer."""
+    raw = normalize_text(str(value or "")).upper().replace(",", "").replace("+", "").strip()
+    match = re.fullmatch(r"(\d+(?:\.\d+)?)\s*([KMB]?)", raw)
+    if not match:
+        return 0
+    multiplier = {"": 1, "K": 1_000, "M": 1_000_000, "B": 1_000_000_000}[match.group(2)]
+    return int(float(match.group(1)) * multiplier)
+
+
 def score(c, cfg, now) -> float:
     age = (now - c["published"]).total_seconds() / 3600 if c["published"] else cfg["max_age_hours"]
     recency = max(0.0, 40 * (1 - age / cfg["max_age_hours"]))
-    return round(recency + 10 * min(len(publishers(c)), 4) + (10 if c["summary"] else 0) + c.get("weight", 0), 2)
+    trend_bonus = 0
+    traffic_bonus = 0
+    if c.get("trend_markets"):
+        if 0 <= age <= cfg.get("trend_preferred_age_hours", 1):
+            trend_bonus = 20
+        elif 0 <= age <= cfg.get("trend_max_age_hours", 4):
+            trend_bonus = 8
+        traffic = _trend_traffic_value(c.get("trend_traffic"))
+        traffic_bonus = 15 if traffic >= 100_000 else 12 if traffic >= 50_000 else 9 if traffic >= 10_000 else 6 if traffic >= 5_000 else 3 if traffic >= 1_000 else 0
+    return round(recency + trend_bonus + traffic_bonus + 10 * min(len(publishers(c)), 4) + (10 if c["summary"] else 0) + c.get("weight", 0), 2)
 
 
 def check_quality(c, cfg, now) -> list:
@@ -1950,13 +1971,25 @@ def review_item(c, now, reasons) -> dict:
             "image_search_title": c.get("image_search_title", ""),
             "article_body": c.get("article_body", ""), "score": c.get("score", 0),
             "trend_markets": c.get("trend_markets", []),
+            "trend_traffic": c.get("trend_traffic", ""),
+            "trend_started_at": c["published"].isoformat() if c.get("published") else "",
+            "trend_age_hours": round(max(0.0, (now - c["published"]).total_seconds() / 3600), 2) if c.get("published") else None,
+            "freshness_window": ("last_hour" if c.get("published") and now - c["published"] <= timedelta(hours=cfg.get("trend_preferred_age_hours", 1)) else "last_4_hours"),
             "queued_at": now.isoformat(), "reasons": reasons}
 
 
 def queue_for_approval(candidate, now, cfg, queue) -> bool:
-    """Hold only Google Trends candidates for explicit human approval."""
+    """Hold Google Trends candidates; queue only trends started within the last four hours."""
     if not cfg.get("approval_mode", False) or not candidate.get("trend_markets"):
         return False
+    published = candidate.get("published")
+    if not published:
+        return True
+    age_hours = (now - published).total_seconds() / 3600
+    max_age = cfg.get("trend_max_age_hours", 4)
+    # Trends older than the fallback window are deliberately dropped, never auto-published.
+    if age_hours < -1 or age_hours > max_age:
+        return True
     if len(queue) < cfg.get("max_review_items_per_run", 20):
         queue.append(review_item(candidate, now, ["approval_required"]))
     return True
