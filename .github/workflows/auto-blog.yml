@@ -143,7 +143,7 @@ jobs:
         run: |
           git config user.name "trendpulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml news-sitemap.xml robots.txt assets/news-images/ reports/content-quality-audit.json
+          git add -A
           if git diff --cached --quiet; then
             echo "No content changes to publish."
             exit 0
@@ -166,7 +166,7 @@ jobs:
             fi
             echo "Push race on attempt $attempt; rebasing generated changes onto latest branch."
             git fetch origin "$GITHUB_REF_NAME"
-            if ! git rebase "origin/$GITHUB_REF_NAME"; then
+            if ! git rebase --autostash "origin/$GITHUB_REF_NAME"; then
               conflicts="$(git diff --name-only --diff-filter=U)"
               if [ "$conflicts" = "en/build-info.json" ]; then
                 echo "Only the generated build timestamp conflicted; keep the latest main-branch metadata."
