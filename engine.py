@@ -5307,8 +5307,11 @@ def main(argv=None) -> int:
                 markets = [signal.get("country") for signal in i.get("trend_markets", []) if isinstance(signal, dict)]
                 markets = list(dict.fromkeys(code for code in markets if code))
                 market_label = ", ".join(geo.country_name(code, i["lang"]) for code in markets) or geo.country_name(i.get("market", "IN"), i["lang"])
-                print(i["id"], "|", i["lang"], "| trend:", market_label, "| score:", i.get("score", 0),
-                      "|", i["title"], "|", ", ".join(s["publisher"] for s in i["sources"]))
+                print(i["id"], "|", i["lang"], "| trend:", market_label,
+                      "| freshness:", i.get("freshness_window", "not recorded"),
+                      "| approx traffic:", i.get("trend_traffic", "n/a"),
+                      "| score:", i.get("score", 0), "|", i["title"],
+                      "|", ", ".join(s["publisher"] for s in i["sources"]))
             return 0
         if a.unpublish:
             try:

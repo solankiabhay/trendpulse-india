@@ -1,7 +1,7 @@
 import json
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -29,7 +29,7 @@ class TrendApprovalQueueTests(unittest.TestCase):
 
     def test_trends_started_within_one_hour_get_preferred_freshness_label(self):
         candidate = dict(self.candidate)
-        candidate["published"] = self.now - __import__("datetime").timedelta(minutes=45)
+        candidate["published"] = self.now - timedelta(minutes=45)
         candidate["trend_traffic"] = "10K+"
         queue = []
         held = engine.queue_for_approval(candidate, self.now, {
@@ -42,7 +42,6 @@ class TrendApprovalQueueTests(unittest.TestCase):
         self.assertEqual(queue[0]["trend_traffic"], "10K+")
 
     def test_trends_between_one_and_four_hours_use_fallback_window(self):
-        from datetime import timedelta
         candidate = dict(self.candidate)
         candidate["published"] = self.now - timedelta(hours=2)
         queue = []
