@@ -97,7 +97,7 @@ jobs:
           elif [ "$HEAD_BRANCH" = "seo/business-finance-discovery-quality" ] || [ "$GITHUB_REF" = "refs/heads/seo/business-finance-discovery-quality" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.BusinessFinancePages
           elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
-            PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests tests.test_seo.ExplainerDiscovery
+            PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests tests.test_seo.ExplainerDiscovery tests.test_source_excerpt_quality_gate
           elif [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
             python scripts/run_remaining_tests.py
           else
