@@ -1,0 +1,57 @@
+import json
+import shutil
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+from unittest import mock
+
+import engine
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class FastPublishTests(unittest.TestCase):
+    def test_fast_publish_allowlist_resolves_to_enabled_feeds(self):
+        cfg = engine.load_config(ROOT / "config.json")
+        feeds = {feed["name"]: feed for feed in cfg["feeds"] if feed.get("enabled", True)}
+        self.assertTrue(cfg["fast_publish_feed_names"])
+        self.assertTrue(set(cfg["fast_publish_feed_names"]).issubset(feeds))
+        for name in ("NSE Official Announcements", "SEBI Press Releases, Circulars and Orders",
+                     "RBI Press Releases", "RBI Notifications"):
+            self.assertIn(name, cfg["fast_publish_feed_names"])
+            self.assertEqual(feeds[name]["market"], "IN")
+            self.assertEqual(feeds[name]["category"], "markets")
+
+    def test_fast_publish_uses_only_allowlisted_feeds_and_bounded_limits(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            shutil.copy2(ROOT / "config.json", root / "config.json")
+            observed = {}
+
+            def capture_config(cfg, fetcher, stats):
+                observed.update(cfg)
+                return []
+
+            with mock.patch.object(engine, "collect", side_effect=capture_config):
+                stats = engine.run(
+                    root,
+                    fetcher=lambda _url: b"",
+                    now=datetime(2026, 12, 28, 10, 0, tzinfo=timezone.utc),
+                    dry_run=True,
+                    fast_publish=True,
+                )
+
+            allowed = set(observed["fast_publish_feed_names"])
+            self.assertTrue(observed["feeds"])
+            self.assertTrue(all(feed["name"] in allowed for feed in observed["feeds"]))
+            self.assertLessEqual(observed["max_new_posts_per_run"], 2)
+            self.assertLessEqual(observed["max_enrich_candidates_per_run"], 4)
+            self.assertLessEqual(observed["max_age_hours"], 6)
+            self.assertEqual(observed["max_hindi_translation_candidates_per_run"], 0)
+            self.assertEqual(stats["published"], [])
+
+
+if __name__ == "__main__":
+    unittest.main()
