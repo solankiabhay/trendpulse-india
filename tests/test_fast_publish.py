@@ -92,7 +92,7 @@ class FastPublishTests(unittest.TestCase):
             self.assertTrue(observed["feeds"])
             self.assertTrue(all(feed["name"] in allowed for feed in observed["feeds"]))
             self.assertLessEqual(observed["max_new_posts_per_run"], 2)
-            self.assertLessEqual(observed["max_enrich_candidates_per_run"], 4)
+            self.assertEqual(observed["max_enrich_candidates_per_run"], 0)
             self.assertLessEqual(observed["max_age_hours"], 6)
             self.assertEqual(observed["max_hindi_translation_candidates_per_run"], 0)
             self.assertEqual(stats["published"], [])
