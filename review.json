@@ -2,6 +2,926 @@
   "version": 1,
   "items": [
     {
+      "id": "en-8252a69085",
+      "lang": "en",
+      "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
+      "category": "business",
+      "published_at": "2026-12-28T21:20:00+00:00",
+      "summary": "Air Canada, Porter, West Jet and Air Transat all say they are diverting around Cuba's airspace, which could lead to longer flight times for some Caribbean and Latin American routes. Canadian airlines had already indefinitely paused flying to Cuba before Monday morning's U.S. strike.",
+      "sources": [
+        {
+          "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
+          "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767",
+          "publisher": "CBC"
+        },
+        {
+          "title": "Canadian airlines reroute Caribbean, Latin American flights to avoid Cuban airspace",
+          "url": "https://vancouver.citynews.ca/2026/12/28/canadian-airlines-reroute-caribbean-latin-american-flights-to-avoid-cuban-airspace/",
+          "publisher": "CityNews Vancouver"
+        },
+        {
+          "title": "U.S. strikes on Cuba disrupt travel in Caribbean",
+          "url": "https://globalnews.ca/news/12208212/cuba-caribbean-travel-disruptions-us-strikes/",
+          "publisher": "Global News"
+        },
+        {
+          "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
+          "url": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767?cmp=rss",
+          "publisher": "CBC News",
+          "feed_timestamp": "2026-12-28T19:47:00+00:00",
+          "rss_excerpt": "Air Canada, Porter, West Jet and Air Transat all say they are diverting around Cuba's airspace, which could lead to longer flight times for some Caribbean and Latin American routes. Canadian airlines had already indefinitely paused flying to Cuba before Monday morning's U.S. strike."
+        },
+        {
+          "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3eDJlUmNHYS1VTVQ3Ql95dHBMd25XbmNrWlJPSmIwLTNhcTg1N2dQS2VHMWdGbUd2OS00aVN6a19tN2gyMFByblhJemp2NVBXUkhBSTZVQ3RuX2p2UndUQnlyYk5IMnFpelp5YjFDTHEyUUhYQWxHUjMwMVg?oc=5",
+          "publisher": "CBC",
+          "feed_timestamp": "2026-12-28T21:11:15+00:00"
+        },
+        {
+          "title": "Canadian airlines reroute Caribbean, Latin American flights to avoid Cuban airspace",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDVwbGxWZlpjektpTFlaOE1sbXhaMEg0VzMtZGtfTTNNMUxSbjRoZEFIR0N1b1BiSHlJYVZIeU5Eb1RuUzlLOTRTYU1GZGU5Z0JneWIxUmh0a1BzcDdUSVlfYlQtN0lKV0VQSkthb3IwX21TRmlhWnZ5d0doeG1nSFdKbHhLNUJlbno0c3VWR0xZNGd3ZS1JU0dOVkRrejlyRlpySDFaZWxsSHhTSUxnTHhaamd3VXo2cTFZa0ZkcUpFZw?oc=5",
+          "publisher": "CityNews Vancouver"
+        },
+        {
+          "title": "U.S. strikes on Cuba disrupt travel in Caribbean",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLUNvVGNCNnV6LXBlY1NGYUFEZ1hWbVhXVGdkaEE4eUlTUGRROVlGZVRvNUQyQ0hvT1p3WnZrZnRDVUVRc2ZpX1QwWGsyNnRKMGxUWDBlS0E3bi1CVDBGckNBeXRGUDBLTjRzTE8wYjltclFGUXFqUVlrM1lZOF8yUzltYWtqSUpG?oc=5",
+          "publisher": "Global News"
+        },
+        {
+          "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VRGhPejNEYndkQWJZcFhLM3ZvdUFwbERkeGVTVG1jQjB4czlVTXVBSGFxd2VwTW5MNnVJUXo3YTBCd2FKQnJiWDlnQkptdl9GU0k2UFRBNzJDYVNnTjdlTktvT29CYnQ0VXBKZkxrcU8za2pXeUlMTzFFWUjSAYIBQVVfeXFMTzZybU9SYnE4a0pULUhLdWNQclZNZ2dvU3ZBS3YtdlZFTXI3ZUdwTTNFSjNCdXBwRE5KbWNvR2hqM3VIUnZXOFJQM1pqX3R3VUY2dWVOSDc4X2JWeDFudmhaZ2FuRnpkWl9fY01CTExPbnNVeGdJVFpnMHNEbXo1STN4dw?oc=5",
+          "publisher": "CNBC"
+        }
+      ],
+      "market": "CA",
+      "keyword": "cuban airspace closures flight disruptions",
+      "feed": "Google Trends Canada",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 114.61,
+      "trend_markets": [
+        {
+          "country": "CA",
+          "feed": "Google Trends Canada"
+        }
+      ],
+      "trend_traffic": "500+",
+      "trend_started_at": "2026-12-28T21:20:00+00:00",
+      "trend_age_hours": 0.71,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-f64d024adb",
+      "lang": "en",
+      "title": "World Darts Championship 2027 LIVE: Gian van Veen vs Daryl Gurney - scores, results & updates",
+      "category": "trending",
+      "published_at": "2026-12-28T21:50:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "World Darts Championship 2027 LIVE: Gian van Veen vs Daryl Gurney - scores, results & updates",
+          "url": "https://www.bbc.com/sport/darts/live/c6vg2vn49npjt",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Gian van Veen v Daryl Gurney: Crucial last-32 tie on TV",
+          "url": "https://dave.sport/news/gian-van-veen-daryl-gurney-time-tv/",
+          "publisher": "Dave.Sport"
+        },
+        {
+          "title": "World Darts Championship: Gian van Veen 'confident' of title run and takes lessons from past near-miss to Luke Littler",
+          "url": "https://www.skysports.com/darts/news/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
+          "publisher": "Sky Sports"
+        },
+        {
+          "title": "Gian van Veen vs Daryl Gurney Betting Preview, Tips, Predictions & Odds",
+          "url": "https://www.compare.bet/news/gian-van-veen-vs-daryl-gurney",
+          "publisher": "Compare.bet"
+        },
+        {
+          "title": "Former world champion Anderson headlines a packed darts day",
+          "url": "https://www.flashscore.com/news/pdc-world-darts-championship-day-fifteen-live-updates-december-28/dx5r5eFN/",
+          "publisher": "Flashscore.com"
+        },
+        {
+          "title": "Smith vows that he's at the Worlds to \"win it\"",
+          "url": "https://oche180.com/news/smith-vows-that-he-s-at-the-worlds-to-win-it-6e31dba9-df42-4c88-839f-3d450e0e1b25",
+          "publisher": "Oche180"
+        }
+      ],
+      "market": "DE",
+      "keyword": "daryl gurney",
+      "feed": "Google Trends Germany",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 106.88,
+      "trend_markets": [
+        {
+          "country": "DE",
+          "feed": "Google Trends Germany"
+        },
+        {
+          "country": "IE",
+          "feed": "Google Trends Ireland"
+        }
+      ],
+      "trend_traffic": "2000+",
+      "trend_started_at": "2026-12-28T21:50:00+00:00",
+      "trend_age_hours": 0.21,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-9ab876664c",
+      "lang": "en",
+      "title": "Putin admits Russian missile crossed into Finland following 'technical malfunction'",
+      "category": "world",
+      "published_at": "2026-12-28T21:20:00+00:00",
+      "summary": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+      "sources": [
+        {
+          "title": "Putin admits Russian missile crossed into Finland following 'technical malfunction'",
+          "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Putin apologises to Finnish president for rogue missile launch",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/28/putin-apologises-to-finnish-president-for-rogue-missile/",
+          "publisher": "The Telegraph"
+        }
+      ],
+      "market": "GB",
+      "keyword": "missile",
+      "feed": "Google Trends United Kingdom",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 105.61,
+      "trend_markets": [
+        {
+          "country": "GB",
+          "feed": "Google Trends United Kingdom"
+        }
+      ],
+      "trend_traffic": "200+",
+      "trend_started_at": "2026-12-28T21:20:00+00:00",
+      "trend_age_hours": 0.71,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-2c28a091ba",
+      "lang": "en",
+      "title": "Star of hit streaming show dead",
+      "category": "world",
+      "published_at": "2026-12-28T21:40:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Star of hit streaming show dead",
+          "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-deaths/yellowstone-actor-marlin-boots-southerland-dead-at-80/news-story/80422292e819e6d77fe17a6bfabe45cd",
+          "publisher": "News.com.au"
+        },
+        {
+          "title": "'Rough-and-tumble' cowboy actor Boots Southerland dies in Moriarty at 80",
+          "url": "https://www.koat.com/article/rough-and-tumble-cowboy-actor-boots-southerland-dies-in-moriarty-at-80/74799427",
+          "publisher": "KOAT"
+        },
+        {
+          "title": "‘Yellowstone’ star died on Christmas Day: ‘Hopped on that saddle for his last ride’",
+          "url": "https://www.pennlive.com/entertainment/2026/12/yellowstone-star-died-on-christmas-day-hopped-on-that-saddle-for-his-last-ride.html",
+          "publisher": "PennLive.com"
+        },
+        {
+          "title": "Star of hit streaming show dead",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNjhmMG1FZ1lkcDBoZm5ndFgtd3VHUnhkM2lUQl9OSEh3eXIzYUxVVXpCbm9PTUU2QzFlV1g5NHJzVUFTMFhBSDVCVDlnUzlGS1RSUGVYSEpibnBDcTlrLVZla2M0d216aDNzbHN4UXdTU21yYlh0c1JuVFpzLW9QcXlEUVRRaDJ6dF9sRzgyV0RUczBRZnpnOVp1TmllYWVjMklwRUpfc05jUDE0Z3pPeGxLM3haR09DVlJGeExJSFpLSXBOWTZhOXpfTW85azQ2QWIxbUEydzYyOGNXZEVkZHJ1SXB4dzYzbWJXTVlwclcxcWNDOHFMblVQQQ?oc=5",
+          "publisher": "News.com.au",
+          "feed_timestamp": "2026-12-28T18:58:18+00:00"
+        },
+        {
+          "title": "'Rough-and-tumble' cowboy actor Boots Southerland dies in Moriarty at 80",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZDlBczlxM25WRl9rWko0RnFuSnNXd3JMMWZpZUx6YkpSbXp3TG82Wi0yLXBEd2QtNjVFYnJMWDF1dElrRGZFUXpCS0hSTVU0cEtFdXl6RE9vVXZINUstVXZlY01WTHc3S2FIdUsxdmF1LW9TZ09HQWMtYUFzY0gtRHc0dmpkSlhrYnJQQ2tWNkNoNmFjQ2VVN3R5V2xyMXVvR2tLOXRlZ3pmRVo3?oc=5",
+          "publisher": "KOAT"
+        },
+        {
+          "title": "‘Yellowstone’ star died on Christmas Day: ‘Hopped on that saddle for his last ride’",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUpwSVowWGhGVXZXTnRIOGVkbWdJVHJUaEdxc3hreWwzYWcxNnB3eG5nckxTZDcwaHZKemN5Z0xVdl9rUEJjTHprWklwU2NEZGU4Zzg0SEU0Q3BvNFdvSjhjQVp2WkN6VGZ0LUdiWFdhd2l0NmhFbVJHdzRfUTZIODZFWmNOcEF5blJMc3NoZG43NmVCQjZtWXpSeTI5YWtodjRNRnhPUjlaWGVJN0xnN2VyUzEyNFhURlNCSlM2R1NQTmpSdmdJeXl30gHeAUFVX3lxTFA5RkxNQnNHbkZRLUJ5UmRBLVdmRllvanFuWjNod2FyV3NzOGE3Z1FGbV9wOXFwdi1JNmhWZ0o3bFY4RVYxNUQxOG9BT2tCbE1iMVI4bDhuVFBxU1JOWTBxMmxRSGpIMGtSLWhOSUFIRERadC15ekh1NjBxSEFXc1hjcHFNRUowLWE2OWdCdk1uTllFbUtZdEtKakdubXpKYThGdlpVdkNtTkROM1ExN1dMWU5xTVZnU1FFRk02akxhU1BXLV9VM3FuTVdJWW4wQkxGcjQ3TDJDeWMyTmJNUQ?oc=5",
+          "publisher": "PennLive.com"
+        },
+        {
+          "title": "Celebrities who died on Christmas Day 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFBkVzJtbmkyLVgyWGQzUElaNnBDaFFUMUZNd0tCMU85NXRVNkNTRkxQZzJlVXhIakEtQnpxUGR6UmdobldPMkI4NDBoUVpBeWxDVS1kWmtuYjdoT0JTQmRVY2JuSWthcVpTODQ5OWtlWGdIcHBLbkhWS2hVVHU1N3Q4UWJjUmNBMmFuTEVPa2lLNkRGQUFKU3BOVDdhSncyS2Q0bE9HcFBtTXNuSXpmbFNSMWVZNGJmYVpwZnNlMEQ?oc=5",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "'Yellowstone' villain dies. Longtime actor played Dutton rival",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWNwQ1RmcUYxSkd6OGNobGF1RTVKamRGNFp2U0V4Y09RMlNBM29zd1NiN1BseldrckZNMFVsdlJ2UF9QdUN5RlAxN3ZVQnBQXzNjNnRuSEpWN3hET05pR010WjlpT2ktTUZYd05xUXNNdUZBck0wVXdYM3V3VVJJQlRWQmF2Z1NYZ3dqOEVpZ2hJTGcyd1A3Zmdtb012ZXVqV013TG11Z0hYSUs4eW9EeU5CNC0?oc=5",
+          "publisher": "Detroit Free Press"
+        }
+      ],
+      "market": "AU",
+      "keyword": "boots southerland",
+      "feed": "Google Trends Australia",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 104.79,
+      "trend_markets": [
+        {
+          "country": "AU",
+          "feed": "Google Trends Australia"
+        }
+      ],
+      "trend_traffic": "100+",
+      "trend_started_at": "2026-12-28T21:40:00+00:00",
+      "trend_age_hours": 0.37,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-de1f2c2f4c",
+      "lang": "hi",
+      "title": "लिप्रेडर ने क्रिसमस वॉक में युवा रॉयल्स को केट के 9-वर्ड संदेश का खुलासा किया",
+      "category": "trending",
+      "published_at": "2026-12-28T21:50:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout",
+          "url": "https://www.express.co.uk/news/royal/2277227/what-really-happened-princess-kate-georgina-sperling",
+          "publisher": "Daily Express"
+        },
+        {
+          "title": "Body language expert analyses royal newbie's Princess Kate encounter",
+          "url": "https://www.dailymail.com/news/article-16395271/Sandringham-Georgina-Sperling-royal-protocol-leapfrogging-Princess-Wales.html",
+          "publisher": "Daily Mail"
+        },
+        {
+          "title": "Truth about the viral moment Princess Kate 'scolded' Georgina Sperling finally revealed",
+          "url": "https://www.hellomagazine.com/royalty/943197/truth-viral-moment-kate-middleton-georgina-sperling-revealed/",
+          "publisher": "HELLO!"
+        }
+      ],
+      "market": "IE",
+      "keyword": "राजकुमारी",
+      "feed": "Google Trends Ireland [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout",
+      "image_search_title": "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout",
+      "article_body": "",
+      "score": 93.88,
+      "trend_markets": [
+        {
+          "country": "IE",
+          "feed": "Google Trends Ireland"
+        }
+      ],
+      "trend_traffic": "200+",
+      "trend_started_at": "2026-12-28T21:50:00+00:00",
+      "trend_age_hours": 0.21,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-889e7c8420",
+      "lang": "en",
+      "title": "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout",
+      "category": "trending",
+      "published_at": "2026-12-28T21:50:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout",
+          "url": "https://www.express.co.uk/news/royal/2277227/what-really-happened-princess-kate-georgina-sperling",
+          "publisher": "Daily Express"
+        },
+        {
+          "title": "Body language expert analyses royal newbie's Princess Kate encounter",
+          "url": "https://www.dailymail.com/news/article-16395271/Sandringham-Georgina-Sperling-royal-protocol-leapfrogging-Princess-Wales.html",
+          "publisher": "Daily Mail"
+        },
+        {
+          "title": "Truth about the viral moment Princess Kate 'scolded' Georgina Sperling finally revealed",
+          "url": "https://www.hellomagazine.com/royalty/943197/truth-viral-moment-kate-middleton-georgina-sperling-revealed/",
+          "publisher": "HELLO!"
+        }
+      ],
+      "market": "IE",
+      "keyword": "princess kate",
+      "feed": "Google Trends Ireland",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 93.88,
+      "trend_markets": [
+        {
+          "country": "IE",
+          "feed": "Google Trends Ireland"
+        }
+      ],
+      "trend_traffic": "200+",
+      "trend_started_at": "2026-12-28T21:50:00+00:00",
+      "trend_age_hours": 0.21,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-4e0f08c63e",
+      "lang": "hi",
+      "title": "उम्नो ने उत्तरावर की एकता सरकार को वापस करने के लिए कहा कि मलेशियाई राजा के साथ बैठक के बाद ज़हिद",
+      "category": "trending",
+      "published_at": "2026-12-28T21:40:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Umno to return to Anwar’s unity government, says Zahid after meeting with Malaysian king",
+          "url": "https://www.businesstimes.com.sg/international/asean/umno-return-anwars-unity-government-says-zahid-after-meeting-malaysian-king",
+          "publisher": "The Business Times"
+        },
+        {
+          "title": "Agong consents to 'minor reshuffle', will wait for PM's advice before dissolving Parliament",
+          "url": "https://www.malaysiakini.com/news/917308-agong-consents-to-minor-reshuffle-will-wait-for-pms-advice-before-dissolving-parliament",
+          "publisher": "Malaysiakini"
+        },
+        {
+          "title": "Malaysia’s king moves to end political crisis, orders status quo after audience with Anwar",
+          "url": "https://www.straitstimes.com/asia/se-asia/malaysias-king-moves-to-end-political-crisis-orders-status-quo-after-audience-with-anwar",
+          "publisher": "The Straits Times"
+        }
+      ],
+      "market": "SG",
+      "keyword": "सुल्तान इब्राहिम anwar इब्राहिम बैठक",
+      "feed": "Google Trends Singapore [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "Umno to return to Anwar’s unity government, says Zahid after meeting with Malaysian king",
+      "image_search_title": "Umno to return to Anwar’s unity government, says Zahid after meeting with Malaysian king",
+      "article_body": "",
+      "score": 93.79,
+      "trend_markets": [
+        {
+          "country": "SG",
+          "feed": "Google Trends Singapore"
+        }
+      ],
+      "trend_traffic": "200+",
+      "trend_started_at": "2026-12-28T21:40:00+00:00",
+      "trend_age_hours": 0.37,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-e8bff6eb75",
+      "lang": "en",
+      "title": "Umno to return to Anwar’s unity government, says Zahid after meeting with Malaysian king",
+      "category": "trending",
+      "published_at": "2026-12-28T21:40:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Umno to return to Anwar’s unity government, says Zahid after meeting with Malaysian king",
+          "url": "https://www.businesstimes.com.sg/international/asean/umno-return-anwars-unity-government-says-zahid-after-meeting-malaysian-king",
+          "publisher": "The Business Times"
+        },
+        {
+          "title": "Agong consents to 'minor reshuffle', will wait for PM's advice before dissolving Parliament",
+          "url": "https://www.malaysiakini.com/news/917308-agong-consents-to-minor-reshuffle-will-wait-for-pms-advice-before-dissolving-parliament",
+          "publisher": "Malaysiakini"
+        },
+        {
+          "title": "Malaysia’s king moves to end political crisis, orders status quo after audience with Anwar",
+          "url": "https://www.straitstimes.com/asia/se-asia/malaysias-king-moves-to-end-political-crisis-orders-status-quo-after-audience-with-anwar",
+          "publisher": "The Straits Times"
+        }
+      ],
+      "market": "SG",
+      "keyword": "sultan ibrahim anwar ibrahim meeting",
+      "feed": "Google Trends Singapore",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 93.79,
+      "trend_markets": [
+        {
+          "country": "SG",
+          "feed": "Google Trends Singapore"
+        }
+      ],
+      "trend_traffic": "200+",
+      "trend_started_at": "2026-12-28T21:40:00+00:00",
+      "trend_age_hours": 0.37,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-27c51d364d",
+      "lang": "hi",
+      "title": "क्लिंट ईस्टवुड की बेटी मॉर्गन ने अपनी मृत्यु के बाद अपने 'अनस्पेन बॉन्ड' पर ध्यान केंद्रित किया",
+      "category": "trending",
+      "published_at": "2026-12-28T21:20:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+          "url": "https://people.com/clint-eastwood-daughter-morgan-reflects-on-unspoken-bond-after-his-death-12421854",
+          "publisher": "People.com"
+        },
+        {
+          "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+          "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "What to Watch December 28: Rescue 911 and Harlan Coben's Final Twist",
+          "url": "https://www.thetvcave.com/post/what-to-watch-december-28",
+          "publisher": "The TV Cave"
+        }
+      ],
+      "market": "CH",
+      "keyword": "meryl streep",
+      "feed": "Google Trends Switzerland [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+      "image_search_title": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+      "article_body": "",
+      "score": 93.61,
+      "trend_markets": [
+        {
+          "country": "CH",
+          "feed": "Google Trends Switzerland"
+        }
+      ],
+      "trend_traffic": "100+",
+      "trend_started_at": "2026-12-28T21:20:00+00:00",
+      "trend_age_hours": 0.71,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-d28637805e",
+      "lang": "en",
+      "title": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+      "category": "trending",
+      "published_at": "2026-12-28T21:20:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+          "url": "https://people.com/clint-eastwood-daughter-morgan-reflects-on-unspoken-bond-after-his-death-12421854",
+          "publisher": "People.com"
+        },
+        {
+          "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+          "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+          "publisher": "CNBC"
+        },
+        {
+          "title": "What to Watch December 28: Rescue 911 and Harlan Coben's Final Twist",
+          "url": "https://www.thetvcave.com/post/what-to-watch-december-28",
+          "publisher": "The TV Cave"
+        }
+      ],
+      "market": "CH",
+      "keyword": "meryl streep",
+      "feed": "Google Trends Switzerland",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 93.61,
+      "trend_markets": [
+        {
+          "country": "CH",
+          "feed": "Google Trends Switzerland"
+        }
+      ],
+      "trend_traffic": "100+",
+      "trend_started_at": "2026-12-28T21:20:00+00:00",
+      "trend_age_hours": 0.71,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-aaa54d7f7a",
+      "lang": "hi",
+      "title": "एक्स-पोंस्बी पुलिस स्टेशन सात साल तक खाली, बिक्री के लिए",
+      "category": "trending",
+      "published_at": "2026-12-28T21:20:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Ex-Ponsonby police station empty for seven years, up for sale",
+          "url": "https://www.1news.co.nz/2026/12/28/ex-ponsonby-police-station-empty-for-seven-years-up-for-sale/",
+          "publisher": "1News"
+        },
+        {
+          "title": "Ponsonby police station empty 7 years despite consent",
+          "url": "https://b2bnews.co.nz/news/ponsonby-police-station-empty-7-years-despite-consent/",
+          "publisher": "B2B News"
+        },
+        {
+          "title": "'Relentless' youth crime stretches police in beach town",
+          "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/surge-in-youth-crime-in-papamoa-stretches-police-sparks-warnings/V4BRHWQOIJAD7IMLR5JAASXEVI/",
+          "publisher": "NZ Herald"
+        }
+      ],
+      "market": "NZ",
+      "keyword": "पुलिस",
+      "feed": "Google Trends New Zealand [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "Ex-Ponsonby police station empty for seven years, up for sale",
+      "image_search_title": "Ex-Ponsonby police station empty for seven years, up for sale",
+      "article_body": "",
+      "score": 93.61,
+      "trend_markets": [
+        {
+          "country": "NZ",
+          "feed": "Google Trends New Zealand"
+        }
+      ],
+      "trend_traffic": "500+",
+      "trend_started_at": "2026-12-28T21:20:00+00:00",
+      "trend_age_hours": 0.71,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-9107dffdbb",
+      "lang": "en",
+      "title": "Ex-Ponsonby police station empty for seven years, up for sale",
+      "category": "trending",
+      "published_at": "2026-12-28T21:20:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Ex-Ponsonby police station empty for seven years, up for sale",
+          "url": "https://www.1news.co.nz/2026/12/28/ex-ponsonby-police-station-empty-for-seven-years-up-for-sale/",
+          "publisher": "1News"
+        },
+        {
+          "title": "Ponsonby police station empty 7 years despite consent",
+          "url": "https://b2bnews.co.nz/news/ponsonby-police-station-empty-7-years-despite-consent/",
+          "publisher": "B2B News"
+        },
+        {
+          "title": "'Relentless' youth crime stretches police in beach town",
+          "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/surge-in-youth-crime-in-papamoa-stretches-police-sparks-warnings/V4BRHWQOIJAD7IMLR5JAASXEVI/",
+          "publisher": "NZ Herald"
+        }
+      ],
+      "market": "NZ",
+      "keyword": "police",
+      "feed": "Google Trends New Zealand",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 93.61,
+      "trend_markets": [
+        {
+          "country": "NZ",
+          "feed": "Google Trends New Zealand"
+        }
+      ],
+      "trend_traffic": "500+",
+      "trend_started_at": "2026-12-28T21:20:00+00:00",
+      "trend_age_hours": 0.71,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-36d03412dd",
+      "lang": "en",
+      "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+      "category": "world",
+      "published_at": "2026-12-28T21:46:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeVc4ZUw5MTZYMEFnS3FHUnh6WVdoOUgweGx3eGxKdmRHcFdVSjdzdllITWp4eEhPcGFTY0V2YWt1QTJXTDNXRnpiZm5LeTlaMG5USG1yZkZ2QlpHek9RalBabVUzLVJwRGhRRm8zOXlPVlI0NXhHVFJ0Mk5uc0FaQm1iV2IzbUNfX3NjbG5vaTJGMTdodDBVZDdQRzk?oc=5",
+          "publisher": "CBS Sports",
+          "feed_timestamp": "2026-12-28T21:46:00+00:00"
+        },
+        {
+          "title": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX1ExLUhzczZQSHVLdWxJdFlsYUhFQ1Q4Q0lWdFQwV2dOUkthczlXdjRLYVZhaE9nd2VYR0YyWkJqNjM2OGtmVGVRUDl5ZXlOM1ZwOGt4US04ZXNkYkhFVjJzZF9MOXQ0RUpScC1HeEstTlVjQ0tFNU8xQzB1S0ZubHhCUmxlOXZObnhscEtpQjFzQUR1ZDZFT2FseDQ?oc=5",
+          "publisher": "ESPN"
+        },
+        {
+          "title": "Updated 2027 NFL Draft Order",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qSW1tMUZlLWdpR2NweHZpSXl1ZFpNTDBFeEZxa2tadXh0Y3RnNHZSeVRDT2k2eDEtaE9ZeVZ4ZXNMQVNFaE1ha21Kb2ZMbE5rd0F5M3g1OHFCQklWaDVibF9xS29jYWpzeFBkeE5QMXFXejRuMnhvWmgyR3U?oc=5",
+          "publisher": "ProFootballRumors.com"
+        },
+        {
+          "title": "In Week 16, the NFL’s biggest loser came out a winner",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZnJLaVNnY0VvbGZQR3ZpaTFtQjQ4M2xaemxQVU9vTk1nTDhFRTU3TzJ0bElRekpmbEk5Mi1QX2F5Yy15UGMxOFBELWJaUldjcWFwR1JyNHRSRkZuOTRPemZ1eGlBMjM1YzBweS1TTG9vckNSVFlKRE8xRjVRdzk4TUptSUtZTHVycENsSnRBNURoSnFHSFZVTmpUa2lVS3JCRGpzSWhXWjBQRm8?oc=5",
+          "publisher": "NBC News"
+        },
+        {
+          "title": "Why the Chargers-Dolphins ‘Tank Bowl’ became about more than draft position - The Athletic",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc283R1R3a0FxMERTVHFVeHVsdnJ4N0tZM09xV1did3h2NUVRaUt2MjFHQWdBTV9ZTEZGeWxkYlU3amxxd0NHNFVrZm82ajF2akVTcXNiaFVOaV90QUEwRFFfQ08tY1RhUXFNMEpXSWw1dzBNeElybjA1aGRwWlFteTBNYjQ0MmluMm4xa0VJMA?oc=5",
+          "publisher": "The New York Times"
+        }
+      ],
+      "market": "AE",
+      "keyword": null,
+      "feed": "Google News United Arab Emirates (en)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 83.85,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T21:46:00+00:00",
+      "trend_age_hours": 0.27,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-ad52a5f0fa",
+      "lang": "hi",
+      "title": "दक्षिण अफ्रीका ने इंग्लैंड के खिलाफ आगामी वनडे सीरीज के लिए टीम की घोषणा की",
+      "category": "world",
+      "published_at": "2026-12-28T15:38:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "दक्षिण अफ्रीका ने इंग्लैंड के खिलाफ आगामी वनडे सीरीज के लिए टीम की घोषणा की",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQlRCdURlRFhMUHdlVkpYVFIxOHVPYnRWX0ZxdnQtY1hTR2oxZENvS3VDUndsTGl6VmlGSVp4VFZFUHhUbUlleGFfTk0tWlh3alRBVnNITENfUXhZbEZSaXlMNlVyRkZaZkRzUXpVdlkzTnhDUVJiMVF0eFZVOFY5aWFYQTNuTUk5cXA1dGt5cHRRZEM3bDJ1UjZPWDhqclZnWUtfaVlaZExLUDBLX2dFSVFn0gG3AUFVX3lxTE81M1BRM0EySlQycGpITHN1c1gwUlpObWJWdjVTV3VxakU2MUlITnJWOUc0cXFLZVFscWxaYThsTzZjR05USzF6eGhjYmxKdGJSLV82SV9SRjFlN0FXaHhZek4ya0R3M2Y5WEdSSVc2NmVBM21ya2VIVjhqS0p3NU91YnVfaTNTaENnOGo5Wkt6d2JPWEtRUTdub3FKNUJSUEpubmNDMzUwdmNaLWExXzRHdlp0R2lybw?oc=5",
+          "publisher": "Lokmat News Hindi",
+          "feed_timestamp": "2026-12-28T15:38:00+00:00"
+        },
+        {
+          "title": "इंग्लैंड के खिलाफ वनडे सीरीज के लिए टेंबा बावुमा की कप्तानी में दक्षिण अफ्रीका ने 15 सदस्यीय टीम घोषित की | ???????? ?? ????? ???? ????? ?? ??? ????? ?????? ?? ??????? ??? ?????? ??????? ?? 15 ???????",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR0hDS082akJqMFVsMnpNZTFSbjdyWWdzTGlpSjNWOXZackQtTHdwdjJaS2x3VjZ3QTBqcm5VQnI2bGVWYk80Z2xyajBnRndndFp0Y2ZIcWY4ZzhtMFlQdmdKT09YR0k1R2pjVTVKa2FDZGlQOTdvZk5oQXBvNG54M2MwaVNUSEU4eXVXcllhSG5zc1hsbjJzdV9xWmphcHVFTHpsWndYc21XT09wZWVqZW9BMUJPcENxMkd4YlZvUTlyN2ZjcVZoeDFOTkZsWXdDOWx4ZDliRkZXX25OTWNTQjUwemgzQ01LZzh3?oc=5",
+          "publisher": "bhaskarhindi.com",
+          "feed_timestamp": "2026-12-28T14:30:05+00:00"
+        },
+        {
+          "title": "साउथ अफ्रीका ने इंग्लैंड के खिलाफ वनडे सीरीज के लिए टीम घोषित की | Tap to know more | Inshorts",
+          "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQeGRCeHlNTHRoQmN3dGtTaFltZkxtZXJhMkgyYkE2c2g2WUhGQTZHTDRWci11eXBhOU00cTMzalBjWEo5bUVJb19RZjZHRWRnU1hxVFo5ZUdRVUVleG4xeVo0MUhpNkt2dHJIT0tDSVY2ejFSZUtqcEFQNHpLQkE2aHZseWNMSFlxZ2p5RDJMaDdoMDB2ZEhNQTMyQVNCbDJfSW1nemdpdTdJQjduV1IyTmg3bUFRVV9yTHdUYTdtUEdEdU44M0JYWC15c2xuRmJNTFNQWHNTRUtRNkNNNHJJWlFVZkNNWmpZRHBUaUdsT2Z0QlBKTGt1NXBFdUJvRV9ZakR1NDJueUhmVzZPZ0lISllDQUJKdTdrWWpjUEhoRFU1bmF0NFJkM1VVRWhuTzhVVmlRSW90dklBZDZEU2tZQUt2dVVlY3RiY2dRaFM5M3JlM0Zra2c5bG93S3RzMXNJWXRRRExvNFI3Y2NkTnNDWi1QVjB3QzBMdDJGdtIBggNBVV95cUxOWE16XzlZMU5MT3dveWpCa3FCS1JJcnVUNkl5ZDhLRUdHM01lbDctWS05ei1RdzBkU29uYjRkcDhMMHllaFgzY3h5QzU1dkVVUXlhZGdmSWVPaWp5ZDVrZnJ3TEsyS0RJSG9GMFdoQzBLVG81ellSaFJTalpwQl9SeTJqQ3o4R01DQi1HZnZzY0xBemNTeVNHajFvS1hiMEdSeWRzLXBBa0ZlYWhDS240UUFLYXdzS0t2QUZFQUdwTHVGRXdSQjJ2dlBYYlNfeWwtZ0FPVVdMeHlLdF9EZV9lVkpLWlJwbjdUMHBpSjI2RVY2M1dRWFczMFFOY3hQU0txRFVjUUdOdkk4d0pKbTllb1A4SmFtTHRWVEhiVmo1dEpMbEZHZjcyeGR4OV9rMEd6TUV4dUpDcUJHcUpQVFduNy12TTFuTkM2bjA0RmtGOV9PUEJOZm5mMy1WVDdBUUVwUjFJN25LRVp3UnRrajRXeWZLNk1NU2dlMldXUHNZLTJDZw?oc=5",
+          "publisher": "Inshorts",
+          "feed_timestamp": "2026-12-28T15:05:28+00:00"
+        }
+      ],
+      "market": "GB",
+      "keyword": null,
+      "feed": "Google News Hindi United Kingdom coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 69.44,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T15:38:00+00:00",
+      "trend_age_hours": 6.41,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-2237d95143",
+      "lang": "hi",
+      "title": "BGT 2027: भारत दौरे से पहले संन्यास लेंगे स्टीव स्मिथ? सिडनी टेस्ट हो सकता है आखिरी मुकाबला",
+      "category": "world",
+      "published_at": "2026-12-28T18:08:45+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "BGT 2027: भारत दौरे से पहले संन्यास लेंगे स्टीव स्मिथ? सिडनी टेस्ट हो सकता है आखिरी मुकाबला",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQWc3ODZDM0VHX1hBbzlJb3IyQkhuakhoZ1BmcWVKaEJWaS1kZ3hvTnBoRXpyNENGbTJyTFRrSzd3a1FiM3NJbHYxVENienljU3VMWnlocHk1ZnFQSXh5aEhDQkdTUWVCbkkwWDNYNG9LNGpXZmdDT1lFNjQ2R0lsZW9KUWp2YWtFemtTLWRGc0VDRkwwMXhWZGpzUnFjVXJtOHllUVc1NFBBY2NXT1VybjVzZm1qWHZxV0RVQ1hrWjl5bjZNS1JkeUFOQUhHZk84cTVndTBwQQ?oc=5",
+          "publisher": "Nai Dunia",
+          "feed_timestamp": "2026-12-28T18:08:45+00:00"
+        },
+        {
+          "title": "भारत दौरे से पहले टेस्ट क्रिकेट को अलविदा कह सकते हैं स्मिथ, सिडनी टेस्ट हो सकता है आखिरी मुकाबला",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnlYZjVqM1VEQjFXaEFOYUxYSlhMcXNRVW5iU0JZSmpzZTZGdTZfRVRISVgzazNseUtWSjRlYmpncXAzSGZoVWk5c2pNbVZiVDc3QjBJSlpESDVxUWFqNkJET29pT1l2VVdiWUl2QXcxOXAwRDVqc2J1dElOaF85U1lpcnNlRTJDMF9jcUNyTFlHb2xMUHRDNllaYjQ5NmozcHVEZGtvVGo3Ql9EM1BaMkJhWDVrUFM2cnhoU1hGYXpvaHdqMjFNVzNn0gHPAUFVX3lxTE5MdHhQaXFYcldJVEdqaGREMHNjQm1WdXRVVGtKTTJ2YlRrek13QlR6R1VJRVU2ZC1hSktxVV9UdDZwWHZyZ183WW94YndNVXQ2WFFySmtDREs2VlV4M2pubWJjblROU0E4ZGtXV0VXeUtScEpsRUoteExfc1NyR1Y4TDFXeElzMjNULXAxNjRFZTlJSWFfaVlqTU1uNkJZVm5Bd2M0MWVsbTBlc1RvTk9lWW1pLXRXUFZicERjRlBtaEpKeVA5Unlja0pqTmVyQQ?oc=5",
+          "publisher": "ThePrint Hindi",
+          "feed_timestamp": "2026-12-28T17:06:57+00:00"
+        }
+      ],
+      "market": "AU",
+      "keyword": null,
+      "feed": "Google News Hindi Australia coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 60.84,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T18:08:45+00:00",
+      "trend_age_hours": 3.89,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-b91cd92467",
+      "lang": "hi",
+      "title": "अमेरिका के कैलिफॉर्निया में गुरुद्वारे में फायरिंग, 6 लोग गोली लगने से घायल",
+      "category": "world",
+      "published_at": "2026-12-28T17:13:44+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "अमेरिका के कैलिफॉर्निया में गुरुद्वारे में फायरिंग, 6 लोग गोली लगने से घायल",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZHdLNU1IWFU1TzRxY0tlcVE3RGpRU0xuOFAwUV9aTzNmRkIycktIQjlSSWNIYnVUR2VvTnZMVE9OLUJrRFQ4dnNfbzJZcFpHUGN5d1JBLVNsTHhvaXhoUm1xRXpZUy1FejZLYUpBQVV4aHVUQ28wWG5qdXBrQjE5cDNSZ2xWcHJna1VjRC1sV1BrREtVMmllc3dIZjl6dUZ4cndJMXdFY2UtN0ZFbUlnNmo4UlZjRTRxYnpZ?oc=5",
+          "publisher": "India TV Hindi",
+          "feed_timestamp": "2026-12-28T17:13:44+00:00"
+        },
+        {
+          "title": "अमेरिका के कैलिफोर्निया में सिख गुरुद्वारे में फायरिंग, 6 लोग घायल",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmVIWnZ2M0JmbzBpUHhIRkQ5elRNazgxNmg5UDhZOGhtMXlFWTR1SVpnSVl6MnNUdVhGcjZCbDB0cm91R1UzZE8xRU5kelJLSWxYcEJBTUh0ZTBPY2hLNGNKaXRxNnRtUmtoa0tpSTdGc050eExDSG9NLVNlNGNuaWF6TUplaFd2Qm1Gem5zb3diYVdjRk5ZV0xPZ0oxX0NnbVJJc0RfcTlaLUpzczBPQWpwWTc2SEJRNXJ4Y05WbnVjUjNmOUtsVEZHSnXSAdIBQVVfeXFMTmVSQ3hLSGwzbTdDSkMtVHZBWUpGVGVZd1lZTGhTdU1FeExoS0pjbzFFTk1nX3NvalZ4QkVyYzBhTXRFM0pqU3NYUk1yMGZoU192dU5DWi1iT2NSTWkxcVppSUNpeTR1Q1daTllqWjlrN2ViM0R2OU8tUkF4cHU2LVI0M05mR2FSbUxzYm9mRFhmS3hKdnhWUDJLbDEzdko1WFdqSXdkQU5pRkRlSmZfOWNIeGY4SEEzNjBwWWY4ek5ObmRUMXEtUW9CcmN0UUxaWW93?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-28T09:42:49+00:00"
+        }
+      ],
+      "market": "US",
+      "keyword": null,
+      "feed": "Google News Hindi United States coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 60.33,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T17:13:44+00:00",
+      "trend_age_hours": 4.81,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-d70cf740b5",
+      "lang": "hi",
+      "title": "नए साल के जश्न ने बढ़ाए हवाई सफर के दाम, इंदौर से अबू धाबी की सीधी फ्लाइट का किराया 40 हजार पार",
+      "category": "world",
+      "published_at": "2026-12-28T15:13:52+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "नए साल के जश्न ने बढ़ाए हवाई सफर के दाम, इंदौर से अबू धाबी की सीधी फ्लाइट का किराया 40 हजार पार",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckQ0Nl96RFUyYnpreDBjeVN2aFRmUGpnQmtKNDZDQ2dCTXBEeDY3UkRGQnprRlQzY01Bd2FFR1J5cVRtRlJ1WTlEOTZRZ09zM3pNY00tbTlzTVZqWDJ5b1NkU1F5SGhSR0FPelFNRFNQbTRQOERLOUVQMjBRMXBORUlqTzdvYjczODBGeTcyX1BvSHdiOVNSWWZWcnVBb1kxNVE4b240TzE0eDdmX3BtVzJMSDFDRXFw0gHGAUFVX3lxTE9Oa0ZLclU0OG80SVI5c2RHblVsd2pBYjFMUW8ybVdPSGpQdzM2SkpwSG9DYjB1REZra3JpNG9iNEhEOUFCMmNRWHJoanpaRE5Ebi1iRDduT1ZIMlZtakpoLWpkWlFFMkJuYmFDaFhFRzh1cDFGeUJGdFVfeXJQWlpLMk5XTEg0ZlRrbV9Gakw2YVZ0eUlmVUU5VFVRVVkyWTJmYWNERnRORGhHeTQwSGxCRldzSTl3dTBrWkpLNFo5U1JObHdXZw?oc=5",
+          "publisher": "Navbharat Live",
+          "feed_timestamp": "2026-12-28T15:13:52+00:00"
+        }
+      ],
+      "market": "AE",
+      "keyword": null,
+      "feed": "Google News Hindi UAE coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 49.22,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T15:13:52+00:00",
+      "trend_age_hours": 6.81,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-63d48ed173",
+      "lang": "hi",
+      "title": "कनाडा में 11 हजार भारतीयों पर निकाले जाने का खतरा: डिपोर्ट होने वाले विदेशियों में सबसे ज्यादा 22% भारतीय; ...",
+      "category": "world",
+      "published_at": "2026-12-27T19:48:50+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "कनाडा में 11 हजार भारतीयों पर निकाले जाने का खतरा: डिपोर्ट होने वाले विदेशियों में सबसे ज्यादा 22% भारतीय; ...",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVUg3UzUxcjJ3LW0wNUZlRUxzZVFSM3VCOFlKNTlqX3FxakFERjl0RVBpYkNWVTQyanlNUjkwNGF0VTh1TTFoSVFlVFhMVGVkY3JIZ1ZlWkpfbnVOLXgzd3dzVWh0bk1SOXlHbFFwaXBQYzNnY1NOLUxreUFyNnAwU05uMmdMYjB2eFNCY0JkUmxMNkJRb3oteDdEUjhYaExYeEFwNVU0MFJaeXVTR2h1UFlhY1dZVkNERDJRQS0yb1dWbThwQ3fSAcsBQVVfeXFMUFgwNnRGUUw0QU9WZnZBX3BGbHdLSHhqbjZSckM1RzZ5NlFtV0dXOGloSFpaRG81NXVNVU1QOUVuS2JXSVk3NzBrcFlWVDZNb0xwVUhjQzFyTDhRVFBKMXVCeW8walFNN1NsTGJuczJlMnNvNWVHdlpZRUpwdFNWbzcwMUVwTDJnTEVfNUR1SnYyX0RPNzhBTDdON2pQTUhwdEJPUGVUeC1zRFdtQVRNS2k1T2FqNHo1UVkyUXVxT0pROFFzTEhYODY1WEE?oc=5",
+          "publisher": "Dainik Bhaskar",
+          "feed_timestamp": "2026-12-27T19:48:50+00:00"
+        },
+        {
+          "title": "कनाडा में 11 हजार भारतीयों पर देश से निकाले जाने का खतरा",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS29QQW85R2h3TFFQdjhRbWtnMGs1X0JXZmw3RU0zeVF1TUJrMS1tRzFScXhZSzR5NXU5a3cwRHZqSUwxeUZiVHN0RERtSU94SlFlbWl2ZnQ5VTRNVVZMdUxKQW95MFB3cXFqU182N3ZvSmkzSGwxWGRxQk5FN1R4RlVTRjlESkRSc0VLNDB6YUZWb3paYncwOWN2M01ER0FadXpXR0lJUlpULUoydlhOT1hXMlpaT3lWZWRmVXRR0gHDAUFVX3lxTE50Q05QRnhFUzlxR3ZDZ3BHRF9Vcl9Tb3B6T09YOVg0aTNMN3pqNjVLb1VuVjF6YmdhRnVpWkF0QzlGOThZUTN5SThtMy1HZy1MNUU2cnZZOXpPZE5OcXBFODRYbVU5VUc1WGxlYktTZlBTcmprNFI5TzNvMEg2eHBwUnFxZXhWWWhtUktfSkVZVHlrTHo1YkpQdGJoZzIzUjJiX1ZnTEhMMlNVZ2xBS3pNQ190ajhFTUJjaklGWWc3SkVjWQ?oc=5",
+          "publisher": "Prabhat Khabar",
+          "feed_timestamp": "2026-12-24T04:59:12+00:00"
+        }
+      ],
+      "market": "CA",
+      "keyword": null,
+      "feed": "Google News Hindi Canada coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 48.43,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-27T19:48:50+00:00",
+      "trend_age_hours": 26.23,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T22:02:25.718547+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
       "id": "en-6379be430e",
       "lang": "en",
       "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
@@ -4331,783 +5251,6 @@
       "score": 92.64,
       "trend_markets": [],
       "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-c004d44145",
-      "lang": "en",
-      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-      "category": "world",
-      "published_at": "2026-12-28T00:39:46+00:00",
-      "summary": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US said on Sunday that he will not sign new chip export control legislation, a of his previous position, but will also not veto it, allowing the measure to become law.“I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,” the US president wrote in a on his social media platform.",
-      "sources": [
-        {
-          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-28T00:39:46+00:00",
-          "rss_excerpt": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US said on Sunday that he will not sign new chip export control legislation, a of his previous position, but will also not veto it, allowing the measure to become law.“I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China,” the US president wrote in a on his social media platform."
-        },
-        {
-          "title": "lengthy statement",
-          "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
-          "publisher": "truthsocial.com"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
-          "publisher": "BBC",
-          "feed_timestamp": "2026-12-27T22:57:46+00:00"
-        },
-        {
-          "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTWlTZU92U2tqLVpPV1RqT0pVSFJkMWZObzRlMkJHVVVESXdaUlJBamFpTHoyQ21QY2kycUszTkZhOXRRbi1mMmNrWE1pZWhjVGluUUN4djRPUW13NkhvS0U5TjdMU3pwS0JBYWdXMTYyTnQwaWxhM052RFM2RTFyZnJrQTRHX3RqRlBDZFM3OG50NVVjQlVJdXY4bUNXQlNPbmQ0TUJkR3FjTE8ycndJT0h4RWNTWFlLblhSdnVhQUF4cS1xSzczZWRTcVZQTWpBcE9ScVpBcGxKZlFCUjdDdnlzYlN0T2N0LTRN?oc=5",
-          "publisher": "Le Monde.fr"
-        },
-        {
-          "title": "Donald Trump says China export controls bill will become law without his signature",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc?oc=5",
-          "publisher": "Financial Times"
-        },
-        {
-          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlFhMU9LZGY1dDlXakFYaENiT1JYVzk2SHd6Y3h1ekt1ejFkVHB5R1V1NkNRRGNwTDFXbUV6M0pxRFBwWWYxeWpvbVRfM2NOX3dPWEJlMTRUMExPS2U4LU9iaUpnVlZXcms4dURKNjJ4RUpiVG40NzRGR2FvWTRIVk5ERWlidEVUcW53dGN0dmhzVTQ?oc=5",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-          "publisher": "WSJ"
-        }
-      ],
-      "market": "US",
-      "keyword": null,
-      "feed": "The Guardian US",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 91.63,
-      "trend_markets": [],
-      "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-226d3644c1",
-      "lang": "en",
-      "title": "Same old problems doom Cowboys as they lose at home to Jaguars",
-      "category": "world",
-      "published_at": "2026-12-28T04:39:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Same old problems doom Cowboys as they lose at home to Jaguars",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOFRVZkZwZ05EQ19TR2NxcGR3aENjT3dKZUZINkJiNTkwUG5WalZHTU9JY25lYlFKWTdaRWlPQlJiOWVwRmhiN19zMlRMQ0Zlc0J3WWFfRnlMYkM4ODQxbmJxcnB6OC1jd0JMY01JWmlZdlRITTRSWGROTktBd2w1SFQ4Z0g5N3FGUHg2U01EdkkyaGdXbEpWZmNmTU5vWXJFTXhzWjZVS21obVBoeDlPelUwb0FqcUQ1N2FPNlIwS3FwMGQ3bnNtN3NB?oc=5",
-          "publisher": "Yahoo Sports",
-          "feed_timestamp": "2026-12-28T04:39:00+00:00"
-        },
-        {
-          "title": "Five thoughts from Cowboys-Jaguars: Dallas entertains primetime audience but falters late",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3RFS0xKNnJETURvQURPYVNBalJ0em5NZFZva3l5TElkUU1sYjZveXdFbktvdW90R1dmYnZlMzlfQi1lT2ttdEp6SE5uOUE1NkMtMDBFTlRDcU1LcW9nVmdqemp6Tk9kVHo3VWYzMndyWmFwVFM3OXpfMjJzdlk5TkJyVHZaWUhTUllQdnFDNW15OHpPc2JlYTVVY01SaFNYTV9yeGhqeGRBWWlrUV95V0ZB?oc=5",
-          "publisher": "Dallas News"
-        },
-        {
-          "title": "Dak, Cowboys finding new ways to lose, fall to JAX",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV1lXMFpfYXRRblk0aFVHQndHMTJWRjIwOWRubE5GRjhRN0tCTmh3M2ZNbkxMZ2FkOG5xdnBoQzZjLW0zSjZSaGVETVpvbWMwZUdwWnNrLWVGZ05zOUNUMWEzYnhrSTdDR3Fick5PRmRXUE9yWHF6dXVnVGY4Y2RPM3IxMm1wZVNabzVuSUhCRjljRzVoLTZwQUlKcVNvNlRQb2pTNUxkX3A2QVUtZ1diSmpGY2E?oc=5",
-          "publisher": "NBC Sports"
-        },
-        {
-          "title": "Best bets and top prop plays for Sunday night's Jaguars-Cowboys game",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHgtbHRrVF9NUW1WNzBDX2RxUkZpaFhyQlJZS3hEdzBnSEJBOHhScGsxUVVHMXV2YVZNWkM3ZGVnWnBrWFExS0hwRkZCM015c2p1aDBkSzQ1dmF3NEJZNDJXOUZmdGJYQ2prVmd0cmg0aDlfcFZYd1c4ZVdKZnNRWnJRMHJmTy1oRjg4X0JZNzE5N0lhZFdIcFYtdXNiay1HSmVQLWVCeXFNR3dL?oc=5",
-          "publisher": "ESPN"
-        },
-        {
-          "title": "Jaguars vs. Cowboys prediction, odds, time: 'Sunday Night Football' picks via advanced model",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2ZRWGJxcEFFVk1jTUFEU3N6ejdtWGRlOWFyYWZxT3V6MkQ3Z0hZLUplOUxCMzBSZGRZLVRvWEdETFRCOE5yVUt6bVpEMlM3YUJFWXBGUzE3TUxSbWdwdGwwMlBsUUpaQVo5RkYwSm9sZ1R2cXlobzNSWEFtUy1NUGhlUlNiQTFXY2sxYW1ST0VhS3htMVhfSUlGZlM3ellZeC04TWZNR0F0Rmo0ZjBqTXBxVUpmQlkwbkJ0dEdGZDlPbUFkUXNfUA?oc=5",
-          "publisher": "CBS Sports"
-        }
-      ],
-      "market": "AE",
-      "keyword": null,
-      "feed": "Google News United Arab Emirates (en)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 83.85,
-      "trend_markets": [],
-      "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-c78b4cfb01",
-      "lang": "hi",
-      "title": "बर्लिन / ब्रांडेनबर्ग: Wohnhaus लीवरकुसेन eingestürzt में - Evakuierungen laufen",
-      "category": "trending",
-      "published_at": "2026-12-28T04:30:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Berlin / Brandenburg: Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen",
-          "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-berlin-brandenburg-wohnhaus-in-leverkusen-eingesturzt-evakuierungen-laufen-16455461.html",
-          "publisher": "Der Tagesspiegel"
-        },
-        {
-          "title": "Wohngebiet in Leverkusen geräumt - Mehrfamilienhaus stürzt nach Explosion ein",
-          "url": "https://www1.wdr.de/nrw/rheinland/leverkusen/alkenrath-leverkusen-explosion-haus-einsturz-100.html",
-          "publisher": "WDR"
-        },
-        {
-          "title": "Hauseinsturz in Leverkusen: Zehn Menschen vermisst",
-          "url": "https://www.bild.de/regional/nordrhein-westfalen/drama-in-nrw-haus-in-leverkusen-eingestuerzt-10-menschen-vermisst-6b31df7ea11b8fcd3184b2d1",
-          "publisher": "BILD"
-        }
-      ],
-      "market": "DE",
-      "keyword": "लीवरकुसेन",
-      "feed": "Google Trends Germany [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Berlin / Brandenburg: Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen",
-      "image_search_title": "Berlin / Brandenburg: Wohnhaus in Leverkusen eingestürzt - Evakuierungen laufen",
-      "article_body": "",
-      "score": 73.77,
-      "trend_markets": [
-        {
-          "country": "DE",
-          "feed": "Google Trends Germany"
-        }
-      ],
-      "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-5d3bb13de7",
-      "lang": "hi",
-      "title": "क्यूबा के करीब अमेरिका की सैन्य हलचल तेज: फ्लोरिडा पहुंचे 22 टैंकर विमान, क्या हवाना पर हमले की तैयारी है?",
-      "category": "world",
-      "published_at": "2026-12-27T12:07:36+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "क्यूबा के करीब अमेरिका की सैन्य हलचल तेज: फ्लोरिडा पहुंचे 22 टैंकर विमान, क्या हवाना पर हमले की तैयारी है?",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb0llQjBWXzNnZi1uVUZzczhEcmMwR25YeVd5eFdFZTF1UjhYaFBmLTUxTHMyREhkVl82TkJKbmJvRnNIY28xUkc5ZE04R0k1M2J2cVpyQ1I5Q3NUZWFpNjFYNjhlZmR4YzlBVU9FOUJ5aWVsSHFtaWg5aW52RGJLWERwRVV0MVdMQ1REQjZ6QXpOa3Via0NhQndxejJ0Wi0zaGZvX2VtQ09POER6U0N4SUloRHFJdzdPMS0zaEE4b0lRYUJheC1hZNIBzgFBVV95cUxQZ3JXVTdYdGFWeDhCSlFxbUpuaHZDelZKMDhHRjBnUUNKN1hyVkJyazB3QVYwRC1aSURxUUU5ZTBvR2YzZnNURzF1WVBIU2dVZjdISjZJaEtnV21tQzVJUUV5NDJDeElSZEpKbFU5MzhIY25iemF4TlQ1dEJITm1fN3ZTQnIzdXItTEt5ODFORjF0dm11MlA2ZV9vX2FCdVl5eTR1MG1hTzFBVGxEN1d3QjlRcktDSWxFRlBwX2dubE53UE1OMWtYd3R4Tlhkdw?oc=5",
-          "publisher": "AajTak",
-          "feed_timestamp": "2026-12-27T09:41:26+00:00"
-        },
-        {
-          "title": "क्यूबा के करीब अमेरिका की सैन्य हलचल तेज: फ्लोरिडा पहुंचे 22 टैंकर विमान, हवाना पहुंचा रूसी विमान",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdllITXM2OXp3RE5zdzMydEdLOFlWeUExZG1BTDlvb1BERUUwZXUzSDg4RmxTaUtJS05aQ0gydGlkTGpKR19PTjlTaWFoRkh4cFBNX0RfZlFGRnB1TUFmejRNckdtQndNamJoWkJzRW0tT2tzcXdVbHh2OUNVRmd1RVRGbC0wMWFVRVpVc1lweE5Xd000cFVYTktVNHEwTEFZM2VGdjBJa2E?oc=5",
-          "publisher": "swadesh news",
-          "feed_timestamp": "2026-12-27T12:07:36+00:00"
-        }
-      ],
-      "market": "US",
-      "keyword": null,
-      "feed": "Google News Hindi United States coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 53.67,
-      "trend_markets": [],
-      "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-81a166dce1",
-      "lang": "hi",
-      "title": "ऑस्ट्रेलिया पर न्यूजीलैंड की 31 रन की बढ़त: ब्लंडेल-मिचेल के बीच शतकीय साझेदारी; तीसरे दिन टी तक स्कोर 259/5",
-      "category": "world",
-      "published_at": "2026-12-28T04:50:31+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "ऑस्ट्रेलिया पर न्यूजीलैंड की 31 रन की बढ़त: ब्लंडेल-मिचेल के बीच शतकीय साझेदारी; तीसरे दिन टी तक स्कोर 259/5",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE9ueVAySUt3SWVzUEp2YjZwWG1SeURyYlo2bW80SVUtd3g3YlNDZ1RiTVAzOEpScFkwUzJKRjU3VFROaHRGM2lWUTRab3BMRWl5cG1WcWNPLTFsZTNYTVRaVmJDT3lCdmlmRVRXQXg5bXktOFZqelVIREFlazRMdjZ2Q2hrd3RUM1FrTGNYQXY1akNQcGVOcWdzbDh5enR5LUNKNVlkWXFIbmUxY1RFZDExOXFZODNSUmFmYlBLMlJ5bjdETUFRcUpka9IB0AFBVV95cUxPVlBpRTBTZEJUckJfazM2Vk1NYTZJSGVkaWlUZ2ttdjRUVlB6dl9FZENheFdSRGZRTkRIbXctMHpFUVFjNXV1MXNIUl95X2lqWUhQamoyRXlMNlpJS0tqMDJQWjhKTHhHTFFNb2ZkMnBYVVlwWHNpNmtQZUNfWFFuUmVFZS1FSmRqc1VXMEZMRWprN3BVcXRldGZPUU9LZTJRRl92WTN4S2ZEQ1haQWUxdGNHWk9TUkRiY2VQUnhENTQ2M0VHMzhPOWluYkQ1ek9a?oc=5",
-          "publisher": "Dainik Bhaskar",
-          "feed_timestamp": "2026-12-28T04:50:31+00:00"
-        }
-      ],
-      "market": "AU",
-      "keyword": null,
-      "feed": "Google News Hindi Australia coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 52.96,
-      "trend_markets": [],
-      "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-48b6b351c3",
-      "lang": "hi",
-      "title": "SA vs ENG: इंग्लैंड फैन को लगा एडेन मार्करम का बल्ला, मांगनी पड़ी माफी; ICC ले सकता है एक्शन",
-      "category": "world",
-      "published_at": "2026-12-28T03:52:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "SA vs ENG: इंग्लैंड फैन को लगा एडेन मार्करम का बल्ला, मांगनी पड़ी माफी; ICC ले सकता है एक्शन",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0h6amhFLUpMVDM1akI4b2VsRVpBSk1NM1N6aHQtNkN6X3FKTmo0Zm9La3UtU1JDRXk0dVZJcGlwQ0FtekRmSkZmOXZIZ1J0dXJrTDE0VzFZa0ZRV0cyWEYtYkdKbGNhRXV1b1FHTlVON0NrblJpR3VJbHRSVmpuUmltand2bHZGTTh0b3JkQkdUcXNDTHdNSGh6RC1qOGtjS25MLTJKNXpvdlU1MHFkUkFpclFxRmttRWd3RlltU0Q4bXMtVVh5cThWMFJtek0?oc=5",
-          "publisher": "Jagran",
-          "feed_timestamp": "2026-12-28T03:52:00+00:00"
-        }
-      ],
-      "market": "GB",
-      "keyword": null,
-      "feed": "Google News Hindi United Kingdom coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 52.41,
-      "trend_markets": [],
-      "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-edf1b4ae82",
-      "lang": "hi",
-      "title": "ड्यून 3 के शानदार दृश्यों में कौन-कौन से पर्यटन स्थल शामिल हैं?",
-      "category": "world",
-      "published_at": "2026-12-28T03:26:09+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "ड्यून 3 के शानदार दृश्यों में कौन-कौन से पर्यटन स्थल शामिल हैं?",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWUtcnFWaU9GbEx0WnpFVG1ZZ2h3cVZyZXptRVZWMy1SRnBXLU1kLUVTMm1tSVJUWmlqbXFuU01oZ3NPRjg3Sll0Tzl5MUF6dXhhWFUxSTBhSnpYS1c4R3RHUDVOdzJBTlNaYVZFS0x2aVgtMEZwNFhvMHYzdE9FMm54Z1JaODJHLTcxbnByV2ZHaC1nenJR?oc=5",
-          "publisher": "Vietnam.vn",
-          "feed_timestamp": "2026-12-28T03:26:09+00:00"
-        }
-      ],
-      "market": "AE",
-      "keyword": null,
-      "feed": "Google News Hindi UAE coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 52.17,
-      "trend_markets": [],
-      "queued_at": "2026-12-28T04:55:20.830777+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-9018272848",
-      "lang": "hi",
-      "title": "अमेरिका में विदेशी पेशेवरों की नियुक्ति में एमेजॉन आगे, ऐपल और टेस्ला को भी मिले ज्यादा H-1B वीजा",
-      "category": "world",
-      "published_at": "2026-12-27T17:40:14+00:00",
-      "summary": "वित्त वर्ष 2025-26 में एमेजॉन, गूगल और इन्फोसिस सबसे ज्यादा H-1B वीजा मंजूरी पाने वाली कंपनियों में शामिल रहीं। वहीं, माइक्रोसॉफ्ट और मेटा की मंजूरियों में गिरावट दर्ज की गई है",
-      "sources": [
-        {
-          "title": "अमेरिका में विदेशी पेशेवरों की नियुक्ति में एमेजॉन आगे, ऐपल और टेस्ला को भी मिले ज्यादा H-1B वीजा",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0dWVG5FYnFIVmcwS1V3QUx0dHd1YmYybmt4WmwyQU90ZS13V25qMjhtUnc2ZXJWc3R2NlhuV1NydVpYZE1yRnNsZHlDMVdreGM5MVFPSXIyT3FheEdQVTVmVU5tWTZVV2h5VGVFZERHY1RBNlAySTFzQ2cxNi1WSzlkSFB2dERfeHpsakhiNTFhWVlLcUMwVmxIMEZBLVNyaWxIR1lTRkIyM0NhLXlTV0ZOclZyeUZWYndv0gHAAUFVX3lxTE43NlRCQ3NydnVDRHJIYzJ5ZkdKWVptYkJ4N2Y4eWZabmU1Ujh2czdSYXI5c3g3RTB4MW0zeG5EeWJQTGtSQVhVS1VZTXhLb1FjWnRYX1gxVHNhd212bFJxUThwUE80RlRFXzB1WWZ2YUo2M0N0RlZMYjkweWdEWDROZ3ZubkxKTWhRV2N3UEc5Z2Nmd2YwZ1hXcVJ5T1ZMSm4zbnB6X29XbXhLOFhQYkw0cEFWbFp5UENLRzU2QzBfcQ?oc=5",
-          "publisher": "Business Standard",
-          "feed_timestamp": "2026-12-27T17:40:14+00:00"
-        },
-        {
-          "title": "अमेरिका में विदेशी पेशेवरों की नियुक्ति में एमेजॉन आगे, ऐपल और टेस्ला को भी मिले ज्यादा H-1B वीजा",
-          "url": "https://hindi.business-standard.com/economy/international/h1b-visa-approvals-amazon-google-infosys-2026-id-17950538319/",
-          "publisher": "बिज़नेस स्टैंडर्ड",
-          "feed_timestamp": "2026-12-27T17:40:14+00:00",
-          "rss_excerpt": "वित्त वर्ष 2025-26 में एमेजॉन, गूगल और इन्फोसिस सबसे ज्यादा H-1B वीजा मंजूरी पाने वाली कंपनियों में शामिल रहीं। वहीं, माइक्रोसॉफ्ट और मेटा की मंजूरियों में गिरावट दर्ज की गई है"
-        }
-      ],
-      "market": "US",
-      "keyword": null,
-      "feed": "Google News Hindi United States coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-0022a6900e",
-      "lang": "en",
-      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-      "category": "world",
-      "published_at": "2026-12-27T21:12:10+00:00",
-      "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
-      "sources": [
-        {
-          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-          "publisher": "NPR",
-          "feed_timestamp": "2026-12-27T21:12:10+00:00",
-          "rss_excerpt": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports."
-        },
-        {
-          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5",
-          "publisher": "NPR",
-          "feed_timestamp": "2026-12-27T21:12:10+00:00"
-        },
-        {
-          "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZHlhSUtjeFNpdk1Yb2VOYmJ4STZjMXNRS2hXcnJlbnJZczV6SDBkQnRoMU1aZE9RVlhETmVBY09nVDNhMXZjdzQ0clRVV3V1TFJfeHYzai1hdV9LemJuVWlNZW05dERISUJXb2Vqakc1eTVXaXVHZHRqWFlmSEJnZTNUWUVqTG5ZUXE4Ny1jbTVTcDVCaUZsMWszQkRuNTlFSGtfMm5WQ3NjYUdsVmZ1eA?oc=5",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "'I want Cuba to be free': West Palm Beach protesters rally for freedom on island",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWlIwZXlqSzZnbWVkNFFhdEFIaHBzcUF4X2J0a1AwZFdmM25ULVNQak9iT0J1NWpkdWMzUDdhd3dodlFTQUJIRDJGTzZ4X3UxWnU1QVNVaXBxTXJPN1Y1Z0Y4cWNVSUJ4TXFBVGJDbWl2cjhhcFVqRERlUjNoYlFfcFRnWjlVbUhmM1ZSMUoxZTlCVVhfLXRzZENQbk1jQVdjTnQwbnlhYXZpQk9DYmE1Zi1qXzg4UQ?oc=5",
-          "publisher": "WPBF"
-        },
-        {
-          "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pbVNaRGVMbGZKWVpYWDJma2FicWV5X3BwTlFseHZlaVdzVndZajdGa0NsYkdfdDhIU3ZkY2ZsanNLUGI3S21WakQ4VUZ0YVZuYlVIbVVuM2ZuajZGU0xCWGpBbWZPdEpzOXMyMVZCdVZCM29RVGhzVw?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "US flexes military muscle as Trump weighs potential Cuba attack",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5",
-          "publisher": "CNN"
-        }
-      ],
-      "market": "US",
-      "keyword": null,
-      "feed": "NPR News",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-9eb3ca6ae5",
-      "lang": "hi",
-      "title": "ब्रिटेन में वोडाफोन पर साइबर हमला, ग्राहकों के डेटा में सेंध - vodafone uk cyber attack customer data breach confirmed",
-      "category": "world",
-      "published_at": "2026-12-27T18:32:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "ब्रिटेन में वोडाफोन पर साइबर हमला, ग्राहकों के डेटा में सेंध - vodafone uk cyber attack customer data breach confirmed",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDlmTFNWSzN3WHEyRGU4NHhpV1RlM29vMEtpYlR3b1phRXpDd3FBVWJaZHhWVTk4SUViSlVQNTRQZTZJRzNQMHhUZGJTWVdLc0JSajd2d3VBbm9lcFJIaURKVzVIVlFNRXRWWFRObHh4THRuT3ZDZmtLVTRKWHM2Tmx1UlFxckFVMDMzdE9nVkhBdlJHRzN4UUdfNDNNRFo3cG1FV3p6bTEzdnhpbkQ5Wlpscw?oc=5",
-          "publisher": "Jagran",
-          "feed_timestamp": "2026-12-27T18:32:00+00:00"
-        }
-      ],
-      "market": "GB",
-      "keyword": null,
-      "feed": "Google News Hindi United Kingdom coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-07276bfcdf",
-      "lang": "en",
-      "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-      "category": "world",
-      "published_at": "2026-12-27T22:33:48+00:00",
-      "summary": "Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠oppositionRadomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists.The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off.",
-      "sources": [
-        {
-          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-27T22:33:48+00:00",
-          "rss_excerpt": "Exit polls give student-backed chemistry professor 86.6% of vote in race boycotted by main ⁠oppositionRadomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists.The student movement said preliminary results on Sunday showed Saičić won 86.6% of the vote, avoiding the need for a run-off."
-        },
-        {
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56UWxRMUhLdGUxWXQ5LVljM2U2TmpyNUVKeF9FU1ZNNC1sVFJ0OVVjVkVnSk85UXREVGh5THpQTFlkVk5XWFhlZXdPRUhQV0hiRDFobklwZ3JFOWc?oc=5",
-          "publisher": "BBC",
-          "feed_timestamp": "2026-12-27T21:08:48+00:00"
-        },
-        {
-          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2tJcG5XNExMeU5HSi1VVy1ZWmZsMHpzalUzcnN2c3Y2dVN5U1VyVXdQTFM2UGdEY1JldkJ5bUhvemlJdzJjVlpWWVd5UkRwcVJiRkIxaGhDY0tLYklnWHZ0QW1CckR3dmluZnpVcXExYS1kUUQwU1Eza0h4OWtiLUwtelRlSnlFWkVLUXBwUDVOMnJFTjczUzRjVi1UeUpSWDYzSjhxM0tNVjNrWUZBbk5B?oc=5",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "Student movement says Radomir Saicic has won Serbia’s presidential election in wake of deadly factory blasts",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2RfU05kRVJ5ZG1SVXZHUUpveDdRVU1COWswbHRpRGZ1TS03QVB3d1djZ0dPUFVmdkhsNzZFRjVNMWRzTjRYMHZVUW5rbjBURnM3ZWp4UXNFZXFiUWxVNVFuQ3Q3RFE4Z0F1LUdHOEppbHphWG1seXJQUm1ZN2l1RGdVSlpuT3VFRjY0M3hwOFBiMzAyTTJlMkdiVEFfSXJQ?oc=5",
-          "publisher": "CNN"
-        },
-        {
-          "title": "Will Serbia’s New Government Take On Russia?",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzN3T1B6MkZBSXh5REZEdTZ6eWRla3BZS2J4S0N4VVlJaXdCTHc0djdtTWFMLWJnLTlnOUJWRFRKVkpXbmRNbTNsemw2WmpyQktLN2JmWGVaZWkxNE1GS1AxOGxreE1BTDN2cnZ2V0VCZmstQmU4TjlVTElUNG5xQWVURHFrOVl6QmNPMDhn?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "Polls close in Serbia vote boycotted by Vučić's party after student movement victory",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVVVelEteDVZOVRVaWNNLUxBMXhuSUlISldTS2RxbHNTdzRiUG9naURCUk1MYXZXZkkwQkllLVhqXzBvQ3M5bUQ4alJkZ2wxaFlnZURuVjlzZ1UzTndWVEJpZFdhSENiT0pwcWxfNnBoU1VzRXI2emNkQ1dVc0s4N3NpajlGYlhhOFhfaXphaTNIdWtiTl9KNEhTQ0p5a21CRDFBT040cG9MejVMSWNsQQ?oc=5",
-          "publisher": "Euronews.com"
-        }
-      ],
-      "market": "GB",
-      "keyword": null,
-      "feed": "The Guardian World",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-f346385e55",
-      "lang": "en",
-      "title": "Congo’s Ebola outbreak surpasses 14K cases, government says",
-      "category": "world",
-      "published_at": "2026-12-27T20:36:02+00:00",
-      "summary": "The outbreak is the second-deadliest on record. The deadliest killed more than 11,000 people out of the more than 28,000 cases across West Africa between 2014 and 2016.",
-      "sources": [
-        {
-          "title": "Congo’s Ebola outbreak surpasses 14K cases, government says",
-          "url": "https://globalnews.ca/news/12207746/ebola-congo-outbreak-surges/",
-          "publisher": "Global News",
-          "feed_timestamp": "2026-12-27T20:36:02+00:00",
-          "rss_excerpt": "The outbreak is the second-deadliest on record. The deadliest killed more than 11,000 people out of the more than 28,000 cases across West Africa between 2014 and 2016."
-        },
-        {
-          "title": "Congo’s Ebola outbreak surpasses 14K cases, government says",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xVFRCa1NBNjE1SDhKWUxJR3ZMeFpqQnlic0hOSGRlbDIxSm5lQXZIVWF6enEwWGJLRUZ6Z2kySm4wR0F5d2RibXlHeU5iNmJMbko3S19UU3M0MzdqejNBTU9rSGh0bkwtRGxObDloVkZDdw?oc=5",
-          "publisher": "Global News",
-          "feed_timestamp": "2026-12-27T20:36:02+00:00"
-        },
-        {
-          "title": "Congo's Ebola death toll tops 7,000, government says",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51U3VfQm9pcmk2T1hqWXVwbFUtRXl4a0haM2RGSWIzQjJBd2RSeElETnBWa3FxVWVVZktCY1JqN21uSThxQ1p5cmhiM2RBY1h4aTNhcVVuMllBQThsbkF6dzY0XzVoZUc0?oc=5",
-          "publisher": "CBC"
-        },
-        {
-          "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSUlpRDBNZnBKdjFQNWhlbnI0OUFZUXdnSVZoN0MyR0czUmFkdzF5VXE1UzNaYXJEOXBGdldSV2Rsd1lXZWdpdzhUQjBQZk1fWlp2Qll2SkF0Qy01X1ZjTl9GZ1NlU2s5YXhXODN6UnloeVVQVjhPVF91VlMzQXpqR3Zpajl3RmdZTHQ5SG9tQmtxLTRYV3NUajltLVB0SjZWY3ZQRmROYmdyYWsyeE8yZE1HRVBGQjR6Rng5VnRLc2d1TnhyMC1XN3hUUTB5aUk?oc=5",
-          "publisher": "Toronto Star"
-        },
-        {
-          "title": "Congo’s fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGFsMzk0bEU5bDJBTnV3RW1PVkp5cGZ1ODJMazRueDFNUTNuOHozb3hvRmd1YnhNR3k4ZWdaSFFTQzBEQ21qMnhWY3JDdzBuVnpfdThLaE1Qc09nWG5HWWFINDNWdkJJMGVFWE45VkM3UndvUjFuMlVyQXRERUFaMkFiTGw2SXFKVzJzd2RGOC1pd0pMd0xUcnFxeGFsMU8tNE41MGFhazYtMXhiQUpDallTbnpzSzNRd1lNeGl4Skg?oc=5",
-          "publisher": "CityNews Halifax"
-        },
-        {
-          "title": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUjVqakRfaFpSN0ZPSkZ6aXZBcllmWTcySXVZSUY1LWtJQUw2LW9ZN0M4WUNIWGZjR19vS0o3LU83aUlvdk5UTFdvTTFtS0ozWV82Y3EzV092YnA4bDlsMmJXNVo3SWRYMUxLQkhXcUU2MmktTkc5SjRKTmJRYmxpUm81SjR6N24zcmlOdEFOcjBRdDdCWFEyVWZMZHB0aGZvV3lV0gGoAUFVX3lxTFBrSVFOanBCLU5fVlhRbXJBR2Q0cGFkRXM2UGlsRml6REJzWEFzVURRMjRKRUNydGNfTHlqMXNZcTBtc3RHZWtSSEpmd2NxSmlHRVN5Z3JtUVphZVVDYmdUdlZObzE1elhSdllGTGRXU3JCQV9FY0NKM0w4VFFFWTRKNGxoVVhBU2dRLWJMQ0Q1YV9DWUJ1SkFHdTRvTW9vV0haNEJXTzJhcw?oc=5",
-          "publisher": "Africanews"
-        }
-      ],
-      "market": "CA",
-      "keyword": null,
-      "feed": "Global News Canada",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-80a7af0745",
-      "lang": "en",
-      "title": "Breaking: Popovic departs as Socceroos coach",
-      "category": "world",
-      "published_at": "2026-12-27T23:07:17+00:00",
-      "summary": "Tony Popovic will leave his role as Socceroos coach as he looks to \"pursue a new opportunity in club football\".",
-      "sources": [
-        {
-          "title": "Breaking: Popovic departs as Socceroos coach",
-          "url": "https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Tony Popovic to depart as CommBank Socceroos Head Coach",
-          "url": "https://socceroos.com.au/news/tony-popovic-depart-commbank-socceroos-head-coach",
-          "publisher": "CommBank Socceroos"
-        },
-        {
-          "title": "Socceroos left scrambling as coach suddenly departs for new role",
-          "url": "https://www.nine.com.au/sport/football/tony-popovic-leaves-soccoeroos-head-coach-job-football-australia-confirmation-statement-afc-asian-cup-preparations-20261228-p61ozf.html",
-          "publisher": "Nine.com.au"
-        },
-        {
-          "title": "Breaking: Popovic departs as Socceroos coach",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQVZjZzNJc2MzcmhRc2p0ZUZ0UDV2NlpPdXZqMWZzZVc5Zjc5aXExQ19yUFhzTnJZYllEM3REMXBLLVNkOXE0T0xMbHhPZ0twTUM5dU1saDV0UW5qZWtBZl9URVNSVVpRTF91Q3NPMk9WcGdKbFBjWmtmUGhQRS12UGJQd19uaGp4QWR1YTYzSldIMkZITU5LUzJ6OHAwRWEyMkdKNmdpR0tDckk?oc=5",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "feed_timestamp": "2026-12-27T23:07:17+00:00"
-        },
-        {
-          "title": "See more headlines and perspectives on Google News",
-          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2p4NXVIYUVoRURLSzZEakhWRXVDZ0FQAQ?hl=en-AU&gl=AU&ceid=AU%3Aen&oc=5",
-          "publisher": "news.google.com"
-        }
-      ],
-      "market": "AU",
-      "keyword": "tony popovic",
-      "feed": "Google Trends Australia",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-d4796933d2",
-      "lang": "en",
-      "title": "49ers vs. Chiefs live updates, inactives, where to watch: MVP favorite Brock Purdy without Mike Evans, Deebo Samuel Sr. in Week 16",
-      "category": "world",
-      "published_at": "2026-12-27T23:30:52+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "49ers vs. Chiefs live updates, inactives, where to watch: MVP favorite Brock Purdy without Mike Evans, Deebo Samuel Sr. in Week 16",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSUt6cko3bS1BN2dIN3BaZW5sVENvbHNsWVEwMDFxXzdsSDlMMHlsYUlfb3BqdGs4YkQtSzNOSURIOHNYdy1xTE9DRlFjdng3V3dfaTV4cmxtSl9Uc0R6c1FvZ25RMnNHaXA1am5OYlR2OU1Zcm02aks2bzZBWTZlalNoY1RrMTBQQjFMV25VZWZwNWh5M2NPa3h6WDNiN0FrZFBMTnJjOWs?oc=5",
-          "publisher": "Yahoo Sports",
-          "feed_timestamp": "2026-12-27T23:30:52+00:00"
-        },
-        {
-          "title": "NFL Week 16 live scores and updates: Latest from today’s games with 49ers-Chiefs tied at halftime",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEVFTUpGMGlJYzBQY21nMl9sN2xqczhTOXZ4OERsZWQwZFBRMlZBQ1A1SHJjWjNORmdlY0F0U0tka3RROUxPX2llRzVoT0hfYkI4RXM5VWYxR2NsaFpVNXZWQnhTSFRLLXJ0aWgxY3Q2RlpMSzBzSTh0ZFlIU0phMkw0NDJuS1FLS2ZhQnJhUWpyNjlDTEJjWnFuSmpiWHZUeUtJMWtDNmxfTG9UNzJYLUo5U0EyZw?oc=5",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "49ers, Chiefs head to halftime tied 6-6",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2tXaldCV0x5SWZ2V2o1WVJySlpJVlJyZXVSYjVETk9MZndkdXNKc3ZsTENMQlFMMmozbVNiSG1TUDB2emxGb3FMaUhZN1JlWVhLUjZ5MVRicF9EMXFTc1RNVm5talFocGZPbkFHM3UxUlhWX0dmendDckVXVUd2NDUxQ19DeVFBeS05aG5yRWY5VmlUaUtfcEpyZ3BxejA1NlE?oc=5",
-          "publisher": "NBC Sports"
-        },
-        {
-          "title": "What fans should know before going to Arrowhead for Chiefs vs. 49ers",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDZjS1pTb1JuZV9BMzVzeU9SbVdoRFpyNUxUREh4ckE1X3ZJQUlhMk9RbDdObXE2RkFoaXNYMmFVZ0k2QXMyWkVVbDRyV2dfMEtLWHdHN1Q0M0VRXzFqRllfTk44UG43NWdRNEhVVDlOX2tzUGkxcXpLVUxhMlBnbGhiRGhoTEptbUZBYkYwRFZYNU43MDhwN01EVU9OTHNyUnRN0gGoAUFVX3lxTE41NmtSM2p6MDFaalZqQzAyZ0YwQ3ZSOC1SblRITEp2SEI3UWFXSXl1SEhHMjZwTWp4a3lwd2lYUU9qYV81ZFFWbG5MNEc3VGZBeG1zM0dXZjVsUzFPZnZ3QklTSjYzbDU2TUFvWkZ2aWR0VDdPYlBIU2NLdDl1TVJ1azRzajdTbUZZWk1NWlpuYWxTUUU5Zy10NF8wLXFxdWZMRzhoWEtCYw?oc=5",
-          "publisher": "FOX4KC.com"
-        },
-        {
-          "title": "How to Watch 49ers vs. Chiefs: TV Channel, Live Stream, Time",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTdNSWtxMlhyQ2xhd3o2d0loeFNFODItcUxXQTljbHF1QkQ5cVVKTEZBRnd4VC1nbkptaHl2aDV0aHlXVkQ1dXVzdXQ0c0V2WklNMmcxWE1vZFVTbnZnUU93VWxxY2hTWGRpdnZBdkk4Y2pvbVNJZVZrUnVTZ3V3RUdEbkItVFVxWGZaRy1fMzFWY1N6OVdBSzdfd3ZEdTBJTlBGQmNxUVA5QQ?oc=5",
-          "publisher": "FOX Sports"
-        }
-      ],
-      "market": "AE",
-      "keyword": null,
-      "feed": "Google News United Arab Emirates (en)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-414b884332",
-      "lang": "hi",
-      "title": "मियामी वाइस 85: Unterwegs इम फेरारी टेस्टारोसा",
-      "category": "trending",
-      "published_at": "2026-12-27T23:20:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Miami Vice 85: Unterwegs im Ferrari Testarossa",
-          "url": "https://www.focus.de/auto/gebrauchtwagen/miami-vice-85-unterwegs-im-ferrari-testarossa_8e7c24d1-9785-4b64-a789-6098f126921a.html",
-          "publisher": "FOCUS online"
-        },
-        {
-          "title": "Miami Vice am 28. Dezember 2026 um 00:15 Uhr auf PRO 7",
-          "url": "https://www.tvmovie.de/tv/miami-vice-epg-240827757",
-          "publisher": "TV Movie"
-        },
-        {
-          "title": "Miami Vice: Austin Butler und Michael B. Jordan drehen im Testarossa",
-          "url": "https://www.bild.de/unterhaltung/stars-und-leute/miami-vice-austin-butler-und-michael-b-jordan-drehen-im-testarossa-6b2920b8f553008fdbbe0209",
-          "publisher": "BILD"
-        }
-      ],
-      "market": "DE",
-      "keyword": "मियामी फिल्म",
-      "feed": "Google Trends Germany [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Miami Vice 85: Unterwegs im Ferrari Testarossa",
-      "image_search_title": "Miami Vice 85: Unterwegs im Ferrari Testarossa",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-e892d20791",
-      "lang": "en",
-      "title": "Bucks vs Magic: Prediction, Team News and Tyler Herro's Return",
-      "category": "trending",
-      "published_at": "2026-12-27T23:30:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Bucks vs Magic: Prediction, Team News and Tyler Herro's Return",
-          "url": "https://www.squawka.com/ca/news/nba/bucks-vs-magic-prediction-team-news/",
-          "publisher": "Squawka"
-        },
-        {
-          "title": "Milwaukee faces Orlando on 6-game road slide",
-          "url": "https://www.foxsports.com/articles/nba/milwaukee-faces-orlando-on-6game-road-slide",
-          "publisher": "FOX Sports"
-        },
-        {
-          "title": "Bucks vs Magic LIVE, Score Updates, Stats and NBA Play-by-Play (13-19)",
-          "url": "https://www.vavel.com/en-us/nba/2026/12/27/1285248-bucks-vs-magic-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
-          "publisher": "VAVEL.com"
-        }
-      ],
-      "market": "DE",
-      "keyword": "magic – bucks",
-      "feed": "Google Trends Germany",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-2df0693cca",
-      "lang": "hi",
-      "title": "बीउ ग्रेव्स और ल्यूक लिटिलर ने पीडीसी वर्ल्ड चैम्पियनशिप के अंतिम 16 तक पहुंचने के लिए जीत हासिल की",
-      "category": "trending",
-      "published_at": "2026-12-27T22:20:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Relieve Beau Greaves and Luke Littler winning to reach last 16 of PDC World Championship",
-          "url": "https://www.bbc.com/sport/darts/live/cjlydn929627t",
-          "publisher": "BBC"
-        },
-        {
-          "title": "PDC world darts: Luke Littler in action after Beau Greaves becomes first-ever woman to reach last-16 – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "SCHINDLER HITS A NINE-DARTER",
-          "url": "https://sports.yahoo.com/general/videos/schindler-hits-nine-darter-220137001.html",
-          "publisher": "Yahoo Sports"
-        }
-      ],
-      "market": "CH",
-      "keyword": "luke littler",
-      "feed": "Google Trends Switzerland [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Relieve Beau Greaves and Luke Littler winning to reach last 16 of PDC World Championship",
-      "image_search_title": "Relieve Beau Greaves and Luke Littler winning to reach last 16 of PDC World Championship",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-9d8e8a929c",
-      "lang": "en",
-      "title": "PDC World Darts Championship results: Beau Greaves claims historic win after Martin Schindler hits nine-darter",
-      "category": "trending",
-      "published_at": "2026-12-27T22:20:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "PDC World Darts Championship results: Beau Greaves claims historic win after Martin Schindler hits nine-darter",
-          "url": "https://www.bbc.com/sport/darts/articles/cvj665rwz70wo",
-          "publisher": "BBC"
-        },
-        {
-          "title": "PDC world darts: Luke Littler in action after Beau Greaves becomes first-ever woman to reach last-16 – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
-          "publisher": "The Guardian"
-        },
-        {
-          "title": "History maker: Watch winning dart for first woman to reach fourth round of World Darts Championship",
-          "url": "https://news.sky.com/video/history-maker-watch-winning-dart-for-first-woman-to-reach-fourth-round-of-world-darts-championship-13627971",
-          "publisher": "Sky News"
-        },
-        {
-          "title": "Beau Greaves' worsening health condition, soulmate girlfriend and vile abuse",
-          "url": "https://www.express.co.uk/sport/othersport/2277380/beau-greaves-health-condition-soulmate-girlfriend",
-          "publisher": "Daily Express"
-        }
-      ],
-      "market": "CH",
-      "keyword": "beau greaves",
-      "feed": "Google Trends Switzerland",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-27T23:40:04.986505+00:00",
       "reasons": [
         "insufficient_value",
         "article_below_minimum_length"
