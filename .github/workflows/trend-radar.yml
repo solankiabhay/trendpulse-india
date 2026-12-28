@@ -1,10 +1,8 @@
 name: Trend Radar
 
-# Fast discovery only. Candidates stay in review.json until the repository owner
-# explicitly approves them through issue #231; this workflow never publishes.
+# Legacy manual review scanner. Normal scheduled publishing is handled by Auto Blog;
+# this optional workflow is dispatch-only and is not required for publication.
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -30,7 +28,7 @@ jobs:
       - name: Summarise country-wise topics awaiting approval
         run: |
           {
-            echo "## TrendPulse Trend Radar — approval queue"
+            echo "## TrendPulse Trend Radar — optional manual review queue"
             echo
             echo "Review the country, score and source links in `review.json`. To publish selected IDs, comment on issue #231 with `/approve id-one id-two`."
             echo
