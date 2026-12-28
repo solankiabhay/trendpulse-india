@@ -22,6 +22,7 @@ on:
       - "review.json"
       - "engine.py"
       - "tests/**"
+      - "config.json"
       - "reports/content-quality-audit.json"
       - ".github/workflows/refresh-indexability.yml"
       - "README.md"
