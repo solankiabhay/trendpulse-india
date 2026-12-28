@@ -289,13 +289,17 @@ def reader_visible(p, cfg) -> bool:
     summary = tidy(p.get("source_summary") or p.get("summary", ""))
     body = tidy(p.get("article_body", ""))
     content = tidy(summary + " " + body)
-    source_urls = {safe_url(s.get("url", "")) for s in p.get("sources", []) if isinstance(s, dict)}
-    source_urls.discard(None)
+    source_publishers = {
+        canonical_publisher(str(s.get("publisher", "")), safe_url(s.get("url", ""))).casefold()
+        for s in p.get("sources", [])
+        if isinstance(s, dict) and safe_url(s.get("url", ""))
+    }
+    source_publishers.discard("")
     return (
         len(summary) >= int(cfg.get("min_summary_chars", 160))
         and len(content.split()) >= int(cfg.get("min_publish_words", 35))
         and len(content) >= int(cfg.get("min_publish_article_chars", 500))
-        and len(source_urls) >= int(cfg.get("min_sources", 2))
+        and len(source_publishers) >= int(cfg.get("min_sources", 2))
         and not promotional_content(p.get("title", ""), content)
         and not SPECULATION_RE.search(p.get("title", "") + " " + content)
     )
