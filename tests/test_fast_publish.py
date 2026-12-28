@@ -13,6 +13,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class FastPublishTests(unittest.TestCase):
+    def test_fast_lane_requires_two_publishers_or_one_primary_source(self):
+        one_secondary = {"sources": [{"publisher": "Example", "url": "https://example.com/story"}]}
+        two_publishers = {"sources": [
+            {"publisher": "Example One", "url": "https://one.example.com/story"},
+            {"publisher": "Example Two", "url": "https://two.example.com/story"},
+        ]}
+        primary_source = {"sources": [
+            {"publisher": "NSE", "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"},
+        ]}
+        self.assertFalse(engine.fast_publish_has_corroboration(one_secondary))
+        self.assertTrue(engine.fast_publish_has_corroboration(two_publishers))
+        self.assertTrue(engine.fast_publish_has_corroboration(primary_source))
+
     def test_fast_publish_allowlist_resolves_to_enabled_feeds(self):
         cfg = engine.load_config(ROOT / "config.json")
         feeds = {feed["name"]: feed for feed in cfg["feeds"] if feed.get("enabled", True)}
