@@ -28,6 +28,33 @@ class SourceExcerptQualityGateTests(unittest.TestCase):
         ])
         self.assertFalse(engine.source_excerpt_rollup_needs_refresh(body))
 
+    def test_legacy_excerpt_rollup_is_not_indexable_even_with_long_summary(self):
+        cfg = {**engine.DEFAULTS}
+        summary = (
+            "This report explains the confirmed developments, the relevant background and "
+            "the implications for readers. It separates established facts from commentary, "
+            "identifies what the available reporting does and does not confirm, and outlines "
+            "the next developments that readers should watch. " * 4
+        )
+        quote = (
+            "The published report describes the latest developments, the context behind the "
+            "announcement, the statements made by the people involved and the questions that "
+            "remain unanswered. It also sets out the background, the sequence of public "
+            "statements and the details that readers should compare against the original "
+            "documents before drawing conclusions. "
+        )
+        body = "\\n\\n".join([
+            f'Publisher One: “{quote}”',
+            f'Publisher Two: “{quote}”',
+            f'Publisher Three: “{quote}”',
+        ])
+        post = {"lang": "en", "source_summary": summary, "article_body": body}
+        self.assertGreater(len(engine.tidy(summary + "\\n\\n" + body)), cfg["min_article_chars"])
+        self.assertGreaterEqual(len(summary.split()), cfg["min_index_words"])
+        self.assertTrue(engine.source_excerpt_rollup_needs_refresh(body))
+        self.assertIn("source_excerpt_rollup", engine.indexability_reasons(post, cfg))
+        self.assertFalse(engine.indexable(post, cfg))
+
     def test_quality_gate_rejects_long_excerpt_rollup(self):
         now = datetime(2026, 12, 27, 12, 0, tzinfo=timezone.utc)
         summary = (
