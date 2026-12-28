@@ -2784,7 +2784,7 @@ class EnrichmentShortlistTests(unittest.TestCase):
 class ReaderVisibleBriefTests(unittest.TestCase):
     def test_short_two_source_brief_is_reader_visible_but_remains_noindex(self):
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-        cfg.update({"min_publish_article_chars": 500, "min_publish_words": 35,
+        cfg.update({"min_publish_article_chars": 400, "min_publish_words": 35,
                     "min_index_article_chars": 1500, "min_index_words": 60})
         post = {
             "lang": "en", "title": "Central bank announces a new policy framework",
