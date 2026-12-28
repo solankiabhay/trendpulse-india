@@ -1,7 +1,7 @@
 name: Trend Radar
 
-# Fast, private discovery only. The full Auto Blog workflow remains on its
-# existing two-hour cadence and publishes only explicitly approved IDs.
+# Fast discovery only. Candidates stay in review.json until the repository owner
+# explicitly approves them through issue #231; this workflow never publishes.
 on:
   schedule:
     - cron: "*/15 * * * *"
@@ -32,11 +32,11 @@ jobs:
           {
             echo "## TrendPulse Trend Radar — approval queue"
             echo
-            echo "Review the country, score and source links in `review.json`. Copy selected IDs into **Auto Blog → Run workflow → approve_ids** to publish after review."
+            echo "Review the country, score and source links in `review.json`. To publish selected IDs, comment on issue #231 with `/approve id-one id-two`."
             echo
             python engine.py --list-review
           } >> "$GITHUB_STEP_SUMMARY"
-      - name: Commit private review queue
+      - name: Commit review queue
         run: |
           git config user.name "trendpulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
