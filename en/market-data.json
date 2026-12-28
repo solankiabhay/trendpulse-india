@@ -12,6 +12,11 @@
         "date": "2026-12-24",
         "value": 25280.4,
         "change_pct": null
+      },
+      {
+        "date": "2026-12-28",
+        "value": 25318.3,
+        "change_pct": null
       }
     ],
     "NIFTYBANK.INR.IDX": [
@@ -23,6 +28,11 @@
       {
         "date": "2026-12-24",
         "value": 62977.1,
+        "change_pct": null
+      },
+      {
+        "date": "2026-12-28",
+        "value": 63062.25,
         "change_pct": null
       }
     ],
@@ -39,8 +49,8 @@
       },
       {
         "date": "2026-12-28",
-        "value": 164900.0,
-        "change_pct": -0.0606
+        "value": 160000.0,
+        "change_pct": -3.0303
       }
     ],
     "XAU.22K.INR.G": [
@@ -56,8 +66,8 @@
       },
       {
         "date": "2026-12-28",
-        "value": 11664.0,
-        "change_pct": -0.0086
+        "value": 11545.0,
+        "change_pct": -1.0287
       }
     ],
     "XAU.24K.INR.G": [
@@ -73,10 +83,10 @@
       },
       {
         "date": "2026-12-28",
-        "value": 12725.0,
-        "change_pct": -0.0079
+        "value": 12595.0,
+        "change_pct": -1.0294
       }
     ]
   },
-  "updated": "2026-12-28T05:58:50+00:00"
+  "updated": "2026-12-28T06:30:13+00:00"
 }
