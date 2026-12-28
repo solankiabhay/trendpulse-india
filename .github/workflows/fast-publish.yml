@@ -3,6 +3,11 @@ name: Fast Breaking News Publisher
 on:
   schedule:
     - cron: "*/5 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "config.json"
+      - ".github/workflows/fast-publish.yml"
   workflow_dispatch:
 
 # Share the main-writer lock with Auto Blog so two generators never overwrite
