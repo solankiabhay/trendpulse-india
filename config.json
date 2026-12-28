@@ -921,9 +921,54 @@
       "weight": 4,
       "market": "FR",
       "country": "FR"
+    },
+    {
+      "name": "Google Trends South Africa",
+      "url": "https://trends.google.com/trending/rss?geo=ZA",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "ZA",
+      "country": "ZA"
+    },
+    {
+      "name": "Google Trends Philippines",
+      "url": "https://trends.google.com/trending/rss?geo=PH",
+      "lang": "en",
+      "category": "trending",
+      "weight": 4,
+      "market": "PH",
+      "country": "PH"
+    },
+    {
+      "name": "Google Trends Nigeria",
+      "url": "https://trends.google.com/trending/rss?geo=NG",
+      "lang": "en",
+      "category": "trending",
+      "weight": 3,
+      "market": "NG",
+      "country": "NG"
+    },
+    {
+      "name": "Google Trends Kenya",
+      "url": "https://trends.google.com/trending/rss?geo=KE",
+      "lang": "en",
+      "category": "trending",
+      "weight": 3,
+      "market": "KE",
+      "country": "KE"
+    },
+    {
+      "name": "Google Trends Ghana",
+      "url": "https://trends.google.com/trending/rss?geo=GH",
+      "lang": "en",
+      "category": "trending",
+      "weight": 2,
+      "market": "GH",
+      "country": "GH"
     }
   ],
-  "max_review_items_per_run": 12,
+  "max_review_items_per_run": 18,
   "max_review_items": 100,
   "max_enrich_candidates_per_run": 12,
   "enrichment_priority_market": "IN",
@@ -935,5 +980,7 @@
   "image_backfill_per_run": 4,
   "lead_api_url": "https://script.google.com/macros/s/AKfycbwbnrse1aVNcb3w4z37cfwHdz2ZbRWIIUnGN2krSyshhVef2OCr18v3Sy8WaT-aeqg4/exec",
   "min_index_words": 120,
-  "approval_mode": true
+  "approval_mode": true,
+  "trend_preferred_age_hours": 1,
+  "trend_max_age_hours": 4
 }
