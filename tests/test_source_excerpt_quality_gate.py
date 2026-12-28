@@ -50,7 +50,7 @@ class SourceExcerptQualityGateTests(unittest.TestCase):
         ])
         post = {"lang": "en", "source_summary": summary, "article_body": body}
         self.assertGreater(len(engine.tidy(summary + "\n\n" + body)), 1500)
-        self.assertGreaterEqual(len(summary.split()), cfg["min_index_words"])
+        self.assertGreaterEqual(len(summary.split()), 60)
         self.assertTrue(engine.source_excerpt_rollup_needs_refresh(body))
         self.assertIn("source_excerpt_rollup", engine.indexability_reasons(post, cfg))
         self.assertFalse(engine.indexable(post, cfg))
