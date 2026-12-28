@@ -445,7 +445,7 @@
           "publisher": "Dainik Bhaskar"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T13:29:29.842760+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T05:58:50.851958+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -3094,13 +3094,14 @@
           "publisher": "Pasquale Pillitteri"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T13:29:29.842760+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T05:58:50.851958+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFZpODNPNlJELXdWaVE0NG1WZXpwYWRNU3JvSVIyRWhwLTBVcDBRamhsblVYVXFuM2ZFR2QyMHBiSzNkRXpNejZHY29GUWswU1Zjd25NTnpndlZUMEYwY2FYRmc1R29lMFhILU1ZSWI1a0xJUjFMdVRhdmVQRWlpMS1pN0o1azJTUXZ5U2trOFlyb3VFUy11WTk0U21kNnQwZ20zQXdMb2xLNUVRcnRxcEJRMzItTHh1RllldEo4SlZlTV92TU5ibF9LbzJTa18wVFgtVWFn?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "Jagran",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-28T06:15:56.003067+00:00",
       "image_path": "assets/news-images/9ecf226c2d74a316a3b0.svg"
     },
     {
@@ -3537,13 +3538,14 @@
           "publisher": "ABP News"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-25T13:29:29.842760+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T05:58:50.851958+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_source": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yeWlndjcwRHZxM2w1VFpiQmJacHdMdjhROTY2dldZRGtrNzJEMTJFb2ZhZml2Y1hSQmxVRVBqRjBGMmtONldFQlQ3ZXJSdERjNG1WZjZIWXJQVmNKQUxEZ0R0R3BpdU5MNEkzcDlhSQ?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "Investing.com भारत",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-28T06:15:56.003067+00:00",
       "image_path": "assets/news-images/583f2f7ecd0652bd78a9.svg"
     },
     {
@@ -45175,7 +45177,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-15T08:46:34.605250+00:00",
+      "image_lookup_attempted_at": "2026-12-28T06:15:56.003067+00:00",
       "image_lookup_version": 2
     },
     {
@@ -45549,7 +45551,7 @@
       "machine_translated": false,
       "translation_reviewed": false,
       "image_lookup_version": 2,
-      "image_lookup_attempted_at": "2026-12-15T09:17:54.077797+00:00"
+      "image_lookup_attempted_at": "2026-12-28T06:15:56.003067+00:00"
     },
     {
       "id": "en-b64441be3f",

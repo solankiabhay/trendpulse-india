@@ -2,6 +2,643 @@
   "version": 1,
   "items": [
     {
+      "id": "en-3002265dd7",
+      "lang": "en",
+      "title": "Man drowns at popular Perth beach over Christmas weekend",
+      "category": "world",
+      "published_at": "2026-12-28T05:40:00+00:00",
+      "summary": "A man, believed to be a Chinese international student, drowned at Trigg Beach in Perth over the Christmas weekend.",
+      "sources": [
+        {
+          "title": "Man drowns at popular Perth beach over Christmas weekend",
+          "url": "https://www.abc.net.au/news/2026-12-28/man-drowns-at-perth-trigg-beach-over-christmas-weekend/107540916",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Police investigate after man drowns off Perth beach",
+          "url": "https://www.theage.com.au/national/western-australia/police-investigate-after-man-drowns-off-perth-beach-20261228-p61p1q.html",
+          "publisher": "The Age"
+        },
+        {
+          "title": "Holiday tragedy as student drowns at popular Perth beach",
+          "url": "https://thewest.com.au/news/wa/international-student-drowns-after-being-pulled-from-water-south-of-trigg-beach-c-23346070",
+          "publisher": "The West Australian"
+        }
+      ],
+      "market": "AU",
+      "keyword": "beach",
+      "feed": "Google Trends Australia",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 104.83,
+      "trend_markets": [
+        {
+          "country": "AU",
+          "feed": "Google Trends Australia"
+        }
+      ],
+      "trend_traffic": "500+",
+      "trend_started_at": "2026-12-28T05:40:00+00:00",
+      "trend_age_hours": 0.31,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-0b353ab0f9",
+      "lang": "en",
+      "title": "UAE weather warning: Rain in northern emirates, high winds to cause sharp drop in temperature",
+      "category": "trending",
+      "published_at": "2026-12-28T05:20:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "UAE weather warning: Rain in northern emirates, high winds to cause sharp drop in temperature",
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/20/uae-weather-warning-rain-in-northern-emirates-high-winds-to-cause-sharp-drop-in-temperature/",
+          "publisher": "The National"
+        },
+        {
+          "title": "A gap of 18°C expected between UAE’s warmest and coldest areas on Dec.28",
+          "url": "https://www.gulftoday.ae/news/2026/12/27/18c-temperature-gap-expected-between-uaes-warmest-and-coldest-areas-on-dec28",
+          "publisher": "Gulf Today"
+        },
+        {
+          "title": "NCM forecasts fair to partly cloudy skies, chance of light rain on Saturday",
+          "url": "https://www.wam.ae/en/article/c3xhben-ncm-forecasts-fair-partly-cloudy-skies-chance",
+          "publisher": "www.wam.ae"
+        }
+      ],
+      "market": "AE",
+      "keyword": "uae new year weather forecast",
+      "feed": "Google Trends United Arab Emirates",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 102.64,
+      "trend_markets": [
+        {
+          "country": "AE",
+          "feed": "Google Trends United Arab Emirates"
+        }
+      ],
+      "trend_traffic": "10000+",
+      "trend_started_at": "2026-12-28T05:20:00+00:00",
+      "trend_age_hours": 0.65,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-a6add04714",
+      "lang": "en",
+      "title": "Recent Match Report - Australia vs New Zealand 3rd Test 2026 | cricinfo.com",
+      "category": "trending",
+      "published_at": "2026-12-28T05:10:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Recent Match Report - Australia vs New Zealand 3rd Test 2026 | cricinfo.com",
+          "url": "https://www.espn.com/cricket/series/24270/report/1528713/australia-vs-new-zealand-3rd-test-24270",
+          "publisher": "ESPN"
+        },
+        {
+          "title": "Ricky Ponting Refuses To Speak, Australia Great's Reaction To Glenn Phillips' Catch Is Viral",
+          "url": "https://sports.ndtv.com/cricket/ricky-ponting-refuses-to-speak-australia-greats-reaction-to-glenn-phillips-catch-is-viral-12517062",
+          "publisher": "NDTV Sports"
+        },
+        {
+          "title": "Watch: Glenn Phillips takes one-handed stunner to dismiss Steve Smith as Australia stumble in Boxing Day",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/watch-glenn-phillips-takes-one-handed-stunner-to-dismiss-steve-smith-as-australia-stumble-in-boxing-day-test/articleshow/137073791.cms",
+          "publisher": "The Times of India"
+        }
+      ],
+      "market": "IN",
+      "keyword": "glenn phillips",
+      "feed": "Google Trends India (daily)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 102.55,
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "trend_traffic": "1000+",
+      "trend_started_at": "2026-12-28T05:10:00+00:00",
+      "trend_age_hours": 0.81,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-2b405531a6",
+      "lang": "en",
+      "title": "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both",
+      "category": "trending",
+      "published_at": "2026-12-28T05:40:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Blueface’s Mom Hoped to Get Him Back With His Ex. Jaidyn Alexis Says She Blocked Them Both",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/blueface-mom-hoped-him-back-184551815.html",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Blueface’s Mom Karlissa Speaks Out on Viral Christmas Fight",
+          "url": "https://www.tmz.com/2026/12/27/blueface-mom-karlissa-speaks-out-on-jaidyn-alexis-christmas-fight/",
+          "publisher": "TMZ"
+        },
+        {
+          "title": "Blueface Claims He's Quitting Streaming After His Mom's Fight With Jaidyn Alexis",
+          "url": "https://www.hotnewhiphop.com/1018991-blueface-quitting-streaming-mom-fight-jaidyn-alexis",
+          "publisher": "HotNewHipHop"
+        }
+      ],
+      "market": "US",
+      "keyword": "blueface",
+      "feed": "Google Trends United States",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 96.83,
+      "trend_markets": [
+        {
+          "country": "US",
+          "feed": "Google Trends United States"
+        }
+      ],
+      "trend_traffic": "200+",
+      "trend_started_at": "2026-12-28T05:40:00+00:00",
+      "trend_age_hours": 0.31,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-1476acd495",
+      "lang": "en",
+      "title": "Zeer zwaar illegaal vuurwerk gevonden in Utrecht: 'Levensgevaarlijke situatie'",
+      "category": "trending",
+      "published_at": "2026-12-28T05:40:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Zeer zwaar illegaal vuurwerk gevonden in Utrecht: 'Levensgevaarlijke situatie'",
+          "url": "https://www.nu.nl/binnenland/6421005/zeer-zwaar-illegaal-vuurwerk-gevonden-in-utrecht-levensgevaarlijke-situatie.html",
+          "publisher": "NU"
+        },
+        {
+          "title": "Ruim 100 kilo illegaal vuurwerk in beslag genomen in Voerendaal, zware cobra's gevonden in Venlo",
+          "url": "https://www.l1.nl/112/3294001/ruim-100-kilo-illegaal-vuurwerk-in-beslag-genomen-in-voerendaal-zware-cobras-gevonden-in-venlo",
+          "publisher": "L1"
+        },
+        {
+          "title": "53 kg zwaar vuurwerk onderschept op Aagtendijk Beverwijk",
+          "url": "https://www.politie.nl/nieuws/2026/december/26/04-53-kg-zwaar-vuurwerk-onderschept-op-aagtendijk-beverwijk.html",
+          "publisher": "Politie.nl"
+        }
+      ],
+      "market": "NL",
+      "keyword": "illegaal vuurwerk",
+      "feed": "Google Trends Netherlands",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 93.83,
+      "trend_markets": [
+        {
+          "country": "NL",
+          "feed": "Google Trends Netherlands"
+        }
+      ],
+      "trend_traffic": "100+",
+      "trend_started_at": "2026-12-28T05:40:00+00:00",
+      "trend_age_hours": 0.31,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-5492c3d03e",
+      "lang": "hi",
+      "title": "कैंटरबरी वाइल्डफायर: वेस्ट मेल्टन फायर ग्राउंड शो charred पेड़ों के अंदर से तस्वीरें, नष्ट आउटबिल्डिंग",
+      "category": "trending",
+      "published_at": "2026-12-28T05:30:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Canterbury wildfires: Photos from inside West Melton fire ground show charred trees, destroyed outbuildings",
+          "url": "https://www.nzherald.co.nz/nz/canterbury-wildfires-west-melton-fire-still-active-more-strong-winds-on-the-forecast/6FTELXWXDVGJTNATWCASGBBTWE/",
+          "publisher": "NZ Herald"
+        },
+        {
+          "title": "Live: West Melton fire rebuild could take a year - council",
+          "url": "https://www.rnz.co.nz/news/regions/3374138/live-west-melton-fire-rebuild-could-take-a-year-council",
+          "publisher": "RNZ"
+        },
+        {
+          "title": "West Melton evacuees may get two hours at home on Monday",
+          "url": "https://www.thepress.co.nz/nz-news/361140950/west-melton-evacuees-may-get-two-hours-home-monday",
+          "publisher": "The Press"
+        }
+      ],
+      "market": "NZ",
+      "keyword": "क्राइस्टचर्च",
+      "feed": "Google Trends New Zealand [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "Canterbury wildfires: Photos from inside West Melton fire ground show charred trees, destroyed outbuildings",
+      "image_search_title": "Canterbury wildfires: Photos from inside West Melton fire ground show charred trees, destroyed outbuildings",
+      "article_body": "",
+      "score": 93.73,
+      "trend_markets": [
+        {
+          "country": "NZ",
+          "feed": "Google Trends New Zealand"
+        }
+      ],
+      "trend_traffic": "100+",
+      "trend_started_at": "2026-12-28T05:30:00+00:00",
+      "trend_age_hours": 0.48,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-a9921d2f0c",
+      "lang": "en",
+      "title": "Canterbury wildfires: Photos from inside West Melton fire ground show charred trees, destroyed outbuildings",
+      "category": "trending",
+      "published_at": "2026-12-28T05:30:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Canterbury wildfires: Photos from inside West Melton fire ground show charred trees, destroyed outbuildings",
+          "url": "https://www.nzherald.co.nz/nz/canterbury-wildfires-west-melton-fire-still-active-more-strong-winds-on-the-forecast/6FTELXWXDVGJTNATWCASGBBTWE/",
+          "publisher": "NZ Herald"
+        },
+        {
+          "title": "Live: West Melton fire rebuild could take a year - council",
+          "url": "https://www.rnz.co.nz/news/regions/3374138/live-west-melton-fire-rebuild-could-take-a-year-council",
+          "publisher": "RNZ"
+        },
+        {
+          "title": "West Melton evacuees may get two hours at home on Monday",
+          "url": "https://www.thepress.co.nz/nz-news/361140950/west-melton-evacuees-may-get-two-hours-home-monday",
+          "publisher": "The Press"
+        }
+      ],
+      "market": "NZ",
+      "keyword": "christchurch",
+      "feed": "Google Trends New Zealand",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 93.73,
+      "trend_markets": [
+        {
+          "country": "NZ",
+          "feed": "Google Trends New Zealand"
+        }
+      ],
+      "trend_traffic": "100+",
+      "trend_started_at": "2026-12-28T05:30:00+00:00",
+      "trend_age_hours": 0.48,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-7a302d9100",
+      "lang": "hi",
+      "title": "लॉन्च से पहले Flipkart पर लिस्ट हुआ Nothing Phone (4c), कीमत का भी खुलासा",
+      "category": "technology",
+      "published_at": "2026-12-28T05:47:27+00:00",
+      "summary": "Nothing Phone (4c) आज भारत में ऑफिशियल लॉन्चिंग से पहले ही कीमत का खुलासा हो चुका है. लॉन्चिंग से पहले ही स्मार्टफोन फ्लिपकार्ट पर लिस्ट हो चुका है. इसकी कीमत फ्लिपकार्ट पर 23999 रुपये है. इसमें 5200mAh की बैटरी मिलेगी.",
+      "sources": [
+        {
+          "title": "लॉन्च से पहले Flipkart पर लिस्ट हुआ Nothing Phone (4c), कीमत का भी खुलासा",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWVKa2NxVEZlVDBZQ0ZsUkNQVUF1Y3JpOW1hREhlRzd2RFVfR2FOOGtGUndMWEs0Y3VWTWJ5aU9FUUZEblRnUjhwNW9TM1REZFBvRm5lWUtySWdLMERBMWRfZU00NXp3WkM2M1BCZVpuUkVCenFVN19qcEJ3dlhVb0hKV0tmeTNhRjMyTkVqY3JQNU5VOVd1MUdvNFlCTWN4MC1NemoxWlpnb0QwVUxFT2lLbUlFV2hWOHpIWjEtV2NIbDF4NjRqSGNXd2PSAdIBQVVfeXFMT3F5TVpVY21WXzVyZzVBNjNoaFNTRWxNZ3I3aTYtSkVnY0ctR1dQTEhrbjFJdnlCY3U5NjRHSWwySldnNVZjbGF4bnp5dU5sdHhFdzNxd1VPYTlIVEtxTVpYdHFwWXhNWExIUzZzV2ZtXzhKQlZSdzRmS0cyRlBjVFBNRnNzQ0RjejFXdUs1X25iZXRTUXdPV0h6MGVGVGdFTzVWckxULVdURGdwMjRXM3pDYjVsWU5JZVNPdDJ2emJXanBsYkZfc3VmVDlxV3cyeHB3?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-28T05:47:27+00:00"
+        },
+        {
+          "title": "Nothing Phone (4c) भारत में 28 दिसंबर को होगा लॉन्च, कंपनी ने दिखाई पहली झलक, डिजाइन में दिखा बड़ा बदलाव",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHpyQldlYmt3VDR3eWJZQ1l6T2E3ajFvbVhFTWFzRTBaOTNfVmZHbmFrZHlsYmxaV0pTWXd1VThOakF6VHdjN1cxYm9mRHJwNGRjS2gya245NXNpdTQ5MklnTVlIQTBfOFcwVlNlR0tDZzF0cTRLaHVYYjlvc2NubVBuSk4wNjRjY29FUV9HcVQtRU15WkR2MG9YdGNadzNCejhBU0xXWEdjT0FRQUp0YUtYRdIBwAFBVV95cUxNNl82eWFlTGFpbWNzdGlFZkFWVUFQcmhEUXR1OE1SaXFSTU5JWGdoSldWc25qcjQ0eC1iOTZETXltX0RpNDhZY1hPQ0JxTnRLQVdWNS1YemxCNVZsQWNpcXVKMkJXVV9ReU5BZ1M0RHQ3elBKUzZ6dWZoUHU2ZnJkRUhKaEVEY29zRG4wRmotWXljd2FsdFdrQk1lTTlUTld2UHRPcll5X3lhT2xXM196UU5ORWgtb1FvcXZoV2oxRno?oc=5",
+          "publisher": "Navbharat Live"
+        },
+        {
+          "title": "Nothing Phone (4c) का डिजाइन लीक, ट्रांसपेरेंट बैक और Glyph लाइट के बिना आ सकता है फोन",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOFVSSXNFWHd0X3gwTXl3RTBiWTJpbHE3MksyQWpkNFZkT1dWek9ERm5YX3drMVRFRmo5cXNfMXhkS2NrZndCaXBIMGQ4VnVjaXVhdXItRWZ5SnBHZi1kaHNDMlh1dTFBXzhqTHpPQnJScGh1ZjdmUHRNeXdLa2JqSnhDZ2RBdEk1a3d2V0lUWk5NZWlQZW5IYtIBngFBVV95cUxPWThNNXFZNjhfNkdlTlJVMEJmMlNObGd6eTlSczd1LTVnOTVZak1Ydng3SjU0dnJ0aGIxOVFUeGFSTVU3d0V4MldvVGNOSHdycnJNMHdzckNUQ1F1LXNISUNocXFCNkVwV1ZkX182VThoRVFpbjFBMkVfbGxHS1pMbnltX3BtWlRfZzAzVHhkZWR6dXZpY3EtQnBvWnl5dw?oc=5",
+          "publisher": "91Mobiles"
+        },
+        {
+          "title": "नथिंग फोन 4सी: मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले के साथ आएगा नथिंग का नया फोन, देखें डिटेल",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeG1SeVE1QVVlUjFCS3ZGVnEybnBZWFE4UmJzVXdqTV9ueElQdFY2c0V5clRWUDlaNkg4QVR3RkpUaHUxY29femc3aWtVal9pZDFLcWFlajdvbUl1ZkMxd3hpNmxWNXZpMkVJbWgzbTdIYlF2a0tYQkpOUE1SMzNFeHdhQlIyeWVEUVF0ZDlDMnc5NjNmQzNIOFVWUk1VTlRmUGRoQWVsMzZrT2IyY3E2cmx5dzA0dHg4bERsX0UtbnNOVFM4MFlvYjRB?oc=5",
+          "publisher": "Amar Ujala"
+        },
+        {
+          "title": "Nothing Phone 4c आज होगा लॉन्च: ₹25,000 से कम मे 120Hz डिस्प्ले और 50MP कैमरा भी",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQemVEN0dLQWxsRGtGajVoZmkyTXI3bG1jRlF5UGxvSFo5X1hmcTFMalllUFR3Y0JCbmd4dUwtUjIzdzkzRVU3bUNrcDRKQzluZUpOVnRReGF2MGd5U2tLdTBEMGZCdnFpTHhSU0V3WEpkeTByR2hVT1g0U0QtSVNMU0NUYUl3cldmQy1ZQlhBZ01TWVZKNnN0dUtyNmJxc0dMUnNRZUdiRHA4MlVqYTgtRjVhS2paWVRrS0N3WEpjV0tWTFlZYnNMNUpmb3JJclFlcl9CemsxRFU?oc=5",
+          "publisher": "Jagran"
+        },
+        {
+          "title": "लॉन्च से पहले Flipkart पर आया Nothing Phone (4c), कीमत का भी खुलासा",
+          "url": "https://www.aajtak.in/technology/tech-news/story/nothing-phone-4c-price-india-launch-ahead-of-flipkart-ttecr-dskc-2732876-2026-12-28",
+          "publisher": "Aaj Tak",
+          "feed_timestamp": "2026-12-28T05:47:27+00:00",
+          "rss_excerpt": "Nothing Phone (4c) आज भारत में ऑफिशियल लॉन्चिंग से पहले ही कीमत का खुलासा हो चुका है. लॉन्चिंग से पहले ही स्मार्टफोन फ्लिपकार्ट पर लिस्ट हो चुका है. इसकी कीमत फ्लिपकार्ट पर 23999 रुपये है. इसमें 5200mAh की बैटरी मिलेगी."
+        }
+      ],
+      "market": "IN",
+      "keyword": null,
+      "feed": "Google News TECHNOLOGY (hi)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 92.89,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T05:47:27+00:00",
+      "trend_age_hours": 0.19,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "en-578c4bd94b",
+      "lang": "en",
+      "title": "76ers 119-117 Clippers (Dec 27, 2026) Game Recap",
+      "category": "trending",
+      "published_at": "2026-12-28T04:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "76ers 119-117 Clippers (Dec 27, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap?gameId=401910205",
+          "publisher": "ESPN"
+        },
+        {
+          "title": "Tyrese Maxey scores 39 points with seven triples",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/tyrese-maxey-scores-39-points-with-seven-triples",
+          "publisher": "NBC Sports"
+        },
+        {
+          "title": "Sixers get second win in a row on the road with a red-hot shooting night from distance",
+          "url": "https://perkvalleynow.com/sports/sixers-get-second-win-in-a-row-on-the-road-with-a-red-hot-shooting-night-from-distance/",
+          "publisher": "Perk Valley Now"
+        },
+        {
+          "title": "Sixers get second win in a row on the road with a red-hot shooting night from distance",
+          "url": "https://ocnjdaily.com/sports/sixers-get-second-win-in-a-row-on-the-road-with-a-red-hot-shooting-night-from-distance/",
+          "publisher": "OCNJ Daily"
+        }
+      ],
+      "market": "SG",
+      "keyword": "clippers vs 76ers",
+      "feed": "Google Trends Singapore",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 90.9,
+      "trend_markets": [
+        {
+          "country": "SG",
+          "feed": "Google Trends Singapore"
+        },
+        {
+          "country": "NZ",
+          "feed": "Google Trends New Zealand"
+        }
+      ],
+      "trend_traffic": "200+",
+      "trend_started_at": "2026-12-28T04:00:00+00:00",
+      "trend_age_hours": 1.98,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-1d612fa584",
+      "lang": "hi",
+      "title": "\"VAR को अधिक कैमरों की जरूरत है\" - फ्रैंक दुखी लेकिन हैवर्ट्ज़ गोल हैंडबॉल था?",
+      "category": "trending",
+      "published_at": "2026-12-28T04:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+          "url": "https://www.bbc.com/sport/football/articles/cqrkkej1kjmro",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+          "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+          "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+          "publisher": "ESPN"
+        }
+      ],
+      "market": "SG",
+      "keyword": "क्रिस्टल महल एफसी बनाम शस्त्रागार fc",
+      "feed": "Google Trends Singapore [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "image_search_title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "article_body": "",
+      "score": 89.9,
+      "trend_markets": [
+        {
+          "country": "SG",
+          "feed": "Google Trends Singapore"
+        }
+      ],
+      "trend_traffic": "10000+",
+      "trend_started_at": "2026-12-28T04:00:00+00:00",
+      "trend_age_hours": 1.98,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-e3ddcbbb5f",
+      "lang": "hi",
+      "title": "ट्रम्प वॉर्न्स चाइनीज़ इनवेसन ऑफ ताइवान 'इन्विटेबल' चिप बिल के कारण",
+      "category": "trending",
+      "published_at": "2026-12-28T04:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+          "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4",
+          "publisher": "WSJ"
+        },
+        {
+          "title": "The World in Brief: Trump refuses to sign AI chip exports bill; America builds up forces near Cuba",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/28/d92275f8-9920-4e8e-87bc-4d3955fc85e3",
+          "publisher": "The Economist"
+        },
+        {
+          "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+          "url": "https://6abc.com/story/trump-says-he-wont-sign-chips-export-control-bill-can-become-law/20200391/",
+          "publisher": "6abc Philadelphia"
+        }
+      ],
+      "market": "IE",
+      "keyword": "ai",
+      "feed": "Google Trends Ireland [local Hindi edition]",
+      "machine_translated": true,
+      "translated_from": "en",
+      "source_title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+      "image_search_title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+      "article_body": "",
+      "score": 80.9,
+      "trend_markets": [
+        {
+          "country": "IE",
+          "feed": "Google Trends Ireland"
+        }
+      ],
+      "trend_traffic": "100+",
+      "trend_started_at": "2026-12-28T04:00:00+00:00",
+      "trend_age_hours": 1.98,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-2400d79dbd",
+      "lang": "hi",
+      "title": "अमेरिका के गुरुद्वारे में गोलीबारी, 7 लोग घायल; संदिग्ध हमलावर गिरफ्तार",
+      "category": "world",
+      "published_at": "2026-12-28T04:15:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "अमेरिका के गुरुद्वारे में गोलीबारी, 7 लोग घायल; संदिग्ध हमलावर गिरफ्तार",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUo5TWFURy1sLU5RcTdTdkJGeGkwUEdTQVMwWEJxZ21ER09ZaVE3T1RzQmJkZFlZa2NpejBlWWoza0RYcE9zRmRIcHlpMmxtbjY3UnVKUDY1dXh1dVZPc1NPRmxBZC1ySFJ5X0pfUTR4c2t3NDNGTEpkRFBLY0pQdGVseEpTUXJLenZrQ3R6OF96UkdhUDNXWGNQamVBV3Z0bDdla01GRXZ4SVpFRUIxVi03T0xnclQ0RDcwRg?oc=5",
+          "publisher": "Jagran",
+          "feed_timestamp": "2026-12-28T04:15:00+00:00"
+        },
+        {
+          "title": "अमेरिका: कैलीफॉर्निया के गुरुद्वारे में फायरिंग, 7 लोग घायल, एक संदिग्ध हिरासत में",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkE1cGRwVlJFYk4xNGEyNkwtNkRudXpJOHhhNW1CYmUyaHB4X0J2akdtQ0VjY1h6WjRCMUcxTy1xZUpIVkNxNnhUR2xoT1MyN05nbjRiaWRrOVdNX3FNNzd6eUpNcWtvaUV1OHEwNzlSaW5BMjNRWm9hSjJSWXlnY2dHR1U2MzJPWG1hRXl6dF9LRHBvT3Y4?oc=5",
+          "publisher": "NDTV India",
+          "feed_timestamp": "2026-12-28T03:41:01+00:00"
+        }
+      ],
+      "market": "US",
+      "keyword": null,
+      "feed": "Google News Hindi United States coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 62.04,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T04:15:00+00:00",
+      "trend_age_hours": 1.73,
+      "freshness_window": "last_4_hours",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
+      "id": "hi-271c303df3",
+      "lang": "hi",
+      "title": "OUT होते ही आपा खो बैठे एडेन मार्करम, गुस्से में फेंका बल्ला इंग्लिश फैन को लगा, ICC ले सकती है एक्शन",
+      "category": "world",
+      "published_at": "2026-12-28T05:43:50+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "title": "OUT होते ही आपा खो बैठे एडेन मार्करम, गुस्से में फेंका बल्ला इंग्लिश फैन को लगा, ICC ले सकती है एक्शन",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQno4Rm85ZkVkV2h2RFV3Nk15SFBUM0pqNU5PYUREZjNSSUNuY0FwX2FZVzQwNXFOSXFPcU5qejUzSUhyc1liQ2h3NGpqWWdZcm5HN1c4Rk5QVm5wSzlhVUVxcWk0dVZWYXN3OHFIbkJsRTJETGNCTDRGY3VMQVlBenlfM0NEckpDa21hZng3WmY1eUtGYmxFZDZZLTh6T1RYbXMzWlp3eUxQYWFxYWMxTEcyOFF3T0hUZDdyRlpzaldGdmRxbFZLbHc2UG5obERjaFo4b3N4TC03amlwZ1lrMEdib1A5WUMyOWF3bmZPNmNXYU9RZmhPZ0pEMmVPeUXSAYQCQVVfeXFMTjJTUXYzQTRZdzQyazhQbGNWbUdCSTlCUFN1YmlHT3A4dnoyclVuay1FY2VhQS1OMXp6TWZZN09ma2ZVMW53VzRhWXV6T2htaEhOQ0wwWkRQUThjTElHLU5zc3Y4bmloZmM2a0xHblBoNkJXaU1Db1hwYWw3UUFhdlJpM2xiR0E5SlpUdzFHb29hbm15T1pMLXFiNWFfRXQ0bXBnOWZUZVkxOUY3MlJTMHlIM0xXNlowQ3lyTzJTb1JZam9IcWU5ZVJmbm5kS0NzeEtGdjNtQnhIYnZvWXU3RFdBemx3aktFbGhnRDVfaVVtakRpTXRuTGtWeUNNcTVZVHpiaDg?oc=5",
+          "publisher": "AajTak",
+          "feed_timestamp": "2026-12-28T05:43:50+00:00"
+        }
+      ],
+      "market": "GB",
+      "keyword": null,
+      "feed": "Google News Hindi United Kingdom coverage",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "",
+      "score": 52.86,
+      "trend_markets": [],
+      "trend_traffic": "",
+      "trend_started_at": "2026-12-28T05:43:50+00:00",
+      "trend_age_hours": 0.25,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-28T05:58:50.851958+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
       "id": "en-61508da324",
       "lang": "en",
       "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
@@ -4141,516 +4778,6 @@
       "article_body": "",
       "queued_at": "2026-12-21T12:01:03.935195+00:00",
       "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-e28c8cc439",
-      "lang": "hi",
-      "title": "FBI आतंकवादी वॉचलिस्ट पर 2 लोगों ने सोमरसेट काउंटी ट्रैफिक स्टॉप में गिरफ्तार किया, पुलिस का कहना है",
-      "category": "trending",
-      "published_at": "2026-12-21T11:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "2 people on FBI terrorist watchlist arrested in Somerset County traffic stop, police say",
-          "url": "https://www.cbsnews.com/pittsburgh/news/somerset-county-traffic-stop-fbi-terrorist-watchlist/",
-          "publisher": "CBS News"
-        },
-        {
-          "title": "2 people on FBI terrorist watchlist arrested in Western Pennsylvania, police say",
-          "url": "https://www.wpxi.com/news/local/2-people-fbi-terrorist-watchlist-arrested-western-pennsylvania-police-say/TLLZTEK7BBBT3CHN6TIBOSXTHM/",
-          "publisher": "WPXI"
-        },
-        {
-          "title": "2 non-citizens on FBI terrorist list arrested in Somerset County",
-          "url": "https://www.wtaj.com/crime/2-non-citizens-on-fbi-terrorist-list-arrested-in-somerset-county/",
-          "publisher": "WTAJ"
-        }
-      ],
-      "market": "CA",
-      "keyword": "जांच के संघीय ब्यूरो",
-      "feed": "Google Trends Canada [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "2 people on FBI terrorist watchlist arrested in Somerset County traffic stop, police say",
-      "image_search_title": "2 people on FBI terrorist watchlist arrested in Somerset County traffic stop, police say",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-0df94a1bcd",
-      "lang": "en",
-      "title": "2 people on FBI terrorist watchlist arrested in Somerset County traffic stop, police say",
-      "category": "trending",
-      "published_at": "2026-12-21T11:50:00+00:00",
-      "summary": "CBS News: A driver and passenger were taken into federal custody after a traffic stop in Somerset County on Saturday, according to Summit Township police.Police said the two were on the FBI's terrorist watchlist and were wanted for questioning by the agency's Miami field office. Neither person…\n\nWPXI: SUMMIT TOWNSHIP, Pa. — Police carrying out a traffic stop in Western Pennsylvania ended up arresting two people on the FBI terrorist watchlist.",
-      "sources": [
-        {
-          "title": "2 people on FBI terrorist watchlist arrested in Somerset County traffic stop, police say",
-          "url": "https://www.cbsnews.com/pittsburgh/news/somerset-county-traffic-stop-fbi-terrorist-watchlist/",
-          "publisher": "CBS News"
-        },
-        {
-          "title": "2 people on FBI terrorist watchlist arrested in Western Pennsylvania, police say",
-          "url": "https://www.wpxi.com/news/local/2-people-fbi-terrorist-watchlist-arrested-western-pennsylvania-police-say/TLLZTEK7BBBT3CHN6TIBOSXTHM/",
-          "publisher": "WPXI"
-        },
-        {
-          "title": "2 non-citizens on FBI terrorist list arrested in Somerset County",
-          "url": "https://www.wtaj.com/crime/2-non-citizens-on-fbi-terrorist-list-arrested-in-somerset-county/",
-          "publisher": "WTAJ"
-        }
-      ],
-      "market": "CA",
-      "keyword": "federal bureau of investigation",
-      "feed": "Google Trends Canada",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "CBS News: “A driver and passenger were taken into federal custody after a traffic stop in Somerset County on Saturday, according to Summit Township police.Police said the two were on the FBI's…”\n\nCBS News (additional detail): “citizen, police said.According to police, officers spotted a Hyundai traveling south on Route 219 near mile marker 18 around 4:08 p.m.”\n\nCBS News (additional detail): “A driver and passenger were taken into federal custody after a traffic stop in Somerset County on Saturday, according to Summit Township police .”\n\nWPXI: “— Police carrying out a traffic stop in Western Pennsylvania ended up arresting two people on the FBI terrorist watchlist.”\n\nWPXI (additional detail): “The two are foreign nationals and wanted for questioning by the FBI Miami field office, police say.”\n\nWPXI (additional detail): “The passenger also reportedly had 10 warrants from across Pennsylvania in relation to recent retail thefts worth $70,000.”",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-c3b5b4c759",
-      "lang": "hi",
-      "title": "'Dune' Recap: 'Dune: Part Three' से पहले क्या याद रखें?",
-      "category": "trending",
-      "published_at": "2026-12-21T11:10:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-          "url": "https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "'Dune: Part Three' reviews: Why critics are less impressed with the finale than fans",
-          "url": "https://www.yahoo.com/entertainment/movies/article/dune-part-three-reviews-why-critics-are-less-impressed-with-the-finale-than-fans-100327264.html",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages",
-          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-          "publisher": "Ars Technica"
-        }
-      ],
-      "market": "AU",
-      "keyword": "डुन कास्ट",
-      "feed": "Google Trends Australia [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-      "image_search_title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-6e3bea5cf0",
-      "lang": "en",
-      "title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-      "category": "trending",
-      "published_at": "2026-12-21T11:10:00+00:00",
-      "summary": "Yahoo: The final installment is also having less success on the awards circuit so far than its predecessors. It has earned just one Golden Globe nomination for Hans Zimmer's original score. By comparison, Dune earned three nominations and Dune: Part Two earned two, with both films…\n\nArs Technica: Verdict: While not as phenomenal as Dune Part II , this third film is nonetheless a powerhouse of a movie, a smartly paced political thriller with brutal battle scenes, poignant performances, dazzling production design and special effects, and one heck of a sandworm battle in…",
-      "sources": [
-        {
-          "title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-          "url": "https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html",
-          "publisher": "The New York Times"
-        },
-        {
-          "title": "'Dune: Part Three' reviews: Why critics are less impressed with the finale than fans",
-          "url": "https://www.yahoo.com/entertainment/movies/article/dune-part-three-reviews-why-critics-are-less-impressed-with-the-finale-than-fans-100327264.html",
-          "publisher": "Yahoo"
-        },
-        {
-          "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages",
-          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-          "publisher": "Ars Technica"
-        }
-      ],
-      "market": "AU",
-      "keyword": "dune cast",
-      "feed": "Google Trends Australia",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "Yahoo: “The final installment is also having less success on the awards circuit so far than its predecessors.”\n\nYahoo (additional detail): “It has earned just one Golden Globe nomination for Hans Zimmer's original score.”\n\nYahoo (additional detail): “By comparison, Dune earned three nominations and Dune: Part Two earned two, with both films scoring a nod for Best Motion Picture, Drama.”\n\nArs Technica: “Verdict: While not as phenomenal as Dune Part II , this third film is nonetheless a powerhouse of a movie, a smartly paced political thriller with brutal battle scenes, poignant…”\n\nArs Technica (additional detail): “Just don’t think too hard about the odd inconsistencies in plot and character arcs.”\n\nArs Technica (additional detail): “Dune: Part Three is a fitting (and timely) conclusion to what is, at heart, a cautionary tale about the corrosive effects of absolute power.”",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-11085d3954",
-      "lang": "hi",
-      "title": "'नहीं करना चाहते हैं गलत लोगों को पागल बनाना' - फिलिप्स आईपीएल के साथ रहने पर",
-      "category": "trending",
-      "published_at": "2026-12-21T11:40:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
-          "url": "https://www.cricinfo.com/story/ipl-vs-psl-glenn-phillips-on-staying-with-gujarat-titans-it-s-still-about-honouring-contracts-for-me-personally-1567894",
-          "publisher": "Cricinfo"
-        },
-        {
-          "title": "Glenn Phillips confirms being approached by PSL: 'It's still about honouring contracts for me personally' | Cricket",
-          "url": "https://www.hindustantimes.com/cricket/glenn-phillips-confirms-being-approached-by-psl-its-still-about-honouring-contracts-for-me-personally-101797767793627.html",
-          "publisher": "Hindustan Times"
-        },
-        {
-          "title": "Glenn Phillips chooses Gujarat Titans loyalty over lucrative PSL offers",
-          "url": "https://www.mid-day.com/sports/cricket/article/glenn-phillips-vows-to-honour-gujarat-titans-ipl-contract-despite-psl-offers-23665004",
-          "publisher": "Mid-Day"
-        }
-      ],
-      "market": "AE",
-      "keyword": "भारतीय प्रीमियर लीग",
-      "feed": "Google Trends United Arab Emirates [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
-      "image_search_title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-a74085a003",
-      "lang": "hi",
-      "title": "ACTIVA से सस्ता, 74 हजार के स्कूटर पर टूटे लोग! 30 दिन में 1.30 लाख ने खरीदा",
-      "category": "business",
-      "published_at": "2026-12-21T05:23:17+00:00",
-      "summary": "Best Selling Scooter: भारतीय बाजार में अभी भी होंडा एक्टिवा ही बेस्ट सेलिंग स्कूटर है. लेकिन एक्टिवा के बाद टीवीएस जुपिटर को सबसे ज्यादा पसंद किया जाता है. बीते नवंबर में इस स्कूटर के 1.30 लाख से ज्यादा यूनिट की सेल हुई है. वहीं सुजुकी...",
-      "sources": [
-        {
-          "title": "ACTIVA से सस्ता, 74 हजार के स्कूटर पर टूटे लोग! 30 दिन में 1.30 लाख ने खरीदा",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTHVjU2pldC1qQ2dWS3YxTkNORnN6NjhtTU5EbFhGSm5rUzJGNWl3bHo3NkhCQlZDNFJXb0RBaGdkY1c3S0pkbDRzVHFaZzVuV0hsU0N5TWh1elI2VUxWQURJNHYxTXlTUlhYM3N0NmZJM1ZDZVYtbHNmZ19pWXRvdlFmZGlTZWZ6d3A3dG1SN0RpTVlRNmFwWEVDVks0SDVsdWhUd3ZoZmc3Wm44UmFtZkVrU0hBZ1hSamdmd01n0gHDAUFVX3lxTFBQSXBIX09GdzBtZE9xb3drMC1FMnp2X2VSSWZqQ0ZIUzh1bF9DaXZHM1F4Y29SRjZGSVBBa1NyNFdmb29lb0xsZzJKT0ZiZXFRdkxkZmJheEtZTFBuSnJzdEwxSllQRzN6d0ZzYVZ5LUpFOFA4clVsZWg4cldyUnUzdXdfallwODRYbVZmTXFhQi0xN3BKYlRFV1hjUUpUNVBMV3lGd3Fqdk14czJTbXJJVmk5OXhZU1pOSXh5WHpHendaaw?oc=5",
-          "publisher": "AajTak",
-          "feed_timestamp": "2026-12-21T05:23:17+00:00"
-        },
-        {
-          "title": "Scooters Sales November: किस स्कूटर पर फिदा हैं भारतीय? देखें टॉप-10 की लिस्ट",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUnRYbkY5NlVZQjE0c1NEdWVlODNIUFl4VDJ0a0ppdjZoQTcyZWtYSGtTa2dtZUN0VnJUQUVYcmVYZDVRU28xVmZWUlJsakdqSC15WGV5T19IRUZUMGR1X2NzOFB6UWp5RjBjemdJNzR1dmZVaE96Vm9VT2U1N18yMmdNRllObHY1R1FRQkpkaUdlTHFYRkQ0NnpmeUZ0eFM3QmNncmdrbGI2ajNqMEk1VEZB0gG3AUFVX3lxTE0yYTRydmgwUGJ6NmE3TkFRMlpaSWRFOFQ1N0tGdk45SzNsbnNNU3JpRjg5RHo2SmRRTlBHLU1lQlhsWkwxWWJpdWw1cHJoZjRUVWJOVlZzSHhSeVZoX0I4Mm0tVElxRUt6Ni1GQUlXZnByMGdJM29hMlo4UUNGdkhpRDM4clkxOW9yTVBiU3NTRVZpdTJReGZfZlp3VEpDa2lJWjZBRDN1MzREdmZPSmsxTWZ3NmVoOA?oc=5",
-          "publisher": "ABP News"
-        },
-        {
-          "title": "65-70 का माइलेज, USB चार्जर और धांसू लुक! ये हैं देश की सबसे ज्यादा बिकने वाली बाइक; कीमत मात्र ₹60,000 से शुरू",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ1V3al9Oc1V1TXJKMFcyLUxKRHJUd3NvRWYzbXVOdGpzXzlVVC1WTDVvc0pYWlpUcE12QmhlTXpjWVdwaHlnSDJUNmo0MmFHVzNvUXFHTFYyT29iQWd2NGxLUlpMbVdpSHYxc21PRzlxbURjUm1DMmpfSnZzZ1VheFJUQXNqTFdLWnBpRndiTE9wcHdPMWZmUklYRGJOQmp3ZWZtZDI3LTcyYmpqbEsyTXQ5RV9TN2hKTTRyMmtUQ05UNGktSVRlblNVdHdqWDhtekNfbjhkMFhMdWxUTUE?oc=5",
-          "publisher": "News18 Hindi"
-        },
-        {
-          "title": "Electric Scooters : स्कूटर खरीदने वालों की पहली पसंद कौन? Honda Activa ने फिर मारी बाजी, इलेक्ट्रिक सेगमेंट में Bajaj Chetak का जलवा",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXRnLWFXM1pZdUhJSVlPdzlpZnJCNjdla3N6ZGNTOE4ySDdNZXNaNGhLVENZNHEtMU1mTWFudkx2WDctb1lQei1EUGxpT1N1MlA4d2dGWkRLd0Y1YUJCZFRrTGloTzFyaUxmaEFxYUpLcm9Ja1JYc1F3b19zWFl0NG9HSU9Fd2llZlF5eUhZOUQ3cnNmT19SSE53QkU1U0lyRG8xVXp0OHNDM2M0TndUTktKa2gyNUI1X2fSAcIBQVVfeXFMTzVkdkVFV3otVHVFYkx1aEowZVRtREhsQXUxTE9Tc2pHUTBuVnlQV3FGZVFsM3poVW44aW9IMzRoRFUyNllGY0owNGl1WUdsbzg4NWZ0MUJkLUxqRElMUk1LbmZ6RlJ6WXE0UUtJalNmbTZiMnEtc0tCVG9QcG0zcTV4THgtLUpVUnM1XzZPUWtIc2cyVHBrY2tMS1JmUXZSNVhuaFdPdEZraWc4MVZkZzhsVlc0U3otTWt0R3hKNUNtZGc?oc=5",
-          "publisher": "Webdunia"
-        },
-        {
-          "title": "नवंबर में बिके 8.51 लाख स्कूटर्स, Activa बनी नंबर-1, इलेक्ट्रिक सेगमेंट में Chetak की 49% लंबी छलांग",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWwzMk5NWHRRZXo5ZXJKYU8yd3Nuc2RxSV9weGtiS0x0ekZ6SjZfRTE3ckk4MlFsSm4tSkFhQlVNS1ZKSXFYSTYycFBvYU9PczZSYjVLWEVHMG1vYlAxblBnSnRXZTRreHlDTVc0V2hvcktZQU50NjJfR1FBY3ZRWTZKVG5rVlVWSnFMU29HVUhkNjk0eVE5WDN4TXVLY0NHbERYS0dYRTZhT0dCWnRKR0pKdnJKeFpTSUNqQVdRenh0dzk50gHSAUFVX3lxTFBqVGNuY2hyYWxfYUJBYWRnLWhyTDRpWUc0V2cwMkcyWFJTQlkzck1OYUViak5CcGdUZjFqV0ExYm4xOHUyeU1selBvaG1ZeWpHcy1GcU5TeEFoUU1UYXp5V3BNa3JPdkJrR3RVVGdLWUVWN2pEZmpXdTdGUGt4eXhrSmpLcGZRdlRfdXQwYzJMYlhXNlg0bll5VXFtRTNxaG9hYWo4XzNPa1R6S2R0MFEwMzR6OEEyS2JLSzdiUHVlYnRtbkVGV0VRcTktTVhiNlhKQQ?oc=5",
-          "publisher": "Navbharat Live"
-        },
-        {
-          "title": "74 हजार के स्कूटर पर टूटे लोग! 30 दिन में 1.30 लाख ने खरीदा",
-          "url": "https://www.aajtak.in/auto/news/story/tvs-jupiter-november-2026-sales-price-features-mileage-auaw-dskc-2727197-2026-12-21",
-          "publisher": "Aaj Tak",
-          "feed_timestamp": "2026-12-21T05:23:17+00:00",
-          "rss_excerpt": "Best Selling Scooter: भारतीय बाजार में अभी भी होंडा एक्टिवा ही बेस्ट सेलिंग स्कूटर है. लेकिन एक्टिवा के बाद टीवीएस जुपिटर को सबसे ज्यादा पसंद किया जाता है. बीते नवंबर में इस स्कूटर के 1.30 लाख से ज्यादा यूनिट की सेल हुई है. वहीं सुजुकी एक्सेस और बजाज चेतक क्रमश: तीसरे और चौथे नंबर पर हैं."
-        }
-      ],
-      "market": "IN",
-      "keyword": null,
-      "feed": "Google News BUSINESS (hi)",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-9642788051",
-      "lang": "hi",
-      "title": "टॉय स्ट्रिप शो के लिए टाटा अस्पताल में भर्ती बच्चों के लिए अपने चैरिटी रिकॉर्ड को तोड़ देता है",
-      "category": "world",
-      "published_at": "2026-12-21T11:00:33+00:00",
-      "summary": "आयोजकों छुट्टी के विषय में विविधता शो, जिसमें पोल नृत्य और स्कीट शामिल हैं, ने ऑरेगन बच्चों के लिए खिलौने खरीदने के लिए $ 70,000 बढ़ाए वर्षों के लिए स्ट्रिपर्स के एक समूह ने खुद को ओरेगन शहर के अस्पताल में भर्ती बच्चों के लिए खिलौने के शीर्ष दाता के रूप में बिल दिया है - और वे उनके नवीनतम वार्षिक क्रिसमस थीम्ड मैराथन परोपकारी lapdances, पोल नृत्य और अन्य प्रदर्शनों के अपने स्वयं के दान रिकॉर्ड हैं। खिलौने के लिए टाटा्स के आयोजकों ने दो स्थानीय अस्पतालों में बच्चों के लिए खिलौने खरीदने के लिए $ 70,000 बढ़ाए, जो शुक्रवार की रात को अलादीन थिएटर में अपनी विविधता शो के लिए धन्यवाद। उन्होंने कहा कि पिछले साल के संस्करण में 60,000 डॉलर के खिलौने के पहले रिकॉर्ड के लिए टाटा्स में सबसे ऊपर है।",
-      "sources": [
-        {
-          "title": "Tatas for Toys strip show breaks own charity record for hospitalized children",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations",
-          "publisher": "The Guardian",
-          "feed_timestamp": "2026-12-21T11:00:33+00:00",
-          "rss_excerpt": "Organizers holiday-themed variety show, featuring pole dances and skits, raised $70,000 to buy toys for Oregon kidsA group of strippers for years have billed themselves as the top donor of toys to the Oregon city’s hospitalized children – and they their latest annual Christmas-themed marathon of philanthropic lapdances, pole dances and other performances has their own charity record.The organizers of Tatas for Toys they raised $70,000 to buy toys for children at two local hospitals thanks to their variety show on Friday night at ’s Aladdin Theater. They said that topped Tatas for Toys’ prior record of $60,000, achieved at last year’s edition."
-        },
-        {
-          "title": "broken",
-          "url": "https://www.oregonlive.com/portland/2026/12/portland-strippers-just-broke-their-own-charity-record-heres-how-much-they-raised-for-sick-kids.html",
-          "publisher": "oregonlive.com"
-        },
-        {
-          "title": "say",
-          "url": "https://www.instagram.com/p/DhJrasXGWdL/?img_index=1",
-          "publisher": "instagram.com"
-        }
-      ],
-      "market": "US",
-      "keyword": "",
-      "feed": "The Guardian US [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Tatas for Toys strip show breaks own charity record for hospitalized children",
-      "image_search_title": "Tatas for Toys strip show breaks own charity record for hospitalized children",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-131acab165",
-      "lang": "hi",
-      "title": "2027 के अंत तक Nvidia स्टॉक डबल हो सकता है? यहाँ मेरा ईमानदार टेक है।",
-      "category": "trending",
-      "published_at": "2026-12-21T11:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
-          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9375364/could-nvidia-stock-double-by-the-end-of-2027-heres-my-honest-take/",
-          "publisher": "The Globe and Mail"
-        },
-        {
-          "title": "TheArchitectIN claims Nvidia lost $2.9 trillion in market value",
-          "url": "https://digg.com/tech/ibg2zfxd",
-          "publisher": "Digg"
-        },
-        {
-          "title": "Prediction: the Nvidia share price could soon soar by 93%!",
-          "url": "https://www.twelfthmagpie.com/2026/12/20/prediction-the-nvidia-share-price-could-soon-soar-by-93/",
-          "publisher": "The Twelfth Magpie"
-        }
-      ],
-      "market": "CA",
-      "keyword": "हिन्दी",
-      "feed": "Google Trends Canada [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
-      "image_search_title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-cce4dafcfd",
-      "lang": "en",
-      "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
-      "category": "trending",
-      "published_at": "2026-12-21T11:50:00+00:00",
-      "summary": "Digg: X user TheArchitectIN claims Nvidia lost $2.9 trillion in 49 trading days, calling it a governance discount. Another user, ie627k, points to export-control headlines but cautions that one headline does not define long-term AI demand. The cause attribution is commentary and reporting, not a confirmed…\n\nThe Twelfth Magpie: Valuation figures in the equations too. The current broker consensus puts Nvidia’s 2027 forward price-to-earnings (P/E) ratio at only a bit over 13, dropping as low as 8.5 by 2028. If that comes off, Nvidia stock could be super-cheap now. But it is based on…",
-      "sources": [
-        {
-          "title": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
-          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/9375364/could-nvidia-stock-double-by-the-end-of-2027-heres-my-honest-take/",
-          "publisher": "The Globe and Mail"
-        },
-        {
-          "title": "TheArchitectIN claims Nvidia lost $2.9 trillion in market value",
-          "url": "https://digg.com/tech/ibg2zfxd",
-          "publisher": "Digg"
-        },
-        {
-          "title": "Prediction: the Nvidia share price could soon soar by 93%!",
-          "url": "https://www.twelfthmagpie.com/2026/12/20/prediction-the-nvidia-share-price-could-soon-soar-by-93/",
-          "publisher": "The Twelfth Magpie"
-        }
-      ],
-      "market": "CA",
-      "keyword": "nvidia",
-      "feed": "Google Trends Canada",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "Digg: “X user TheArchitectIN claims Nvidia lost $2.9 trillion in 49 trading days, calling it a governance discount.”\n\nDigg (additional detail): “Another user, ie627k, points to export-control headlines but cautions that one headline does not define long-term AI demand.”\n\nDigg (additional detail): “The cause attribution is commentary and reporting, not a confirmed single driver.”\n\nThe Twelfth Magpie: “The current broker consensus puts Nvidia’s 2027 forward price-to-earnings (P/E) ratio at only a bit over 13, dropping as low as 8.5 by 2028.”\n\nThe Twelfth Magpie (additional detail): “If that comes off, Nvidia stock could be super-cheap now.”\n\nThe Twelfth Magpie (additional detail): “But it is based on a lot of big assumptions about the pace of AI.”",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-35b2a3f932",
-      "lang": "hi",
-      "title": "किडमैन फैमिली लाइट अप सिडनी को निकोल के रूप में एक्समस सिंगल का आनंद मिलता है",
-      "category": "trending",
-      "published_at": "2026-12-21T10:40:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Kidman family light up Sydney as Nicole enjoys Xmas single",
-          "url": "https://www.perthnow.com.au/entertainment/celebrity-gossip/nicole-kidman-aussie-star-embraces-single-christmas-following-high-profile-keith-urban-divorc-c-23328501",
-          "publisher": "PerthNow"
-        },
-        {
-          "title": "Nicole Kidman celebrates Christmas solo in telling update as star touches down in Sydney",
-          "url": "https://www.nine.com.au/entertainment/celebrity/nicole-kidman-celebrates-christmas-solo-update-arrives-sydney-airport-with-daughters-20261221-p61ny9.html",
-          "publisher": "Nine.com.au"
-        },
-        {
-          "title": "‘My favourite colour is Christmas lights’: Nicole’s getting festive after big year",
-          "url": "https://www.dailytelegraph.com.au/entertainment/sydney-confidential/nicole-kidman-swaps-red-carpet-couture-for-festive-style-in-christmas-snap/news-story/438291d9f40f7b96dee917d4f5ea1e58",
-          "publisher": "The Daily Telegraph"
-        }
-      ],
-      "market": "AU",
-      "keyword": "निकोल किडमैन पहला एकल क्रिसमस",
-      "feed": "Google Trends Australia [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "Kidman family light up Sydney as Nicole enjoys Xmas single",
-      "image_search_title": "Kidman family light up Sydney as Nicole enjoys Xmas single",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-7d54307825",
-      "lang": "en",
-      "title": "Kidman family light up Sydney as Nicole enjoys Xmas single",
-      "category": "trending",
-      "published_at": "2026-12-21T10:40:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Kidman family light up Sydney as Nicole enjoys Xmas single",
-          "url": "https://www.perthnow.com.au/entertainment/celebrity-gossip/nicole-kidman-aussie-star-embraces-single-christmas-following-high-profile-keith-urban-divorc-c-23328501",
-          "publisher": "PerthNow"
-        },
-        {
-          "title": "Nicole Kidman celebrates Christmas solo in telling update as star touches down in Sydney",
-          "url": "https://www.nine.com.au/entertainment/celebrity/nicole-kidman-celebrates-christmas-solo-update-arrives-sydney-airport-with-daughters-20261221-p61ny9.html",
-          "publisher": "Nine.com.au"
-        },
-        {
-          "title": "‘My favourite colour is Christmas lights’: Nicole’s getting festive after big year",
-          "url": "https://www.dailytelegraph.com.au/entertainment/sydney-confidential/nicole-kidman-swaps-red-carpet-couture-for-festive-style-in-christmas-snap/news-story/438291d9f40f7b96dee917d4f5ea1e58",
-          "publisher": "The Daily Telegraph"
-        }
-      ],
-      "market": "AU",
-      "keyword": "nicole kidman first single christmas",
-      "feed": "Google Trends Australia",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-9397a3aff3",
-      "lang": "hi",
-      "title": "NZ-W बनाम BAN-W क्रिकेट स्कोरकार्ड, माउंट Maunganui में दूसरा वनडे, दिसंबर 21, 2026",
-      "category": "trending",
-      "published_at": "2026-12-21T11:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "NZ-W vs BAN-W Cricket Scorecard, 2nd ODI at Mount Maunganui, December 21, 2026",
-          "url": "https://www.cricinfo.com/series/icc-women-s-championship-2025-26-2029-1525333/new-zealand-women-vs-bangladesh-women-2nd-odi-1539525/full-scorecard",
-          "publisher": "Cricinfo"
-        },
-        {
-          "title": "Green, Kerr lift White Ferns to ODI series victory over Bangladesh",
-          "url": "https://www.nzherald.co.nz/sport/cricket/white-ferns/white-ferns-v-bangladesh-live-updates-second-odi/M5A5GXK4UVACBIKJOFH7SDRDSI/",
-          "publisher": "NZ Herald"
-        },
-        {
-          "title": "Match Predictions: Bangladesh Women Tour of New Zealand 2026 - 3rd ODI Match - New Zealand Women vs Bangladesh Women - December 22nd",
-          "url": "https://www.cricketworld.com/match-predictions-bangladesh-women-tour-of-new-zealand-2026-3rd-odi-match-new-zealand-women-vs-bangladesh-women-december-22nd/114927.htm",
-          "publisher": "Cricket World"
-        }
-      ],
-      "market": "AE",
-      "keyword": "बांग्लादेश महिला राष्ट्रीय क्रिकेट टीम बनाम नई zealand महिला राष्ट्रीय क्रिकेट टीम",
-      "feed": "Google Trends United Arab Emirates [local Hindi edition]",
-      "machine_translated": true,
-      "translated_from": "en",
-      "source_title": "NZ-W vs BAN-W Cricket Scorecard, 2nd ODI at Mount Maunganui, December 21, 2026",
-      "image_search_title": "NZ-W vs BAN-W Cricket Scorecard, 2nd ODI at Mount Maunganui, December 21, 2026",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-b8935dd92b",
-      "lang": "en",
-      "title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
-      "category": "trending",
-      "published_at": "2026-12-21T11:40:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
-          "url": "https://www.cricinfo.com/story/ipl-vs-psl-glenn-phillips-on-staying-with-gujarat-titans-it-s-still-about-honouring-contracts-for-me-personally-1567894",
-          "publisher": "Cricinfo"
-        },
-        {
-          "title": "Glenn Phillips confirms being approached by PSL: 'It's still about honouring contracts for me personally' | Cricket",
-          "url": "https://www.hindustantimes.com/cricket/glenn-phillips-confirms-being-approached-by-psl-its-still-about-honouring-contracts-for-me-personally-101797767793627.html",
-          "publisher": "Hindustan Times"
-        },
-        {
-          "title": "Glenn Phillips chooses Gujarat Titans loyalty over lucrative PSL offers",
-          "url": "https://www.mid-day.com/sports/cricket/article/glenn-phillips-vows-to-honour-gujarat-titans-ipl-contract-despite-psl-offers-23665004",
-          "publisher": "Mid-Day"
-        }
-      ],
-      "market": "AE",
-      "keyword": "indian premier league",
-      "feed": "Google Trends United Arab Emirates",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-21T12:01:03.935195+00:00",
-      "reasons": [
-        "insufficient_value",
         "article_below_minimum_length"
       ]
     }
