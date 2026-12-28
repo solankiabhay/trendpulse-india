@@ -1948,8 +1948,18 @@ def review_item(c, now, reasons) -> dict:
             "translated_from": c.get("translated_from", ""),
             "source_title": c.get("source_title", ""),
             "image_search_title": c.get("image_search_title", ""),
-            "article_body": c.get("article_body", ""),
+            "article_body": c.get("article_body", ""), "score": c.get("score", 0),
+            "trend_markets": c.get("trend_markets", []),
             "queued_at": now.isoformat(), "reasons": reasons}
+
+
+def queue_for_approval(candidate, now, cfg, queue) -> bool:
+    """Hold only Google Trends candidates for explicit human approval."""
+    if not cfg.get("approval_mode", False) or not candidate.get("trend_markets"):
+        return False
+    if len(queue) < cfg.get("max_review_items_per_run", 20):
+        queue.append(review_item(candidate, now, ["approval_required"]))
+    return True
 
 
 
@@ -2119,14 +2129,21 @@ def approve(root, item_id, now=None) -> dict:
         raise KeyError(f"no review item with id {item_id}")
     posts_doc, pub_doc = load_posts(root / "posts.json"), load_published(root / "published.json")
     c = {"title": it["title"], "keyword": it.get("keyword"), "published": parse_date(it["published_at"]), "summary": it["summary"],
-         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": 0,
-         "market": it.get("market", "IN"), "machine_translated": bool(it.get("machine_translated")),
+         "sources": it["sources"], "lang": it["lang"], "category": it["category"], "score": it.get("score", 0),
+         "market": it.get("market", "IN"), "feed_country": it.get("feed_country", ""),
+         "feed": it.get("feed", ""), "trend_markets": list(it.get("trend_markets", [])),
+         "machine_translated": bool(it.get("machine_translated")),
          "translation_reviewed": bool(it.get("machine_translated")),
          "translated_from": it.get("translated_from", ""), "source_title": it.get("source_title", ""),
          "image_search_title": it.get("image_search_title", ""),
          "article_body": it.get("article_body", "")}
     if len(tidy(c.get("summary", "") + "\n\n" + c.get("article_body", ""))) < cfg.get("min_article_chars", 1500):
         raise ValueError("article is below the 1,500-character minimum; add source-backed detail before approval")
+    # Recheck freshness, language, sourcing and substance at approval time too;
+    # an old queued topic must not be published just because it was once eligible.
+    approval_reasons = check_quality(c, cfg, now)
+    if approval_reasons:
+        raise ValueError("approval blocked by quality checks: " + ", ".join(approval_reasons))
     if is_duplicate(c, known_entries(posts_doc, pub_doc), cfg["duplicate_similarity"]):
         raise ValueError("already published or near-duplicate of a published topic")
     post = build_post(c, now)
@@ -4931,9 +4948,18 @@ def backfill_missing_images(posts, cfg, root, limit=12):
 
 
 
-def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_only=False) -> dict:
+def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_only=False, queue_only=False) -> dict:
     root = Path(root)
     cfg = load_config(root / "config.json")
+    if queue_only:
+        # Radar polls only Google Trends country feeds, not the full publisher
+        # digest feed set. This keeps the 15-minute scan focused and lightweight.
+        cfg["approval_mode"] = True
+        cfg["feeds"] = [
+            feed for feed in cfg.get("feeds", [])
+            if feed.get("enabled", True)
+            and "trends.google.com/trending/rss" in feed.get("url", "")
+        ]
     now = now or datetime.now(timezone.utc)
     live_fetcher = fetcher is None
     fetcher = fetcher or (lambda u: fetch_url(u, cfg["timeout_seconds"], cfg["retries"], cfg["retry_backoff_seconds"]))
@@ -4952,7 +4978,10 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         # English RSS item made each scheduled run spend minutes on stories that
         # could never be published in this batch.
         translated = []
-        translation_sources = hindi_translation_sources(
+        # The 15-minute radar focuses on country-level trend discovery. The
+        # regular two-hour Auto Blog run retains the existing Hindi translation
+        # and bilingual editorial-review flow.
+        translation_sources = [] if queue_only else hindi_translation_sources(
             cands, cfg.get("max_hindi_translation_candidates_per_run", 24)
         )
         for source_candidate in translation_sources:
@@ -5031,6 +5060,9 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         stats["duplicates"] += 1
                         record_market_outcome(stats, c.get("market", "IN"), "duplicates")
                         continue
+                    if queue_for_approval(c, now, cfg, queue):
+                        record_market_outcome(stats, c.get("market", "IN"), "approval_required", ["approval_required"])
+                        continue
                     post = build_post(c, now)
                     if not valid_post(post):
                         stats["rejected"].append({"title": c["title"], "reasons": ["invalid_generated_post"]})
@@ -5047,6 +5079,24 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                     log.exception("candidate failed (%s): %s", c.get("title"), e)
     if dry_run:
         stats["published"] = [p["id"] for p in new_posts]
+        return stats
+    if queue_only:
+        # The fast radar worker only writes the private review queue. It does not
+        # render pages, refresh old posts, backfill images or update market pages.
+        rev = load_review(root / "review.json")
+        have = {i["id"] for i in rev["items"]} | {k["id"] for k in known_entries(posts_doc, pub_doc)}
+        fresh = [q for q in queue if q["id"] not in have]
+        fresh.sort(key=lambda item: (item.get("score", 0), item.get("queued_at", "")), reverse=True)
+        fresh = fresh[:cfg.get("max_review_items_per_run", 20)]
+        cutoff = (now - timedelta(days=7)).isoformat()
+        kept = [i for i in rev["items"] if i.get("queued_at", cutoff) >= cutoff]
+        kept.sort(key=lambda item: (item.get("queued_at", ""), item.get("score", 0)), reverse=True)
+        combined = (fresh + kept)[:cfg.get("max_review_items", 100)]
+        if fresh or len(combined) != len(rev["items"]):
+            write_json(root / "review.json", {"version": 1, "items": combined})
+        stats["queued_for_review"] = len(fresh)
+        stats["published"] = []
+        log.info("trend radar queued %d candidate(s); no public pages were rendered", len(fresh))
         return stats
     # Refresh thin published posts fairly. Failed attempts are cooled down for 24 hours
     # so a blocked publisher does not prevent later posts from being tried on future runs.
@@ -5181,13 +5231,17 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     if queue:
         rev = load_review(root / "review.json")
         have = {i["id"] for i in rev["items"]} | {k["id"] for k in known_entries(posts_doc, pub_doc)} | {p["id"] for p in new_posts}
-        fresh = [q for q in queue if q["id"] not in have][:cfg.get("max_review_items_per_run", 20)]
+        fresh = [q for q in queue if q["id"] not in have]
+        fresh.sort(key=lambda item: (item.get("score", 0), item.get("queued_at", "")), reverse=True)
+        fresh = fresh[:cfg.get("max_review_items_per_run", 20)]
         cutoff = (now - timedelta(days=7)).isoformat()
         kept = [i for i in rev["items"] if i.get("queued_at", cutoff) >= cutoff]  # stale queue entries expire after 7 days
-        # Bound the committed review file as well as the per-run additions.
-        kept = kept[:max(0, cfg.get("max_review_items", 100) - len(fresh))]
-        if fresh or len(kept) != len(rev["items"]):
-            write_json(root / "review.json", {"version": 1, "items": kept + fresh})
+        # Keep the newest, highest-opportunity candidates first so a full review
+        # queue cannot permanently block fresh breaking topics.
+        kept.sort(key=lambda item: (item.get("queued_at", ""), item.get("score", 0)), reverse=True)
+        combined = (fresh + kept)[:cfg.get("max_review_items", 100)]
+        if fresh or len(combined) != len(rev["items"]):
+            write_json(root / "review.json", {"version": 1, "items": combined})
         stats["queued_for_review"] = len(fresh)
     stats["published"] = [p["id"] for p in new_posts]
     log.info("market outcomes: %s", json.dumps(stats["market_outcomes"], sort_keys=True))
@@ -5201,6 +5255,7 @@ def main(argv=None) -> int:
     ap.add_argument("--render-only", action="store_true", help="regenerate pages without fetching feeds")
     ap.add_argument("--refresh-only", action="store_true", help="refresh thin stored articles without collecting or publishing new stories")
     ap.add_argument("--dry-run", action="store_true", help="fetch and evaluate, write nothing")
+    ap.add_argument("--queue-only", action="store_true", help="discover and queue candidates without rendering or publishing public pages")
     ap.add_argument("--check", action="store_true", help="verify generated files are up to date")
     ap.add_argument("--build-site", metavar="DIR", help="copy deployable files to DIR")
     ap.add_argument("--list-review", action="store_true", help="show items waiting for manual review")
@@ -5215,7 +5270,11 @@ def main(argv=None) -> int:
             build_site(a.root, a.build_site); return 0
         if a.list_review:
             for i in load_review(Path(a.root) / "review.json")["items"]:
-                print(i["id"], "|", i["lang"], "|", i["title"], "|", ", ".join(s["publisher"] for s in i["sources"]))
+                markets = [signal.get("country") for signal in i.get("trend_markets", []) if isinstance(signal, dict)]
+                markets = list(dict.fromkeys(code for code in markets if code))
+                market_label = ", ".join(geo.country_name(code, i["lang"]) for code in markets) or geo.country_name(i.get("market", "IN"), i["lang"])
+                print(i["id"], "|", i["lang"], "| trend:", market_label, "| score:", i.get("score", 0),
+                      "|", i["title"], "|", ", ".join(s["publisher"] for s in i["sources"]))
             return 0
         if a.unpublish:
             try:
@@ -5232,7 +5291,7 @@ def main(argv=None) -> int:
                 log.error("cannot approve: %s", e); return 4
         if a.check:
             return 0 if check_generated(a.root) else 1
-        stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only)
+        stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only, queue_only=a.queue_only)
         write_feed_health_summary(stats)
     except ConfigError as e:
         log.error("configuration error: %s", e); return 3
