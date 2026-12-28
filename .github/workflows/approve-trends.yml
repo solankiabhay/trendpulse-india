@@ -71,7 +71,7 @@ jobs:
         run: |
           git config user.name "trendpulse-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add posts.json published.json review.json unpublished.json index.html en hi sitemap.xml news-sitemap.xml robots.txt assets/news-images/
+          git add -A
           if git diff --cached --quiet; then
             echo "No approved article changes were produced."
             exit 1
@@ -92,7 +92,7 @@ jobs:
               `Approved IDs: ${ids.map(id => "`" + id + "`").join(", ")}`,
               `Commit: ${sha}`,
               "",
-              "GitHub Pages deployment starts from this commit. Check the deployment run before treating the URLs as live."
+              `Deployment run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,\n              "Check the deployment run before treating the URLs as live."
             ].join("\n");
             await github.rest.issues.createComment({
               owner: context.repo.owner,
