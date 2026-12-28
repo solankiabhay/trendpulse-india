@@ -5039,12 +5039,24 @@ def backfill_missing_images(posts, cfg, root, limit=12):
 
 
 
-def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_only=False, queue_only=False) -> dict:
+def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_only=False, queue_only=False, fast_publish=False) -> dict:
     root = Path(root)
     cfg = load_config(root / "config.json")
+    if fast_publish:
+        # Dedicated breaking-news lane: only a bounded set of fresh trend, trusted
+        # publisher and primary market/regulator feeds. Keep heavy backfills out.
+        allowed = set(cfg.get("fast_publish_feed_names", []))
+        cfg["feeds"] = [f for f in cfg.get("feeds", []) if f.get("enabled", True) and f.get("name") in allowed]
+        if not cfg["feeds"]:
+            raise ConfigError("fast_publish_feed_names did not match any enabled feeds")
+        cfg["max_new_posts_per_run"] = min(int(cfg.get("max_new_posts_per_run", 2)), 2)
+        cfg["max_enrich_candidates_per_run"] = min(int(cfg.get("max_enrich_candidates_per_run", 4)), 4)
+        cfg["max_refresh_attempts_per_run"] = 0
+        cfg["image_backfill_per_run"] = 0
+        cfg["max_age_hours"] = min(int(cfg.get("max_age_hours", 6)), 6)
+        cfg["max_hindi_translation_candidates_per_run"] = 0
     if queue_only:
-        # Radar polls only Google Trends country feeds, not the full publisher
-        # digest feed set. This keeps the 15-minute scan focused and lightweight.
+        # The optional review scanner is intentionally separate from publishing.
         cfg["approval_mode"] = True
         cfg["feeds"] = [
             feed for feed in cfg.get("feeds", [])
@@ -5072,7 +5084,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         # The 15-minute radar focuses on country-level trend discovery. The
         # regular two-hour Auto Blog run retains the existing Hindi translation
         # and bilingual editorial-review flow.
-        translation_sources = [] if queue_only else hindi_translation_sources(
+        translation_sources = [] if queue_only or fast_publish else hindi_translation_sources(
             cands, cfg.get("max_hindi_translation_candidates_per_run", 24)
         )
         for source_candidate in translation_sources:
@@ -5192,7 +5204,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
     # Refresh thin published posts fairly. Failed attempts are cooled down for 24 hours
     # so a blocked publisher does not prevent later posts from being tried on future runs.
     updated_existing = stats.get("geo_signals_added", 0) > 0
-    if live_fetcher and not render_only and not dry_run:
+    if live_fetcher and not render_only and not dry_run and not fast_publish:
         retried = 0
         cooldown = timedelta(hours=24)
         # Prioritise the weakest summaries first; oldest-first can leave newer thin
@@ -5304,13 +5316,13 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                 p["summary_refresh_attempted_at"] = now.isoformat()
                 updated_existing = True
     all_posts = posts_doc["posts"] + new_posts
-    if live_fetcher and not render_only and not dry_run:
+    if live_fetcher and not render_only and not dry_run and not fast_publish:
         image_updates, image_attempts = backfill_missing_images(all_posts, cfg, root, limit=cfg.get("image_backfill_per_run", 12))
         if image_attempts:
             updated_existing = True
         if image_updates:
             log.info("cached %s news thumbnails", image_updates)
-    if not render_only and not dry_run and not refresh_only:
+    if not render_only and not dry_run and not refresh_only and not fast_publish:
         update_market(root, cfg, fetcher, now)
     # Order matters: pages -> posts.json -> published.json (history is marked last)
     render_site(root, cfg, all_posts, now=now)
@@ -5347,6 +5359,7 @@ def main(argv=None) -> int:
     ap.add_argument("--refresh-only", action="store_true", help="refresh thin stored articles without collecting or publishing new stories")
     ap.add_argument("--dry-run", action="store_true", help="fetch and evaluate, write nothing")
     ap.add_argument("--queue-only", action="store_true", help="discover and queue candidates without rendering or publishing public pages")
+    ap.add_argument("--fast-publish", action="store_true", help="run the bounded fast breaking-news publisher")
     ap.add_argument("--check", action="store_true", help="verify generated files are up to date")
     ap.add_argument("--build-site", metavar="DIR", help="copy deployable files to DIR")
     ap.add_argument("--list-review", action="store_true", help="show items waiting for manual review")
@@ -5385,7 +5398,7 @@ def main(argv=None) -> int:
                 log.error("cannot approve: %s", e); return 4
         if a.check:
             return 0 if check_generated(a.root) else 1
-        stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only, queue_only=a.queue_only)
+        stats = run(a.root, render_only=a.render_only, dry_run=a.dry_run, refresh_only=a.refresh_only, queue_only=a.queue_only, fast_publish=a.fast_publish)
         write_feed_health_summary(stats)
     except ConfigError as e:
         log.error("configuration error: %s", e); return 3
