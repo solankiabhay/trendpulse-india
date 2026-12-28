@@ -24,6 +24,21 @@ class FastPublishTests(unittest.TestCase):
             self.assertEqual(feeds[name]["market"], "IN")
             self.assertEqual(feeds[name]["category"], "markets")
 
+    def test_fast_publish_skips_public_render_when_no_story_is_eligible(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            shutil.copy2(ROOT / "config.json", root / "config.json")
+            with mock.patch.object(engine, "collect", return_value=[]), \
+                 mock.patch.object(engine, "render_site") as render:
+                stats = engine.run(
+                    root,
+                    fetcher=lambda _url: b"",
+                    now=datetime(2026, 12, 28, 10, 0, tzinfo=timezone.utc),
+                    fast_publish=True,
+                )
+            self.assertEqual(stats["published"], [])
+            render.assert_not_called()
+
     def test_fast_publish_uses_only_allowlisted_feeds_and_bounded_limits(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
