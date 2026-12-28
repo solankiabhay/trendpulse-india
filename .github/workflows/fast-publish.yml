@@ -35,8 +35,13 @@ jobs:
         run: python -m pip install --disable-pip-version-check -r requirements.txt
       - name: Discover, verify and publish fresh English stories
         run: python engine.py --fast-publish --verbose
-      - name: Run content quality audit
-        run: python content_quality_audit.py --output reports/content-quality-audit.json
+      - name: Run content quality audit when public content changed
+        run: |
+          if git diff --quiet -- posts.json published.json index.html en hi sitemap.xml news-sitemap.xml; then
+            echo "No public story changes; skipping the full content audit."
+          else
+            python content_quality_audit.py --output reports/content-quality-audit.json
+          fi
       - name: Commit and push fast-published content
         run: |
           git config user.name "trendpulse-bot"
