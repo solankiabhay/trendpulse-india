@@ -6,10 +6,10 @@
       "lang": "en",
       "title": "Axis Bank Discloses Cybersecurity Incident; Banking and Digital Payment Services Unaffected",
       "category": "technology",
-      "published_at": "2026-12-27T22:43:35Z",
+      "published_at": "2026-12-27T17:13:35Z",
       "keyword": "Axis Bank cybersecurity incident December 2026",
       "market": "IN",
-      "feed": "Manual trend shortlist — India (2026-12-28)",
+      "feed": "Manual source-verified India candidate",
       "summary": "Axis Bank has disclosed a cybersecurity incident in a regulatory filing submitted to the National Stock Exchange and BSE on December 27. The bank said it detected the incident and promptly began precautionary and remedial measures. Its preliminary assessment found no impact on operations or business continuity, and it stated that banking services, digital banking and payment services continued without interruption. The bank also said a detailed assessment was still underway. These are the confirmed points in the filing; it does not identify the attack method, the systems involved, the entry point, the duration of any unauthorised activity or whether customer, employee or other data was accessed. Those details should not be inferred from the phrase cybersecurity incident. Reuters separately reported that Axis Bank shares came under pressure during Monday's Indian market session after the bank disclosed the incident, while wider banking shares also weakened. That market reaction is a separate development from the bank's statement about service continuity and does not establish the incident's technical impact. The immediate questions for customers are whether the bank issues any further notice, whether it changes security guidance, and whether any specific services or credentials require action. At the time of the cited filing, the bank said all banking and payment services were operating normally. Customers should rely on official Axis Bank communications for any account-specific instructions and use the bank's verified app or website rather than links in unsolicited messages. The next meaningful update would be a further regulatory disclosure or a detailed statement from the bank explaining the scope of its assessment. Until then, reports should distinguish the confirmed detection and remediation from details that have not been disclosed. This digest summarises the cited filing and market coverage; it is not an independent forensic assessment and does not claim that customer data was stolen or exposed.",
       "sources": [
         {
@@ -24,13 +24,8 @@
         }
       ],
       "score": 0,
-      "trend_markets": [
-        {
-          "country": "IN",
-          "feed": "Manual India trend verification — 2026-12-28"
-        }
-      ],
-      "trend_traffic": "not independently quantified",
+      "trend_markets": [],
+      "trend_traffic": "not measured",
       "trend_started_at": "",
       "trend_age_hours": null,
       "freshness_window": "manual_verification",
@@ -47,38 +42,28 @@
     {
       "id": "en-manual-hasina-return-20261228",
       "lang": "en",
-      "title": "Sheikh Hasina Appears at India Border as Bangladesh Return Bid Raises Tensions",
+      "title": "Sheikh Hasina Turned Back at India-Bangladesh Border in Attempted Return",
       "category": "politics",
-      "published_at": "2026-12-28T00:00:00Z",
-      "keyword": "Sheikh Hasina Bangladesh return December 28 2026",
+      "published_at": "2026-12-28T05:47:00Z",
+      "keyword": "Sheikh Hasina turned back at Bangladesh border December 28 2026",
       "market": "IN",
-      "feed": "Manual trend shortlist — India (2026-12-28)",
-      "summary": "Bangladesh's ousted former prime minister Sheikh Hasina appeared publicly on the Indian side of the Petrapole border on December 28 and renewed her call to return to Bangladesh, according to Reuters. Her appearance followed several days of conflicting political statements about whether and how she would attempt to return from India. Reuters reported that Hasina called for the lifting of the ban on the Awami League, the release of political prisoners and the withdrawal of cases against party members. Bangladesh's government has maintained that any return by Hasina must follow formal legal and extradition procedures, and officials have said she would face arrest if she entered the country. The Associated Press also reported heightened security around the border and clashes involving supporters ahead of the expected return attempt. Bangladesh's state news agency BSS carried the position of the Bangladesh High Commission's press minister that Hasina did not hold valid travel documents and that entry must comply with immigration and legal requirements. These accounts describe different positions: Hasina and her party have presented a political and citizenship-based case for return, while Bangladeshi officials have emphasised the court judgment, travel documents and extradition process. Her appearance at Petrapole is on the Indian side of the international border; it should not be described as her having crossed into Bangladesh. The development matters to India because Hasina has been living in India since leaving Bangladesh in 2024, and Dhaka's position could affect bilateral diplomacy, border management and the handling of any extradition request. It also matters within Bangladesh because the Awami League remains banned and the return question is unfolding amid political tension and security concerns. The next confirmed developments to watch are statements from India's Ministry of External Affairs, Bangladesh's government, border authorities and Hasina's representatives, as well as any formal legal or diplomatic communication. Political announcements, party mobilisation and media speculation are not substitutes for an official border-entry record. This source-linked digest separates the reported appearance, the parties' stated positions and the legal outcome, which remains dependent on actions by the relevant authorities.",
+      "feed": "Manual source-verified India candidate",
+      "summary": "Bangladesh's ousted former prime minister Sheikh Hasina was turned back after attempting to return from India on December 28, according to Reuters and the Associated Press. Hasina made her first public appearance since leaving Bangladesh in 2024 at the Petrapole-Benapole border crossing. She said she wanted to return home and called for the ban on her Awami League party to be lifted and for supporters and political prisoners to be released. Reuters reported that she reached the border area and was not permitted to enter Bangladesh; Indian security personnel later escorted her away. The Associated Press also reported that Bangladeshi authorities had closed the gates and that Hasina said she would try again. Bangladesh's government has maintained that any return must follow formal legal and extradition procedures and that she would face arrest if she entered the country. The accounts should be read carefully: Hasina reached the Indian side of the border and attempted to return, but she did not cross into Bangladesh. Her attempt has implications for India-Bangladesh relations because she has been living in India since leaving Bangladesh in 2024, while Dhaka has called for legal and extradition processes. The issue also carries domestic political significance in Bangladesh, where the Awami League remains banned and political tensions continue. Reuters reported clashes and heightened unrest around the attempted return, while the AP described road disruptions and security concerns. Those developments should be kept distinct from the legal question of whether Hasina can enter Bangladesh. The next confirmed developments to watch are official statements from India's Ministry of External Affairs, Bangladesh's government, border authorities and Hasina's representatives, along with any formal diplomatic or court action. Political statements and party mobilisation do not themselves change her legal status or establish that she has entered the country. This source-linked digest distinguishes the reported border attempt, the statements made by the parties and the outcome confirmed by the cited reporting. It does not infer a change in the extradition process or the legal status of the Awami League.",
       "sources": [
         {
-          "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return home",
+          "title": "Ousted Bangladesh PM Hasina fails to return home from India amid opposition to her return",
           "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/",
           "publisher": "Reuters"
         },
         {
-          "title": "Bangladesh's ousted Prime Minister Sheikh Hasina vows return despite death sentence",
-          "url": "https://www.local10.com/news/world/2026/12/28/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/",
+          "title": "Ousted Bangladesh Prime Minister Sheikh Hasina says she was turned back from border crossing",
+          "url": "https://apnews.com/article/0792fda17e9416a24e32b97669751553",
           "publisher": "Associated Press"
-        },
-        {
-          "title": "Hasina’s Dec 28 return claim deceptive: Press Minister in Delhi",
-          "url": "https://www.bssnews.net/news/460509",
-          "publisher": "Bangladesh Sangbad Sangstha"
         }
       ],
       "score": 0,
-      "trend_markets": [
-        {
-          "country": "IN",
-          "feed": "Manual India trend verification — 2026-12-28"
-        }
-      ],
-      "trend_traffic": "not independently quantified",
+      "trend_markets": [],
+      "trend_traffic": "not measured",
       "trend_started_at": "",
       "trend_age_hours": null,
       "freshness_window": "manual_verification",
@@ -100,28 +85,18 @@
       "published_at": "2026-12-28T02:05:00Z",
       "keyword": "HDFC Bank share price down 13 percent 2026",
       "market": "IN",
-      "feed": "Manual trend shortlist — India (2026-12-28)",
-      "summary": "HDFC Bank shares are heading towards the end of 2026 with a decline of roughly 13 per cent for the year, according to Business Standard's December 28 review, which measured the fall at about 13.3 per cent as of December 24. The report said the stock began the year near ₹991, fell as low as ₹669 and later recovered towards ₹860. Live market data from Mint on December 28 showed the share trading around ₹855 during the session, with the year-to-date decline still close to 13 per cent. The difference between a dated year-to-date calculation and an intraday quote matters: prices move during the session, so a live quote should always carry its timestamp. Business Standard attributed the year's pressure to post-merger balance-sheet adjustments, deposit mobilisation challenges and pressure on net interest margins. It also compared HDFC Bank's recent earnings growth with faster growth at ICICI Bank, while noting that analysts were cautiously optimistic about the lender's 2027 prospects. The article cited second-quarter net profit growth of 4.7 per cent year on year and net interest income growth of 9.7 per cent. Those results show that the share-price decline should not be presented as a fall in every operating metric. The factors investors are watching include the pace of deposit growth, the cost of funding, net interest margin recovery, credit growth, operating efficiency and execution under the bank's new leadership. Analysts' views about a possible recovery are forecasts, not guaranteed outcomes, and their price targets differ. This digest does not recommend buying or selling the stock. It summarises reported performance and the issues identified by the cited coverage so readers can distinguish market-price movement, reported quarterly results and analyst expectations. The next scheduled company earnings update is an important event for assessing whether deposit mobilisation and margins are improving. Any comparison with peers should use the same reporting period and consistent measures rather than relying on one day's share-price move.",
+      "feed": "Manual source-verified India candidate",
+      "summary": "HDFC Bank shares are heading towards the end of 2026 with a decline of roughly 13 per cent for the year, according to Business Standard's December 28 review, which measured the fall at about 13.3 per cent as of December 24. The report said the stock began the year near ₹991, fell as low as ₹669 and later recovered towards ₹860. These are dated reference points from the report, not a live quote. Business Standard attributed the year's pressure to post-merger balance-sheet adjustments, deposit mobilisation challenges and pressure on net interest margins. It also compared HDFC Bank's recent earnings growth with faster growth at ICICI Bank, while noting that analysts were cautiously optimistic about the lender's 2027 prospects. The article cited second-quarter net profit growth of 4.7 per cent year on year and net interest income growth of 9.7 per cent. Those results show that the share-price decline should not be presented as a fall in every operating metric. The factors investors are watching include the pace of deposit growth, the cost of funding, net interest margin recovery, credit growth, operating efficiency and execution under the bank's leadership. Analysts' views about a possible recovery are forecasts, not guaranteed outcomes, and their price targets differ. This digest does not recommend buying or selling the stock. It summarises reported performance and the issues identified by the cited coverage so readers can distinguish market-price movement, reported quarterly results and analyst expectations. The next company earnings update will be important for assessing whether deposit mobilisation and margins are improving. Any comparison with peers should use the same reporting period and consistent measures rather than relying on one day's share-price move.",
       "sources": [
         {
           "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
           "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
           "publisher": "Business Standard"
-        },
-        {
-          "title": "HDFC Bank share price today — live NSE/BSE rates, December 28, 2026",
-          "url": "https://www.livemint.com/market/market-stats/stocks-hdfc%20-bank-share-price-nse-bse-s0003020",
-          "publisher": "Mint"
         }
       ],
       "score": 0,
-      "trend_markets": [
-        {
-          "country": "IN",
-          "feed": "Manual India trend verification — 2026-12-28"
-        }
-      ],
-      "trend_traffic": "not independently quantified",
+      "trend_markets": [],
+      "trend_traffic": "not measured",
       "trend_started_at": "",
       "trend_age_hours": null,
       "freshness_window": "manual_verification",
