@@ -64,7 +64,6 @@ jobs:
           for id in $APPROVAL_IDS; do
             python engine.py --approve "$id"
           done
-          python engine.py --render-only
           python engine.py --check
 
       - name: Commit approved articles and generated pages
