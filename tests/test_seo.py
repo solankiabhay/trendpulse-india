@@ -405,3 +405,46 @@ class SitemapHygiene(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EditorialTransparency(unittest.TestCase):
+    def test_english_editorial_policy_distinguishes_digests_and_original_work(self):
+        title, description, parts = engine.INFO["en"]["editorial"]
+        text = " ".join(parts)
+        self.assertIn("not original reporting", text)
+        self.assertIn("Original explainers and analysis", text)
+        self.assertIn("Corrections and feedback", text)
+        self.assertIn("we do not invent bylines or credentials", text)
+
+    def test_hindi_editorial_policy_covers_corrections_and_authorship(self):
+        title, description, parts = engine.INFO["hi"]["editorial"]
+        text = " ".join(parts)
+        self.assertIn("सुधार और पाठकों की प्रतिक्रिया", text)
+        self.assertIn("काल्पनिक लेखक या योग्यता नहीं बनाते", text)
+        self.assertIn("ऑटोमेशन", text)
+
+    def test_committed_english_editorial_page_matches_generator(self):
+        html = (ROOT / "en/editorial.html").read_text(encoding="utf-8")
+        title = "Editorial Standards &amp; Corrections | TrendPulse India"
+        description = engine.INFO["en"]["editorial"][1]
+        self.assertIn(f"<title>{title}</title>", html)
+        self.assertIn(f'<meta name="description" content="{description}">', html)
+        self.assertIn(f'<meta property="og:title" content="{title}">', html)
+        self.assertIn(f'<meta property="og:description" content="{description}">', html)
+        self.assertIn(f'<meta name="twitter:title" content="{title}">', html)
+        self.assertIn(f'<meta name="twitter:description" content="{description}">', html)
+        self.assertIn(f'<meta property="og:image:alt" content="{title}">', html)
+        self.assertIn("<h1>Editorial Standards &amp; Corrections</h1>", html)
+
+    def test_committed_hindi_editorial_page_matches_generator(self):
+        html = (ROOT / "hi/editorial.html").read_text(encoding="utf-8")
+        title = "संपादकीय मानक और सुधार | TrendPulse India"
+        description = engine.INFO["hi"]["editorial"][1]
+        self.assertIn(f"<title>{title}</title>", html)
+        self.assertIn(f'<meta name="description" content="{description}">', html)
+        self.assertIn(f'<meta property="og:title" content="{title}">', html)
+        self.assertIn(f'<meta property="og:description" content="{description}">', html)
+        self.assertIn(f'<meta name="twitter:title" content="{title}">', html)
+        self.assertIn(f'<meta name="twitter:description" content="{description}">', html)
+        self.assertIn(f'<meta property="og:image:alt" content="{title}">', html)
+        self.assertIn("<h1>संपादकीय मानक और सुधार</h1>", html)

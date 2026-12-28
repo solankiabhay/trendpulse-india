@@ -1791,13 +1791,19 @@ INFO = {
             "<h2>Your choices and contact</h2>",
             "<p>You can manage or delete cookies through your browser settings. Google also provides a <a href=\"https://tools.google.com/dlpage/gaoptout\">Google Analytics opt-out browser add-on</a>. Blocking cookies may affect measurement and some site functions. To ask about information you submitted, contact <a href=\"mailto:{email}\">{email}</a> and include the relevant page or enquiry date. Do not send sensitive personal information by email.</p>",
             "<p>Advertising scripts are not currently enabled. This policy will be updated when our analytics, advertising or enquiry tools change.</p>"]),
-        "editorial": ("Editorial Policy", "How TrendPulse India selects and compiles its digests.", [
-            "<p>Articles here are not original research. They are digests compiled automatically from headlines and summaries in public RSS feeds.</p>",
-            "<ul><li>Every digest links to the original reports.</li>",
-            "<li>A topic is published only if at least two different publishers cover it, or its feed summary adds enough distinct detail.</li>",
-            "<li>Misleading or sensational titles, rumours and unconfirmed claims, old or undated items, and near-duplicates of published topics are rejected.</li>",
-            "<li>We do not independently verify the sources. Read the original reports for full details.</li></ul>",
-            "<p>If you spot an error, tell us through the <a href=\"contact.html\">Contact page</a>.</p>"]),
+        "editorial": ("Editorial Standards & Corrections | TrendPulse India", "How TrendPulse India selects sources, distinguishes news digests from original explainers, handles corrections and explains its editorial responsibility.", [
+            "<p>TrendPulse India publishes two clearly distinct forms of coverage: source-linked news digests and separately labelled explainers or analysis. A digest is a discovery product compiled from public publisher feeds; it is not original reporting, an independently verified account or a substitute for the linked publisher's full report.</p>",
+            "<h2>Source-linked news digests</h2>",
+            "<ul><li>Each digest links directly to the publisher reports used to identify the topic.</li><li>Publisher excerpts and feed summaries remain attributed to their source; they are not presented as TrendPulse reporting.</li><li>We compare available coverage and provide context only where the underlying material supports it. Headline similarity or the number of links does not prove independent verification.</li><li>Topics with insufficient detail, unclear dates, unsupported claims, misleading headlines or substantial duplication may be held back or excluded.</li><li>We do not claim to independently verify every statement in a linked report. Readers should consult the original source and primary documents where available.</li></ul>",
+            "<h2>Original explainers and analysis</h2>",
+            "<p>Pages labelled as explainers or analysis should add meaningful context beyond a collection or rewrite of publisher headlines. They should identify the question being answered, explain the evidence and method used, link to relevant primary or authoritative sources where available, distinguish confirmed facts from interpretation, and disclose important limitations. A page is not labelled original reporting merely because it is longer or has been rewritten.</p>",
+            "<h2>Authorship and editorial responsibility</h2>",
+            "<p>TrendPulse India is responsible for the selection, presentation and correction of material published on this website. Source digests are generated from publisher feeds and must not be mistaken for individually reported articles. Individual author names, qualifications or review credentials will be displayed only when they can be accurately attributed; we do not invent bylines or credentials.</p>",
+            "<h2>Corrections and feedback</h2>",
+            "<p>If you identify an inaccurate date, attribution, summary or other material error, contact us through the <a href=\"contact.html\">Contact page</a>. Include the page URL, the specific passage in question and a reliable supporting source or document. We will review the report, correct material errors where warranted, and update the page's displayed modification date when a substantive correction is made. We may clarify, annotate or remove content when a correction alone is insufficient.</p>",
+            "<h2>Use of automation</h2>",
+            "<p>RSS collection, topic grouping and parts of the publishing workflow are automated. Automation is used to discover and organise coverage; it does not establish that a claim is true. We aim to keep source attribution and the distinction between digests and original editorial work visible to readers.</p>",
+            "<p>For questions about these standards or to request a correction, contact <a href=\"mailto:{email}\">{email}</a>.</p>"]),
     },
     "hi": {
         "about": ("TrendPulse India के बारे में", "न्यूज़ इंटेलिजेंस। टेक्नोलॉजी समाधान। बिज़नेस ग्रोथ। भारत-केंद्रित समाचार, वित्तीय और तकनीकी जानकारी के साथ व्यावहारिक सॉफ़्टवेयर सेवाएँ।", [
@@ -1841,13 +1847,19 @@ INFO = {
             "<h2>आपके विकल्प और संपर्क</h2>",
             "<p>आप ब्राउज़र सेटिंग से कुकीज़ को नियंत्रित या हटाकर सकते हैं। Google <a href=\"https://tools.google.com/dlpage/gaoptout\">Google Analytics opt-out browser add-on</a> भी देता है। कुकीज़ ब्लॉक करने से मापन और साइट के कुछ फ़ंक्शन प्रभावित हो सकते हैं। आपके द्वारा भेजी गई जानकारी के बारे में पूछने के लिए <a href=\"mailto:{email}\">{email}</a> पर संबंधित पेज या पूछताछ की तारीख के साथ संपर्क करें। संवेदनशील निजी जानकारी ईमेल से न भेजें।</p>",
             "<p>वर्तमान में विज्ञापन स्क्रिप्ट सक्षम नहीं हैं। एनालिटिक्स, विज्ञापन या पूछताछ टूल बदलने पर इस नीति को अपडेट किया जाएगा।</p>"]),
-        "editorial": ("संपादकीय नीति", "TrendPulse India सार कैसे चुनता और तैयार करता है।", [
-            "<p>यहाँ के लेख मौलिक शोध नहीं हैं। ये सार्वजनिक RSS फ़ीड की सुर्खियों और सारांश से स्वचालित रूप से तैयार किए गए संकलन हैं।</p>",
-            "<ul><li>हर सार में मूल रिपोर्टों के लिंक दिए जाते हैं।</li>",
-            "<li>कोई विषय तभी प्रकाशित होता है जब उसे कम से कम दो अलग प्रकाशक कवर करें, या उसके फ़ीड सारांश में पर्याप्त अलग जानकारी हो।</li>",
-            "<li>भ्रामक या सनसनीखेज़ शीर्षक, अफ़वाह और अपुष्ट दावे, पुरानी या बिना तारीख की खबरें, और पहले प्रकाशित विषयों की नकल अस्वीकार कर दी जाती है।</li>",
-            "<li>हम स्रोतों की स्वतंत्र पुष्टि नहीं करते। पूरी जानकारी के लिए मूल रिपोर्ट पढ़ें।</li></ul>",
-            "<p>कोई गलती दिखे तो <a href=\"contact.html\">संपर्क पृष्ठ</a> के ज़रिए बताएँ।</p>"]),
+        "editorial": ("संपादकीय मानक और सुधार | TrendPulse India", "TrendPulse India स्रोत कैसे चुनता है, न्यूज़ डाइजेस्ट और मूल व्याख्यात्मक लेखों में अंतर कैसे रखता है और सुधार कैसे संभालता है।", [
+            "<p>TrendPulse India दो अलग प्रकार की सामग्री प्रकाशित करता है: स्रोत-लिंक वाले न्यूज़ डाइजेस्ट और अलग से चिह्नित व्याख्यात्मक लेख या विश्लेषण। डाइजेस्ट सार्वजनिक प्रकाशक फ़ीड से तैयार की गई खोज और संकलन सुविधा है। यह मूल रिपोर्टिंग, स्वतंत्र तथ्य-जाँच या मूल प्रकाशक की पूरी रिपोर्ट का विकल्प नहीं है।</p>",
+            "<h2>स्रोत-लिंक वाले न्यूज़ डाइजेस्ट</h2>",
+            "<ul><li>हर डाइजेस्ट विषय से संबंधित मूल प्रकाशक रिपोर्टों के सीधे लिंक देता है।</li><li>प्रकाशक के अंश और फ़ीड सारांश उसी स्रोत के नाम से दिखाए जाते हैं; उन्हें TrendPulse की अपनी रिपोर्टिंग के रूप में प्रस्तुत नहीं किया जाता।</li><li>जहाँ उपलब्ध सामग्री समर्थन करती है, वहीं कवरेज की तुलना और अतिरिक्त संदर्भ दिया जाता है। केवल मिलती-जुलती सुर्खियाँ या कई लिंक स्वतंत्र पुष्टि साबित नहीं करते।</li><li>अपर्याप्त विवरण, अस्पष्ट तारीख, अपुष्ट दावे, भ्रामक शीर्षक या अधिक दोहराव वाली सामग्री रोकी या हटाई जा सकती है।</li><li>हम लिंक की गई रिपोर्ट के हर कथन की स्वतंत्र पुष्टि का दावा नहीं करते। पाठक मूल स्रोत और जहाँ उपलब्ध हों, प्राथमिक दस्तावेज़ देखें।</li></ul>",
+            "<h2>मूल व्याख्यात्मक लेख और विश्लेषण</h2>",
+            "<p>व्याख्यात्मक लेख या विश्लेषण के रूप में चिह्नित पेज को केवल सुर्खियों का संग्रह या पुनर्लेखन होने के बजाय अतिरिक्त संदर्भ देना चाहिए। उसमें प्रश्न, उपयोग किए गए साक्ष्य और तरीका स्पष्ट होना चाहिए; जहाँ उपलब्ध हों वहाँ प्राथमिक या विश्वसनीय स्रोतों के लिंक होने चाहिए; पुष्टि किए गए तथ्यों और विश्लेषण में अंतर होना चाहिए; और महत्वपूर्ण सीमाएँ बताई जानी चाहिए। केवल लंबा होने या दोबारा लिखे जाने से कोई पेज मूल रिपोर्टिंग नहीं बन जाता।</p>",
+            "<h2>लेखक और संपादकीय जिम्मेदारी</h2>",
+            "<p>इस वेबसाइट पर सामग्री के चयन, प्रस्तुति और सुधार की जिम्मेदारी TrendPulse India की है। स्रोत डाइजेस्ट प्रकाशक फ़ीड से तैयार होते हैं और उन्हें किसी व्यक्ति द्वारा की गई स्वतंत्र रिपोर्टिंग नहीं समझना चाहिए। किसी लेखक का नाम, योग्यता या समीक्षा का दावा तभी दिखाया जाएगा जब उसे सही तरीके से प्रमाणित किया जा सके; हम काल्पनिक लेखक या योग्यता नहीं बनाते।</p>",
+            "<h2>सुधार और पाठकों की प्रतिक्रिया</h2>",
+            "<p>यदि आपको तारीख, स्रोत-श्रेय, सारांश या किसी अन्य महत्वपूर्ण त्रुटि का पता चले, तो <a href=\"contact.html\">Contact पेज</a> से बताएं। पेज का URL, संबंधित अंश और भरोसेमंद सहायक स्रोत या दस्तावेज़ भेजें। हम शिकायत की समीक्षा करेंगे और उचित होने पर महत्वपूर्ण त्रुटि सुधारेंगे। बड़े सुधार के बाद पेज की अपडेट तारीख भी बदली जाएगी। जहाँ केवल सुधार पर्याप्त न हो, वहाँ हम स्पष्टीकरण जोड़ सकते हैं या सामग्री हटा सकते हैं।</p>",
+            "<h2>ऑटोमेशन का उपयोग</h2>",
+            "<p>RSS संग्रह, विषयों का समूह बनाना और प्रकाशन प्रक्रिया के कुछ हिस्से स्वचालित हैं। ऑटोमेशन का उपयोग कवरेज खोजने और व्यवस्थित करने के लिए होता है; इससे कोई दावा सत्य साबित नहीं होता। हमारा उद्देश्य पाठकों के सामने स्रोत-श्रेय और डाइजेस्ट तथा मूल संपादकीय सामग्री के बीच अंतर स्पष्ट रखना है।</p>",
+            "<p>इन मानकों से जुड़े प्रश्न या सुधार के अनुरोध के लिए <a href=\"mailto:{email}\">{email}</a> पर संपर्क करें।</p>"]),
     },
 }
 T["en"].update({
