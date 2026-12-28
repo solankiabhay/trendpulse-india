@@ -2,7 +2,7 @@
 
 Bilingual (English / हिंदी) trending-topics site. A Python pipeline reads public RSS feeds, applies a
 content-quality gate, and writes **source-linked digests** as static HTML. Hosted on GitHub Pages;
-GitHub Actions runs the full content refresh every two hours. A separate lightweight Trend Radar workflow checks feeds every 15 minutes and only updates the private approval queue; it does not rebuild or publish public pages. New candidates that pass the existing quality and duplicate checks are held for explicit human approval. The workflow can use a free offline Argos English→Hindi
+GitHub Actions runs the full content refresh every two hours. A separate lightweight Trend Radar workflow checks feeds every 15 minutes and only updates the review queue; it does not rebuild or publish public pages. New candidates that pass the existing quality and duplicate checks are held for explicit human approval. The workflow can use a free offline Argos English→Hindi
 model to prepare Hindi editions of stories discovered in India and international feeds. Because machine
 translation can distort names, context or meaning, translated editions are now held in the manual review
 queue and are never auto-published. Native Hindi feed stories continue through the normal publication
@@ -81,7 +81,7 @@ python engine.py --list-review
 python engine.py --approve en-1234567890
 git add -A && git commit -m "Approve reviewed topic" && git push
 ```
-Or use GitHub Actions without a local checkout: open **Actions → Auto Blog → Run workflow**, paste the reviewed IDs (space-separated) into `approve_ids`, and run it. The workflow approves only those IDs, regenerates the site, runs tests, and commits the result. Check the original English headline and linked sources in `review.json` before approving a machine-translated Hindi draft.
+Or use the one-step approval issue: comment on [TrendPulse approvals](https://github.com/solankiabhay/trendpulse-india/issues/231) with `/approve id-one id-two`. Only the repository owner can trigger it. The workflow rechecks each candidate, generates the pages and sitemaps, commits the result, and starts deployment. The older Auto Blog workflow-dispatch method remains available as a fallback. Check the original English headline and linked sources in `review.json` before approving a machine-translated Hindi draft.
 
 ## Search-engine hygiene
 - **Discovery and indexing rule:** a digest appears in public home/language listings and is offered to search engines only if its source summary is substantive (160+ characters and not generic boilerplate). Thin digests are hidden from public listings, marked `noindex,follow`, and excluded from `sitemap.xml`; their direct URLs remain accessible and may reappear after enrichment. Machine-translated Hindi editions also remain `noindex` and out of listings/sitemaps until a person approves the translation. Publisher count alone does not qualify a thin digest.
