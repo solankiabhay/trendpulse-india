@@ -1191,7 +1191,7 @@
           "publisher": "News18 Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-26T23:31:44.855789+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T04:55:20.830777+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
@@ -2749,11 +2749,12 @@
           "publisher": "India TV Hindi"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-26T23:31:44.855789+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T04:55:20.830777+00:00",
       "summary_refresh_version": 21,
       "image_kind": "generated-fallback",
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2026-12-28T05:14:15.582491+00:00",
       "image_path": "assets/news-images/5d7df3ee2aebbef08c5d.svg"
     },
     {
@@ -44821,7 +44822,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-14T12:17:41+00:00",
-      "generated_at": "2026-12-26T23:31:44.855789+00:00",
+      "generated_at": "2026-12-28T04:55:20.830777+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 82.37,
@@ -44867,10 +44868,11 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-26T23:31:44.855789+00:00",
+      "summary_refresh_attempted_at": "2026-12-28T04:55:20.830777+00:00",
       "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-28T05:14:15.582491+00:00",
       "image_path": "assets/news-images/fe3489adaf87e5a8d54c.svg"
     },
     {
@@ -58779,7 +58781,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-21T03:40:49.782194+00:00",
+      "image_lookup_attempted_at": "2026-12-28T05:14:15.582491+00:00",
       "image_lookup_version": 2
     },
     {
@@ -59077,7 +59079,7 @@
       "translation_reviewed": false,
       "image_source": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
       "image_credit": "The Guardian",
-      "image_lookup_attempted_at": "2026-12-21T03:40:49.782194+00:00",
+      "image_lookup_attempted_at": "2026-12-28T05:14:15.582491+00:00",
       "image_lookup_version": 2,
       "summary_refresh_attempted_at": "2026-12-21T08:20:47.787548+00:00",
       "summary_refresh_version": 21
