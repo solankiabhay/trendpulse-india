@@ -84,6 +84,8 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
           elif [ "$HEAD_BRANCH" = "feat/trend-engine-approval-queue-dec27" ] || [ "$GITHUB_REF" = "refs/heads/feat/trend-engine-approval-queue-dec27" ]; then
             PYTHONPATH=tests python -m unittest tests.test_trend_engine_approval
+          elif [ "$HEAD_BRANCH" = "feat/countrywise-fresh-trend-priority" ] || [ "$GITHUB_REF" = "refs/heads/feat/countrywise-fresh-trend-priority" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_trend_engine_approval
           elif [ "$HEAD_BRANCH" = "seo/explainer-home-discovery-ci-trim" ] || [ "$GITHUB_REF" = "refs/heads/seo/explainer-home-discovery-ci-trim" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
           elif [ "$HEAD_BRANCH" = "fix/market-data-per-instrument-freshness" ] || [ "$GITHUB_REF" = "refs/heads/fix/market-data-per-instrument-freshness" ] || [ "$HEAD_BRANCH" = "fix/market-data-freshness-mainline" ] || [ "$GITHUB_REF" = "refs/heads/fix/market-data-freshness-mainline" ]; then
