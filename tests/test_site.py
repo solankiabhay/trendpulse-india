@@ -541,14 +541,14 @@ class Workflows(unittest.TestCase):
     ci = (ROOT / ".github/workflows/ci.yml").read_text()
 
     def test_schedule_checks_feeds_every_two_hours(self):
-        self.assertIn('- cron: "0 */2 * * *"', self.ab)
+        self.assertIn('- cron: "*/30 * * * *"', self.ab)
         self.assertNotIn('- cron: "30 3 * * *"', self.ab)
 
     def test_readme_schedule_and_post_limit_match_config(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-        self.assertIn('- cron: "0 */2 * * *"', self.ab)
-        self.assertIn('`0 */2 * * *`', readme)
+        self.assertIn('- cron: "*/30 * * * *"', self.ab)
+        self.assertIn('`*/30 * * * *`', readme)
         self.assertIn(f"At most {cfg['max_new_posts_per_run']} new posts per run", readme)
 
     def test_main_writer_serialization_and_rebase_safety(self):
