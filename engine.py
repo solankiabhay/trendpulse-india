@@ -1961,7 +1961,8 @@ def load_review(path):
     return load_json(path, {"version": 1, "items": []}, ok)
 
 
-def review_item(c, now, reasons) -> dict:
+def review_item(c, now, reasons, cfg=None) -> dict:
+    cfg = cfg or {}
     return {"id": make_id(c["lang"], c["title"]), "lang": c["lang"], "title": c["title"], "category": c["category"],
             "published_at": c["published"].isoformat(), "summary": c["summary"], "sources": c["sources"],
             "market": c.get("market", "IN"), "keyword": c.get("keyword"), "feed": c.get("feed", ""),
@@ -1991,7 +1992,7 @@ def queue_for_approval(candidate, now, cfg, queue) -> bool:
     if age_hours < -1 or age_hours > max_age:
         return True
     if len(queue) < cfg.get("max_review_items_per_run", 20):
-        queue.append(review_item(candidate, now, ["approval_required"]))
+        queue.append(review_item(candidate, now, ["approval_required"], cfg))
     return True
 
 
