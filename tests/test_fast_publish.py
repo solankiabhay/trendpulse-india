@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class FastPublishTests(unittest.TestCase):
     def test_fast_publisher_runs_immediately_when_its_feed_config_changes(self):
         workflow = (ROOT / ".github/workflows/fast-publish.yml").read_text(encoding="utf-8")
-        self.assertIn('  push:\n    branches: [main]\n    paths:\n      - "config.json"\n      - ".github/workflows/fast-publish.yml"', workflow)
+        self.assertIn('  push:\n    branches: [main]\n    paths:\n      - "config.json"\n      - "engine.py"\n      - ".github/workflows/fast-publish.yml"', workflow)
         self.assertIn('    - cron: "*/5 * * * *"', workflow)
 
     def test_fast_lane_requires_two_publishers_or_one_primary_source(self):
@@ -92,7 +92,7 @@ class FastPublishTests(unittest.TestCase):
             self.assertTrue(observed["feeds"])
             self.assertTrue(all(feed["name"] in allowed for feed in observed["feeds"]))
             self.assertLessEqual(observed["max_new_posts_per_run"], 2)
-            self.assertEqual(observed["max_enrich_candidates_per_run"], 0)
+            self.assertEqual(observed["max_enrich_candidates_per_run"], 24)
             self.assertLessEqual(observed["max_age_hours"], 6)
             self.assertEqual(observed["max_hindi_translation_candidates_per_run"], 0)
             self.assertEqual(stats["published"], [])
