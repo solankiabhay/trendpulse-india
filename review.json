@@ -2,6 +2,140 @@
   "version": 1,
   "items": [
     {
+      "id": "en-manual-axis-cyber-20261228",
+      "lang": "en",
+      "title": "Axis Bank Discloses Cybersecurity Incident; Banking and Digital Payment Services Unaffected",
+      "category": "technology",
+      "published_at": "2026-12-27T22:43:35Z",
+      "keyword": "Axis Bank cybersecurity incident December 2026",
+      "market": "IN",
+      "feed": "Manual trend shortlist — India (2026-12-28)",
+      "summary": "Axis Bank has disclosed a cybersecurity incident in a regulatory filing submitted to the National Stock Exchange and BSE on December 27. The bank said it detected the incident and promptly began precautionary and remedial measures. Its preliminary assessment found no impact on operations or business continuity, and it stated that banking services, digital banking and payment services continued without interruption. The bank also said a detailed assessment was still underway. These are the confirmed points in the filing; it does not identify the attack method, the systems involved, the entry point, the duration of any unauthorised activity or whether customer, employee or other data was accessed. Those details should not be inferred from the phrase cybersecurity incident. Reuters separately reported that Axis Bank shares came under pressure during Monday's Indian market session after the bank disclosed the incident, while wider banking shares also weakened. That market reaction is a separate development from the bank's statement about service continuity and does not establish the incident's technical impact. The immediate questions for customers are whether the bank issues any further notice, whether it changes security guidance, and whether any specific services or credentials require action. At the time of the cited filing, the bank said all banking and payment services were operating normally. Customers should rely on official Axis Bank communications for any account-specific instructions and use the bank's verified app or website rather than links in unsolicited messages. The next meaningful update would be a further regulatory disclosure or a detailed statement from the bank explaining the scope of its assessment. Until then, reports should distinguish the confirmed detection and remediation from details that have not been disclosed. This digest summarises the cited filing and market coverage; it is not an independent forensic assessment and does not claim that customer data was stolen or exposed.",
+      "sources": [
+        {
+          "title": "Axis Bank regulatory disclosure: Cyber Security Incident (December 27, 2026)",
+          "url": "https://nsearchives.nseindia.com/corporate/AXISBANK1_27122026224335_SEIntimation_CyberSecurityIncidentSigned.pdf",
+          "publisher": "National Stock Exchange of India"
+        },
+        {
+          "title": "Indian shares edge lower as banks slip on cybersecurity incidents",
+          "url": "https://www.reuters.com/world/india/indian-shares-likely-open-higher-steady-oil-2026-12-28/",
+          "publisher": "Reuters"
+        }
+      ],
+      "score": 0,
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Manual India trend verification — 2026-12-28"
+        }
+      ],
+      "trend_traffic": "not independently quantified",
+      "trend_started_at": "",
+      "trend_age_hours": null,
+      "freshness_window": "manual_verification",
+      "queued_at": "2026-12-28T08:23:13.000Z",
+      "reasons": [
+        "approval_required"
+      ],
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "Axis Bank cybersecurity incident",
+      "article_body": ""
+    },
+    {
+      "id": "en-manual-hasina-return-20261228",
+      "lang": "en",
+      "title": "Sheikh Hasina Appears at India Border as Bangladesh Return Bid Raises Tensions",
+      "category": "politics",
+      "published_at": "2026-12-28T00:00:00Z",
+      "keyword": "Sheikh Hasina Bangladesh return December 28 2026",
+      "market": "IN",
+      "feed": "Manual trend shortlist — India (2026-12-28)",
+      "summary": "Bangladesh's ousted former prime minister Sheikh Hasina appeared publicly on the Indian side of the Petrapole border on December 28 and renewed her call to return to Bangladesh, according to Reuters. Her appearance followed several days of conflicting political statements about whether and how she would attempt to return from India. Reuters reported that Hasina called for the lifting of the ban on the Awami League, the release of political prisoners and the withdrawal of cases against party members. Bangladesh's government has maintained that any return by Hasina must follow formal legal and extradition procedures, and officials have said she would face arrest if she entered the country. The Associated Press also reported heightened security around the border and clashes involving supporters ahead of the expected return attempt. Bangladesh's state news agency BSS carried the position of the Bangladesh High Commission's press minister that Hasina did not hold valid travel documents and that entry must comply with immigration and legal requirements. These accounts describe different positions: Hasina and her party have presented a political and citizenship-based case for return, while Bangladeshi officials have emphasised the court judgment, travel documents and extradition process. Her appearance at Petrapole is on the Indian side of the international border; it should not be described as her having crossed into Bangladesh. The development matters to India because Hasina has been living in India since leaving Bangladesh in 2024, and Dhaka's position could affect bilateral diplomacy, border management and the handling of any extradition request. It also matters within Bangladesh because the Awami League remains banned and the return question is unfolding amid political tension and security concerns. The next confirmed developments to watch are statements from India's Ministry of External Affairs, Bangladesh's government, border authorities and Hasina's representatives, as well as any formal legal or diplomatic communication. Political announcements, party mobilisation and media speculation are not substitutes for an official border-entry record. This source-linked digest separates the reported appearance, the parties' stated positions and the legal outcome, which remains dependent on actions by the relevant authorities.",
+      "sources": [
+        {
+          "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return home",
+          "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/",
+          "publisher": "Reuters"
+        },
+        {
+          "title": "Bangladesh's ousted Prime Minister Sheikh Hasina vows return despite death sentence",
+          "url": "https://www.local10.com/news/world/2026/12/28/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/",
+          "publisher": "Associated Press"
+        },
+        {
+          "title": "Hasina’s Dec 28 return claim deceptive: Press Minister in Delhi",
+          "url": "https://www.bssnews.net/news/460509",
+          "publisher": "Bangladesh Sangbad Sangstha"
+        }
+      ],
+      "score": 0,
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Manual India trend verification — 2026-12-28"
+        }
+      ],
+      "trend_traffic": "not independently quantified",
+      "trend_started_at": "",
+      "trend_age_hours": null,
+      "freshness_window": "manual_verification",
+      "queued_at": "2026-12-28T08:23:13.000Z",
+      "reasons": [
+        "approval_required"
+      ],
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "Sheikh Hasina Petrapole border Bangladesh return",
+      "article_body": ""
+    },
+    {
+      "id": "en-manual-hdfc-ytd-20261228",
+      "lang": "en",
+      "title": "HDFC Bank Shares Down About 13% in 2026; Investors Watch Earnings and 2027 Outlook",
+      "category": "markets",
+      "published_at": "2026-12-28T02:05:00Z",
+      "keyword": "HDFC Bank share price down 13 percent 2026",
+      "market": "IN",
+      "feed": "Manual trend shortlist — India (2026-12-28)",
+      "summary": "HDFC Bank shares are heading towards the end of 2026 with a decline of roughly 13 per cent for the year, according to Business Standard's December 28 review, which measured the fall at about 13.3 per cent as of December 24. The report said the stock began the year near ₹991, fell as low as ₹669 and later recovered towards ₹860. Live market data from Mint on December 28 showed the share trading around ₹855 during the session, with the year-to-date decline still close to 13 per cent. The difference between a dated year-to-date calculation and an intraday quote matters: prices move during the session, so a live quote should always carry its timestamp. Business Standard attributed the year's pressure to post-merger balance-sheet adjustments, deposit mobilisation challenges and pressure on net interest margins. It also compared HDFC Bank's recent earnings growth with faster growth at ICICI Bank, while noting that analysts were cautiously optimistic about the lender's 2027 prospects. The article cited second-quarter net profit growth of 4.7 per cent year on year and net interest income growth of 9.7 per cent. Those results show that the share-price decline should not be presented as a fall in every operating metric. The factors investors are watching include the pace of deposit growth, the cost of funding, net interest margin recovery, credit growth, operating efficiency and execution under the bank's new leadership. Analysts' views about a possible recovery are forecasts, not guaranteed outcomes, and their price targets differ. This digest does not recommend buying or selling the stock. It summarises reported performance and the issues identified by the cited coverage so readers can distinguish market-price movement, reported quarterly results and analyst expectations. The next scheduled company earnings update is an important event for assessing whether deposit mobilisation and margins are improving. Any comparison with peers should use the same reporting period and consistent measures rather than relying on one day's share-price move.",
+      "sources": [
+        {
+          "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
+          "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
+          "publisher": "Business Standard"
+        },
+        {
+          "title": "HDFC Bank share price today — live NSE/BSE rates, December 28, 2026",
+          "url": "https://www.livemint.com/market/market-stats/stocks-hdfc%20-bank-share-price-nse-bse-s0003020",
+          "publisher": "Mint"
+        }
+      ],
+      "score": 0,
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Manual India trend verification — 2026-12-28"
+        }
+      ],
+      "trend_traffic": "not independently quantified",
+      "trend_started_at": "",
+      "trend_age_hours": null,
+      "freshness_window": "manual_verification",
+      "queued_at": "2026-12-28T08:23:13.000Z",
+      "reasons": [
+        "approval_required"
+      ],
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "HDFC Bank share price 2026",
+      "article_body": ""
+    },
+    {
       "id": "en-63d4c62d12",
       "lang": "en",
       "title": "The card or cash dilemma in the cyber attack world",
@@ -4627,126 +4761,6 @@
       "market": "GB",
       "keyword": null,
       "feed": "Sky News World",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-22T07:35:34.295979+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-64fd09d64e",
-      "lang": "hi",
-      "title": "कनाडा: भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली",
-      "category": "world",
-      "published_at": "2026-12-22T07:03:29+00:00",
-      "summary": "Amar Ujala: कनाडा: भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली",
-      "sources": [
-        {
-          "title": "कनाडा: भेष बदलकर लूटपाट करने वाले गिरोह का हुआ पर्दाफाश, छह गिरफ्तार; सात लाख डॉलर की लूटी संपत्ति मिली",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNHBWeGVwRG5rSW9kbFcxaWotaXdweHVIRGU3aXZKNjBJdDdIdmI3MnhjQURpN0dyZ2hraTV4dVF6dU90QXNYTzVKeEt5RF9STXNtRlhfdWlycTlEdWNVdDd4YUM1OTZaMk5YekxQTEYwamxWbnhPQzlWY1ZuWE5oVmJ2Y3BsTGRjdlktdDRtRVV2NlJ1Q2YwbXBCVVZRTFlUZnFHa0F2YXVlY2NnMjRqTWE5S1BNRmp6WEt6NFFzVlhNVzhSUTJXeFBKZnVwS2cwY1Fqb0NxV3N0LXgwN0FIQlZyVzDSAeoBQVVfeXFMT21lQWJQaXFvdkdOTGRFT1R0eC1YU3NKNmx1d0hpV19Ha1NkTWxITFFYSzl5WjdCVGkzS2x0eUJxTmZnNWVpbTVXYkVjbXg1amhXX05IVTZaM3ItbEFjMGU5MU5FeHpCVjNFRWJ1bEFpaXpiUDlXbFc4b0NsWEZodFdoSGVNTzVjWnhxakxEOWpDVnhwQUd0N09XUUZ1cHBiRTlZRF9EVVBNNFJ5YTlPZlN6SDU2X0NXM2xKRWcwV0w0OXd1QjlIVlRIdjRNdlBBb0NKSV9OZEJpWTN4NHBUSWd3WTZVTkRWTEZB?oc=5",
-          "publisher": "Amar Ujala",
-          "feed_timestamp": "2026-12-22T07:03:29+00:00"
-        }
-      ],
-      "market": "CA",
-      "keyword": null,
-      "feed": "Google News Hindi Canada coverage",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-22T07:35:34.295979+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-50398df79f",
-      "lang": "en",
-      "title": "Investment firm to acquire Krispy Kreme's Canadian operations, triple store locations",
-      "category": "business",
-      "published_at": "2026-12-21T20:11:01+00:00",
-      "summary": "Canadian investment firm Obelysk Inc. says it has acquired Krispy Kreme's Canadian operations and plans to triple the number of stores in the country over the next five years.",
-      "sources": [
-        {
-          "title": "Investment firm to acquire Krispy Kreme's Canadian operations, triple store locations",
-          "url": "https://www.cbc.ca/news/canada/toronto/krispy-kreme-obelysk-9.7470691?cmp=rss",
-          "publisher": "CBC News",
-          "feed_timestamp": "2026-12-21T20:05:13+00:00",
-          "rss_excerpt": "Canadian investment firm Obelysk Inc. says it has acquired Krispy Kreme's Canadian operations and plans to triple the number of stores in the country over the next five years."
-        },
-        {
-          "title": "Investment firm to acquire Krispy Kreme's Canadian operations, triple store locations",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoNnZuU0pMV2d3QXJSSUwtSjZXSHcxNUdBemdlaDhBenlXNkR6LUl6RmxKTXdyV01VTW5oc185dzFLcExLVjdGazNsRnh2NkFOT21wd0N3eGFaMTRyNEdMb21qRWxxTVh2UlRhS0FDVW9mZ24wbzUxbg?oc=5",
-          "publisher": "CBC",
-          "feed_timestamp": "2026-12-21T20:11:01+00:00"
-        },
-        {
-          "title": "Krispy Kreme Canada to open 50 new locations following acquisition",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYNVZSRVlFLXN3ZEJFUUV0TGFSV1JGTzIzVTJPdDAyRkNtQjRIWDA2Wkc3blF1VHpmaDl5SFpxZndZYTRiYUVCMXNRMnNOR1ZCRlZHYTIxX015MjlZbXoyT1pOeEpiZWFEZHEwVk9n?oc=5",
-          "publisher": "Daily Hive"
-        },
-        {
-          "title": "Krispy Kreme Canada’s new owner to triple doughnut chain’s outlets within five years",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa3dIUXBwSTA5RXpjYk40RmtIUjdCY0R3Wlc5NzVaV3NWcFJTZEh0SmhZY3gwUzRRRDNfSWJJeHRzRkNNb3NzcnZMcFljYndjdTgxQUVJdVktdmFlRmlRRVZ6NkwyemRLc0F4eV9NVmtXZndaakthVVlXaTc5YXNMV1JWcXI2cUNIWXc?oc=5",
-          "publisher": "The Globe and Mail"
-        },
-        {
-          "title": "Obelysk Inc. Acquires Krispy Kreme Canada",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcy1XQ09wN0ZQbzlqaUFBVDJlWUdEaUZDYWpqUV9VWjlzdnRVSVpBdVo3cFlNSEFKY1BBQW5NVENNNjRwQzJjNkhDYVJvMVFmcW5vY056dkhyYTRPQ0NYVUZERldrREJULTlQem1kOUIxZVFVc0EzRWlrbVV3NFFzRkdNVGctZF9oZ1E?oc=5",
-          "publisher": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Iconic doughnut shop set for major expansion in Canada following sale",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV25wS0ZWc2l0aGJSMjVhbVR4bHl2d3dCVXRNMDl5cmpSbVpHZF9fMFFBSjlMRjQ4aElzOWlGUXFvZ1hrZ2MzUUhkZ1VER2hNOXBNUVRQUEh6MUNjQm4xMVY0aXBqa3BVTFFJZGxXMmcyZTVXOVBIU2dyZmFqOGVXNXNudU1RM0FzeEFHSEdEQkJkSWRuaEQ0S1F3?oc=5",
-          "publisher": "insauga.com"
-        }
-      ],
-      "market": "CA",
-      "keyword": null,
-      "feed": "CBC Business",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "queued_at": "2026-12-22T07:35:34.295979+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "hi-61edfd0f52",
-      "lang": "hi",
-      "title": "AUS vs NZ: बॉक्सिंग डे टेस्ट के लिए ऑस्ट्रेलिया टीम में टॉड मर्फी शामिल, नाथन लियोन बाहर",
-      "category": "world",
-      "published_at": "2026-12-22T06:49:01+00:00",
-      "summary": "ETV Bharat: AUS vs NZ: बॉक्सिंग डे टेस्ट के लिए ऑस्ट्रेलिया टीम में टॉड मर्फी शामिल, नाथन लियोन बाहर\n\nDainik Bhaskar: बॉक्सिंग डे टेस्ट के लिए ऑस्ट्रेलिया – न्यूजीलैंड टीम में बदलाव: टॉड मर्फी ऑस्ट्रेलियाई स्क्वॉड में शामिल: क...",
-      "sources": [
-        {
-          "title": "AUS vs NZ: बॉक्सिंग डे टेस्ट के लिए ऑस्ट्रेलिया टीम में टॉड मर्फी शामिल, नाथन लियोन बाहर",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTEwwTnM5NUpBTG91TndvTkcxMThyX0QtUTlZMm42U1JkUXMxN3ZCMzBlZ21jUzVfRUhqRU5NOGRyY0RwUlVWNHU4YXpXbV9sNDUzcHY1Mkl6cHpzNTh4cTdsTl9odzBSdFFnNTA1a2JuSGxIb2QwUVRSWkUxVW5QMmlJMnJuWHpkTVktZmsxZzRxN0xFM2RqQ3AtSDJ2anFVdTNrOWFzRUlfaE5FNDQwMXBmazdZNnNiakZEaVpobW1pend60gHKAUFVX3lxTE04U1o4eFBsMm8wNl9NSE5Dd2FJOXhZMjdqOTRmemNTa0Z1U0FGeDA2Wk9abGpwYkZSY0dmTFRRa3NKQ0hsTlZRUFlXQmRnb3JBSU9Fb2RpRl9QUWtrWUR0VXBjU3h6RkczaW5yekNJUzdwNEN6WmlQa0Nxa2N4T2dDRElkRV9nM1BqLXdycHFrTVd3VUlNNG1UM0VGdmttbFhhaW9UcU9yeTctamxySnI0UU54QVFPV0pkY081RUZnVmdmeTlxaG1lOFE?oc=5",
-          "publisher": "ETV Bharat",
-          "feed_timestamp": "2026-12-22T06:49:01+00:00"
-        },
-        {
-          "title": "बॉक्सिंग डे टेस्ट के लिए ऑस्ट्रेलिया- न्यूजीलैंड टीम में बदलाव: टॉड मर्फी ऑस्ट्रेलियाई स्क्वॉड में शामिल: क...",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMG1DRGdELW1wWmJNRkx5TV9FRTRjTDhELXFiVmhFa005WGtWTlNzUUxuUHk5V0RBTmVsUVNzVDVCNzlUMGNVcTlCN2ZCbU14azJtZEdQQ2prcVdrZ2hBcW1YNFdLMlJrWmJQQmJLdml5RXZoekNmd0lrN1hNYW5lWDBDNWY4YnU3Z05yYjNCdDB3UkpDcnQ4VXpPdE91ZktCT2VMZ1ZwWlNrbHdINkhJOXdIc21idmVFQ0FHUU5HWHVjdTdFWVU3LVVn0gHPAUFVX3lxTE5yTWxIRUE5V1lhWTh1TnRFTk5HcEZQSUNsN1Z0ZzZNRUdmMW10Y2VXbzlTdnRnaHI2Q21qclA2dnc4QlFBU2ZDU3paMXBpWU56NDY0dDhwbW5icWZDdEhFTVRVTjVtVHpHT0ZPeU5RekNEWm9XemlzY3ROSXlhelY3azE3d0tmU0poX3g5MFJ4RFZjbkhCMUdSdlI3R2NMRW5FRGVWVzRQaGNjQ3FFcmFlMERqVzFSSHYxSlpaRmdmbVg2aFY3UTI5aVkyUkdIWQ?oc=5",
-          "publisher": "Dainik Bhaskar",
-          "feed_timestamp": "2026-12-22T02:16:06+00:00"
-        }
-      ],
-      "market": "AU",
-      "keyword": null,
-      "feed": "Google News Hindi Australia coverage",
       "machine_translated": false,
       "translated_from": "",
       "source_title": "",
