@@ -5327,6 +5327,23 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
             log.info("cached %s news thumbnails", image_updates)
     if not render_only and not dry_run and not refresh_only and not fast_publish:
         update_market(root, cfg, fetcher, now)
+    if fast_publish and not new_posts and not updated_existing:
+        if queue:
+            rev = load_review(root / "review.json")
+            have = {i["id"] for i in rev["items"]} | {k["id"] for k in known_entries(posts_doc, pub_doc)}
+            fresh = [q for q in queue if q["id"] not in have]
+            fresh.sort(key=lambda item: (item.get("score", 0), item.get("queued_at", "")), reverse=True)
+            fresh = fresh[:cfg.get("max_review_items_per_run", 20)]
+            cutoff = (now - timedelta(days=7)).isoformat()
+            kept = [i for i in rev["items"] if i.get("queued_at", cutoff) >= cutoff]
+            kept.sort(key=lambda item: (item.get("queued_at", ""), item.get("score", 0)), reverse=True)
+            combined = (fresh + kept)[:cfg.get("max_review_items", 100)]
+            if fresh or len(combined) != len(rev["items"]):
+                write_json(root / "review.json", {"version": 1, "items": combined})
+            stats["queued_for_review"] = len(fresh)
+        stats["published"] = []
+        log.info("fast publisher found no eligible new story; skipped public-site rendering")
+        return stats
     # Order matters: pages -> posts.json -> published.json (history is marked last)
     render_site(root, cfg, all_posts, now=now)
     if new_posts or updated_existing:
