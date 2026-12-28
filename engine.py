@@ -264,6 +264,11 @@ def indexability_reasons(p, cfg) -> list[str]:
     if (headline_rollup_needs_refresh(raw_summary, p.get("title", ""), p.get("sources", []))
             and not p.get("article_body")):
         reasons.append("headline_rollup_without_article_body")
+    # Apply the source-excerpt quality gate to stored articles too, not only
+    # newly submitted candidates. Otherwise older quote-rollup pages can remain
+    # indexable even though the publication gate would now reject them.
+    if source_excerpt_rollup_needs_refresh(p.get("article_body", "")):
+        reasons.append("source_excerpt_rollup")
     # Recalculate from the content actually rendered on the page. Older stored
     # posts may not carry article_length_chars; a missing cached metric must not
     # silently bypass the minimum-content gate.
