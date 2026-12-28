@@ -5074,11 +5074,11 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
         if not cfg["feeds"]:
             raise ConfigError("fast_publish_feed_names did not match any enabled feeds")
         cfg["max_new_posts_per_run"] = min(int(cfg.get("max_new_posts_per_run", 2)), 2)
-        # Keep the five-minute lane bounded: publisher-page enrichment can stall on
-        # slow/blocked third-party sites and consume the entire workflow timeout.
-        # RSS evidence plus independent-source corroboration and editorial gates
-        # remain mandatory; the slower Auto Blog lane retains full enrichment.
-        cfg["max_enrich_candidates_per_run"] = 0
+        # Keep the five-minute lane bounded while enriching a small shortlist.
+        # Each publisher-page fetch has a strict 5-second timeout; eight candidates
+        # cap worst-case enrichment time while restoring article substance and
+        # independent-source evidence. All freshness and editorial gates remain.
+        cfg["max_enrich_candidates_per_run"] = 8
         cfg["max_refresh_attempts_per_run"] = 0
         cfg["image_backfill_per_run"] = 0
         cfg["max_age_hours"] = min(int(cfg.get("max_age_hours", 6)), 6)
