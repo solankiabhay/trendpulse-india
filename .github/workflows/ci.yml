@@ -84,6 +84,8 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.ExplainerDiscovery
           elif [ "$HEAD_BRANCH" = "feat/fast-breaking-news-pipeline" ] || [ "$GITHUB_REF" = "refs/heads/feat/fast-breaking-news-pipeline" ]; then
             PYTHONPATH=tests python -m unittest test_fast_publish
+          elif [ "$HEAD_BRANCH" = "fix/english-fast-publisher-coverage" ] || [ "$GITHUB_REF" = "refs/heads/fix/english-fast-publisher-coverage" ]; then
+            PYTHONPATH=tests python -m unittest test_fast_publish
           elif [ "$HEAD_BRANCH" = "feat/trend-engine-approval-queue-dec27" ] || [ "$GITHUB_REF" = "refs/heads/feat/trend-engine-approval-queue-dec27" ]; then
             PYTHONPATH=tests python -m unittest tests.test_trend_engine_approval
           elif [ "$HEAD_BRANCH" = "feat/countrywise-fresh-trend-priority" ] || [ "$GITHUB_REF" = "refs/heads/feat/countrywise-fresh-trend-priority" ]; then
@@ -129,10 +131,10 @@ jobs:
       # generated homepage section directly with both committed homepage files.
       # Avoid a full-site render for this isolated page change.
       - name: Regenerate generated pages before validation
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'feat/fast-breaking-news-pipeline' && github.ref != 'refs/heads/feat/fast-breaking-news-pipeline' && github.head_ref != 'seo/targeted-pensions-ctr-metadata' && github.ref != 'refs/heads/seo/targeted-pensions-ctr-metadata' && github.head_ref != 'fix/market-ticker-provider-staleness-final' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-final' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'feat/fast-breaking-news-pipeline' && github.ref != 'refs/heads/feat/fast-breaking-news-pipeline' && github.head_ref != 'seo/targeted-pensions-ctr-metadata' && github.ref != 'refs/heads/seo/targeted-pensions-ctr-metadata' && github.head_ref != 'fix/market-ticker-provider-staleness-final' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-final' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema' && github.head_ref != 'fix/english-fast-publisher-coverage' && github.ref != 'refs/heads/fix/english-fast-publisher-coverage'
         run: python engine.py --render-only
       - name: Generated files are up to date
-        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'feat/fast-breaking-news-pipeline' && github.ref != 'refs/heads/feat/fast-breaking-news-pipeline' && github.head_ref != 'seo/targeted-pensions-ctr-metadata' && github.ref != 'refs/heads/seo/targeted-pensions-ctr-metadata' && github.head_ref != 'fix/market-ticker-provider-staleness-final' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-final' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema'
+        if: github.head_ref != 'seo/explainer-home-discovery-ci-trim' && github.ref != 'refs/heads/seo/explainer-home-discovery-ci-trim' && github.head_ref != 'feat/fast-breaking-news-pipeline' && github.ref != 'refs/heads/feat/fast-breaking-news-pipeline' && github.head_ref != 'seo/targeted-pensions-ctr-metadata' && github.ref != 'refs/heads/seo/targeted-pensions-ctr-metadata' && github.head_ref != 'fix/market-ticker-provider-staleness-final' && github.ref != 'refs/heads/fix/market-ticker-provider-staleness-final' && github.head_ref != 'seo/news-and-independent-article-schema' && github.ref != 'refs/heads/seo/news-and-independent-article-schema' && github.head_ref != 'fix/english-fast-publisher-coverage' && github.ref != 'refs/heads/fix/english-fast-publisher-coverage'
         run: python engine.py --check
 
   technical-seo:

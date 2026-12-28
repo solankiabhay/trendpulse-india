@@ -40,6 +40,14 @@ class FastPublishTests(unittest.TestCase):
             self.assertIn(name, cfg["fast_publish_feed_names"])
             self.assertEqual(feeds[name]["market"], "IN")
             self.assertEqual(feeds[name]["category"], "markets")
+        # The five-minute lane must cover the main English news categories,
+        # not only business feeds and market/regulator announcements.
+        for name in ("Google News NATION (en)", "Google News WORLD (en)",
+                     "Google News TECHNOLOGY (en)", "Google News ENTERTAINMENT (en)",
+                     "Google News SPORTS (en)", "Google News SCIENCE (en)",
+                     "Google News HEALTH (en)", "Google News POLITICS (en)",
+                     "Google News GAMING (en)"):
+            self.assertIn(name, cfg["fast_publish_feed_names"])
 
     def test_fast_publish_skips_public_render_when_no_story_is_eligible(self):
         with tempfile.TemporaryDirectory() as temp:
