@@ -273,7 +273,7 @@ def indexability_reasons(p, cfg) -> list[str]:
     # posts may not carry article_length_chars; a missing cached metric must not
     # silently bypass the minimum-content gate.
     measured_length = len(tidy(summary + "\n\n" + tidy(p.get("article_body", ""))))
-    if measured_length < cfg.get("min_article_chars", 1500):
+    if measured_length < cfg.get("min_index_article_chars", cfg.get("min_article_chars", 1500)):
         reasons.append("article_below_minimum_length")
     # Avoid indexing a page in the wrong language when its digest is clearly dominated by another script.
     lang = p.get("lang")
@@ -282,6 +282,27 @@ def indexability_reasons(p, cfg) -> list[str]:
     if lang == "en" and deva_ratio(summary) >= 0.40 and latin_ratio(summary) < 0.40:
         reasons.append("english_summary_script_mismatch")
     return reasons
+
+
+def reader_visible(p, cfg) -> bool:
+    """Show a clearly sourced short brief to readers without treating it as search-ready."""
+    summary = tidy(p.get("source_summary") or p.get("summary", ""))
+    body = tidy(p.get("article_body", ""))
+    content = tidy(summary + " " + body)
+    source_publishers = {
+        canonical_publisher(str(s.get("publisher", "")), safe_url(s.get("url", ""))).casefold()
+        for s in p.get("sources", [])
+        if isinstance(s, dict) and safe_url(s.get("url", ""))
+    }
+    source_publishers.discard("")
+    return (
+        len(summary) >= int(cfg.get("min_summary_chars", 160))
+        and len(content.split()) >= int(cfg.get("min_publish_words", 35))
+        and len(content) >= int(cfg.get("min_publish_article_chars", 500))
+        and len(source_publishers) >= int(cfg.get("min_sources", 2))
+        and not promotional_content(p.get("title", ""), content)
+        and not SPECULATION_RE.search(p.get("title", "") + " " + content)
+    )
 
 
 def indexable(p, cfg) -> bool:
@@ -1281,7 +1302,7 @@ def source_titles_conflict(left: str, right: str) -> bool:
 _FIRST_PERSON_RE = re.compile(r"^[\"“‘']?\s*(?:I|I['’](?:m|ve|ll|d)|We|We['’](?:re|ve|ll)|My|Our|Me)\b")
 
 
-def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en"):
+def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en", max_sentences_per_source=3):
     """Build a readable, attributed digest from distinct source sentences.
 
     * Clipped RSS/page fragments (no sentence terminator, trailing ellipsis), headline echoes, boilerplate and
@@ -1312,9 +1333,9 @@ def build_evidence_digest(source_evidence, max_sources=5, max_words=90, lang="en
                 if any(jaccard(tokens(sentence), tokens(old)) >= 0.72 for old in selected + selected_global):
                     continue
                 selected.append(sentence)
-                if len(selected) == 3:
+                if len(selected) >= max_sentences_per_source:
                     break
-            if len(selected) == 3:
+            if len(selected) >= max_sentences_per_source:
                 break
         if not selected:
             continue
@@ -1449,7 +1470,7 @@ def enrich_candidate_summary(c, cfg, max_sources=5, diagnostics=None):
                 if evidence_paragraphs:
                     diagnostics["sources_with_evidence"] += 1
                     source_evidence.append({"publisher": publisher, "title": source.get("title", ""), "url": final_url, "paragraphs": evidence_paragraphs})
-                    short = _short_attributed_text(evidence_paragraphs[0], max_words=45)
+                    short = _short_attributed_text(evidence_paragraphs[0], max_words=25)
                     if c.get("lang") == "hi":
                         short = clean_hindi_excerpt(translate_to_hindi(short))
                     if not any(short.casefold() in old.casefold() or old.casefold() in short.casefold() for old in additions):
@@ -1551,7 +1572,7 @@ def enrich_candidate_summary(c, cfg, max_sources=5, diagnostics=None):
         else:
             # No paid API key: publish a transparent, source-attributed digest instead
             # of inventing long-form prose or leaving the article body nearly empty.
-            evidence_digest = build_evidence_digest(source_evidence, lang=c.get("lang", "en"))
+            evidence_digest = build_evidence_digest(source_evidence, max_sources=2, max_words=25, lang=c.get("lang", "en"), max_sentences_per_source=1)
             if evidence_digest:
                 c["article_body"] = evidence_digest
 
@@ -1666,12 +1687,12 @@ def check_quality(c, cfg, now) -> list:
     summary = tidy(raw_summary)
     if (c.get("boilerplate_summary")
             or len(summary) < cfg["min_summary_chars"]
-            or content_context_needs_refresh(summary, c.get("article_body", ""), min_words=int(cfg.get("min_index_words", 60)))
+            or content_context_needs_refresh(summary, c.get("article_body", ""), min_words=int(cfg.get("min_publish_words", 60)))
             or (headline_rollup_needs_refresh(raw_summary, t, c.get("sources", []))
                 and not c.get("article_body"))):
         r.append("insufficient_value")
     article_text = tidy(summary + "\n\n" + c.get("article_body", ""))
-    if len(article_text) < cfg.get("min_article_chars", 1500):
+    if len(article_text) < cfg.get("min_publish_article_chars", cfg.get("min_article_chars", 1500)):
         r.append("article_below_minimum_length")
     if source_excerpt_rollup_needs_refresh(c.get("article_body", "")):
         r.append("source_excerpt_rollup")
@@ -3529,7 +3550,7 @@ def list_page(cfg, scope, posts, path, alternates=(), now=None, cat_index=None):
     # an already-published story from the site archive.
     archive_items = [p for p, dt in dated if dt and dt < cutoff][:cfg.get("max_list_items", 60)]
     # Only genuinely recent, substantive stories enter the public homepage and its filters.
-    visible_items = [p for p in items if indexable(p, cfg)]
+    visible_items = [p for p in items if reader_visible(p, cfg)]
     # The Pulse is an editorial ranking based on the pipeline's freshness/source-coverage
     # score. It is deliberately not described as "most read" or "most popular".
     top = sorted(
@@ -5148,7 +5169,7 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                     duplicate = is_duplicate(c, known, cfg["duplicate_similarity"])
                     if live_fetcher and id(c) in enrichment_ids and not duplicate:
                         enrichment_diagnostics = {}
-                        enrich_candidate_summary(c, cfg, diagnostics=enrichment_diagnostics)
+                        enrich_candidate_summary(c, cfg, max_sources=(2 if fast_publish else 5), diagnostics=enrichment_diagnostics)
                         language = c.get("lang", "en")
                         language_diagnostics = stats["enrichment_diagnostics_by_language"].setdefault(language, {})
                         for key, value in enrichment_diagnostics.items():
