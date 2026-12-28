@@ -2779,3 +2779,32 @@ class EnrichmentShortlistTests(unittest.TestCase):
         self.assertEqual(engine.enrichment_shortlist(candidates, cfg), set())
 
 
+
+
+class ReaderVisibleBriefTests(unittest.TestCase):
+    def test_short_two_source_brief_is_reader_visible_but_remains_noindex(self):
+        cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        cfg.update({"min_publish_article_chars": 500, "min_publish_words": 35,
+                    "min_index_article_chars": 1500, "min_index_words": 60})
+        post = {
+            "lang": "en", "title": "Central bank announces a new policy framework",
+            "source_summary": ("Publisher A: Officials announced a new policy framework after the committee meeting, "
+                               "with implementation details expected in the published notice. "
+                               "Publisher B: The central bank said the framework will take effect after consultation."),
+            "article_body": ("Publisher A: “The committee approved the framework after reviewing the available evidence.” "
+                             "Publisher B: “The regulator said further operational details will follow in a formal notice.”"),
+            "sources": [{"url": "https://a.example/news"}, {"url": "https://b.example/news"}],
+        }
+        self.assertTrue(engine.reader_visible(post, cfg))
+        self.assertFalse(engine.indexable(post, cfg))
+
+    def test_reader_visible_brief_requires_two_valid_sources_and_real_context(self):
+        cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        post = {
+            "title": "Central bank announces a new policy framework",
+            "source_summary": ("Officials announced a new policy framework after the committee meeting, with "
+                               "implementation details expected in the published notice. " * 2),
+            "article_body": "Additional verified context from the official statement. " * 4,
+            "sources": [{"url": "https://a.example/news"}],
+        }
+        self.assertFalse(engine.reader_visible(post, cfg))
