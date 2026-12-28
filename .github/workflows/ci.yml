@@ -90,6 +90,8 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.MarketPages
           elif [ "$HEAD_BRANCH" = "fix/source-excerpt-rollup-quality-gate" ] || [ "$GITHUB_REF" = "refs/heads/fix/source-excerpt-rollup-quality-gate" ]; then
             PYTHONPATH=tests python -m unittest tests.test_source_excerpt_quality_gate
+          elif [ "$HEAD_BRANCH" = "feat/editorial-trust-standards" ] || [ "$GITHUB_REF" = "refs/heads/feat/editorial-trust-standards" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_seo.EditorialTransparency
           elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
             PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests tests.test_seo.ExplainerDiscovery
           elif [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
