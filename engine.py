@@ -1587,6 +1587,25 @@ def publishers(c) -> set:
     return {s["publisher"].casefold() for s in c["sources"]}
 
 
+FAST_PRIMARY_SOURCE_DOMAINS = {
+    "nseindia.com", "sebi.gov.in", "rbi.org.in", "pib.gov.in",
+}
+
+
+def fast_publish_has_corroboration(candidate) -> bool:
+    """Require two distinct publishers, or one direct primary public source, in fast mode."""
+    if len(publishers(candidate)) >= 2:
+        return True
+    for source in candidate.get("sources", []):
+        url = safe_url(source.get("url", ""))
+        if not url:
+            continue
+        host = host_of(url).casefold().split(":")[0].removeprefix("www.")
+        if any(host == domain or host.endswith("." + domain) for domain in FAST_PRIMARY_SOURCE_DOMAINS):
+            return True
+    return False
+
+
 def _trend_traffic_value(value) -> int:
     """Convert Google's approximate traffic band (for example, 5K+) to a lower-bound integer."""
     raw = normalize_text(str(value or "")).upper().replace(",", "").replace("+", "").strip()
@@ -5131,6 +5150,8 @@ def run(root, fetcher=None, now=None, render_only=False, dry_run=False, refresh_
                         by_market = stats["enriched_candidates_by_market"]
                         by_market[market] = by_market.get(market, 0) + 1
                     reasons = check_quality(c, cfg, now)
+                    if fast_publish and not fast_publish_has_corroboration(c):
+                        reasons = sorted(set(reasons + ["insufficient_independent_sources"]))
                     # Hindi machine translations may publish automatically after the
                     # same freshness, source, language, duplicate and substance checks as native posts.
                     if requires_hindi_editorial_review(c, cfg):
