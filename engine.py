@@ -2328,6 +2328,7 @@ def page(cfg, lang, path, title, desc, body, alternates=(), jsonld=None, noindex
     cl = "en" if lang not in LANGS else lang
     nav = [("home", up + "index.html", ""), ("english", up + "en/index.html", ""), ("hindi", up + "hi/index.html", "hi"),
            ("countries", f"{up}{cl}/countries.html", ""), ("markets", f"{up}{cl}/markets.html", ""),
+           ("business_finance", f"{up}{cl}/business-finance.html", ""),
            ("intelligence", f"{up}intelligence/index.html", ""), ("about", f"{up}{cl}/about.html", "")]
     navh = "".join(
         f'<li><a href="{esc(h)}"{(" hreflang=hi lang=hi" if lg else "")}{(" aria-current=page" if k == active else "")}>{esc(L[k])}</a></li>'
@@ -4453,6 +4454,17 @@ def business_finance_pages(cfg, posts):
             "reference": "Daily market reference",
             "reference_text": "Gold, silver, Sensex and Nifty reference data, with freshness notices and historical context.",
             "latest": "Latest business and finance coverage",
+            "guide": "How to use this hub",
+            "guide_intro": "Start with the topic that matters, check the original reporting, and use market reference pages for dated context rather than treating reference prices as live quotes.",
+            "sources_title": "Check the original sources",
+            "sources_text": "Open the publisher report and, where relevant, compare it with company announcements or official filings.",
+            "market_title": "Understand market references",
+            "market_text": "Check the displayed update date and freshness note before relying on gold, silver or index reference data.",
+            "standards_title": "Read our editorial standards",
+            "standards_text": "See how source links, summaries, corrections and unconfirmed details are handled.",
+            "about_link": "About TrendPulse",
+            "editorial_link": "Editorial policy",
+            "market_link": "Market reference data",
             "empty": "No qualifying business or finance stories are available yet. Check back as new coverage passes our editorial quality checks.",
             "note": "We link readers to original publishers and distinguish reported developments from official filings, company announcements and market data. Reference rates are not live trading quotes or investment advice.",
             "business_link": "Browse business news",
@@ -4472,6 +4484,17 @@ def business_finance_pages(cfg, posts):
             "reference": "दैनिक बाज़ार संदर्भ",
             "reference_text": "सोना, चाँदी, सेंसेक्स और निफ्टी के संदर्भ आँकड़े, अपडेट की स्थिति और पुराने रिकॉर्ड के साथ।",
             "latest": "बिज़नेस और वित्त की ताज़ा कवरेज",
+            "guide": "इस हब का उपयोग कैसे करें",
+            "guide_intro": "पहले अपनी रुचि का विषय चुनें, फिर मूल रिपोर्ट देखें। सोना, चाँदी और सूचकांकों के संदर्भ आँकड़ों को लाइव ट्रेडिंग भाव न मानें; उनकी अपडेट तारीख और स्थिति भी जाँचें।",
+            "sources_title": "मूल स्रोतों की जाँच करें",
+            "sources_text": "प्रकाशक की मूल रिपोर्ट पढ़ें और जहाँ ज़रूरी हो, कंपनी की घोषणा या आधिकारिक फाइलिंग से तुलना करें।",
+            "market_title": "बाज़ार संदर्भ समझें",
+            "market_text": "सोना, चाँदी और सूचकांकों के आँकड़ों पर भरोसा करने से पहले उनकी अपडेट तारीख और ताज़गी की सूचना देखें।",
+            "standards_title": "संपादकीय मानक पढ़ें",
+            "standards_text": "जानें कि स्रोत लिंक, सारांश, सुधार और अपुष्ट जानकारी को कैसे संभाला जाता है।",
+            "about_link": "TrendPulse के बारे में",
+            "editorial_link": "संपादकीय नीति",
+            "market_link": "बाज़ार संदर्भ आँकड़े",
             "empty": "अभी गुणवत्ता-जाँच पास करने वाली बिज़नेस या वित्तीय खबरें उपलब्ध नहीं हैं। नई कवरेज आने पर फिर देखें।",
             "note": "हम पाठकों को मूल प्रकाशकों की रिपोर्ट तक पहुँचाते हैं और खबरों को आधिकारिक फाइलिंग, कंपनी घोषणाओं तथा बाज़ार आँकड़ों से अलग रखते हैं। संदर्भ दरें लाइव ट्रेडिंग भाव या निवेश सलाह नहीं हैं।",
             "business_link": "बिज़नेस खबरें देखें",
@@ -4479,6 +4502,14 @@ def business_finance_pages(cfg, posts):
             "reference_link": "बाज़ार संदर्भ आँकड़े देखें",
         },
     }
+    finance_terms = (
+        "stock", "share", "market", "econom", "finance", "financial", "bank", "sebi", "ipo",
+        "earning", "revenue", "profit", "invest", "rupee", "rbi", "tax", "trade", "industry",
+        "corporate", "company", "companies", "budget", "inflation", "epfo", "pension", "waaree",
+        "premier energies", "hdfc", "nifty", "sensex", "gold", "silver", "व्यापार", "शेयर",
+        "बाज़ार", "अर्थव्यवस्था", "वित्त", "बैंक", "सेबी", "आईपीओ", "निवेश", "कंपनी", "मुनाफा",
+        "महंगाई", "बजट", "सोना", "चाँदी", "निफ्टी", "सेंसेक्स", "ईपीएफओ",
+    )
     for lang in LANGS:
         c = copy[lang]
         path = f"{lang}/business-finance.html"
@@ -4487,7 +4518,9 @@ def business_finance_pages(cfg, posts):
             if original.get("lang") != lang:
                 continue
             post = editorial_category_post(original)
-            if post.get("category") in ("business", "markets") and indexable(post, cfg):
+            story_text = " ".join(str(post.get(key, "")) for key in ("title", "summary", "content")).casefold()
+            if (post.get("category") in ("business", "markets") and indexable(post, cfg)
+                    and any(term in story_text for term in finance_terms)):
                 latest.append(post)
         latest.sort(key=lambda p: p.get("published_at", ""), reverse=True)
         latest = latest[:6]
@@ -4505,12 +4538,19 @@ def business_finance_pages(cfg, posts):
         story_cards = "".join(card(p, "../", True) for p in latest)
         if not story_cards:
             story_cards = f'<p class="empty">{esc(c["empty"])}</p>'
+        guide_cards = (
+            f'<article class="card"><h3>{esc(c["sources_title"])}</h3><p>{esc(c["sources_text"])}</p><a class="more" href="editorial.html">{esc(c["editorial_link"])}</a></article>'
+            f'<article class="card"><h3>{esc(c["market_title"])}</h3><p>{esc(c["market_text"])}</p><a class="more" href="markets.html">{esc(c["market_link"])}</a></article>'
+            f'<article class="card"><h3>{esc(c["standards_title"])}</h3><p>{esc(c["standards_text"])}</p><a class="more" href="about.html">{esc(c["about_link"])}</a></article>'
+        )
         body = (
             '<article class="country-page business-finance-hub">'
             f'<header class="country-hub-hero"><p class="country-hub-kicker">TRENDPULSE INDIA · INTELLIGENCE</p>'
             f'<h1>{esc(c["h1"])}</h1><p>{esc(c["lead"])}</p></header>'
             f'<section aria-labelledby="business-finance-topics"><h2 id="business-finance-topics">{esc(c["topics"])}</h2>'
             f'<div class="grid">{topic_cards}</div></section>'
+            f'<section aria-labelledby="business-finance-guide"><h2 id="business-finance-guide">{esc(c["guide"])}</h2><p>{esc(c["guide_intro"])}</p>'
+            f'<div class="grid">{guide_cards}</div></section>'
             f'<section aria-labelledby="business-finance-latest"><h2 id="business-finance-latest">{esc(c["latest"])}</h2>'
             f'<div class="grid">{story_cards}</div></section>'
             f'<p class="notice">{esc(c["note"])}</p></article>'
@@ -4528,7 +4568,7 @@ def business_finance_pages(cfg, posts):
         ]}
         files[path] = page(cfg, lang, path, c["title"], c["desc"], body,
                            [("en", "en/business-finance.html"), ("hi", "hi/business-finance.html")],
-                           jsonld=graph)
+                           active="business_finance", jsonld=graph)
     return files
 
 

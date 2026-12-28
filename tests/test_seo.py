@@ -349,6 +349,9 @@ class BusinessFinancePages(unittest.TestCase):
             self.assertIn('rel="canonical"', html_page)
             self.assertIn('hreflang="en"', html_page)
             self.assertIn('hreflang="hi"', html_page)
+            self.assertIn("business-finance.html", html_page)
+            self.assertIn("aria-current=page", html_page)
+            self.assertIn("How to use this hub" if lang == "en" else "इस हब का उपयोग कैसे करें", html_page)
         self.assertIn("Business &amp; Finance Intelligence", files["en/business-finance.html"])
         self.assertIn("बिज़नेस और वित्तीय इंटेलिजेंस", files["hi/business-finance.html"])
 

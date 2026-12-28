@@ -94,6 +94,8 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_source_excerpt_quality_gate
           elif [ "$HEAD_BRANCH" = "feat/editorial-trust-standards" ] || [ "$GITHUB_REF" = "refs/heads/feat/editorial-trust-standards" ]; then
             PYTHONPATH=tests python -m unittest tests.test_seo.EditorialTransparency
+          elif [ "$HEAD_BRANCH" = "seo/business-finance-discovery-quality" ] || [ "$GITHUB_REF" = "refs/heads/seo/business-finance-discovery-quality" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_seo.BusinessFinancePages
           elif [ "$GITHUB_REF" = "refs/heads/main" ]; then
             PYTHONPATH=tests python -m unittest tests.test_global_intelligence.GlobalIntelligenceTests tests.test_seo.ExplainerDiscovery
           elif [ "$GITHUB_REF" = "refs/heads/$RESUME_BRANCH" ] || [ "$HEAD_BRANCH" = "$RESUME_BRANCH" ]; then
