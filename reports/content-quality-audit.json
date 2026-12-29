@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:54:39.067848+00:00",
+  "generated_at": "2026-12-29T20:27:08.747434+00:00",
   "methodology": {
     "purpose": "Mechanical triage signals for editorial review; not a fact-check or quality certification.",
     "context_threshold_words": 60,
@@ -13,23 +13,23 @@
     ]
   },
   "summary": {
-    "total_articles": 1424,
+    "total_articles": 1426,
     "by_language": {
       "en": {
-        "articles": 1094,
-        "average_quality_score": 82.0,
-        "thin_context": 348,
+        "articles": 1096,
+        "average_quality_score": 81.9,
+        "thin_context": 350,
         "single_or_zero_source_domain": 377,
-        "noindex": 1078,
+        "noindex": 1080,
         "pipeline_indexable": 16,
-        "pipeline_blocked": 1078,
+        "pipeline_blocked": 1080,
         "in_sitemap": 16,
         "indexability_reasons": {
-          "article_below_minimum_length": 863,
+          "article_below_minimum_length": 865,
           "english_summary_script_mismatch": 1,
           "source_excerpt_rollup": 528,
           "summary_below_minimum_length": 25,
-          "summary_needs_refresh": 421
+          "summary_needs_refresh": 423
         }
       },
       "hi": {
@@ -51,9 +51,9 @@
     },
     "flag_counts": {
       "fewer_than_2_distinct_source_domains": 697,
-      "page_is_noindex": 1193,
+      "page_is_noindex": 1195,
       "published_over_7_days_ago": 1210,
-      "thin_context_under_60_words": 351
+      "thin_context_under_60_words": 353
     }
   },
   "articles": [
@@ -4373,7 +4373,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7628,7 +7628,7 @@
         "finance.yahoo.com",
         "thehindu.com"
       ],
-      "published_age_days": 61,
+      "published_age_days": 62,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11936,7 +11936,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12529,7 +12529,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12685,7 +12685,7 @@
         "pagesix.com",
         "theguardian.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14401,7 +14401,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14529,7 +14529,7 @@
         "nytimes.com",
         "thesun.co.uk"
       ],
-      "published_age_days": 41,
+      "published_age_days": 42,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14795,6 +14795,34 @@
       "flags": [
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/maths-grand-unified-theory-may-be-partly-solved-thanks-to-ai-3a47f0878e.html",
+      "language": "en",
+      "title": "Math’s ‘grand unified theory’ may be partly solved thanks to AI",
+      "quality_score": 65,
+      "context_word_count": 49,
+      "context_paragraph_count": 1,
+      "source_link_count": 5,
+      "distinct_source_domains": [
+        "digg.com",
+        "kingy.ai",
+        "mlq.ai",
+        "officechai.com",
+        "scientificamerican.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "thin_context_under_60_words",
+        "page_is_noindex"
       ]
     },
     {
@@ -15257,6 +15285,32 @@
         "fewer_than_2_distinct_source_domains",
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/ministerstwo-pracy-szykuje-strategie-demograficzna-ma-siedem-7338b1aa54.html",
+      "language": "en",
+      "title": "Ministerstwo pracy szykuje strategię demograficzną. Ma siedem filarów",
+      "quality_score": 65,
+      "context_word_count": 32,
+      "context_paragraph_count": 1,
+      "source_link_count": 3,
+      "distinct_source_domains": [
+        "edgp.gazetaprawna.pl",
+        "gov.pl",
+        "transfery.info"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "thin_context_under_60_words",
+        "page_is_noindex"
       ]
     },
     {
@@ -18355,7 +18409,7 @@
         "bbc.com",
         "rediff.com"
       ],
-      "published_age_days": 41,
+      "published_age_days": 42,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20965,7 +21019,7 @@
         "rma.venturacounty.gov",
         "theguardian.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22271,7 +22325,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22828,7 +22882,7 @@
         "goal.com",
         "mashable.com"
       ],
-      "published_age_days": 58,
+      "published_age_days": 59,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24084,7 +24138,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25408,7 +25462,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -30122,7 +30176,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -35068,7 +35122,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
