@@ -344,8 +344,8 @@ class BusinessFinancePages(unittest.TestCase):
             html_page = files[path]
             self.assertIn("business-finance.html", html_page)
             self.assertIn("category/business.html", html_page)
-            self.assertIn("category/markets.html", html_page)
-            self.assertIn("markets.html", html_page)
+            self.assertIn('href="markets.html"', html_page)
+            self.assertNotIn('href="../en/category/markets.html"', html_page)
             self.assertIn('rel="canonical"', html_page)
             self.assertIn('hreflang="en"', html_page)
             self.assertIn('hreflang="hi"', html_page)
