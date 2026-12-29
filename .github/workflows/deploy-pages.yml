@@ -8,7 +8,6 @@ on:
     workflows:
       - Auto Blog
       - Publish generated Global Intelligence pages
-      - Fast Breaking News Publisher
     types: [completed]
 
 permissions:
