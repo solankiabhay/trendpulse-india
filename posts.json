@@ -2658,7 +2658,7 @@
           "publisher": "Amar Ujala"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-27T08:15:16.274057+00:00",
+      "summary_refresh_attempted_at": "2026-12-29T06:05:40.646515+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -3840,11 +3840,12 @@
           "publisher": "NDTV India"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-27T08:15:16.274057+00:00",
+      "summary_refresh_attempted_at": "2026-12-29T06:05:40.646515+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-29T06:09:14.213245+00:00",
       "image_path": "assets/news-images/6b2c60e12a041760b252.svg"
     },
     {
@@ -48864,7 +48865,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-16T13:45:21+00:00",
-      "generated_at": "2026-12-27T08:15:16.274057+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 92.09,
@@ -48924,10 +48925,11 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-27T08:15:16.274057+00:00",
+      "summary_refresh_attempted_at": "2026-12-29T06:05:40.646515+00:00",
       "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-29T06:09:14.213245+00:00",
       "image_path": "assets/news-images/3022e292fc2678a1995b.svg"
     },
     {
@@ -71344,6 +71346,748 @@
         }
       ],
       "image_url": "https://img.opencritic.com/article/o/DYuhaITISg9bFHXyACZmY4PccV8nNRWk.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-d4cead4a62",
+      "lang": "en",
+      "slug": "extremely-dangerous-drug-cocktail-known-as-happy-water-seize-d4cead4a62",
+      "url": "en/posts/extremely-dangerous-drug-cocktail-known-as-happy-water-seize-d4cead4a62.html",
+      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+      "summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMAGet our , or A highly dangerous synthetic drug cocktail popular in south-east…",
+      "source_summary": "Happy Water has led to hospitalisations and deaths overseas, while batch found by federal police had high dose of MDMAGet our , or A highly dangerous synthetic drug cocktail popular in south-east Asia has been seized for the first time by the Australian federal police (AFP), which has warned not to be fooled by its name.The powdered, crystalline or liquid substance known as “Happy Water” is typically dissolved in drinks and, in the seized batch, was found to contain up to eight times the common dose of psychoactive drug MDMA.",
+      "article_body": "",
+      "article_length_chars": 531,
+      "category": "world",
+      "published_at": "2026-12-29T05:40:00+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": "water",
+      "score": 104.76,
+      "market": "AU",
+      "feed_country": "",
+      "country": "AU",
+      "event_countries": [
+        "AU"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "AU": [
+          "Nine.com.au",
+          "The Canberra Times"
+        ]
+      },
+      "trending_in": [
+        "AU"
+      ],
+      "trend_markets": [
+        {
+          "country": "AU",
+          "feed": "Google Trends Australia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Deadly drug cocktail ‘Happy Water’ seized in Sydney ahead of New Year’s Eve",
+          "url": "https://www.nine.com.au/australia-news/deadly-drug-cocktail-happy-water-seized-sydney-new-years-eve-20261229-p61p8l.html",
+          "publisher": "Nine.com.au"
+        },
+        {
+          "title": "Warnings over powerful new 'Happy Water' drug cocktail",
+          "url": "https://www.canberratimes.com.au/story/9415036/warnings-over-powerful-new-happy-water-drug-cocktail/",
+          "publisher": "The Canberra Times"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/db1973982450fdf0750e4e2074bce93a66dcd05f/0_40_4848_3877/master/4848.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0fe2c66aa10b7a7d1c16621d119e4093",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-29T06:09:14.213245+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-dcf7710f21",
+      "lang": "en",
+      "slug": "jahmyr-gibbs-scores-twice-as-lions-hold-off-giants-to-book-n-dcf7710f21",
+      "url": "en/posts/jahmyr-gibbs-scores-twice-as-lions-hold-off-giants-to-book-n-dcf7710f21.html",
+      "title": "Jahmyr Gibbs scores twice as Lions hold off Giants to book NFC North showdown",
+      "summary": "Detroit win 17-10 at home for fourth straight victoryLions face Bears on Sunday with first place at stakeGiants’ division lead cut to one game over WashingtonJahmyr Gibbs ran for 94 yards and scored…",
+      "source_summary": "Detroit win 17-10 at home for fourth straight victoryLions face Bears on Sunday with first place at stakeGiants’ division lead cut to one game over WashingtonJahmyr Gibbs ran for 94 yards and scored two touchdowns, helping the Detroit Lions build a lead that was large enough for them to hold on for a 17-10 win over the New York Giants on Monday night.The Giants trailed 14-0 at half-time and gave themselves a chance to come back, forcing Detroit to punt late in the game.",
+      "article_body": "",
+      "article_length_chars": 474,
+      "category": "world",
+      "published_at": "2026-12-29T04:43:08+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": "detroit lions",
+      "score": 103.24,
+      "market": "GB",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "The New York Times",
+          "Yahoo Sports"
+        ]
+      },
+      "trending_in": [
+        "US",
+        "GB",
+        "NZ"
+      ],
+      "trend_markets": [
+        {
+          "country": "GB",
+          "feed": "Google Trends United Kingdom"
+        },
+        {
+          "country": "NZ",
+          "feed": "Google Trends New Zealand"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jahmyr Gibbs scores twice as Lions hold off Giants to book NFC North showdown",
+          "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Lions’ win sets up winner-take-all showdown vs. Bears, while Giants’ grip on NFC East slips - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7881572/2026/12/28/giants-lions-takeaways-result-score/",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Jahmyr Gibbs' best plays from 104-yard, 2-TD game vs. Giants | Week 16",
+          "url": "https://www.nfl.com/videos/jahmyr-gibbs-best-plays-from-104-yard-2-td-game-vs-giants-week-16",
+          "publisher": "NFL.com"
+        },
+        {
+          "title": "Betr Promo Code YAHOOBONUS. $100 Deposit Bonus + Up To $50 Free Entry For Giants at Lions",
+          "url": "https://sports.yahoo.com/betting/article/betr-promo-code-yahoobonus-100-deposit-bonus--up-to-50-free-entry-for-giants-at-lions-220000644.html",
+          "publisher": "Yahoo Sports"
+        },
+        {
+          "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Lions-Giants, MNF",
+          "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-lions-giants-mnf/",
+          "publisher": "CBS Sports"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-c55f811b64",
+      "lang": "en",
+      "slug": "happy-new-year-2027-wishes-messages-and-ai-cards-ready-to-se-c55f811b64",
+      "url": "en/posts/happy-new-year-2027-wishes-messages-and-ai-cards-ready-to-se-c55f811b64.html",
+      "title": "Happy New Year 2027 wishes, messages and AI cards ready to send",
+      "summary": "The Times of India: The clock is about to strike twelve. Someone is hunting for the last box of sweets, someone else has already dozed off on the sofa…\n\nAktualita.co: Happy New Year 2027: 36…",
+      "source_summary": "The Times of India: The clock is about to strike twelve. Someone is hunting for the last box of sweets, someone else has already dozed off on the sofa…\n\nAktualita.co: Happy New Year 2027: 36 Heartfelt Wishes, Messages and Captions to Share",
+      "article_body": "The Times of India: “Someone is hunting for the last box of sweets, someone else has already dozed off on the sofa, and your phone is filling up with…”\n\nAktualita.co: “Find 36 original Happy New Year 2027 wishes, heartfelt messages for family, friends and partners, professional greetings and short social media captions.”",
+      "article_length_chars": 560,
+      "category": "trending",
+      "published_at": "2026-12-29T05:40:00+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": "happy new year",
+      "score": 109.76,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IT": [
+          "Pasquale Pillitteri"
+        ],
+        "IN": [
+          "The Times of India"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Happy New Year 2027 wishes, messages and AI cards ready to send",
+          "url": "https://pasqualepillitteri.it/en/news/47648/happy-new-year-2027-wishes-messages-ai-cards",
+          "publisher": "Pasquale Pillitteri"
+        },
+        {
+          "title": "Happy New Year 2027: Top 50 Wishes, Messages and Quotes to share with your loved ones",
+          "url": "https://timesofindia.indiatimes.com/etimes/trending/happy-new-year-2027-top-50-wishes-messages-greetings-card-gifs-whatsapp-app-facebook-story-and-quotes-to-share-with-your-loved-ones/articleshow/137111419.cms",
+          "publisher": "The Times of India"
+        },
+        {
+          "title": "Happy New Year 2027: 36 Heartfelt Wishes, Messages and Captions to Share",
+          "url": "https://aktualita.co/en/culture-lifestyle/happy-new-year-2027-wishes-messages",
+          "publisher": "Aktualita.co"
+        }
+      ],
+      "image_url": "https://static.toiimg.com/thumb/msid-137111695,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-29T06:09:14.213245+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/a0d0d6912781a1323542.png"
+    },
+    {
+      "id": "en-ec4717068d",
+      "lang": "en",
+      "slug": "albanese-says-australia-doesnt-support-donald-trumps-strikes-ec4717068d",
+      "url": "en/posts/albanese-says-australia-doesnt-support-donald-trumps-strikes-ec4717068d.html",
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’Get our , or Australia has opposed…",
+      "source_summary": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’Get our , or Australia has opposed Donald Trump’s and urged the two countries to resolve the dispute diplomatically.The US president said an overnight assault on a naval shipyard in Havana was aimed at eliminating drone and missile programs – and had been a success. Trump said additional strikes weren’t planned but that .",
+      "article_body": "",
+      "article_length_chars": 483,
+      "category": "world",
+      "published_at": "2026-12-29T01:48:00+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.61,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "AU",
+      "event_countries": [
+        "AU"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "QA": [
+          "Al Jazeera"
+        ],
+        "AU": [
+          "The Australian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T22:24:45+00:00"
+        },
+        {
+          "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXNMNFhlUU8yMldGRlp4NzV3RFJ6dWJKV2tyUDBEbEhWMmpMYUt1Wm9GUEFoNC05NkhRUkNLbm5hSUxLa3RaQlh0ZVdObTA0WkxpQ1RlNGlicjJZcXp4S250cnNvYjl3MjVEcXM0XzNzT20zY2ZIOWxDOUFZWnBIUnhZMGl6SDlFSS1mU1hvTU05bVVPblpBVGhlRmxaMWV4RnM0VmsxUzd1ZFJQSURYTXJjSVg2UFJBVzREV09hSVlwd2h3?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T01:48:00+00:00"
+        },
+        {
+          "title": "Cuban drones US claims were a threat likened to a 'garage experiment'",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0pWUVRRTE0xSmJGOEpHZjJaZks0U1FtTjB2dEdpc3Q1M0xVWW90VUkzMDQ4d0FxTV9qM0p5X0RTN2pxbXFrYmVhVmc4dVNxRHhrUXlPNUlRbkZIWE12djJ1d2hsZkhmQ3RNd1JnV3B1eFBJTDZKVlh3c19FUzhUaDc0UUJXNVNMV0lzVTRmVHN1V2tHZW1NMkRBXzUzVTRJa2Z6a1lyOU8yUTNVTS1DRg?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Why did Trump strike Cuba now?",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5sWDVodDJYUVNsQ0dWVXpzU2g5UF9ZOTl2UmJ1SXNPWHQ2N3MzdFNERjM1dXpEM1plcU1vUkQtamJJQk9zUUszOHQ5Y2M1NFpMdTdnd21vRlVrWW1nSzMtMzZMcTdRVzFLaFV1RjhscVRIcVFfNXFfV0Fub9IBgAFBVV95cUxPajNPa3RnZkQzOU96WU45STlNbDM3MGM3TFBOMnFqSkhkcEY1S29XdEdpYnRmT2wwZUZMeHNGcUl6a29xc0hkT1owTTRURWRTUDVDTkJRZ1FDVWlLOFNnWDhIb2hfWXFVZ0lEWThwcHBPT3FOV2tmOE9GLXJYX2MxZg?oc=5",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Eight activists among Australians in Cuba",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN0Rkd3ZSejN5UlB5QVhQeGpPR01MeVhhc0k0eFVfelZlTFRLUkNmc0haLXkyLUNBQll6SU4wTFkyR1pDa2RWLUxUZXJZMGUxZG4wWHMtOGdZVTNTc1hEemtoRlEyajFtMzgzcng1TXZKNW94cDViY01BZDc5YjBrYlpZVVZvaUlycHltVHgyT0xvbHRBWVBMbHhpVEM0cXFHREJXUVd5Vk43a29hZ3R6SHdodGMtcElvWnRfdmhqeUV4T2hHSXBETWJiX3ktdHk1Vkp0Y19nTGVrd2o0eEh2NTc2bTRBdw?oc=5",
+          "publisher": "The Australian"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-090bce8be4",
+      "lang": "en",
+      "slug": "new-immigration-rules-are-a-threat-to-britains-economy-lette-090bce8be4",
+      "url": "en/posts/new-immigration-rules-are-a-threat-to-britains-economy-lette-090bce8be4.html",
+      "title": "New immigration rules are a threat to Britain’s economy | Letters",
+      "summary": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s plan for economic growth and innovationAndy Burnham cannot promise a plan for economic growth, AI sovereignty and…",
+      "source_summary": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s plan for economic growth and innovationAndy Burnham cannot promise a plan for economic growth, AI sovereignty and industrial renewal while introducing rules that risk undermining the talent needed to deliver it (‘ ).The concerns raised by more than 60 expose a fundamental contradiction in government policy. Under Shabana Mahmood’s new , changes taking effect on will extend the standard qualifying period for most skilled workers from five to 10 years. Those earning at least £50,271 may retain the five-year pathway, subject to other requirements. Excluding time spent on student and graduate visas particularly disadvantages early-career academics, whose salaries often fall below this threshold despite their contribution to British research.",
+      "article_body": "",
+      "article_length_chars": 825,
+      "category": "business",
+      "published_at": "2026-12-28T17:04:50+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 86.77,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "gov.uk",
+          "assets.publishing.service.gov.uk"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "New immigration rules are a threat to Britain’s economy | Letters",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T17:04:50+00:00"
+        },
+        {
+          "title": "10-year",
+          "url": "https://www.gov.uk/government/news/prime-minister-unveils-ten-year-plan-to-reset-britain-and-take-back-control-for-people-and-places?googsrc=ai-uk",
+          "publisher": "gov.uk"
+        },
+        {
+          "title": "Royal Society fellows",
+          "url": "https://www.timeshighereducation.com/news/residency-changes-will-harm-future-science-nobelists-say?googsrc=ai-uk",
+          "publisher": "timeshighereducation.com"
+        },
+        {
+          "title": "27 January 2027",
+          "url": "https://assets.publishing.service.gov.uk/media/6b1a786e03ce23c9c0f8b32b/E03741972__HC_791__-_Immigration_Rules_Changes__Web_Accessible_.pdf?googsrc=ai-uk",
+          "publisher": "assets.publishing.service.gov.uk"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-77df420d02",
+      "lang": "en",
+      "slug": "help-under-16s-adapt-to-social-media-ban-with-family-activit-77df420d02",
+      "url": "en/posts/help-under-16s-adapt-to-social-media-ban-with-family-activit-77df420d02.html",
+      "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+      "summary": "Rachel de Souza urges parents to listen to what children are worried about as platforms become off-limitsThe children’s commissioner has urged parents to help their children prepare for next year’s…",
+      "source_summary": "Rachel de Souza urges parents to listen to what children are worried about as platforms become off-limitsThe children’s commissioner has urged parents to help their children prepare for next year’s social media ban by organising more family activities such as walks and board games.Rachel de Souza said the ban was an opportunity for children to “rediscover activities that bring them together with friends and family”. From 26 May, 200 platforms including TikTok, Instagram and Snapchat .",
+      "article_body": "",
+      "article_length_chars": 489,
+      "category": "world",
+      "published_at": "2026-12-28T16:05:30+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 86.22,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "The Times",
+          "The Telegraph"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T16:05:30+00:00"
+        },
+        {
+          "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUlSalM1NE1uOHdjLXRFOGlnbFVCQUI3elozNWlfV2ttTzZsY0F3a1l5cHlldEwwUTFIR0s0RWZUUHd6cFNGRkVWQW9jOUFpcDV1anJINUtyWTFCM0RGUUJoeTM5NnhiY0FyeFZVWnhLQWI3OThHY19XeUZjUGkteVpRSklocXhvTDR2bGFDQ1FVR0lZRm1kY0tNMlZYNDE2U2RHRw?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T16:05:00+00:00"
+        },
+        {
+          "title": "‘Use board games to wean children off phones before social media ban’",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM01FZmVfejNOOUJkZ2RkaVdwc0dtNG8wTy1vR0xLSkJpX3FueU16WEJ5QjN1X0NxZW1EekhTUWNFXzFBN19PS3BZanpnd3RaR1ZXSWgyQTY5S2ZlcS12TjFVSVNsUi10cU1jWTI5OHZvOHdUOHQxOEhfZDExRHNORFdBb01ZMGJKbU1OaV8xQ2VJX1JXVHVrZ1pRMEJIZw?oc=5",
+          "publisher": "The Times"
+        },
+        {
+          "title": "Swap social media for board games, children’s commissioner tells parents",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1hRTURrQ2JLSHVuTjNjTmowTXFpYUlrTHoxMFZSdHktVnl0d1BVWE1uM29kckRWZHh1RGdsa0pseTlnOFJZeVptUnVGajd3b1pqXzYyZi0tcUtuRTdaVm1GWnlweXdjbzBEYVJiX1V6VWxWYVhtLVQxV0l5Umlwa0pIRHcwUlhoYThJSXhicldQbU11cVpsN05mSVUwZw?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "The year ahead: Digital youth work in the times of prohibition",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaGU1c2kxWVBfV1pORGVGckpPRWlacWdoZi12NnAyV3NYX056aFlYcy1fbGNTNXBfd2ZxUDZsX3hQcjNwR0gySm9fTUZ2czlqNVRsbFNFdXNkb1B5WGV5R0VabEdIZVJ2MGliUHJ4cS1Ydm1YR1padHpEcEFvcTFQY3ZGQXZ5cmxDUXFGLWRRRnQzWXRiSXFQWUI0NnlfRmJDcUx0SA?oc=5",
+          "publisher": "CYP Now"
+        },
+        {
+          "title": "Why the social media ban for under-16s in the UK and elsewhere could be great news for digital cameras",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaGJobDhsRG0zNm1fc0FUYXpNeWVEbXdiV1BwQWVuSlFzTExaMkZhZW10akotNjhITnVuMkxEcnFTWHg1MW9jVnJoTHViNFVsS09LM3Z4X01WOHNlY0hqTXNZeHpMRUtoWjVWNk1jeG5YMV9pcmlwcHcwdGt6b2toMzQxVHJnS3FwYm1aaG1sd2wwbUM4UEtZTTJGUVNvZldTODN0M3R5YllHd05ITk9kNXZTaF9vdE9kSkJ3M0NaUVdaSUg0ZzVIYklPOEU3WFdlTzhkc1ZDMksxNDhpUEE?oc=5",
+          "publisher": "Digital Camera World"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-1a96dbe0e5",
+      "lang": "en",
+      "slug": "havana-isolated-as-airlines-cancel-flights-as-it-happened-1a96dbe0e5",
+      "url": "en/posts/havana-isolated-as-airlines-cancel-flights-as-it-happened-1a96dbe0e5.html",
+      "title": "Havana isolated as airlines cancel flights – as it happened",
+      "summary": "This blog is now closed. Our live coverage , and see our full reports: Congresswoman Pramila Jayapal, who visited Cuba in April, has spoken out against Trump’s strike on the Communist nation. , she’s…",
+      "source_summary": "This blog is now closed. Our live coverage , and see our full reports: Congresswoman Pramila Jayapal, who visited Cuba in April, has spoken out against Trump’s strike on the Communist nation. , she’s written:Cuba poses absolutely no threat to the US, but Trump and Rubio are insistent on pulling us into another illegal war with potentially massive consequences for Cuban civilians, our troops and the American people.This illegal, dangerous escalation took place despite bipartisan warnings from Congress that Trump has no authority to undertake strikes against Cuba without authorization from Congress.Until a case has been made that Cuba directly threatens the safety of Americans, military action should not occur (without Congressional authorization).",
+      "article_body": "",
+      "article_length_chars": 756,
+      "category": "world",
+      "published_at": "2026-12-29T04:49:10+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 83.29,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Havana isolated as airlines cancel flights – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T04:49:10+00:00"
+        },
+        {
+          "title": "Posting on X",
+          "url": "https://x.com/RepJayapal/status/2137464359983165451?s=20",
+          "publisher": "x.com"
+        },
+        {
+          "title": "Havana isolated as airlines cancel flights – as it happened",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUUtnMldkekRtbzhEU2RBd3RWNXpyQXZQaDB5MTJ4SWcxTHBqbHZHNjZ4NXd6eFpEUGtadk1EMjAwTUxfdks4cFYwRVpPSkdTYmhpM0JqYWhKQmZzWWptWDVmb2QyQWZPOWxKY05LYmdiQUpLc0RhTnNsUzdBMVZPWlp4azJyZ1p6cFYzSHhuZU1MUW5BZFN6ZUlxUzBLR3FnczlvaENsOE5RZEhQanVZNWdfMG1MVlBQcHhSVDZmRHRCYV8zbk1seklobnA2cUV4a0RKNW5SNzJUNWpCQzVuckxkeGhmdw?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T07:28:00+00:00"
+        },
+        {
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lGdjRuZkVoRmxUaktRMV9WTkJpZ0FQAQ?hl=en-GB&gl=GB&ceid=GB%3Aen&oc=5",
+          "publisher": "news.google.com"
+        },
+        {
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lGdjRuZkVoRmxUaktRMV9WTkJpZ0FQAQ?hl=en-AU&gl=AU&ceid=AU%3Aen&oc=5",
+          "publisher": "news.google.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-e92465252d",
+      "lang": "en",
+      "slug": "trump-signs-law-to-boost-retirement-benefits-for-combat-inju-e92465252d",
+      "url": "en/posts/trump-signs-law-to-boost-retirement-benefits-for-combat-inju-e92465252d.html",
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneouslyDonald Trump signed a major veterans benefits package into law on Monday that will extend benefits…",
+      "source_summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneouslyDonald Trump signed a major veterans benefits package into law on Monday that will extend benefits and compensation for approximately , their families and caregivers.The allows combat-wounded, medically retired veterans to receive retirement pay and disability compensation simultaneously. Previously, combat-injured retirees with under 20 years of service had to give up a portion of their military retirement pay when they also received veterans affairs disability compensation.",
+      "article_body": "",
+      "article_length_chars": 580,
+      "category": "world",
+      "published_at": "2026-12-28T22:58:25+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 80.04,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T22:58:25+00:00"
+        },
+        {
+          "title": "59,000 medically retired, combat-injured veterans",
+          "url": "https://democrats-veterans.house.gov/news/press-releases/house-passes-major-richard-star-act-ending-the-wounded-veterans-tax",
+          "publisher": "democrats-veterans.house.gov"
+        },
+        {
+          "title": "Major Richard Star Take Care of America’s Veterans Act",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+          "publisher": "congress.gov"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-4bf44318ae",
+      "lang": "en",
+      "slug": "trumps-war-on-cuba-is-impulsive-ill-conceived-and-disastrous-4bf44318ae",
+      "url": "en/posts/trumps-war-on-cuba-is-impulsive-ill-conceived-and-disastrous-4bf44318ae.html",
+      "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
+      "summary": "This is a war of aggression and choice for which there is no justification and for which the administration has sought no congressional approvalWho does Donald Trump think will run Cuba for him?…",
+      "source_summary": "This is a war of aggression and choice for which there is no justification and for which the administration has sought no congressional approvalWho does Donald Trump think will run Cuba for him? Early Monday morning, while the country slept, his administration dropped the first bombs of a long-threatened war with the island nation, long blockaded by the United States and subjected, in the past months, to a series of sadistic and extortionate oil import restrictions that have succeeded in cutting off the country’s supplies of power, medicine and food.It worked well enough in Venezuela, where the state quickly reoriented itself into the service of Trump and his allies, and where American actors aligned with Donald Trump have been able to and obtain lucrative contracts in a rapid fashion.",
+      "article_body": "",
+      "article_length_chars": 796,
+      "category": "world",
+      "published_at": "2026-12-28T19:21:55+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 68.04,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "nytimes.com"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Trump’s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T19:21:55+00:00"
+        },
+        {
+          "title": "acquire state assets",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+          "publisher": "nytimes.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-7500cdf4f9",
+      "lang": "en",
+      "slug": "virginia-zoo-welcomes-birth-of-baby-pygmy-hippo-7500cdf4f9",
+      "url": "en/posts/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo-7500cdf4f9.html",
+      "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+      "summary": "Male calf that has yet to be named was born on 21 December at the Metro Richmond zoo and weighed in at 13lbA baby pygmy hippo was born at the Metro Richmond zoo in Virginia just days before…",
+      "source_summary": "Male calf that has yet to be named was born on 21 December at the Metro Richmond zoo and weighed in at 13lbA baby pygmy hippo was born at the Metro Richmond zoo in Virginia just days before Christmas, the zoo announced.Revealing the birth just a few days ago, the zoo the male calf was born on 21 December to parents Iris and Corwin. The fourth calf for the pair, he is their first male offspring and the baby brother of the zoo’s popular older pygmy hippo, Poppy.",
+      "article_body": "",
+      "article_length_chars": 464,
+      "category": "world",
+      "published_at": "2026-12-28T17:52:45+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 67.21,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T17:52:45+00:00"
+        },
+        {
+          "title": "said",
+          "url": "https://metrorichmondzoo.com/newsroom/pygmy-hippo-poppy-gets-a-baby-brother-for-christmas/",
+          "publisher": "metrorichmondzoo.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-7de2af120c",
+      "lang": "en",
+      "slug": "gang-of-eight-democrats-say-they-were-not-briefed-on-cuba-at-7de2af120c",
+      "url": "en/posts/gang-of-eight-democrats-say-they-were-not-briefed-on-cuba-at-7de2af120c.html",
+      "title": "‘Gang of eight’ Democrats say they were not briefed on Cuba attack amid bipartisan anger",
+      "summary": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were Multiple Democratic members of the “gang of eight”, the senior leaders in Congress…",
+      "source_summary": "People familiar tell the Guardian senior leaders in Congress weren’t notified despite White House claiming they were Multiple Democratic members of the “gang of eight”, the senior leaders in Congress who are typically briefed on the most sensitive intelligence and military operations, say they were not briefed or consulted before ’s on Cuba, despite the White House claiming the group had been notified.An administration official told that the “gang of eight” had been notified before the early morning . At a press conference at Mar-a-Lago on Monday morning, Trump said “Marco [Rubio] called everyone last night, some were not there, some didn’t pick up their phone, some did,” referring to his secretary of state.",
+      "article_body": "",
+      "article_length_chars": 717,
+      "category": "world",
+      "published_at": "2026-12-28T15:54:02+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 66.11,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "wsj.com"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "‘Gang of eight’ Democrats say they were not briefed on Cuba attack amid bipartisan anger",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T15:54:02+00:00"
+        },
+        {
+          "title": "the Wall Street Journal",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/u-s-notified-gang-of-eight-before-strikes-white-house-official-says-Tf8t9whtKrsURwbMOTnM",
+          "publisher": "wsj.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-f95547384c",
+      "lang": "en",
+      "slug": "now-trumps-gangsters-have-come-for-cuba-but-this-new-shakedo-f95547384c",
+      "url": "en/posts/now-trumps-gangsters-have-come-for-cuba-but-this-new-shakedo-f95547384c.html",
+      "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
+      "summary": "The US president is pursuing another Venezuela-style takeover, ignoring the reality on the ground and his own weakened positionIn The Godfather Part II, the mafia boss Michael Corleone visits Havana…",
+      "source_summary": "The US president is pursuing another Venezuela-style takeover, ignoring the reality on the ground and his own weakened positionIn The Godfather Part II, the mafia boss Michael Corleone visits Havana in 1958 with a view to expanding his criminal empire. The mounting violence of the Cuban revolution forms the backdrop to his efforts to cut deals with the corrupt Batista regime. Today, another gang of American wise guys is banging on Cuba’s rickety door. The new mob is known as the Trump administration, and these goodfellas, too, are fully prepared to use violence, as Monday’s “precision” showed. Theirs is a familiar protection racket, reinforced by threats of further, escalating military attacks. The pressure on Cuba to roll over and pay up is intense.The deal on offer is supposedly a free, democratic and more prosperous Cuba. But the unacceptable price is a Venezuela-style approach in which the US assumes overall, indirect sovereign control. This will be accompanied by a self-serving, business-led free-for-all that would probably enrich US “investors”, , connected local entrepreneurs and elite communist regime collaborators – at the expense of most ordinary people. The White House don, encouraged by his seizure , seeking to obscure his abject failure in Iran and keen to enforce his neo-imperialist “Donroe doctrine”, figures this is an offer Cuba cannot refuse.Simon Tisdall is a Guardian foreign affairs commentator",
+      "article_body": "",
+      "article_length_chars": 1436,
+      "category": "world",
+      "published_at": "2026-12-28T13:05:23+00:00",
+      "generated_at": "2026-12-29T06:05:40.646515+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 64.55,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "nytimes.com"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-28T13:05:23+00:00"
+        },
+        {
+          "title": "Cuban-American exiles",
+          "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+          "publisher": "nytimes.com"
+        }
+      ],
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
