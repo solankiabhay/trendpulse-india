@@ -269,6 +269,29 @@ class CountryPages(unittest.TestCase):
         self.assertNotIn("/en/country/canada.html", sm)
         self.assertNotIn("/hi/country/usa.html", sm)
 
+    def test_reader_visible_briefs_appear_in_country_counts_but_do_not_make_pages_indexable(self):
+        brief = "Officials confirmed the development and shared details with residents. " * 6
+        posts = [
+            mk(f"Market update briefing number {i}", trend=("US",), hours_ago=i + 1,
+               pubs=(("NPR", f"https://www.npr.org/story-{i}"), ("CNN", f"https://www.cnn.com/story-{i}")),
+               summary=brief)
+            for i in range(4)
+        ]
+        for post in posts:
+            self.assertTrue(engine.reader_visible(post, CFG))
+            self.assertFalse(engine.indexable(post, CFG))
+        files = engine.render_site(tmp_root(), CFG, posts, write=False, now=NOW)
+        hub = files["en/countries.html"]
+        self.assertIn("4 trending", hub)
+        self.assertIn("4 from local publishers", hub)
+        usa = files["en/country/usa.html"]
+        self.assertIn("Market update briefing number 0", usa)
+        self.assertIn("noindex", usa.split("</head>")[0])
+        trends = files["en/trends.html"]
+        self.assertIn("4 / 0 / 4", trends)
+        article = files[posts[0]["url"]]
+        self.assertIn("noindex", article.split("</head>")[0])
+
     def test_titles_and_descriptions_are_unique(self):
         keys = [k for k in self.files if "/country/" in k or k.endswith(("countries.html", "trends.html"))]
         for tag, rx in (("title", r"<title>(.*?)</title>"), ("description", r'name="description" content="(.*?)"')):
