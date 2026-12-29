@@ -4582,7 +4582,8 @@ def business_finance_pages(cfg, posts):
         latest = latest[:6]
         available_categories = category_groups(cfg, posts)
         business_href = "category/business.html" if (lang, "business") in available_categories else "../en/category/business.html"
-        markets_href = "category/markets.html" if (lang, "markets") in available_categories else "../en/category/markets.html"
+        # The dedicated markets reference page exists even when no market-news category archive does.
+        markets_href = "markets.html"
         topic_cards = (
             f'<article class="card"><h2>{esc(c["business"])}</h2><p>{esc(c["business_text"])}</p>'
             f'<a class="more" href="{business_href}">{esc(c["business_link"])}</a></article>'
