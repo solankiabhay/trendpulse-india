@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "en-378545b86f",
+      "lang": "en",
+      "title": "Perth Scorchers v Sydney Thunder: match preview",
+      "category": "trending",
+      "published_at": "2026-12-30T07:40:00+00:00",
+      "summary": "cricket.com.au: Overall: Sydney Thunder (11 wins), Perth Scorchers (nine wins)",
+      "sources": [
+        {
+          "title": "Perth Scorchers v Sydney Thunder: match preview",
+          "url": "https://www.cricket.com.au/news/4628918/big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+          "publisher": "cricket.com.au"
+        },
+        {
+          "title": "Match Predictions: Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder - December 30th",
+          "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-17th-match-perth-scorchers-vs-sydney-thunder-december-30th/115015.htm",
+          "publisher": "Cricket World"
+        },
+        {
+          "title": "Bosisto joins squad for Perth clash at Optus Stadium",
+          "url": "https://www.sydneythunder.com.au/news/4628916/bosisto-joins-squad-for-perth-clash-at-optus-stadium",
+          "publisher": "Sydney Thunder"
+        },
+        {
+          "title": "Scorchers v Thunder LIVE: Top four on the line in Perth's BBL blockbuster",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/big-bash-league-perth-scorchers-vs-sydney-thunder-live-scores-video-highlights-blog/1ix48wfxk99m114bqeuplzu9p7",
+          "publisher": "Fox Sports"
+        }
+      ],
+      "market": "IN",
+      "keyword": "thu vs sco",
+      "feed": "Google Trends India (daily)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "cricket.com.au: “Lance Morris (Perth Scorchers): The current BKT Golden Cap leader has been one of the stories of BBL|16 having reminded people of his bowling prowess…”",
+      "score": 114.45,
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "AU",
+          "feed": "Google Trends Australia"
+        }
+      ],
+      "trend_traffic": "500+",
+      "trend_started_at": "2026-12-30T07:40:00+00:00",
+      "trend_age_hours": 0.83,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-30T08:29:56.959744+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
       "id": "en-81eb447153",
       "lang": "en",
       "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
@@ -5263,55 +5321,6 @@
       "trend_traffic": "200+",
       "trend_started_at": "2026-12-28T12:40:00+00:00",
       "trend_age_hours": 0.26,
-      "freshness_window": "last_hour",
-      "queued_at": "2026-12-28T12:55:21.667965+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-ac0838955f",
-      "lang": "en",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "category": "trending",
-      "published_at": "2026-12-28T12:30:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-          "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-          "publisher": "CNBC"
-        },
-        {
-          "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia",
-          "publisher": "Al Jazeera"
-        },
-        {
-          "title": "Trump rails against Fed in late night post before sharing pic with Hollywood icon",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-federal-reserve-china-truth-social-b3108046.html",
-          "publisher": "The Independent"
-        }
-      ],
-      "market": "GB",
-      "keyword": "federal reserve system",
-      "feed": "Google Trends United Kingdom",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 93.18,
-      "trend_markets": [
-        {
-          "country": "GB",
-          "feed": "Google Trends United Kingdom"
-        }
-      ],
-      "trend_traffic": "100+",
-      "trend_started_at": "2026-12-28T12:30:00+00:00",
-      "trend_age_hours": 0.42,
       "freshness_window": "last_hour",
       "queued_at": "2026-12-28T12:55:21.667965+00:00",
       "reasons": [
