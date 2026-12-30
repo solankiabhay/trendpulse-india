@@ -2,6 +2,64 @@
   "version": 1,
   "items": [
     {
+      "id": "en-579d113d17",
+      "lang": "en",
+      "title": "After trading Anthony Davis, Wizards now must find out who and what they really are",
+      "category": "trending",
+      "published_at": "2026-12-30T01:00:00+00:00",
+      "summary": "Yahoo Sports: The Wizards will acquire Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick in the swap.",
+      "sources": [
+        {
+          "title": "After trading Anthony Davis, Wizards now must find out who and what they really are",
+          "url": "https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Warriors reportedly trade for Anthony Davis, send Draymond Green, Kristaps Porziņģis to Wizards in blockbuster swap",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/warriors-reportedly-trade-for-anthony-davis-send-draymond-green-kristaps-porzingis-to-wizards-in-blockbuster-swap-182956161.html",
+          "publisher": "Yahoo Sports"
+        },
+        {
+          "title": "Warriors NBA Finals Odds Surge After Anthony Davis Trade",
+          "url": "https://time.com/partner-content/prediction-markets/what-the-anthony-davis-trade-means-for-the-warriors-title-odds/",
+          "publisher": "Time Magazine"
+        },
+        {
+          "title": "Warriors get Anthony Davis, dump Draymond Green in blockbuster NBA trade",
+          "url": "https://nypost.com/2026/12/29/sports/warriors-get-anthony-davis-dump-draymond-green-in-blockbuster-nba-trade/",
+          "publisher": "New York Post"
+        }
+      ],
+      "market": "IN",
+      "keyword": "anthony davis golden state warriors",
+      "feed": "Google Trends India (daily)",
+      "machine_translated": false,
+      "translated_from": "",
+      "source_title": "",
+      "image_search_title": "",
+      "article_body": "Yahoo Sports: “The Wizards will acquire Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick in the swap.”",
+      "score": 120.07,
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "AE",
+          "feed": "Google Trends United Arab Emirates"
+        }
+      ],
+      "trend_traffic": "2000+",
+      "trend_started_at": "2026-12-30T01:00:00+00:00",
+      "trend_age_hours": 0.44,
+      "freshness_window": "last_hour",
+      "queued_at": "2026-12-30T01:26:24.333454+00:00",
+      "reasons": [
+        "insufficient_value",
+        "article_below_minimum_length"
+      ]
+    },
+    {
       "id": "en-837949c0c9",
       "lang": "en",
       "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
@@ -5225,55 +5283,6 @@
       "trend_started_at": "2026-12-28T05:56:40+00:00",
       "trend_age_hours": 0.56,
       "freshness_window": "last_hour",
-      "queued_at": "2026-12-28T06:30:13.712817+00:00",
-      "reasons": [
-        "insufficient_value",
-        "article_below_minimum_length"
-      ]
-    },
-    {
-      "id": "en-0f3ba5bc44",
-      "lang": "en",
-      "title": "Austin weather: Bracing for freezing Monday morning ahead of sunny, 70-degree New Year’s streak",
-      "category": "trending",
-      "published_at": "2026-12-28T02:50:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "title": "Austin weather: Bracing for freezing Monday morning ahead of sunny, 70-degree New Year’s streak",
-          "url": "https://www.fox7austin.com/weather/austin-weather-bracing-freezing-monday-morning-ahead-sunny-70-degree-new-years-streak",
-          "publisher": "FOX 7 Austin"
-        },
-        {
-          "title": "Near freezing temperatures tonight in Central Texas",
-          "url": "https://www.kxan.com/weather/forecast/cooler-behind-front-freezing-mornings-this-week/",
-          "publisher": "KXAN Austin"
-        },
-        {
-          "title": "Austin's Sunday Evening Forecast",
-          "url": "https://www.whio.com/weather/austins-sunday-evening-forecast/2fa62018-a2d3-46b2-9d04-925e50f3dc81/",
-          "publisher": "WHIO TV"
-        }
-      ],
-      "market": "IE",
-      "keyword": "chilly weather returning post christmas",
-      "feed": "Google Trends Ireland",
-      "machine_translated": false,
-      "translated_from": "",
-      "source_title": "",
-      "image_search_title": "",
-      "article_body": "",
-      "score": 79.96,
-      "trend_markets": [
-        {
-          "country": "IE",
-          "feed": "Google Trends Ireland"
-        }
-      ],
-      "trend_traffic": "100+",
-      "trend_started_at": "2026-12-28T02:50:00+00:00",
-      "trend_age_hours": 3.67,
-      "freshness_window": "last_4_hours",
       "queued_at": "2026-12-28T06:30:13.712817+00:00",
       "reasons": [
         "insufficient_value",
