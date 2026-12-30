@@ -2920,7 +2920,7 @@
           "publisher": "Navbharat Live"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-29T19:41:09.241479+00:00",
+      "summary_refresh_attempted_at": "2026-12-30T23:20:37.981644+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -3354,13 +3354,14 @@
           "publisher": "Navbharat Times"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-29T19:41:09.241479+00:00",
+      "summary_refresh_attempted_at": "2026-12-30T23:20:37.981644+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVzVaTV9fM2ZxZGpJMS1IMTVyNkNzS1hoNThLeUczeUpoa191YUw0TlYxU1htRkplQTVuMmJiN3VUeTBDOWNJSXgyYk9wOXJtamkyc2tiaHd5djMyNS1xNW1Id05BUGZQVmk4eTlZSExTYjNYQ2dCSmxkbGJxX1BWSW1mUzhXYml5YUIzVlJOTkVlYUJZMlBXMXk4MUl1TWpYLWNvcFF4dm9QVXlKZUNsanNjaFRtWFNNZ21odnlzd2xuWW9UZUxRTzVpSloyS25WMlRiWktGaXgwM0luODhoUXQ5Ymh2eG9UZjBHV0ptQmU2VktjcnB1MlJkWXZidw?oc=5&hl=en-US&gl=US&ceid=US%3Aen",
       "image_credit": "Jansatta",
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-30T23:23:16.285306+00:00",
       "image_path": "assets/news-images/b324fcfad99210007781.svg"
     },
     {
@@ -44763,7 +44764,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-14T13:59:10+00:00",
-      "generated_at": "2026-12-29T19:41:09.241479+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 83.31,
@@ -44809,10 +44810,11 @@
       "translated_from": "",
       "machine_translated": false,
       "translation_reviewed": false,
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-29T19:41:09.241479+00:00",
+      "summary_refresh_attempted_at": "2026-12-30T23:20:37.981644+00:00",
       "summary_refresh_version": 21,
+      "image_lookup_attempted_at": "2026-12-30T23:23:16.285306+00:00",
       "image_path": "assets/news-images/e5ad439ca03872535695.svg"
     },
     {
@@ -74893,6 +74895,904 @@
         }
       ],
       "image_url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/channing-tatum-as-gambit-in-the-void-in-deadpool-wolverine.jpg?w=1600&h=900&fit=crop",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-0ebc99e3a4",
+      "lang": "en",
+      "slug": "aston-villa-v-liverpool-premier-league-live-0ebc99e3a4",
+      "url": "en/posts/aston-villa-v-liverpool-premier-league-live-0ebc99e3a4.html",
+      "title": "Aston Villa v Liverpool: Premier League – live",
+      "summary": "The Guardian: It’s not been a great evening for Aston Villa. Their 13-match unbeaten run has come to an end, they’ll be missing Tyrone Mings for the…\n\nLiverpool FC: Andoni Iraola gave a fitness…",
+      "source_summary": "The Guardian: It’s not been a great evening for Aston Villa. Their 13-match unbeaten run has come to an end, they’ll be missing Tyrone Mings for the…\n\nLiverpool FC: Andoni Iraola gave a fitness update and discussed Liverpool converting chances, during a press conference ahead of the trip to Aston Villa.\n\nLiverpool FC: Bradley Barcola returns to start for Liverpool at Aston Villa tonight.\n\nYahoo: Unai Emery refused to underestimate Liverpool ahead of Wednesday night's showdown at Villa Park , insisting Andoni Iraola's side remain contenders for the crown despite…",
+      "article_body": "The Guardian: “It’s not been a great evening for Aston Villa.”\n\nLiverpool FC: “Andoni Iraola gave a fitness update and discussed Liverpool converting chances, during a press conference ahead of the trip to Aston Villa.”",
+      "article_length_chars": 784,
+      "category": "trending",
+      "published_at": "2026-12-30T22:40:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": "aston villa vs liverpool f.c. standings",
+      "score": 122.62,
+      "market": "IN",
+      "feed_country": "",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "IN": [
+          "ESPN India"
+        ],
+        "US": [
+          "Yahoo",
+          "ESPN"
+        ]
+      },
+      "trending_in": [
+        "IN",
+        "US",
+        "CA",
+        "AE",
+        "DE",
+        "FR",
+        "NZ"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "CA",
+          "feed": "Google Trends Canada"
+        },
+        {
+          "country": "AE",
+          "feed": "Google Trends United Arab Emirates"
+        },
+        {
+          "country": "DE",
+          "feed": "Google Trends Germany"
+        },
+        {
+          "country": "NZ",
+          "feed": "Google Trends New Zealand"
+        },
+        {
+          "country": "FR",
+          "feed": "Google Trends France"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Aston Villa v Liverpool: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+          "publisher": "Liverpool FC"
+        },
+        {
+          "title": "Aston Villa vs. Liverpool LIVE: Premier League score, updates and commentary",
+          "url": "https://www.espn.in/football/story/_/id/50920614/aston-villa-liverpool-live-premier-league-updates",
+          "publisher": "ESPN India"
+        },
+        {
+          "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa",
+          "publisher": "Liverpool FC"
+        },
+        {
+          "title": "'A favourite to win the trophy!' - Unai Emery delivers bold Liverpool verdict ahead of huge Villa Park clash",
+          "url": "https://ca.sports.yahoo.com/news/favourite-win-trophy-unai-emery-103929434.html",
+          "publisher": "Yahoo"
+        },
+        {
+          "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+          "url": "https://www.espn.co.uk/football/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
+          "publisher": "ESPN"
+        },
+        {
+          "title": "Confirmed Liverpool XI vs. Aston Villa: 4 changes, Wirtz starts, no Van Dijk",
+          "url": "https://www.thisisanfield.com/2026/12/confirmed-liverpool-xi-vs-aston-villa-premier-league/",
+          "publisher": "This Is Anfield"
+        },
+        {
+          "title": "Why Victor Munoz Is Not in Liverpool Squad to Play Aston Villa",
+          "url": "https://www.thisisanfield.com/2026/12/why-victor-munoz-is-not-in-liverpool-squad-to-play-aston-villa/",
+          "publisher": "This Is Anfield"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/282dd42219476dd51b5593e37a2dc4ae0ac41e39/209_0_3050_2441/master/3050.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=776689c4068fb414aa21b05e039f7485",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-09c43443cf",
+      "lang": "en",
+      "slug": "gucci-battles-pr-disaster-after-boss-says-top-customers-milk-09c43443cf",
+      "url": "en/posts/gucci-battles-pr-disaster-after-boss-says-top-customers-milk-09c43443cf.html",
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering slidingThe boss of Gucci is battling to contain a public relations disaster after describing…",
+      "source_summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering slidingThe boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom the luxury fashion house has chosen to “milk like cows”.In a leaked video filmed at a recent employee meeting, Luca de Meo, the chief executive of Gucci’s owner, Kering, also said the company’s most valuable clients, who spend tens of thousands of euros a year on luxury goods, “must have some kind of illness”.",
+      "article_body": "",
+      "article_length_chars": 547,
+      "category": "world",
+      "published_at": "2026-12-30T23:00:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": "gucci",
+      "score": 109.81,
+      "market": "US",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC"
+        ]
+      },
+      "trending_in": [
+        "US",
+        "GB"
+      ],
+      "trend_markets": [
+        {
+          "country": "US",
+          "feed": "Google Trends United States"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+          "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Kering CEO Apologizes For Saying Gucci’s Biggest Spenders Were Milked ‘Like Cows’",
+          "url": "https://www.huffpost.com/entry/italy-fashion-gucci-backlash_n_6b357b6ce4b0a1b65003bdbb",
+          "publisher": "HuffPost"
+        },
+        {
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "url": "https://www.bbc.com/news/articles/c68jj04n48meo",
+          "publisher": "BBC"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2cacbe60d7e43eb53b1a7352b364f771",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-30T23:23:16.285306+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-6150c77526",
+      "lang": "en",
+      "slug": "nick-park-sarah-storey-and-lando-norris-recognised-in-new-ye-6150c77526",
+      "url": "en/posts/nick-park-sarah-storey-and-lando-norris-recognised-in-new-ye-6150c77526.html",
+      "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+      "summary": "Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician GoldieThe Paralympian Sarah Storey, the Formula One driver Lando Norris and the Oscar-winning…",
+      "source_summary": "Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician GoldieThe Paralympian Sarah Storey, the Formula One driver Lando Norris and the Oscar-winning animator Nick Park have been recognised in the new year honours, which champion changemakers and campaigners among the 1,171 recipients.Park, the creator of Wallace and Gromit, said his knighthood was “totally unexpected” and a bonus to “having that amazing privilege in life to make films and fulfil your creative vision”.",
+      "article_body": "",
+      "article_length_chars": 519,
+      "category": "world",
+      "published_at": "2026-12-30T22:30:32+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": "lando norris",
+      "score": 118.54,
+      "market": "GB",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "Sky News",
+          "BBC",
+          "Sky Sports",
+          "The Times"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [
+        {
+          "country": "GB",
+          "feed": "Google Trends United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Knighthood for Wallace And Gromit creator in New Year Honours - as Lando Norris and Shirley Ballas made MBEs",
+          "url": "https://news.sky.com/story/knighthood-for-wallace-and-gromit-creator-in-new-year-honours-as-lando-norris-and-shirley-ballas-made-mbes-13628619",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "New Year Honours 2027: Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead list",
+          "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdzdKeGtXTFdaN19mVFVpbGZiY3ZCMUZKMDRpbnoyVGxUMlc2aVliNE5JMnJTRzZQOTZMcGlJUG9CM1dFV0czRlRSYWJka1JCSVJ6c0Eza1YxdG1YbXBxSzJTUlFQSl8wajVQRTRJVERuQ3ZyeUNvMGphS3I1ajZYVzR6ZUg0ZGlsRVZmTVZWNVFQdkNnT0NucWl6UjlVOWtJRnc?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T22:30:00+00:00"
+        },
+        {
+          "title": "Knighthood for Wallace And Gromit creator in New Year Honours - as Lando Norris and Shirley Ballas made MBEs",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS1hzSTVLdzlxelJNVDdSSUptZ3kzc1NzYk5TVnlOUHB4cUJkRFpSOVhYUEJvRVRWeE1vM0lqRHhmaERqM3pkY25ZM0RFQi1OVkxjMkE5LUVSbENMMzd3UEZveWdWVklLbjhPUmpjSGlOTHAyd3lNaVp4SmNkU1UtUFFwRkxMeW9fdzlPWTdmR0ZJRG4taDMtQ0dUSWNFUlFVWVcyd2pQZjFTYW1idDFJOS11dThjWlNSUTFwbmdCTTI4NWdtbUxRNE91bkpsa19BekZBTXJ2MUFPdw?oc=5",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "New Year Honours 2027: Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead list",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91Z01rU3BRaHVQaFBvUTF6UVNKX2wtLWo0SUZmU2pnUGo3WmRtWEhqUEtOQlZRa3hUanhTS1ZfbGlqS1UzMDU1TnZrT3dHSXVFQ3hCZTJRQXg0YU4zYXc?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "King's New Year's Honours list: Lando Norris and Jonny Bairstow among sports stars recognised in 2027 edition",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQenhaX015enpzb0NDUXJKUmRWellCb1dtT1YyYU1pa1BSM0F5bUFnTTFDaHJYQWZ4VHpRU0VtUEp3Mk9LLUtTTFVCSm82RWoxV3pzZGlLWWJoN2J1QTM3ai1aeUgtLUd2eE1PcHRzVllYUnFDbGt6YzFRVWFSWHhMV3RXUzB4M0tHTkFueFBjaE1CbU9ZaGpHWU9jTTVGNUFnSktlcGE1TFVQNHlWLWFUUHp0LTNjYmFGTjNrUGljem9IMThjcUtsc2JQbGNsTXJITUNNYjZvclA3ZTNWVE96TE9Sdw?oc=5",
+          "publisher": "Sky Sports"
+        },
+        {
+          "title": "Wallace and Gromit creator Nick Park knighted in new year honours",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnA0QlZfaHZCZlNMeEtZTi0xOEhhVnB0bUtQd2YzYzE0czQtVmVJU3Y5ZFVSWUlDSWVpZ29ZR2M0Vm9FNklEYWprc2FlZHRNX3E5eWRvbE40N0hxNGQ4c0hGWmZmZzZlcXpGVVVfS0FWbXlraUoyR0dxUlZrUlRTbE1qREtaWU5JSkg4QmV3UWpPVUE0S3JkUGZjNHVGSFJRbmtUUi1XMW5UQmc?oc=5",
+          "publisher": "The Times"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-66307d24f6",
+      "lang": "en",
+      "slug": "mom-braiding-her-daughters-hair-was-allegedly-killed-along-w-66307d24f6",
+      "url": "en/posts/mom-braiding-her-daughters-hair-was-allegedly-killed-along-w-66307d24f6.html",
+      "title": "Mom Braiding Her Daughter’s Hair Was Allegedly Killed Along with Son, 10, by Boyfriend Over Texts on His Phone: Police",
+      "summary": "The Independent: A Florida man accused of fatally shooting his 38-year-old girlfriend and her 10-year-old son in West Pensacola earlier this month was on probation at the…\n\nYahoo: This story Florida…",
+      "source_summary": "The Independent: A Florida man accused of fatally shooting his 38-year-old girlfriend and her 10-year-old son in West Pensacola earlier this month was on probation at the…\n\nYahoo: This story Florida Man Who Got Probation Instead of Prison Pleads Not Guilty to 2 Murder Charges first appeared on Globe . Follow Globe on…",
+      "article_body": "The Independent: “A Florida man accused of fatally shooting his 38-year-old girlfriend and her 10-year-old son in West Pensacola earlier this month was on probation at the…”\n\nYahoo: “This story Florida Man Who Got Probation Instead of Prison Pleads Not Guilty to 2 Murder Charges first appeared on Globe .”",
+      "article_length_chars": 624,
+      "category": "trending",
+      "published_at": "2026-12-30T23:00:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": "mom and son",
+      "score": 109.81,
+      "market": "IN",
+      "feed_country": "",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Independent"
+        ],
+        "US": [
+          "Yahoo"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mom Braiding Her Daughter’s Hair Was Allegedly Killed Along with Son, 10, by Boyfriend Over Texts on His Phone: Police",
+          "url": "https://people.com/mom-and-son-allegedly-killed-by-boyfriend-after-argument-over-texts-12424503",
+          "publisher": "People.com"
+        },
+        {
+          "title": "Florida man with 12 felonies avoided prison. Now he’s accused of killing mom, child",
+          "url": "https://www.the-independent.com/news/world/americas/crime/florida-antwan-edwards-probation-mother-son-killed-b3109339.html",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "Florida Man Who Got Probation Instead of Prison Pleads Not Guilty to 2 Murder Charges",
+          "url": "https://www.yahoo.com/news/us/articles/florida-man-got-probation-instead-185853494.html",
+          "publisher": "Yahoo"
+        }
+      ],
+      "image_url": "https://static.the-independent.com/2026/12/28/23/21/Antwan-Edwards.jpeg?trim=0%2C1%2C1%2C0&width=1200&height=800&crop=1200%3A800",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-30T23:23:16.285306+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/04ec47c4d6dd1d1f9ac0.jpg"
+    },
+    {
+      "id": "en-e8bbf475cb",
+      "lang": "en",
+      "slug": "man-utd-2-0-sunderland-marcus-rashford-and-bruno-fernandes-o-e8bbf475cb",
+      "url": "en/posts/man-utd-2-0-sunderland-marcus-rashford-and-bruno-fernandes-o-e8bbf475cb.html",
+      "title": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
+      "summary": "BBC: Marcus Rashford and Bruno Fernandes are on target as Manchester United win successive games for the first time this season by beating Sunderland 2-0.\n\nThe Guardian: Marcus Rashford put…",
+      "source_summary": "BBC: Marcus Rashford and Bruno Fernandes are on target as Manchester United win successive games for the first time this season by beating Sunderland 2-0.\n\nThe Guardian: Marcus Rashford put Manchester United ahead in the second minute before Bruno Fernandes scored in the second half for a 2-0 win against Sunderland\n\nGoal.com: Marcus Rashford opened the scoring for Manchester United in the second minute, then set up Bruno Fernandes for the second in the 67th. It was…\n\nSky Sports: Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream\n\niNFOnews.ca: Marcus Rashford and Bruno Fernandes got the goals against Sunderland at Old Trafford to seal successive wins for the first time this season and ensure…",
+      "article_body": "BBC: “Marcus Rashford and Bruno Fernandes are on target as Manchester United win successive games for the first time this season by beating Sunderland 2-0.”\n\nThe Guardian: “Manchester United are up to 15th after registering a second consecutive league win for the first time this season, their hero again Marcus Rashford who…”",
+      "article_length_chars": 1083,
+      "category": "trending",
+      "published_at": "2026-12-30T21:30:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": "manchester united f.c. standings",
+      "score": 106.98,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "BBC",
+          "The Guardian",
+          "Sky Sports"
+        ],
+        "CA": [
+          "iNFOnews.ca"
+        ]
+      },
+      "trending_in": [
+        "IN",
+        "GB",
+        "PH"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "PH",
+          "feed": "Google Trends Philippines"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Man Utd 2-0 Sunderland: Marcus Rashford and Bruno Fernandes on target",
+          "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+          "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "In numbers: Pochettino rescues Manchester United's sinking ship",
+          "url": "https://www.goal.com/en-in/news/in-numbers-pochettino-rescues-manchester-united-s-sinking-ship/blt699e4a9f1ff0a64d",
+          "publisher": "Goal.com"
+        },
+        {
+          "title": "Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "url": "https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "publisher": "Sky Sports"
+        },
+        {
+          "title": "Man United moves further away from Premier League relegation zone, Arsenal extends lead at top",
+          "url": "https://infonews.ca/news/8021141/man-united-moves-further-away-from-premier-league-relegation-zone-arsenal-extends-lead-at-top/",
+          "publisher": "iNFOnews.ca"
+        }
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0c7a/live/0cf062c0-0497-11f2-b462-6bbda1ac84cb.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-939a3add6d",
+      "lang": "en",
+      "slug": "fireworks-festive-rooftops-and-family-friendly-concerts-what-939a3add6d",
+      "url": "en/posts/fireworks-festive-rooftops-and-family-friendly-concerts-what-939a3add6d.html",
+      "title": "Fireworks, festive rooftops and family-friendly concerts: what’s on for New Year’s Eve in Australia’s capital cities?",
+      "summary": "From Sydney Harbour’s iconic fireworks display to fine dining on a Melbourne rooftop, here’s our list of some of the best ways to see in 2027Get our , or Australia will ring in the new year with a…",
+      "source_summary": "From Sydney Harbour’s iconic fireworks display to fine dining on a Melbourne rooftop, here’s our list of some of the best ways to see in 2027Get our , or Australia will ring in the new year with a record-breaking fireworks display, festive rooftops, concerts, family picnics and riverside dining.Use our NYE 2026 guide to find out when and where major events are happening around the country this New Year’s Eve.",
+      "article_body": "",
+      "article_length_chars": 412,
+      "category": "world",
+      "published_at": "2026-12-30T21:01:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.71,
+      "market": "AU",
+      "feed_country": "GB",
+      "country": "AU",
+      "event_countries": [
+        "AU"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "AU": [
+          "Nine.com.au"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Fireworks, festive rooftops and family-friendly concerts: what’s on for New Year’s Eve in Australia’s capital cities?",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/whats-on-for-new-years-eve-nye-2026-australia-fireworks-concerts-family-kids-transport",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T14:00:24+00:00"
+        },
+        {
+          "title": "Fireworks, festive rooftops and family-friendly concerts: what’s on for New Year’s Eve in Australia’s capital cities?",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeHpwaFlTZTYyMGY5SGdmMXlQWmxQMDhXNUc0QUM1UjUzam9pdjlmWUI4eVpwUFRYa3ZMazl0QUNMcV9Ibk5BamZWOFBNbEZET25QejczNnFPdzREMVZPTTFoYW5Xck9NeDNaRzBBUFo4OS1ESHpkTUR4NDJnNzFnVmR2dXM2dDJrSnNnbkh1UXdsUTNmZk9FVTRCeGJSZUVYMEdQS0VxLXR6WXJOeHo2OUt2ejhoSVh0QVFPR0RKWVJDc0pQc093YTlUMkUtek1hblJQNHRpNG4?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T21:01:00+00:00"
+        },
+        {
+          "title": "Where to catch the fireworks in your city this New Year's Eve",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDRVaE1Gb0dRTXJKdFIwOWxBTkNXZDlWVXRaNGh2N3Z4bUN5TzFScENlejFRWFBsTUo4UmlqbGtfeThXNjIzUWwxVG9wV0tTZVhmUW16S2hMQWd1TUpqdS1CV056M1lNM1RreUhQcXV5WXozMzcxS1JadWRuNWkxUTR2dEoybU1xNUxwWnN1R0p4aExoN1oxYjNudlpyRFRjUXVv?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Metro trains to ease transport pressures for New Year’s Eve fireworks",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZl9UQnRkcjNHMmw3MHBnZjdQVmRwSmdtNVVDVVRFNDlZcy0yQ3lLY1lTeXhJRnlEdDZoU3F1dFowTkRmY3g5b0pvODRQME5mOGp5YUc0cERpbzB1OVpmM1lFMTZlNDMtaFkzUHhCUGx6dWk2RTRzMkw5bTdMLVItTnNFWU1aVmt3VGFRZkk2ZWpPVTdmem1saEM2QTVpeG5CSzZxTl96a0NaNDFGMkVMRWlLekpjU29FbHJoSXBPNVQ5ZG9i?oc=5",
+          "publisher": "SMH.com.au"
+        },
+        {
+          "title": "New Year’s Eve revellers warned as police given special powers for weapons searches",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcVl0OXVpcElWaUo4LWdwakdxME5VM05qUjVWT2pmSkIzV0NtZVlfTTN2cHJldmtxMzNZc3ZlZzdLU1VDcXJZRzlXS3VJV2NSek5JVjJuM1ZBR20weEt6cTMxb291T0pPT1lyR1lYdnRvcXVBR0l0OE1rd0R4SF9ZZXU3QVRTSzhwYXRwTV90ZEJsVDNOdjcyeEQ4UmJPMXVabWVDSkR2eVVqUHFqTlJDU18wd29kdE1sVXBfSWlIbG5mWFRfTExrQWRnVERReXlnZzNCUmxSa1ZaMmw2SXFfTHRwX3FXU3lMc0lHZzN0d3N4SlJFRFhXQl9GY2JMdWV3dWZuNWtoVUl5QXJqbkJxU3BjV3p5M1A3RlF1VXFhSjI5NmQxYXc?oc=5",
+          "publisher": "Nine.com.au"
+        },
+        {
+          "title": "Sydneysiders need a reality check in new year",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUlRadVg2WmUwMGFZVjZ1Z2EwdWVsMllPY0RYUWNyaTJrd0xCbVAtUkhlZkk3V3ktc2w3aHh6RlNFdmdyNTM5aEhuNlhNNUtuRFBJRnhsTGVxT0FUVVp2eDF1MzF6S0I5OWMwSUJUNHpaTVRULUZaaEZ6UXlyNXp6YlMtbzd0LU9DMnd6VWNJelVmeWxwQkJYNndyb1dGbXRrWE5XWGxmWFZKSjR1ZkN6cG1pWXZ3WlNPd3FXNmo4cWs2YmtmRUF6UEZjQnhYdmN5TWpwMXMzZG9hbDJpRDVnOHpIZVNNNXFkRWt3ZTNFaTZZSTZzVHR5UzNVeFgzUQ?oc=5",
+          "publisher": "The Daily Telegraph"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-6dfe9f7d0d",
+      "lang": "en",
+      "slug": "ukraine-hit-by-huge-missile-and-drone-attack-shortly-before-6dfe9f7d0d",
+      "url": "en/posts/ukraine-hit-by-huge-missile-and-drone-attack-shortly-before-6dfe9f7d0d.html",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end warRussia has launched a huge missile and drone attack on Ukraine, shortly before the…",
+      "source_summary": "Russian attacks came as Trump said call with Putin had left him with ‘strong feeling’ that Moscow wanted to end warRussia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday.The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”.",
+      "article_body": "",
+      "article_length_chars": 536,
+      "category": "world",
+      "published_at": "2026-12-30T22:35:02+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.58,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "UA",
+      "event_countries": [
+        "UA"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "CNN",
+          "The New York Times"
+        ],
+        "DE": [
+          "DW.com"
+        ]
+      },
+      "trending_in": [
+        "US"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T16:02:46+00:00"
+        },
+        {
+          "title": "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd3pBR2tGYmVvQURvMDlzak5qVTJjU3NRdmhUY2NYeFpHQUZxMGJIYlFhSE9KaGFXbmdjUGNnLTR4REJya3Z6UGcyQW5qR1ljUjlJalhoTzhwNWIyNDlQV0xPWEJpZHpOT3B1cTBES1BpbnAzNXVmUmVmbkwwY2ktZEZRTFd5Vm1naC1Nc05RZ0Ricml0Ul9ZVGZjN1JiUlg5aWJJdWd3am94SWdkYnliSXNRZzZHTnIyQ3Fv?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T22:35:02+00:00"
+        },
+        {
+          "title": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjZLTE1TUWx0OV9OcjhqZzdMdkRVYk81T1pBZ1RiSEl4dnhueW1iVGlRMHRuSE9JLVpzbjNBa1kySFdTVFkzeHNWZ2JQU0FXUzZxWngwWjMwYjhidm0tcDNXN2V5LTl4R3RQOGVYZUFuaUUwMk10ZllWNkdheE5XR2h1a3JJaEYwZlJLaEo5MWJVX1JkUWVyUzR3?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZHB2d1RnWUdXYXZnbnM5WWNRUWtzU0I5MWs0bnp2WTI1MS14OVVxQzhEbkFTQTN6NFZrRUpmQlNZTURvLUNLNGtVV0lzcWdkam9HdmdMZnZhWmVGUGEwd21pWjFFS0FVZUVOV29tUnVlYldoamY5ZWVlaHdwUjBVTGFGX1d6U3BqRE9QMlFZVQ?oc=5",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVRGWFBTaW4ySWZGVzd0bzNxVktwclp2U0lmT3pBUXJKUkV1NDMwN1dGZGl3ZmNVSGVLazRSYi12WVdIN2hvQmNtc1ctbkNla3U5SzItX0JwSXZCTWd5XzVqZmVYRXNEZUpMMUlMNEFuRU04dVhwMElfY1lrendmLWpPU283dWlqUHZXenA1eWVQN2VKNGNBamU5MXFwZHFDNExLUWUwMmZfZzRIZVpB0gG0AUFVX3lxTE11N0xRMDFiYW9qdHZGVERKenhBcE5IVVNhZUNxNi1FRkRkNjZ1VnVIcmxqZTE1MXZKQy1ybVFlLWxxcFhGTTl5S1pBenBydDBUeUNCQmQzS3EwZ2JjSGNiS2RweTlMM0RTQi1xODhKWWR0dG5nWFcxeE04MFZJYXRKUDRINF8wcjdyOFJ1Rlowa0o4WnVlSFVTbnhUWmZNTk1UeHlYNG9jNUxNSzhmLU42NDZ5dA?oc=5",
+          "publisher": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Ukraine war: New Year ceasefire begins",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yRHlIUzZLaVZ1TVA5QlBLaUcweGs2Y3NiME1RVElRcGFRLS14Njh0a21uZDRNbVV6clNpVGVERFc1TjdfN19kRktRTnNJbkI4dlBPM0RpSzFEXzlmQmtINDhzd3M0WlVkb21WSXB2Y2ZCY2M5X2x4Q1Z6ZmRnQQ?oc=5",
+          "publisher": "DW.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-d1c81b3511",
+      "lang": "en",
+      "slug": "cuban-president-vows-never-to-surrender-as-world-leaders-con-d1c81b3511",
+      "url": "en/posts/cuban-president-vows-never-to-surrender-as-world-leaders-con-d1c81b3511.html",
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump…",
+      "source_summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US drew further criticism from global leaders.The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous” because Havana posed no security threat to the US.",
+      "article_body": "",
+      "article_length_chars": 460,
+      "category": "world",
+      "published_at": "2026-12-30T22:30:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.53,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "CNN",
+          "AP News",
+          "The Atlantic"
+        ]
+      },
+      "trending_in": [
+        "US"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T19:22:49+00:00"
+        },
+        {
+          "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUh6TnFsTEFwUmxBcFpLSnhxTXFvUXI1a2g1cUx1cGIwRngxbEVsUXptYldpU1B2WWJ2X3ZpcTFOUk9uSTNXd1VWQkRoTHlrSDVEZ0phdDVYYmYxNk85T09xQWQ5MDNOV2lweHQ3MVpsMlBCYV8yTGJ2S05iZGlYS1NxQ01acEdZdTVEY3lxSGpXdmsydWpvbGk4VmNBOW5OazZRR2ViQjFtT2k4cDFGd0FVbVJlR0FBNWZzODJZeXR5TnRMRXc?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T22:30:00+00:00"
+        },
+        {
+          "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
+          "publisher": "AP News"
+        },
+        {
+          "title": "Likely Illegal, Hard to Stop",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT3YySVNOTFFEeVY3cjJ2QVMxQnA2RlExMWg3dGZiS09QTjhYU0NUNmtGRmVuLTN0SEpHZkZrT1FOc1VjQUw0M1dWQzlFRmdvclF4azVFWHQzZmE1RDBQbEdnUlpsRmxqWUtXMW1kcjNfQ191THlWYnNmRkg3RGdZT3Z1UHdBdmotdHJWMG42T2tZUU0tY2ZmN3FGa2tobTVSMXVN?oc=5",
+          "publisher": "The Atlantic"
+        },
+        {
+          "title": "The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has.",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5",
+          "publisher": "Reuters"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-588f72d445",
+      "lang": "en",
+      "slug": "trumps-fever-dream-of-making-cuba-a-second-venezuela-will-fa-588f72d445",
+      "url": "en/posts/trumps-fever-dream-of-making-cuba-a-second-venezuela-will-fa-588f72d445.html",
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "summary": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikelyDonald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will…",
+      "source_summary": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikelyDonald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted.The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026.",
+      "article_body": "",
+      "article_length_chars": 453,
+      "category": "world",
+      "published_at": "2026-12-30T20:20:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.33,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "Financial Times",
+          "BBC"
+        ],
+        "US": [
+          "CNN",
+          "The New York Times"
+        ]
+      },
+      "trending_in": [
+        "US",
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+          "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T08:00:13+00:00"
+        },
+        {
+          "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlZyRGRkTWNQQzNHbXUxRnFXbll0dDhaTXhnMDZBTV84OWV5bXJWY2lBN3ZtSUh4WlFwS1RIVi10bE9jakFwc1VvZm1CTzNsM2U5OU55dEltOEg3R051MGJqUGE2NVBVMXRnZkh2M3ByOHdIU0U5WWN2MDlYcUZyRi1WT3hVX2xSMGlYcHZ3ZmNfRUFnUEZhR3lPYXBkbFktQ2c4TGFB?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T20:20:00+00:00"
+        },
+        {
+          "title": "Cuba’s ‘reopening’ trade is not for the faint of heart",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTUlFdlN6WFZSclFsdUJ1SXFIeU1BWHdxbVdpbExiMlJ5Ujl5OTg5WENxV2xsVUlZQWs0bV9iT3BXR1Q4dnpFTzBWaXBYMkRQa3NSWFcwYXJ1MWwtNnRlb2tLeEhmLWZzTTlLU2hieWpTalFSZkVlR3pXcGE2bzAyYW11aGg?oc=5",
+          "publisher": "Financial Times"
+        },
+        {
+          "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LUE4tZVItcUlqMzJaeDRGT0ZfdGdUWWNSMUhGeEtZOHBqUTRNanRrR0I2azhUbTI4czIyTW1QQU15ZC1fVnlFaUM1TmJ1RmRtTTVNaHdWN3o2NEE?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1wZVFOWVlGLWpXZGFJYWM4bUZQZ1luMEt3eHFja3NObmZIZ2VzRFAtUlE2N2ttR0h5NTdTVWctbVhHS2hoQ3gxX1Y3YThIWDlOeWhwVGNicmY0dFJFRXhMNERrdVlFcFI4cnpwZ0R1MnRDVnRlbl9VV1o5c3ZQZEoteTZDMktpcU5MamF3?oc=5",
+          "publisher": "CNN"
+        },
+        {
+          "title": "A Visual Guide to Cuba’s Leaders and Who the U.S. Could Install in Their Place",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3I3ZFJaRUI5aGthM3p6NWVuNzllaGRkYmxMRHBHSndYZHBmaFNfZ1Jzck84WFF2c2lVcXExQ25HamZQSHZfTkdzODIySFBxTEtNcUpDai1SR3czeDdqUk1zNS0teDFINWM2MW9ENG40Q2tBeHIwclY3ajNmcjhVeTNsN3NPay1rcmxzUUQzMXZQb1NtU1cw?oc=5",
+          "publisher": "The New York Times"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-c61f0d2ed9",
+      "lang": "en",
+      "slug": "dsa-praise-of-cubas-alternative-to-us-capitalism-draws-criti-c61f0d2ed9",
+      "url": "en/posts/dsa-praise-of-cubas-alternative-to-us-capitalism-draws-criti-c61f0d2ed9.html",
+      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+      "summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strikeA statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s…",
+      "source_summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strikeA statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrist Democrats, days before six DSA members elected in November’s midterm elections are sworn in to Congress.The organization said that while the US strike on Cuba was illegal under international and US law, the Cuban government was an “example of an alternative to US capitalism, imperialism and neocolonialism”.",
+      "article_body": "",
+      "article_length_chars": 613,
+      "category": "world",
+      "published_at": "2026-12-30T16:05:00+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 89.97,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC",
+          "The Times",
+          "The Telegraph"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T15:37:27+00:00"
+        },
+        {
+          "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGdxcVNjb0FHV292OFdYMFV1SkFuSTdmNkdIMGxWQ1ZuT3JkYmRCTTNnZUk0cUdIQzAxWGtnSTlZVjlOaWVycGtnX19RVWwzb3RxYUlVcElxYmpaX3RCVVo5STBEOTltc25Pdi12WWk0a1pZM1UzV1FxdDNsTHJnMTM2dEM4d0xTamVxU1BDTQ?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T16:05:00+00:00"
+        },
+        {
+          "title": "Police investigating after rival groups clash at Cuba demonstration in Glasgow",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqdUpsdmdDclBnYlFEdFNad0JpNEdidWFWVWtZSjVFMy0xc254dlo5azNXaklEaFpmSVFCTDlqV05NQWJVeWJhV21zOW9zN0RITzRhMXBPZDVCSHc?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Clashes at Cuba protests in Glasgow after US strikes",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONnBhOGNOWXZCZzVfMUVqc3VIVVpUQV9FWlpRdm1SdzV0OFJZclFKcUtuMjJxZVRHVjFtOFdob3RibVhiZmVRRXBNbmhhbE9QT1UtMGhhYnBqeS1xRWJ6cS1qd2RrRWpqME1lQ1RCQ3pQY3NYMjU4dVdSYjZGSjd5NnU5Mkl5cUdjdjJTUnJLZUk?oc=5",
+          "publisher": "The Times"
+        },
+        {
+          "title": "Democrats row over support for Cuba’s ‘exemplary’ government",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTWZYRWtodk1JWS05WUhLQjQ5RFp6c3Itdm51dzlVMGU3dDdJNWpnR0tQMThsWm52VjJNUVVEVkphSTlCanlsazZNdndIMEJrT29EX0pMajR1a3Jyd3oxNHBta2dhSEpMUTRfZjI0NHZzclFFY1dVazd2bG96N0ZwUGFOSGY5R0xZTk5KU0JweFVxWkRpS3hkMXk1NmN6QQ?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "Police probe assault on woman and hate crime after disturbance at Cuba protest",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS2dTbmRzb3BESU1NUWt1TlZSTk1YcWJRX2FnNkZ5emFuLUdWMExfWHl4bzNtRXZwME5iSkZTX21UdGxKS2VORER1Nkd3NHpSaGNrTi1QZWxkd2xZdVVac3ZOZVpfbkhOdmxXaWl4WTVEQXNpWDFTMUhrb3VyVWg5aGlFQVlmTW9zd29fcjJRRjNCV0xrOUxQRzZwWU9MQkpiVkU1YmRiSm5CY1VaUG5raw?oc=5",
+          "publisher": "STV News"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-a301d8a0fe",
+      "lang": "en",
+      "slug": "fed-officials-see-further-rate-hikes-amid-us-inflation-conce-a301d8a0fe",
+      "url": "en/posts/fed-officials-see-further-rate-hikes-amid-us-inflation-conce-a301d8a0fe.html",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point risesNearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting…",
+      "source_summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point risesNearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session.The Fed a quarter-point policy rate increase ​to a 4.00-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months.",
+      "article_body": "",
+      "article_length_chars": 662,
+      "category": "world",
+      "published_at": "2026-12-30T21:20:02+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 62.88,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T21:20:02+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-95ab7836ef",
+      "lang": "en",
+      "slug": "judge-refuses-prosecutors-request-to-sequester-jury-in-linds-95ab7836ef",
+      "url": "en/posts/judge-refuses-prosecutors-request-to-sequester-jury-in-linds-95ab7836ef.html",
+      "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+      "summary": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this yearA judge on Wednesday refused a prosecution request to sequester the jury in the…",
+      "source_summary": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this yearA judge on Wednesday refused a prosecution request to sequester the jury in the retrial next year of Lindsay Clancy, the Massachusetts mother accused of killing her three children in 2023, and ruled she will not have to undergo another psychiatric examination.Prosecutors had asked a court to sequester the jury, bar live courtroom video streaming and prohibit Clancy’s supporters from wearing pink to the courtroom.",
+      "article_body": "",
+      "article_length_chars": 529,
+      "category": "world",
+      "published_at": "2026-12-30T17:15:06+00:00",
+      "generated_at": "2026-12-30T23:20:37.981644+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 60.62,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T17:15:06+00:00"
+        }
+      ],
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
