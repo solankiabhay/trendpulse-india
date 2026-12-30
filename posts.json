@@ -324,7 +324,7 @@
       "source_summary": "Dainik Bhaskar: 'नाना पाटेकर ने अमिताभ से ₹1 ज्यादा फीस मांगी थी': 'दृश्यम' एक्टर बोले – अमिताभ बच्चन को 1 करोड़ दिए, नाना…\n\nInshorts: 'जब नाना पाटेकर ने ली थी अमिताभ से ₹1 ज्यादा फीस', 'इंस्पेक्टर गायतोंडे' ने सुनाया किस्सा | मैंने एक फिल्म में नाना के साथ काम किया था: कमलेश सावंत\n\nZoom TV: अमिताभ बच्चन से 1 रुपये ज्यादा फीस मांगते थे नाना पाटेकर? कमलेश सावंत ने साझा किया दिलचस्प किस्सा\n\nHindustan: जब नाना ने ली थी अमिताभ से ₹1 ज्यादा फीस, बोले – बच्चन साहब के साथ काम करूंगा तो..., Bollywood Hindi News\n\nWebdunia: नाना पाटेकर ने अमिताभ बच्चन से 1 रुपए ज्यादा फीस लेकर मचाई थी हलचल, कमलेश सावंत ने सुनाया कोहराम का किस्सा",
       "category": "entertainment",
       "published_at": "2026-10-17T08:10:58+00:00",
-      "generated_at": "2026-12-28T22:02:25.718547+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 79.76,
@@ -355,11 +355,12 @@
           "publisher": "Webdunia"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-28T22:02:25.718547+00:00",
+      "summary_refresh_attempted_at": "2026-12-30T05:10:07.217873+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-30T05:12:20.836298+00:00",
       "image_path": "assets/news-images/04494e1688e3559228b1.svg"
     },
     {
@@ -1354,7 +1355,7 @@
       "source_summary": "BBC: इमरान ख़ान के जीवन में संघर्ष पिता अनिल पाल और माँ नुज़हत ख़ान के रिश्ते में तनाव के कारण बचपन से ही रहा\n\nDainik Bhaskar: इमरान खान की कमबैक फिल्म पर बुरा असर: लीव इंडिया नोटिस के बीच पोस्टपोन होगी, दीवाली के बाद प्रमोशन करने…\n\nAajTak: 'वाह, मुंबई पुलिस?', इमरान खान के लीव इंडिया नोटिस से शॉक्ड किरण राव, GF लेखा का फूटा गुस्सा\n\nThePrint Hindi: ‘हम चुप क्यों हैं’ – इमरान खान ने 2009 के एक वीडियो में भारतीयों से वोट देने की अपील की थी\n\nInshorts: इमरान खान पर भड़के अशोक पंडित, कहा – पहले पढ़ें, बड़ों से कानून समझें फिर सड़क पर उतरें | Tap to know more",
       "category": "india",
       "published_at": "2026-10-17T10:04:57+00:00",
-      "generated_at": "2026-12-28T22:02:25.718547+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 79.57,
@@ -1385,11 +1386,12 @@
           "publisher": "Inshorts"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-28T22:02:25.718547+00:00",
+      "summary_refresh_attempted_at": "2026-12-30T05:10:07.217873+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
-      "image_lookup_version": 1,
+      "image_lookup_version": 2,
       "image_kind": "generated-fallback",
+      "image_lookup_attempted_at": "2026-12-30T05:12:20.836298+00:00",
       "image_path": "assets/news-images/c796c39308aed109383c.svg"
     },
     {
@@ -2425,7 +2427,7 @@
       "article_body": "Event-specific details could not be verified from the accessible sources. To avoid mixing reports from different matches, unrelated and generic text has been omitted. Check the original source links for confirmed details.",
       "category": "trending",
       "published_at": "2026-10-19T04:40:00+00:00",
-      "generated_at": "2026-12-28T22:02:25.718547+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
       "kind": "digest",
       "keyword": "oman vs nepal",
       "score": 89.88,
@@ -2446,7 +2448,7 @@
           "publisher": "Sportstar"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-28T22:02:25.718547+00:00",
+      "summary_refresh_attempted_at": "2026-12-30T05:10:07.217873+00:00",
       "summary_refresh_version": 21,
       "image_url": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20-webp/prd/gd6gpdjigyzvgf3smh0r",
       "image_lookup_attempted_at": "2026-11-03T16:07:12.103775+00:00",
@@ -73161,6 +73163,10 @@
         {
           "country": "GB",
           "feed": "Google Trends United Kingdom"
+        },
+        {
+          "country": "IE",
+          "feed": "Google Trends Ireland"
         }
       ],
       "sources": [
@@ -73181,6 +73187,752 @@
         }
       ],
       "image_url": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=757e1f1056f4bd4fec6199a696d50b24",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-3bab28cfe1",
+      "lang": "en",
+      "slug": "travis-head-rocked-in-grim-scenes-as-footage-exposes-fresh-i-3bab28cfe1",
+      "url": "en/posts/travis-head-rocked-in-grim-scenes-as-footage-exposes-fresh-i-3bab28cfe1.html",
+      "title": "Travis Head rocked in grim scenes as footage exposes fresh issue for Australia at the MCG",
+      "summary": "Yahoo News Australia: Travis Head 's brutal dismissal on day four at the MCG summed up Australia's struggles against New Zealand in the third cricket Test. With the…\n\nLivemint: The Australian duo of…",
+      "source_summary": "Yahoo News Australia: Travis Head 's brutal dismissal on day four at the MCG summed up Australia's struggles against New Zealand in the third cricket Test. With the…\n\nLivemint: The Australian duo of Josh Hazlewood and Jack Clayton stayed away from the team's celebrations after the dismissal of New Zealand's Tom Blundell on Day…",
+      "article_body": "Yahoo News Australia: “Travis Head 's brutal dismissal on day four at the MCG summed up Australia's struggles against New Zealand in the third cricket Test.”\n\nLivemint: “The Australian duo of Josh Hazlewood and Jack Clayton stayed away from the team's celebrations after the dismissal of New Zealand's Tom Blundell on Day…”",
+      "article_length_chars": 651,
+      "category": "trending",
+      "published_at": "2026-12-30T04:20:00+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": "josh hazlewood",
+      "score": 112.54,
+      "market": "IN",
+      "feed_country": "",
+      "country": "AU",
+      "event_countries": [
+        "AU"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "NDTV Sports",
+          "Livemint"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Travis Head rocked in grim scenes as footage exposes fresh issue for Australia at the MCG",
+          "url": "https://au.news.yahoo.com/travis-head-rocked-in-grim-scenes-as-footage-exposes-fresh-issue-for-australia-at-the-mcg-043624237.html",
+          "publisher": "Yahoo News Australia"
+        },
+        {
+          "title": "Two Australia Stars Forced To Celebrate Separately During 3rd New Zealand Test. Here's The Real Reason",
+          "url": "https://sports.ndtv.com/cricket/two-australia-stars-forced-to-celebrate-separately-during-3rd-new-zealand-test-heres-the-real-reason-12525281",
+          "publisher": "NDTV Sports"
+        },
+        {
+          "title": "AUS vs NZ: Josh Hazlewood, Jack Clayton isolate themselves from teammates amid viral illness during Boxing Day Test",
+          "url": "https://www.livemint.com/sports/cricket-news/aus-vs-nz-josh-hazlewood-jack-clayton-isolate-themselves-from-teammates-amid-viral-illness-during-boxing-day-test-11798517606159.html",
+          "publisher": "Livemint"
+        }
+      ],
+      "image_url": "https://s.yimg.com/lo/mysterio/api/b79f18621168c1833c47174479d25fa15ca4f66f2ff965142879c8fa19ad4109/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ftravis-head-cricket2_4705.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-30T05:12:20.836298+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/34f983d86d7e11a1f9be.jpg"
+    },
+    {
+      "id": "en-932923fdc4",
+      "lang": "en",
+      "slug": "japan-s-smfg-confirms-considering-additional-stake-in-yes-ba-932923fdc4",
+      "url": "en/posts/japan-s-smfg-confirms-considering-additional-stake-in-yes-ba-932923fdc4.html",
+      "title": "Japan's SMFG confirms considering additional stake in Yes Bank",
+      "summary": "ET BrandEquity: Japan's Sumitomo Mitsui Financial Group (SMFG) on Monday confirmed it was considering acquiring additional shares in Yes Bank, following reports that the Japanese financial…",
+      "source_summary": "ET BrandEquity: Japan's Sumitomo Mitsui Financial Group (SMFG) on Monday confirmed it was considering acquiring additional shares in Yes Bank, following reports that the Japanese financial group…\n\nBusinessLine: Yes Bank shares traded marginally lower on Tuesday morning, pausing after a sharp run-up fuelled by reports that Japan’s Sumitomo Mitsui Financial Group (SMFG) plans…",
+      "article_body": "ET BrandEquity: “Japan's Sumitomo Mitsui Financial Group (SMFG) on Monday confirmed it was considering acquiring additional shares in Yes Bank, following reports that the Japanese financial group…”\n\nBusinessLine: “Yes Bank shares traded marginally lower on Tuesday morning, pausing after a sharp run-up fuelled by reports that Japan’s Sumitomo Mitsui Financial Group (SMFG) plans…”",
+      "article_length_chars": 757,
+      "category": "trending",
+      "published_at": "2026-12-30T04:20:00+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": "yes bank share price",
+      "score": 112.54,
+      "market": "IN",
+      "feed_country": "",
+      "country": "JP",
+      "event_countries": [
+        "JP"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "Moneycontrol.com",
+          "BusinessLine"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Japan's SMFG confirms considering additional stake in Yes Bank",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/japans-smfg-confirms-considering-additional-stake-in-yes-bank/137104293",
+          "publisher": "ET BrandEquity"
+        },
+        {
+          "title": "Yes Bank shares jump 6.5% as Japan's SMBC eyes 60-62% stake in private lender",
+          "url": "https://www.moneycontrol.com/news/business/markets/yes-bank-shares-jump-6-5-as-japan-s-smbc-eyes-60-62-stake-in-private-lender-14112208.html",
+          "publisher": "Moneycontrol.com"
+        },
+        {
+          "title": "Yes Bank shares slips after rally on SMFG stake reports",
+          "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-slips-after-rally-on-smfg-stake-reports/article71867645.ece",
+          "publisher": "BusinessLine"
+        }
+      ],
+      "image_url": "https://etimg.etb2bimg.com/thumb/msid-137104293,imgsize-625606,width-1200,height=627,overlay-etbrandequity,resizemode-75/business-of-brands/japans-smfg-confirms-considering-additional-stake-in-yes-bank.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-4534aceae7",
+      "lang": "en",
+      "slug": "nifty-500-tracker-21-stocks-turn-multibaggers-1-4th-fall-ove-4534aceae7",
+      "url": "en/posts/nifty-500-tracker-21-stocks-turn-multibaggers-1-4th-fall-ove-4534aceae7.html",
+      "title": "Nifty 500 tracker: 21 stocks turn multibaggers; 1/4th fall over 20% in 2026",
+      "summary": "Business Today: Sterlite Technologies Ltd, Cupid Ltd, Sansera Technologies Ltd, Rubicon Research Ltd and MTAR Technologies Ltd are among the top five multibaggers from the Nifty 500…\n\nThe Economic…",
+      "source_summary": "Business Today: Sterlite Technologies Ltd, Cupid Ltd, Sansera Technologies Ltd, Rubicon Research Ltd and MTAR Technologies Ltd are among the top five multibaggers from the Nifty 500…\n\nThe Economic Times: The Indian stock market is struggling to recoup losses despite the sharp recovery rally in the second half of 2026, with Sensex and Nifty still…",
+      "article_body": "Business Today: “Sterlite Technologies Ltd, Cupid Ltd, Sansera Technologies Ltd, Rubicon Research Ltd and MTAR Technologies Ltd are among the top five multibaggers from the Nifty 500…”\n\nThe Economic Times: “The Indian stock market is struggling to recoup losses despite the sharp recovery rally in the second half of 2026, with Sensex and Nifty still…”",
+      "article_length_chars": 699,
+      "category": "trending",
+      "published_at": "2026-12-30T04:40:00+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": "laurus labs share",
+      "score": 109.72,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "IN": [
+          "Business Standard",
+          "Business Today",
+          "The Economic Times"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nifty 500 tracker: 21 stocks turn multibaggers; 1/4th fall over 20% in 2026",
+          "url": "https://www.business-standard.com/markets/news/nifty-500-tracker-21-stocks-turn-multibaggers-1-4th-fall-over-20-in-2026-126123000110_1.html",
+          "publisher": "Business Standard"
+        },
+        {
+          "title": "Sterlite Tech, Cupid, Sansera, Rubicon, MTAR shares: Top five 2026 multibaggers with up to 446% returns",
+          "url": "https://www.businesstoday.in/markets/stocks/story/sterlite-tech-cupid-sansera-rubicon-mtar-shares-top-five-2026-multibaggers-with-up-to-446-returns-576155-2026-12-29",
+          "publisher": "Business Today"
+        },
+        {
+          "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/giant-winners/slideshow/137074829.cms?from=mdr",
+          "publisher": "The Economic Times"
+        }
+      ],
+      "image_url": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b336437581a4-sterlite-technologies-ltd--cupid-ltd--sansera-technologies-ltd--rubicon-research-ltd--mtar-tech-294141963-16x9.jpg",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-30T05:12:20.836298+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/d42a67d4077f6c86a226.jpg"
+    },
+    {
+      "id": "en-bd40b8f14d",
+      "lang": "en",
+      "slug": "trump-likely-violating-constitution-with-truth-social-posts-bd40b8f14d",
+      "url": "en/posts/trump-likely-violating-constitution-with-truth-social-posts-bd40b8f14d.html",
+      "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "summary": "President rebuked over service giving firms access to market-moving information sooner than general publicDonald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a…",
+      "source_summary": "President rebuked over service giving firms access to market-moving information sooner than general publicDonald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday.In a written ruling, Judge J Paul Oetken cited a federal appeals court decision from 40 years ago that referenced the “evils inherent in allowing government to create a monopoly over the dissemination of public information in any form”.",
+      "article_body": "",
+      "article_length_chars": 563,
+      "category": "world",
+      "published_at": "2026-12-30T02:09:00+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.32,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "Financial Times"
+        ],
+        "US": [
+          "AP News",
+          "The Hill",
+          "USA Today"
+        ]
+      },
+      "trending_in": [
+        "US",
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T21:59:52+00:00"
+        },
+        {
+          "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
+          "publisher": "AP News",
+          "feed_timestamp": "2026-12-30T02:09:00+00:00"
+        },
+        {
+          "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, judge says",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa0E1MllUVVppZ3VmUTdDWHRfeWpOcTc0UmFuTy1RbVZxQ0o2QnRQSkhjMGs2RVJPX0lYcUFLLWIwbzZtR2dfMmFNdGxLQmdjdWN4ZXZ6X0ppMVhuU1lSbzZfd1M0ZnN6NnZFdkNuaFpkQXRWNXdXNk81Q3Q3eTBRM09zU21aakVmYXQ4dndGUkZmTnZDRlJzMEJIVE9IOW5IVXE0bWtJaktJTkowZDVwZ3FaWjh0SnNHNzFhaE5DTExST3JHUHJfNUxwNnkxUdIB1gFBVV95cUxNV2w0RmF3WWtxSHJ5MTM5Z0R4OXRzbkRBUFVsSmpoRUtkY3o2aEx5c1NGcGM5U2NmOC1FQU0wVlVMX2FKa0EtNzBmSXl3MmRrcXF5eHVaZThXTXdKU28xN2h6UU1QN0d6NEJhNVdCRnBOdS1XUGFON05SRjZxSFV1WHBhRmhwOGRFaHFvb0p6cnA3QTJQU2xFc2pidkFTdFhBaHNoNUVvV0lETGNQOEVzWjZYcUxnWFhGYUtaN0pBenEyZ0JhNGZWSC1TM0xrSENxM25jYmdR?oc=5",
+          "publisher": "NBC4 Washington"
+        },
+        {
+          "title": "Federal Court Finds Yes, It Is Likely Illegal for Trump to Charge $100K a Month to Read His Posts Early",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNjJLYkhmbzN3cjRwM2ZPRkpOcjVrbk9sUmRKdmtlSjBPTU5qY2NWU01BaDF4UUZ4R09Yc0FPQ1d0cUdaZ0g0TFpoaUQxZlFGUVZub2FPdDlfRkhCYTFXaEltOWpzTGcxaFREdjkxamFYQmJId3BEUWxMRF9rSThiejVIUTJxRkNTd3RQSjJZVTdMR3AyMkRjMkVaZlhtQXBiX0VxODJscl9fcUU0cm16dGlfUzFxMDRhZFptYVczdmlrSHRYT0NoM1M0SXc?oc=5",
+          "publisher": "Gizmodo"
+        },
+        {
+          "title": "Trump’s paid early access to Truth Social posts for Wall Street likely unconstitutional: Judge",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFNPQkEyRll5NERFQmZ0UDNCOURIZzZoNm81OThqTG1fMnFLaUY0cmtfdHhoM2lRdEZfTUR6b09FUDFWTlpUUkhrc1I4cEVITnhRMmI3OUxfSGhHVFNyeFV3YUJDOHg4cXZGWE5EVVlaMGcwUmZsVzJyY1E0SDJIMGZaWjdyUi1mOFIxeUNhRjNncHQwSUZr0gGcAUFVX3lxTE55VWdiWDlKZUlIdFhBNlVNbXZnUmJLcGlWbWY4dk4xaXdsUVp4bE51alY0UE5vNVRidHVNYWdTOGZpTVpmazNiaHRGSk5JOG1mOUszd05hWkZHalhSMTZkaVBSa1NCS09RajlnTmJ1UG5mTmpIU0pqN3l5Z3h1di1ZZElpSklXaDU3dUtvUlVWcEtuaEhVRWdBSVRnVA?oc=5",
+          "publisher": "The Hill"
+        },
+        {
+          "title": "Judge rules paid access to Trump's Truth Social posts likely unconstitutional",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWN5UnVDdlFaSFBmU0tIT1N0ZlZBaUR1UGhycW5Zc0I3cTNtY08zaHJHNU5ELXc4R0QwTk1UR3lBMzVuQTF6REZiNUd1Q1h6WmVsQzgycFJrMjJMMHBHUFRRaFJFR0k1eFpGZnlFWWxNY2phc0UwU0F4M2RUWEtxd2RXa0lYb2FuZjAtTmVTRnZsMlhkb2VBMGgtM1ZhYTg5dUhNWmRVQlQ2Zw?oc=5",
+          "publisher": "USA Today"
+        },
+        {
+          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T21:59:00+00:00"
+        },
+        {
+          "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdm1KMUhKaWlueVh1dmRWR05jaGVFX1FFSXhkaXp0N0FKbEZqbUhfYzhOTkR5eGROc2Z5aFRMOFJVZGRfR2laYktReEcwOEU1RXlRbGZGWnBHMEotZTVnY1M5T2c2OUkybXZvQ1p6VW9zYnNBY1REM0JOSkgtOUdWblBrbV8?oc=5",
+          "publisher": "Financial Times"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-a05acf50cc",
+      "lang": "en",
+      "slug": "brush-fire-on-hawaiis-big-island-threatens-homes-and-forces-a05acf50cc",
+      "url": "en/posts/brush-fire-on-hawaiis-big-island-threatens-homes-and-forces-a05acf50cc.html",
+      "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+      "summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residencesA fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of…",
+      "source_summary": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residencesA fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders.The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities said. Local residents posted on social media early Tuesday that the flames were within several hundred feet of houses and apartment complexes, while emergency crews used bulldozers to dig protective trenches near the homes.",
+      "article_body": "",
+      "article_length_chars": 628,
+      "category": "world",
+      "published_at": "2026-12-30T00:50:00+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.59,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "AP News"
+        ]
+      },
+      "trending_in": [
+        "GH"
+      ],
+      "trend_markets": [
+        {
+          "country": "GH",
+          "feed": "Google Trends Ghana"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T15:40:13+00:00"
+        },
+        {
+          "title": "Brush fire threatens homes and forces evacuations on Hawaii’s Big Island",
+          "url": "https://apnews.com/article/hawaii-fire-kona-evacuations-6f4165bd910b5b64aa8aca59e17c9149",
+          "publisher": "AP News"
+        },
+        {
+          "title": "Brush fire scorches more than 1.2K acres in North Kona",
+          "url": "https://www.staradvertiser.com/2026/12/29/photo-gallery/brush-fire-scorches-more-than-1-2k-acres-in-north-kona/",
+          "publisher": "Honolulu Star-Advertiser"
+        },
+        {
+          "title": "Kona brush fire 50% contained, mandatory evacuation order canceled",
+          "url": "https://www.hawaiitribune-herald.com/2026/12/29/hawaii-news/kona-brush-fire-causes-evacuations/",
+          "publisher": "Hawaii Tribune-Herald"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-2b1de7dfa5",
+      "lang": "en",
+      "slug": "astronauts-restore-iss-functionality-on-third-spacewalk-to-r-2b1de7dfa5",
+      "url": "en/posts/astronauts-restore-iss-functionality-on-third-spacewalk-to-r-2b1de7dfa5.html",
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside…",
+      "source_summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the , completing work to restore full functionality to one of the space station’s two external cooling loops, according to a astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that would address the affected hardware, which helps regulate temperatures to keep station systems operating.",
+      "article_body": "",
+      "article_length_chars": 631,
+      "category": "world",
+      "published_at": "2026-12-29T21:03:34+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 89.49,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "The Times"
+        ],
+        "US": [
+          "NPR"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+          "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T21:03:34+00:00"
+        },
+        {
+          "title": "statement from the US space agency.",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+          "publisher": "nasa.gov"
+        },
+        {
+          "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T21:03:00+00:00"
+        },
+        {
+          "title": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUm5adVh1RV9ETzlTT1Qwa3FlTFRDSEVMUFhOWktxMjc2WU1KeEdJQkQ3YnhhVWxSemNsbjZZX01GWjVXV0FlR3Rob0JONjQ0VER4RjBocTdjaUxmR2NkUmMzQ3VHQ0NPV2Jzd3ZnNUhMSjEzcUJ5SlJNTEVIOUdmOFd1ZVFFYmdiOHJ6Sm56U19LbTZPUWt4RFhKV0N6aUFSeEJSaUxn?oc=5",
+          "publisher": "NASA (.gov)"
+        },
+        {
+          "title": "Spacewalk to replace faulty pump on ISS successful",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkFnSEFOdTZUWFpVSG1uRjJtZmFMOVNIQjhSeW1OQ0lNZ3B4VkpYSDhTYS1mWVN1QWZOaWJZa1RTbVJyYnJFZDBMazBlXzVhT2UzNUx3NlQ0Y0xySDNuajByS2hZX2lXMlVlN0tmYVJKbjNUSG1teEVMX1F5dDFOYkhwbnAzamhiT3gxWFRtNEQ4eFVZdWlzQ0VHNA?oc=5",
+          "publisher": "NPR"
+        },
+        {
+          "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRTZabHNCUHQ4SThEaU9MUjdxM2NqLUoxMi1XY1p5dGhuOW1CQkZ6UmVsNUxJc2Ywc0tHNEhxek51ZHgtX2ZBaVdTa2pXZ0RRNDR4VENRT0tXUmUwbWdmQWt1bnkwSFVSN25nNE0zSGdsTUlUR0RwMTBZdUJjQXhsNFBLcU5CcWdZamg3VjJYeGpLNFg2ZHB0ZEpvQkFpRnVEdFlRWjdZdXZTR2UxTkJTa1NRNWNWS205TDB1ZXpwaUhLdTJYckE3SnNqYkdFM0NVRTlqMlVKR04?oc=5",
+          "publisher": "Space"
+        },
+        {
+          "title": "Successful spacewalk complete; replacement coolant pump up and running",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazU3elBtcTlwYUNCQTItdk0wa2JMTGtmaXZ6ZlQ2LTBNdHRQeVdzbTJfMm9yc1htVzRDbmNSNU5TNUlLMmFESk9nWkF0OF9pZU5ONGFJTGNTNzRRX0tPaTRnN0pRNUw5OXpDdVFLMDJ4TDZseU1od0J5MXZlWklSZTVZX1dFU2RPRURsNmZMV0NSNlhYOXRSdzYzM0VhRHEzRm05V0xpU3pITTBW?oc=5",
+          "publisher": "Spaceflight Now"
+        },
+        {
+          "title": "Astronauts avert disaster at International Space Station",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2w2RktzT1pxZkpvNTFXTERxQ3ozR2Q3OER2RzBIaU53cm9rd0RQczFrTWFKa2UtNVZ6d2FEMEozZWYtRkRmQzdRY3RLbk1NWmswUWpKM25jal94UWlNQTZwajBmLWNYQWYzN3VPZUw1bHcxYTlrQXFqbGE3cGlXc2hqejhlUDIyZTVtZ2x2TG5hdVJ5ejlVMnJ3NWU4SGhXSlhORTJfTjM?oc=5",
+          "publisher": "The Times"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-47690d0920",
+      "lang": "en",
+      "slug": "can-anthony-davis-give-steph-curry-and-the-warriors-one-last-47690d0920",
+      "url": "en/posts/can-anthony-davis-give-steph-curry-and-the-warriors-one-last-47690d0920.html",
+      "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+      "summary": "Trading away Draymond Green is the clearest sign yet that Golden State intend to make the most of what remains of Curry’s extraordinary primeWhat a career Anthony Davis has had. Only a few dozen…",
+      "source_summary": "Trading away Draymond Green is the clearest sign yet that Golden State intend to make the most of what remains of Curry’s extraordinary primeWhat a career Anthony Davis has had. Only a few dozen players in the history of the NBA can claim to be better than him, but even fewer can match his time in the league for twists and turns. He began as a much-hyped prodigy, sporting such a remarkable unibrow that it spawned a nickname. He began his career on the New Orleans Hornets. ( ) Somewhere in there, Charles Barkley gave him the additional moniker “Street Clothes”, for how often Davis sat courtside, injured and unavailable. LeBron James recruited Davis to the Lakers in 2019, where he served as perhaps the best teammate the King has ever had, and played one particularly remarkable, MVP-caliber season in 2020.Then stuff got weird. The Dallas Mavericks , for Davis, justifying it by claiming that “defense wins championships”. Dallas showed their undying belief in that statement by shedding Davis to the Washington Wizards within a year. And as of Tuesday, : he’s now a Golden State Warrior. In exchange, Washington get the ageing Draymond Green, the injured Moses Moody, the perpetually ailing Kristaps Porziņģis and an unprotected 2032 first-round pick.",
+      "article_body": "",
+      "article_length_chars": 1260,
+      "category": "world",
+      "published_at": "2026-12-29T21:59:32+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 70.01,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Can Anthony Davis give Steph Curry and the Warriors one last shot at an NBA title?",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T21:59:32+00:00"
+        },
+        {
+          "title": "Not a typo!",
+          "url": "https://www.espn.com/nba/story/_/id/8878315/new-orleans-hornets-announce-name-change-pelicans",
+          "publisher": "espn.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-d1877b7639",
+      "lang": "en",
+      "slug": "trump-administration-asks-supreme-court-to-allow-overhaul-of-d1877b7639",
+      "url": "en/posts/trump-administration-asks-supreme-court-to-allow-overhaul-of-d1877b7639.html",
+      "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+      "summary": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ programThe Trump administration is the supreme court for permission to overhaul a more than…",
+      "source_summary": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ programThe Trump administration is the supreme court for permission to overhaul a more than $4bn program to after a lower court ruled that it could not.At issue is the Department of Housing and Urban Development’s (HUD) attempt to reallocate roughly $1.3bn within the “Continuum of Care” program, which provides grants to non-profits, states, local governments, and tribes to provide housing and mental health services to people.",
+      "article_body": "",
+      "article_length_chars": 535,
+      "category": "world",
+      "published_at": "2026-12-29T16:59:41+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 67.24,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T16:59:41+00:00"
+        },
+        {
+          "title": "asking",
+          "url": "https://www.supremecourt.gov/DocketPDF/26/26A921/438679/20261228093250603_HUD_v_NAEH_SCT_stay_file.pdf",
+          "publisher": "supremecourt.gov"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-9f6fa77aeb",
+      "lang": "en",
+      "slug": "why-politicians-chasing-economic-growth-is-a-lie-radical-thi-9f6fa77aeb",
+      "url": "en/posts/why-politicians-chasing-economic-growth-is-a-lie-radical-thi-9f6fa77aeb.html",
+      "title": "Why politicians chasing economic growth is a lie | Radical Thinking – podcast",
+      "summary": "What if someone told you the truth about the economy? For years, governments have tried spending more, spending less, cutting red tape, Brexit, levelling up – and still failed to increase growth per…",
+      "source_summary": "What if someone told you the truth about the economy? For years, governments have tried spending more, spending less, cutting red tape, Brexit, levelling up – and still failed to increase growth per person in the UK. So what’s the lesson from the great British fairytale? On episode of Radical Thinking with Aditya Chakrabortty, the rebel economists Karel Williams and Sukhdev Johal explain why they believe praying for growth is a fool’s dream – and why it won’t improve your lifeYou can watch previous episodes of Radical Thinking Aditya’s suggested reading list for episode: As we say in the podcast, I’ve championed the work of Karel and Sukhdev and their colleagues for many years in the Guardian, and some of my columns are a good introduction to their approach.In our conversation we look at what life after growth looks like for towns and suburbs, and what it should look like. from south Wales in 2016 examines the present-day reality.For a broader analysis of how the UK has become highly unequal and increasingly stagnant, try .As part of the Foundational Economy Collective, Karel and Sukhdev put a lot of their analysis into freely available working papers. That circumvents the leisureliness and expense of academic publishing and gets their arguments in front of a wider public. A good example is .More recently, they’ve focused on the broken water system of England and Wales in a book called .",
+      "article_body": "",
+      "article_length_chars": 1410,
+      "category": "business",
+      "published_at": "2026-12-29T14:00:55+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 85.58,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Why politicians chasing economic growth is a lie | Radical Thinking – podcast",
+          "url": "https://www.theguardian.com/australia-news/audio/2026/dec/30/why-politicians-chasing-economic-growth-is-a-lie-radical-thinking-full-story-podcast",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T14:00:55+00:00"
+        },
+        {
+          "title": "here",
+          "url": "https://www.youtube.com/watch?v=MJ725uqMC3o&list=PLVj3lUUoaRkM",
+          "publisher": "youtube.com"
+        },
+        {
+          "title": "this one on the cost-of-living crisis",
+          "url": "https://foundationaleconomy.com/wp-content/uploads/2023/08/market-entitlement-fe4-and-cost-of-living-crisis-19-aug-2023.pdf",
+          "publisher": "foundationaleconomy.com"
+        },
+        {
+          "title": "Murky Water: Challenging an Unsustainable System",
+          "url": "https://guardianbookshop.com/murky-water-9781526188700/",
+          "publisher": "guardianbookshop.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-f24f3ea6d7",
+      "lang": "en",
+      "slug": "first-thing-cuba-says-nobody-here-surrenders-as-trump-threat-f24f3ea6d7",
+      "url": "en/posts/first-thing-cuba-says-nobody-here-surrenders-as-trump-threat-f24f3ea6d7.html",
+      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incidentGood morning.On Monday, a few hours after the US targeted Havana with…",
+      "source_summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incidentGood morning.On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, as he addressed a crowd wearing military uniform. “Nobody here surrenders, damn it!” he said, as thousands of people took to the streets of the capital city.What did Trump say yesterday? Trump said his administration was willing to talk with Cuba’s leaders to bring about a “free future” for its people, and that the secretary of state, Marco Rubio, had already done so. But he left the door open for additional attacks. “We’re not finished,” Trump said. “I’ll leave you with that. We’re not finished.”How was the US already pressuring Cuba? Since 3 January, when the US military abducted President Nicolás Maduro of Venezuela, Donald Trump has promised Cuba would fall. Washington has used sanctions to destroy Cuba’s industries. Foreign companies doing business on the island have been driven out, and Cuba has been hit with .This is a developing story. Follow our .Arrests and detentions. The second Trump administration has made at least 582,000 immigration-related arrests. However, the Department of Homeland Security (DHS) has not published updated data since 11 July 2026.Children arrested and detained. More than 8,500 children have been arrested via immigration enforcement since January 2025, according to an analysis by , co-published by the Guardian.Deaths in ICE custody. A record in ICE custody between 1 January and 26 December, the most deaths since the agency was created in 2003.Deportations. It is difficult to measure the scale of deportations due to insufficient published data. But in the first half of 2026, there were 245,000 deportations from the US, compared with more than 360,000 in all of 2025.",
+      "article_body": "",
+      "article_length_chars": 1871,
+      "category": "world",
+      "published_at": "2026-12-29T11:09:31+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 63.99,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T11:09:31+00:00"
+        },
+        {
+          "title": "the Marshall Project",
+          "url": "https://www.themarshallproject.org/2026/10/08/ice-immigrant-children-arrests-trump",
+          "publisher": "themarshallproject.org"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-fe56d25b1c",
+      "lang": "en",
+      "slug": "experts-predict-about-8-350-us-deaths-and-129bn-in-damages-f-fe56d25b1c",
+      "url": "en/posts/experts-predict-about-8-350-us-deaths-and-129bn-in-damages-f-fe56d25b1c.html",
+      "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollbackA new analysis finds that the Environmental Protection Agency (EPA) Biden-era methane…",
+      "source_summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollbackA new analysis finds that the Environmental Protection Agency (EPA) Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than triple what Donald Trump’s administration estimates the move will save industry.The Trump EPA has stopped estimating the human health and economic toll of its regulatory cuts to air pollution, and only weighs the benefits to industry. But former agency air division officials now with the Environmental Protection Network (EPN) used the EPA’s peer-reviewed modelling tools to conduct the analysis.",
+      "article_body": "",
+      "article_length_chars": 699,
+      "category": "world",
+      "published_at": "2026-12-29T11:00:51+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 63.91,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T11:00:51+00:00"
+        },
+        {
+          "title": "plan to kill",
+          "url": "https://www.epa.gov/newsreleases/epa-proposes-major-new-revisions-burdensome-unworkable-biden-era-oil-and-natural-gas",
+          "publisher": "epa.gov"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-3f7e4c2341",
+      "lang": "en",
+      "slug": "three-killed-as-noreaster-hits-us-east-coast-while-powerful-3f7e4c2341",
+      "url": "en/posts/three-killed-as-noreaster-hits-us-east-coast-while-powerful-3f7e4c2341.html",
+      "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+      "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter…",
+      "source_summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weather as a nor’easter hit the east and powerful storms target the west, bringing intense flooding and power outages.On Monday, the nor’easter brought heavy rain, strong winds and snowfall across the Appalachian mountains and parts of New England. In Virginia’s Rockbridge county, two people clearing fallen trees from a roadway when another tree fell on them. A man in a New York suburb died after a tree as he was driving.",
+      "article_body": "",
+      "article_length_chars": 599,
+      "category": "world",
+      "published_at": "2026-12-29T23:41:23+00:00",
+      "generated_at": "2026-12-30T05:10:07.217873+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 80.96,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-29T23:41:23+00:00"
+        },
+        {
+          "title": "were killed",
+          "url": "https://wset.com/news/local/two-people-killed-by-falling-tree-while-clearing-roadway-in-rockbridge-county-december-2026",
+          "publisher": "wset.com"
+        },
+        {
+          "title": "fell on to his vehicle",
+          "url": "https://www.nbcnewyork.com/weather/new-york-man-dies-in-noreaster-after-tree-falls-on-car/6589479/",
+          "publisher": "nbcnewyork.com"
+        }
+      ],
+      "image_url": "",
       "image_search_title": "",
       "source_title": "",
       "translated_from": "",
