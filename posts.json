@@ -2660,7 +2660,7 @@
           "publisher": "Amar Ujala"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-30T13:45:48.284360+00:00",
+      "summary_refresh_attempted_at": "2026-12-31T13:58:45.315610+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -3843,12 +3843,12 @@
           "publisher": "NDTV India"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-30T13:45:48.284360+00:00",
+      "summary_refresh_attempted_at": "2026-12-31T13:58:45.315610+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "image_lookup_attempted_at": "2026-12-30T13:48:04.089633+00:00",
+      "image_lookup_attempted_at": "2026-12-31T14:01:30.100391+00:00",
       "image_path": "assets/news-images/6b2c60e12a041760b252.svg"
     },
     {
@@ -48869,7 +48869,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-16T13:45:21+00:00",
-      "generated_at": "2026-12-30T13:45:48.284360+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 92.09,
@@ -48931,9 +48931,9 @@
       "translation_reviewed": false,
       "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-30T13:45:48.284360+00:00",
+      "summary_refresh_attempted_at": "2026-12-31T13:58:45.315610+00:00",
       "summary_refresh_version": 21,
-      "image_lookup_attempted_at": "2026-12-30T13:48:04.089633+00:00",
+      "image_lookup_attempted_at": "2026-12-31T14:01:30.100391+00:00",
       "image_path": "assets/news-images/3022e292fc2678a1995b.svg"
     },
     {
@@ -76591,6 +76591,763 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
           "publisher": "The Guardian",
           "feed_timestamp": "2026-12-30T17:59:14+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-dab7a10033",
+      "lang": "en",
+      "slug": "iran-says-it-is-locked-and-loaded-after-reports-trump-is-pla-dab7a10033",
+      "url": "en/posts/iran-says-it-is-locked-and-loaded-after-reports-trump-is-pla-dab7a10033.html",
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in FebruaryIran has said it is “locked and loaded” and ready to wage war if Donald Trump goes…",
+      "source_summary": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in FebruaryIran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington.The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any time since the conflict started, in response to reports in the US media that Trump has been in discussions over a fresh offensive.",
+      "article_body": "",
+      "article_length_chars": 547,
+      "category": "world",
+      "published_at": "2026-12-31T13:30:00+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": "trump iran news",
+      "score": 115.73,
+      "market": "GB",
+      "feed_country": "",
+      "country": "IR",
+      "event_countries": [
+        "IR"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "QA": [
+          "Al Jazeera"
+        ],
+        "IL": [
+          "The Times of Israel"
+        ]
+      },
+      "trending_in": [
+        "GB",
+        "AU"
+      ],
+      "trend_markets": [
+        {
+          "country": "GB",
+          "feed": "Google Trends United Kingdom"
+        },
+        {
+          "country": "AU",
+          "feed": "Google Trends Australia"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+          "url": "https://uk.news.yahoo.com/iran-says-us-attack-threaten-085154309.html",
+          "publisher": "Yahoo News UK"
+        },
+        {
+          "title": "Iran war live: Araghchi warns any US attack threatens the entire region",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+          "publisher": "Al Jazeera"
+        },
+        {
+          "title": "Senior Iranian official: We will inflict ‘painful’ blows across region if attacked",
+          "url": "https://www.timesofisrael.com/liveblog_entry/senior-iranian-official-we-will-inflict-painful-blows-across-region-if-attacked/",
+          "publisher": "The Times of Israel"
+        }
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/0316e0b599637d06672c86abfc6afd28ea9ecb2d/107_0_3518_2815/master/3518.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40%3A21%2Coffset-x50%2Coffset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eeb800a9d9d26c7d2a0c855d209d302b",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_source": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "image_credit": "The Guardian",
+      "image_lookup_attempted_at": "2026-12-31T14:01:30.100391+00:00",
+      "image_lookup_version": 2
+    },
+    {
+      "id": "en-255f6b05f3",
+      "lang": "en",
+      "slug": "small-savings-scheme-interest-rates-for-january-march-2027-a-255f6b05f3",
+      "url": "en/posts/small-savings-scheme-interest-rates-for-january-march-2027-a-255f6b05f3.html",
+      "title": "Small savings scheme interest rates for January-March 2027; announcement expected today, December 31",
+      "summary": "Upstox: Small savings scheme interest rates for January-March 2027 are expected to be announced on December 31. Check current PPF, NSC, SCSS, SSY and post office…\n\nCAclubindia: Post Office Schemes…",
+      "source_summary": "Upstox: Small savings scheme interest rates for January-March 2027 are expected to be announced on December 31. Check current PPF, NSC, SCSS, SSY and post office…\n\nCAclubindia: Post Office Schemes offers convenient savings options, but do you know about the important update that could affect your deposits, withdrawals, KYC, ATM usage and…\n\nLivemint: Investors in small savings schemes could see a change in interest rates in the new year, with the Public Provident Fund (PPF) emerging as a…",
+      "article_body": "Upstox: “Small savings scheme interest rates for January-March 2027 are expected to be announced on December 31.”\n\nCAclubindia: “Post Office Schemes offers convenient savings options, but do you know about the important update that could affect your deposits, withdrawals, KYC, ATM usage and…”",
+      "article_length_chars": 783,
+      "category": "trending",
+      "published_at": "2026-12-31T13:40:00+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": "small savings schemes interest rates",
+      "score": 112.83,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "IN": [
+          "Livemint"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Small savings scheme interest rates for January-March 2027; announcement expected today, December 31",
+          "url": "https://upstox.com/news/personal-finance/investing/small-savings-scheme-interest-rates-for-january-march-2027-announcement-on-december-31/article-205785/",
+          "publisher": "Upstox"
+        },
+        {
+          "title": "Post Office Schemes 2027: Important Update For Account Holders",
+          "url": "https://www.caclubindia.com/articles/post-office-schemes-2027-important-update-for-account-holders-57021.asp",
+          "publisher": "CAclubindia"
+        },
+        {
+          "title": "PPF vs NSC vs SCSS interest rates in 2027: Could PPF investors get higher returns from January? Here's what to know",
+          "url": "https://www.livemint.com/money/personal-finance/ppf-vs-nsc-vs-scss-interest-rates-in-2027-could-ppf-investors-get-higher-returns-from-january-heres-what-to-know-11798638757554.html",
+          "publisher": "Livemint"
+        }
+      ],
+      "image_url": "https://assets.upstox.com/content/assets/images/news/small-savings-schemes-rates-jan-mar-2027-quarter.webp",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2026-12-31T14:01:30.100391+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/46024a0bde112586f998.webp"
+    },
+    {
+      "id": "en-7327966e9a",
+      "lang": "en",
+      "slug": "cold-health-alert-across-england-as-storm-eric-set-to-bring-7327966e9a",
+      "url": "en/posts/cold-health-alert-across-england-as-storm-eric-set-to-bring-7327966e9a.html",
+      "title": "Cold health alert across England as Storm Eric set to bring snow and high winds to UK",
+      "summary": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in ScotlandSnow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as…",
+      "source_summary": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in ScotlandSnow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services in the cold weather across England.Storm Eric is set to bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office.",
+      "article_body": "",
+      "article_length_chars": 437,
+      "category": "world",
+      "published_at": "2026-12-31T12:38:47+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.26,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC",
+          "The Independent",
+          "Sky News"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Cold health alert across England as Storm Eric set to bring snow and high winds to UK",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T12:38:47+00:00"
+        },
+        {
+          "title": "Cold-health alert across England as Storm Eric is set to bring snow and high winds to UK",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZVZxeUlFOFR3REZfNG16anVDbjRWN1RYWWxhTFJTUXEwMHhQQXpjSU1ORE9aM1hBSktTbWNUR25hODFJaUpmSnd0TEFESXgwbGNkVEVOc0c3TUJIQ3MwYnV6cjlzN1A0X0NPdFYxd0NZem5TZzY3M1I2REh6YXZRbms1U1piUm9Xc1E1Vm5IcTk5MllrLVd6S3dDdE92VTgxRzRrTVZ6OEUzYlpxNFJSU2RDOGVaNG1fbGJKRktKd0k?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T08:11:00+00:00"
+        },
+        {
+          "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoRzFhV0NMMXVUWFF3dW5JMEVKM0U4RDEybGY5LXlSanBQdVN5eTIwVTU5TUJQNEs1LTRuOVJtenAwc1dQRTlIUEpzd0RoYVc4c3ZEc2JSS1FaZ3pTR0MtQ2Z3?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Temperatures could drop to minus 8C overnight before Storm Eric hits",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObTdrWXdkUTBoeWdrMW8tYXBPbElCZUV3Q3k5eTNHR3JCVlRhbzJWZ1dLVy1WV09MdXJ4OEF2cGhHX1RQQXRRaldtaG1KeW1CMklaOW9mRjhaNWNlNHJhTmJqZWNmaUMxTjJic1FoN3ZMUTd1aXdycHNFcjBObWpydEFfTGVuREpIdUQ4SE8wQUFNOHRrZGpTVkwxVk5Bdkc1RzVjcUlWN29OVkduNUlRY1MzSFlmUDFLeFE?oc=5",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "UK weather: Yellow warnings in force as Storm Eric heads to the UK",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGV3Snp6RzlyemVXdUN0OTYxX2FmZGI1a2RZNWRWaTZDVzFUT0NPNDdGX0w0Z2hwVzJicEh3WDQ4VWl5Z1ZSSEM3R0lWbnVlcXRuNlROUkNXbTc0TUUtVWlxLTlhb3JpQjF0M2hmWExaMFJlY2VVdU11VGhuaXc4dHowcUhCR3ZkVVg0Smg0a2xQY203U3l3THVhM0VHaVpaeE0w?oc=5",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "Met Office extends snow warning on New Year’s Day to south London",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGoyZjdvUVg5NVRBQV9CcGxVR2xRNU9ISkhlaVJwWmYxWUNhT1ZHWTQ1MDdkUE1vM1RXSnZGa2hsWFRrZWplV1lIanM5bXNwdHVBWUNfel95Z2lkSDJjdjZSaHprdENDNGhLUk42M1o3NC1JcG5oUFhwMEV5Tzg3Q2ZzWmMyZWlLMEd1TnBpRG9DZlBlbVE?oc=5",
+          "publisher": "London Evening Standard"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-e53b69bf6e",
+      "lang": "en",
+      "slug": "energy-price-cap-expected-to-fall-by-just-1-in-april-due-to-e53b69bf6e",
+      "url": "en/posts/energy-price-cap-expected-to-fall-by-just-1-in-april-due-to-e53b69bf6e.html",
+      "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
+      "summary": "Experts says bills will remain high for at least six months as millions in Great Britain face 26% rise from 1 January Millions of people who are already bracing for a steep rise in energy costs have…",
+      "source_summary": "Experts says bills will remain high for at least six months as millions in Great Britain face 26% rise from 1 January Millions of people who are already bracing for a steep rise in energy costs have been warned that bills will remain high until the summer because of the cost of upgrading Great Britain’s electricity grid.The energy price cap will rise by 26% from 1 January, pushing the typical dual-fuel bill to £2,166 a year. The increase follows the steepest increase in since the winter that followed Russia’s invasion of Ukraine.",
+      "article_body": "",
+      "article_length_chars": 535,
+      "category": "world",
+      "published_at": "2026-12-31T12:09:37+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.99,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC",
+          "The Telegraph",
+          "The Independent"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
+          "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T12:09:37+00:00"
+        },
+        {
+          "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdlFmRk11ekhoenRWc1U2akJCQTlYcHg0eEI1Q0stSFI3MUtXRVMwamFIdlFNQUI2WmRYQW5FLUpRMEdZTEt5SmdQaTRXRWFMd2xHTnNzaXVBcklNaXd6SkowMVpGUE1JUzlSbWVjeWJ0WHFnN3NTTkg0Y0VwYTUxZjZrTEVXNE56a2pHMzZMWWdsVEMzMFBldG14R3N5QnpybnVXUnNuaUZXX2Y3OG1oZGdXU2xSMUhzX1Nrd0lrakFwX1l0a2tlVy1Wdw?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T09:14:00+00:00"
+        },
+        {
+          "title": "Household energy bills forecast to fall in spring - but by just 1%",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sX2tzbGZNVW9sZU1lcURNM25yeUdPX1E0cUpSbkFtUjlXVlJ5T1NyNkVCNF9uZG9WVmFIOHFYWXlpVUI0NnBsM0dMNmlycDN0ZU95b0VCdTBaSE0?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Gas prices surge tomorrow – but there’s still time to fix",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTDVtRGhINXJleVRxeV81SXZYTGZjcjQxR3RKSmJQX0h6a2g2b0Q0RElEVkRrRGJqSE9yb3JLWjRjYTFINXBiWmU2MDFFX3Jwc2c0VG1fNVZqTncxVWg1RHR2YXRkc3FteDF0X1h3RV9fWXlyM2tIeHhpVkRKc0c3emFqVU40QWpod3FtcFdzbWNJZjlCUnR3LUxodjNWLTJNcFZzZA?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "Households urged to send in energy meter readings on New Year’s Eve to save money",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlUxcmdJR2JES2UzTVBpak9OUDI2d2xhUFZKRTlvdllYNi1hVlRWQXdmZ05meGRuaTlacHpfX2FSbWZqOVNKc2xlSnNPa1JEZWRuLUJtTWRnOHFCVjJvY2psb0FaTE5EUklnQlRSQzY3ekZ2Sm1ZSWJjeGR3NE5tUUktWmhLLW9ZbHV6TDlKMHZIeGJmMXJTTkl3em1kZw?oc=5",
+          "publisher": "The Independent"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-a14fd45af8",
+      "lang": "en",
+      "slug": "epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ran-a14fd45af8",
+      "url": "en/posts/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ran-a14fd45af8.html",
+      "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+      "summary": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to…",
+      "source_summary": "Report also cites former housekeeper who said Andrew Mountbatten-Windsor stayed at Zorro ranch in 2000 or 2001The late child sex offender Jeffrey Epstein allegedly trafficked a woman from Britain to his New Mexico ranch, according to an account in a report by US investigators.The report also cites a former housekeeper’s account that Andrew Mountbatten-Windsor spent about three days at the disgraced financier’s estate in 2000 or 2001.",
+      "article_body": "",
+      "article_length_chars": 437,
+      "category": "world",
+      "published_at": "2026-12-31T10:47:07+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.23,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "Sky News",
+          "BBC",
+          "The Times"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T10:47:07+00:00"
+        },
+        {
+          "title": "Epstein 'trafficked woman from Britain to New Mexico ranch', new report claims",
+          "url": "https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863",
+          "publisher": "Sky News",
+          "feed_timestamp": "2026-12-31T10:11:00+00:00"
+        },
+        {
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53NDRTWjNfQml4QXFxNjU5M1BTS29RalV4YTFrY0FNOHV5ZldxbXZNcDlOVWtYN2xyX1J6MjJJV1J2R01mdVp1VFAyQmtGTENiQlNiVjZvQkQ4WTQ?oc=5",
+          "publisher": "BBC",
+          "feed_timestamp": "2026-12-31T10:11:44+00:00"
+        },
+        {
+          "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONExPR242a3pkMFlmbDNJLTlMbm9XQTdRLUJWTUNGWHBvZUZXYVNzUGZMM1FFWGtKbEJWSzJYcE9qbmpXUVlwVGlLU0pMMzAxaUpLdTlUQ1k1QmJaSHpzdXpJaVlObDlMU2hJVEQ5aXJpNG5TVXpqcUhrT1VMRjF6RlVvOXFlX3VyY1JpeGJJOHk?oc=5",
+          "publisher": "The Guardian"
+        },
+        {
+          "title": "Epstein 'trafficked woman from Britain to New Mexico ranch', new report claims",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeW83MFZxOWZNY2tyODdJaXdXT0tIVXpQUDB2T3ltbGxsRHk4YlBmZVJvY0ozSWg0b0w1QUlCXzl0cjRDcmdXbFdTQ1dMZFJQY3VHNk9ZUmktVjdYMzNhRHg3UHhKTmpvdUNFbVFwNjJsN0hPRzlya3BmX1d3Y2dfZGpiSWszTElIMGlHempOQWRkNWtlMzNrcUp4QzdZc2I1YTRNcjVVSFFUSkFMNm5VeQ?oc=5",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "Epstein ‘trafficked woman from Britain to Zorro Ranch’",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTHZlVmZtdkxBWHdodURUV1pGb2Q0LWVGaVdrY1l1bmpkN2FlX0JwX1RncEk2d2dyOTZyd2wwS1ZjSU8zcjNPcVRZcjVsX2NpTkRybmktV3AwWG8xd2gxQVI0SDJ6NkZxaE4ySXl5NlJxUktILTM1WE9pLUFTUUhORTVKY0o4TkEtY3VDeW5fSGx0UU4yNWxKbXRGNGJZYnFIaGsxNGZXeTlIbWlkcWVKOW53V0tTN09IdmtUU0V6TlJNRlMxaWc?oc=5",
+          "publisher": "The Times"
+        },
+        {
+          "title": "The new claims about Andrew in 332-page Epstein sex-crimes report",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTUl1UG85SmdUMjRVZUc5NTJ5WmhrVWpmbUprU20tNkZMd1dJc1pLTWVlbC1BQk9Od1hfb1EwcXd6elJZLVQ0bktMYnB4STUwTVZKVUtvS29ELUpRdldQaWtaMVoxSjM1VFY5SENZRGFwT1R4UF9fRVMyUnBjSEFpOXRn?oc=5",
+          "publisher": "The i Paper"
+        }
+      ],
+      "image_url": "https://e3.365dm.com/26/12/1920x1080/skynews-epstein-zorro-ranch_7444992.jpg?20261231103536=",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-ecda15c496",
+      "lang": "en",
+      "slug": "police-issue-warning-as-viral-mog-battles-descend-on-britain-ecda15c496",
+      "url": "en/posts/police-issue-warning-as-viral-mog-battles-descend-on-britain-ecda15c496.html",
+      "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+      "summary": "Latest trend has seen hundreds of young men gather across Liverpool, Plymouth and Belfast to compete based on physical appearanceBoys and young men with razor-sharp cheekbones are meeting up on high…",
+      "source_summary": "Latest trend has seen hundreds of young men gather across Liverpool, Plymouth and Belfast to compete based on physical appearanceBoys and young men with razor-sharp cheekbones are meeting up on high streets across Britain this week to stare intently at one another while flexing their jawlines and stroking their chins.The surreal sight is part of a viral trend for “mog battles”, organised by teenagers through AI-generated flyers and posts on social media. Footage posted on TikTok, Instagram and other platforms shows young people arriving in their hundreds to attend the events and judge the winner among pairs of young men competing to outshine – or “mog” – the other with their looks and charisma.",
+      "article_body": "",
+      "article_length_chars": 703,
+      "category": "world",
+      "published_at": "2026-12-31T08:00:45+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 90.69,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC",
+          "Sky News",
+          "The Telegraph"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+          "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T08:00:45+00:00"
+        },
+        {
+          "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUUJzQ1U5RUxmRWdjemFHRGtqZ3RBc1NtLUpHbk9mZFFMQ0dzOXUzM202U2t2RFQxRmpVS3lrNUNaUVU3YzV6QjAzXzJPWHV5WWZtZDBnZVJRdUVEcjl1WWFpV3hENzlveUs4Y3VfWG9EWldCMDN2OEYyb08zYS1xYmlZUmNBVHR2RFlWdjhRTXJ1NUhOejdlekRfNXNfdzVFU1BLeWQ5amNwQkxOTEhYXzQ2VzlIcld6SzhaQ0drUQ?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T08:00:00+00:00"
+        },
+        {
+          "title": "Teens arrested after 'mog-off/mogging' in Bury St Edmunds",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84eFhZX2pVQUxObDJWZHliY0lteVQ5SmhqWEM5OHFnZ2NSQzhXQWxRVVVmbW9jNV9kT2NHRzdpZVIyWDV5UmtrVmxGcUU4ZkhRSEpEUGNhSjBMUTg?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Suffolk police to patrol town centres where 'mog off' social media trend planned",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnE4OVFxdzUzVWtRajJxZUItYl9aQ3F6bDJaVkQ1QnZzVkFMOWdndkVicW9ZNmJZMVJtWjIxQVA5eW1PVVlyWUZuTFRoWjdMNUFCcEFuRk45OHFDaUVUYlNDTnhHdjZQMi0wamRFejRvNmVvcElGMVYtQThCQXlKeF9selhHeTdIRlBHeE4waC1yQ2EyMFo3eTIxZmY3elZ4N0VjemZfN01IU3c3ZjNVR2M3U3M?oc=5",
+          "publisher": "Sky News"
+        },
+        {
+          "title": "Police patrols on alert for ‘mog off’ events",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLTNmQ2c4ajVybnNpOHJ6VnRWXzdkb0Z0aVV3NzNMaHR2TnBFdEw2amQwQl9JUzEyY0djaXhFaEFYa1d1RVB0NjNJc0dCLVlhOEgyeUY3UzdQM2RLbFJjbmsxekdGUnY5aUtlc2dSaXZOYWtkQXhaOWxqNFNQajZ3YUE0R0Jpd2VfbXFtRGN5YzQ?oc=5",
+          "publisher": "The Telegraph"
+        },
+        {
+          "title": "Teenage ‘mogging’ event criticised after drawing large crowd to Belfast city centre",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONjQwWW9Wb0JCWDVKRXZfTmsyeFF2RXRoUVBTaUZPQ3h0ZVRWTTJGUzZvbDlZTWxMWjBPV0NWM1RiZnJHaUJoTUdaVlZQckJSRVFtdXowWHBmX2RnS251aEd4UzljUzFqdHlFSVJXVC0zUUdLY0RURGZsUVg2SzFXY2U3MDZTeTk1WURwanVDRmlmR3FfVm1MUkgweTJ6MmFmN2s1OG54M2U4TTNxeHZ3RDFTQWtFMERyUUExaWVxSEF1R2tNX0ZRVVNrR3l3TVJndnUyaTdkMDNTT1Z6d3paQ2QtYy1wLUxCZFBR?oc=5",
+          "publisher": "Belfast Telegraph"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-565d273208",
+      "lang": "en",
+      "slug": "democrats-must-bring-trump-to-heel-before-he-sinks-the-world-565d273208",
+      "url": "en/posts/democrats-must-bring-trump-to-heel-before-he-sinks-the-world-565d273208.html",
+      "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
+      "summary": "Trump knows he will have to act in the new year, as his catastrophic actions in Iran and Cuba continue to blight the world. He must be forced into a truce – before it’s too lateFoolish Donald Trump…",
+      "source_summary": "Trump knows he will have to act in the new year, as his catastrophic actions in Iran and Cuba continue to blight the world. He must be forced into a truce – before it’s too lateFoolish Donald Trump is belatedly learning the perils of presidential overreach. Desperate attempts by the US leader and his henchmen to justify this week’s bombing of Havana are sinking under a storm of . Rather than supporting his case, Trump’s unsubstantiated that Iran could have been arming Cuba with advanced offensive weapons serves only to underline the abject failure of his war on Tehran. Trump launched the Cuba attack partly as a distraction. Instead, he has provided the world with a reminder of the much larger, ongoing US military and political debacle in the Gulf.Cuba has escaped the worst so far. But the human cost of the Iran war over the past 10 months has been terrible, the global economic damage staggering. In both cases, US ties with regional and European allies have been gravely imperilled. Geopolitically, the main winners are China and Russia, democracy’s foremost foes. Israel has yet Iran’s brutal dictatorship remains in place a year after it repressed anti-regime protests, killing thousands of civilians. Cuba is the latest grotesque example of Trump overreach. But his unfinished war on Iran is proving the biggest US strategic failure since Iraq in 2003 and, arguably, since Vietnam.Simon Tisdall is a Guardian foreign affairs commentator",
+      "article_body": "",
+      "article_length_chars": 1452,
+      "category": "world",
+      "published_at": "2026-12-31T07:00:43+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 70.13,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "IR",
+      "event_countries": [
+        "IR",
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "lbc.co.uk"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T07:00:43+00:00"
+        },
+        {
+          "title": "claim",
+          "url": "https://www.lbc.co.uk/article/trump-suggests-iran-behind-cuba-weapons-5Hjdq4M_2/",
+          "publisher": "lbc.co.uk"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-ea5a04c2ea",
+      "lang": "en",
+      "slug": "ai-doesnt-scare-me-why-because-humans-will-always-want-more-ea5a04c2ea",
+      "url": "en/posts/ai-doesnt-scare-me-why-because-humans-will-always-want-more-ea5a04c2ea.html",
+      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+      "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play outAs with , I pay close attention to predictions about AI. Some of…",
+      "source_summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play outAs with , I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others seem more realistic. The key to figuring out which is which is understanding human desire.You cannot overestimate how insatiable human desire is. The moment that we have something, we come up with something new to want.What is the aim of your industry? In the sense that the aim of medicine is for people to feel better and live longer, and (perhaps) is for people to have a fuller experience of being alive.How far are we now from the full aim of that industry being fulfilled? I imagine the answer is “really quite far.”What if your job could be done perfectly by a machine? Just imagine it for a moment without fear. What’s the next thing we’d need on the ladder implied by “the aim of the industry”?What do the very richest people in the world get as a product of your industry?What are the fun little extras that people pay over the odds for? What is something (like a beautiful view from a penthouse) that you think you just can’t have because it’s so laborious and exhausting to obtain?Naomi Alderman is an author and games writer. Her latest nonfiction book is and her latest novel is A version of this piece was first published on",
+      "article_body": "",
+      "article_length_chars": 1371,
+      "category": "business",
+      "published_at": "2026-12-31T06:00:42+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 89.57,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T06:00:42+00:00"
+        },
+        {
+          "title": "a science-fiction writer",
+          "url": "https://guardianbookshop.com/search.php?search_query=naomi+alderman",
+          "publisher": "guardianbookshop.com"
+        },
+        {
+          "title": "a background in tech",
+          "url": "https://naomialderman.com/about/",
+          "publisher": "naomialderman.com"
+        },
+        {
+          "title": "the aim of novels",
+          "url": "https://humanistreview.ai/issue-1/alderman-ai-fiction/",
+          "publisher": "humanistreview.ai"
+        },
+        {
+          "title": "Naomi Alderman’s Substack",
+          "url": "https://naomialderman.substack.com/",
+          "publisher": "naomialderman.substack.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-0611483702",
+      "lang": "en",
+      "slug": "wildcats-breed-in-english-countryside-for-first-time-in-more-0611483702",
+      "url": "en/posts/wildcats-breed-in-english-countryside-for-first-time-in-more-0611483702.html",
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wildWildcats have bred freely in the English countryside for the first time since they…",
+      "source_summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wildWildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago.The wildcats, which were quietly released by a group of landowners near Bruton in Somerset from the end of 2025, produced kittens this summer and appear to be thriving in woods within the ancient hunting Forest of Selwood, with images captured on trailcams.",
+      "article_body": "",
+      "article_length_chars": 516,
+      "category": "world",
+      "published_at": "2026-12-31T11:50:00+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 82.81,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "The Telegraph"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Wildcats breed in English countryside for first time in more than a century",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T07:00:45+00:00"
+        },
+        {
+          "title": "Wildcats breed in English countryside for first time since 19th century",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPckw3Mjc0V3daTk84c0hCem14OFctVnZvRWtBVG9LRTlJc2FmaHFQUDNzc21SNWR1eUN1THNua1B4dWpkTXF4b0V1MEp3bUNpWEd0M1Fwa0pwejkwUjNKeVplMDVtOWRUVWlid3VPdXlxQjhYTnhPTmxIb0lCdkhBRll6VXNETGRnRVE?oc=5",
+          "publisher": "The Telegraph",
+          "feed_timestamp": "2026-12-31T11:50:00+00:00"
+        },
+        {
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pfODhUakVoRnh2U1ExM3hQYW1pZ0FQAQ?hl=en-GB&gl=GB&ceid=GB%3Aen&oc=5",
+          "publisher": "news.google.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-59cafac0d5",
+      "lang": "en",
+      "slug": "the-best-worst-and-weirdest-of-american-sports-in-2026-59cafac0d5",
+      "url": "en/posts/the-best-worst-and-weirdest-of-american-sports-in-2026-59cafac0d5.html",
+      "title": "The best, worst and weirdest of American sports in 2026",
+      "summary": "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sportsFor every moment of…",
+      "source_summary": "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sportsFor every moment of triumph and disaster on the field of play in 2026, there was something equally memorable happening in the stands, behind a microphone, in the boardroom or across the liminal spaces of the internet. With the more conventional end-of-year honors largely accounted for, we’ve taken a somewhat broader view, recognizing everything from cathartic comebacks, improbable love stories and acts of sporting decency to petty feuds, craven profiteering and spectacular lapses in judgment. Here are our yearbook superlatives for the best, worst and weirdest of the past 12 months.",
+      "article_body": "",
+      "article_length_chars": 761,
+      "category": "world",
+      "published_at": "2026-12-31T09:00:45+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 61.24,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "The best, worst and weirdest of American sports in 2026",
+          "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T09:00:45+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-c3dd988cc1",
+      "lang": "en",
+      "slug": "rose-parade-postponed-as-potentially-life-threatening-storm-c3dd988cc1",
+      "url": "en/posts/rose-parade-postponed-as-potentially-life-threatening-storm-c3dd988cc1.html",
+      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+      "summary": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on SaturdayCalifornia’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is…",
+      "source_summary": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on SaturdayCalifornia’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day.Organizers announced on Wednesday that the famous parade would be delayed due to the expected heavy rain and dangerous winds throughout southern California.",
+      "article_body": "",
+      "article_length_chars": 406,
+      "category": "world",
+      "published_at": "2026-12-31T00:11:28+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 56.34,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-31T00:11:28+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-12fdde6ab8",
+      "lang": "en",
+      "slug": "americas-fabled-route-66-which-turns-100-this-year-wins-hist-12fdde6ab8",
+      "url": "en/posts/americas-fabled-route-66-which-turns-100-this-year-wins-hist-12fdde6ab8.html",
+      "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+      "summary": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the routeFederal legislation aimed at recognizing and…",
+      "source_summary": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the routeFederal legislation aimed at recognizing and preserving Route 66 – one of America’s most enduring roadways – has finally crossed the finish line. on Wednesday signed a bill designating “the Mother Road” as a national historic trail, just as the route marks its centennial.",
+      "article_body": "",
+      "article_length_chars": 426,
+      "category": "world",
+      "published_at": "2026-12-30T22:11:39+00:00",
+      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 55.23,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2026-12-30T22:11:39+00:00"
         }
       ],
       "image_url": "",
