@@ -2659,7 +2659,7 @@
           "publisher": "Amar Ujala"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-31T13:58:45.315610+00:00",
+      "summary_refresh_attempted_at": "2027-01-01T14:37:02.419191+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 1,
@@ -3842,12 +3842,12 @@
           "publisher": "NDTV India"
         }
       ],
-      "summary_refresh_attempted_at": "2026-12-31T13:58:45.315610+00:00",
+      "summary_refresh_attempted_at": "2027-01-01T14:37:02.419191+00:00",
       "summary_refresh_version": 21,
       "image_url": "",
       "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "image_lookup_attempted_at": "2026-12-31T14:01:30.100391+00:00",
+      "image_lookup_attempted_at": "2027-01-01T14:39:49.839107+00:00",
       "image_path": "assets/news-images/6b2c60e12a041760b252.svg"
     },
     {
@@ -48868,7 +48868,7 @@
       "article_body": "",
       "category": "india",
       "published_at": "2026-12-16T13:45:21+00:00",
-      "generated_at": "2026-12-31T13:58:45.315610+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
       "kind": "digest",
       "keyword": null,
       "score": 92.09,
@@ -48930,9 +48930,9 @@
       "translation_reviewed": false,
       "image_lookup_version": 2,
       "image_kind": "generated-fallback",
-      "summary_refresh_attempted_at": "2026-12-31T13:58:45.315610+00:00",
+      "summary_refresh_attempted_at": "2027-01-01T14:37:02.419191+00:00",
       "summary_refresh_version": 21,
-      "image_lookup_attempted_at": "2026-12-31T14:01:30.100391+00:00",
+      "image_lookup_attempted_at": "2027-01-01T14:39:49.839107+00:00",
       "image_path": "assets/news-images/3022e292fc2678a1995b.svg"
     },
     {
@@ -78530,7 +78530,12 @@
       "trending_in": [
         "GB"
       ],
-      "trend_markets": [],
+      "trend_markets": [
+        {
+          "country": "US",
+          "feed": "Google Trends United States"
+        }
+      ],
       "sources": [
         {
           "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
@@ -79175,6 +79180,834 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
           "publisher": "The Guardian",
           "feed_timestamp": "2026-12-31T20:53:04+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-6d42f90b7c",
+      "lang": "en",
+      "slug": "he-s-a-very-good-player-of-spin-mcdonald-s-pitch-for-smith-t-6d42f90b7c",
+      "url": "en/posts/he-s-a-very-good-player-of-spin-mcdonald-s-pitch-for-smith-t-6d42f90b7c.html",
+      "title": "'He's a very good player of spin' - McDonald's pitch for Smith to stays on for India Tests",
+      "summary": "news.google.com: See the latest updates, context and perspectives about this story.\n\nICC: \"But ultimately it'll be his decision when he calls it. If that were to be in the near future, then I'm sure…",
+      "source_summary": "news.google.com: See the latest updates, context and perspectives about this story.\n\nICC: \"But ultimately it'll be his decision when he calls it. If that were to be in the near future, then I'm sure that we'd be…\n\nAP7AM: New Delhi, Jan 1 : Australia veteran batter has given a big boost to the Australian selectors by indicating that he remains willing to tour…",
+      "article_body": "news.google.com: “See the latest updates, context and perspectives about this story.”\n\nICC: “But ultimately it'll be his decision when he calls it.”",
+      "article_length_chars": 507,
+      "category": "sports",
+      "published_at": "2027-01-01T14:20:00+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 119.84,
+      "market": "IN",
+      "feed_country": "",
+      "country": "IN",
+      "event_countries": [
+        "IN"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "IN": [
+          "Cricbuzz",
+          "AP7AM"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "'He's a very good player of spin' - McDonald's pitch for Smith to stays on for India Tests",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVFBWUUozSk1oNW00MDljZFF3MFlmMHdxWF9CS3daaEdyWEkya3Eyd0lkb3pERHJOS3gzLWIwaTFjNFRKbXhsYTFueVJxc2UzejZHaWo5VDM4dWtVVVN1a1BUN1YxUDctRllhVElYM0M5UWRoTmNlelVBZUNya0RIa1pNdWx4dHY0Umt6a3dTOHVyX0Rld2djTWlpdGhiMVdTQ3VzTU14bzJ1c0NPTWl2MzBscWtGMUdKdmdNZ2xOWnMyR0ZjNTNlVU9wMHg0TEk?oc=5",
+          "publisher": "Cricbuzz",
+          "feed_timestamp": "2026-12-31T06:22:30+00:00"
+        },
+        {
+          "title": "See more headlines and perspectives on Google News",
+          "url": "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2ppN3ZyY0VoRUcteFZxLWk3NGxDZ0FQAQ?hl=en-IN&gl=IN&ceid=IN%3Aen&oc=5",
+          "publisher": "news.google.com"
+        },
+        {
+          "title": "'He's a very good player of spin' - McDonald's pitch for Smith to stay on for India Tests",
+          "url": "https://www.cricbuzz.com/cricket-news/141483/andrew-mcdonald-backs-nathan-lyons-return-hopes-steve-smith-stays-on-for-india-tests",
+          "publisher": "Cricbuzz"
+        },
+        {
+          "title": "Smith, Lyon in Australia's plans for India tour",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/smith-lyon-in-australia-s-plans-for-india-tour",
+          "publisher": "ICC"
+        },
+        {
+          "title": "Steve Smith: Smith gives BGT availability boost to Australia amid retirement talks",
+          "url": "https://www.ap7am.com/en/142667/smith-gives-bgt-availability-boost-to-australia-amid-retirement-talks",
+          "publisher": "AP7AM"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_version": 2,
+      "image_lookup_attempted_at": "2027-01-01T14:39:49.839107+00:00"
+    },
+    {
+      "id": "en-6dbf09790d",
+      "lang": "en",
+      "slug": "bristol-city-v-west-ham-united-championship-stats-head-to-he-6dbf09790d",
+      "url": "en/posts/bristol-city-v-west-ham-united-championship-stats-head-to-he-6dbf09790d.html",
+      "title": "Bristol City v West Ham United: Championship stats & head-to-head",
+      "summary": "BBC: Follow live text commentary, score updates and match stats from Bristol City v West Ham United in the Championship.\n\nOneFootball: Bristol City host West Ham at Ashton Gate on Friday, 1 January…",
+      "source_summary": "BBC: Follow live text commentary, score updates and match stats from Bristol City v West Ham United in the Championship.\n\nOneFootball: Bristol City host West Ham at Ashton Gate on Friday, 1 January, in round 25 of the 2026-27 Championship season. Kick-off is at 15:00 (UK…\n\nThe West Ham Way: Scott Parker says West Ham’s players are more vocal and more together than ever – now we need that belief to show again at Bristol…\n\nSports Mole: Sports Mole previews Friday's Championship clash between Bristol City and West Ham United, including predictions, team news and possible lineups.\n\nWest Ham United: Divine Mukasa returns to the starting line-up for West Ham United’s New Year’s Day meeting with Bristol City.",
+      "article_body": "BBC: “Follow live text commentary, score updates and match stats from Bristol City v West Ham United in the Championship.”\n\nOneFootball: “Bristol City host West Ham at Ashton Gate on Friday, 1 January, in round 25 of the 2026-27 Championship season.”",
+      "article_length_chars": 957,
+      "category": "trending",
+      "published_at": "2027-01-01T14:20:00+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": "bristol city vs west ham",
+      "score": 119.84,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "BBC",
+          "Sports Mole"
+        ],
+        "DE": [
+          "OneFootball"
+        ]
+      },
+      "trending_in": [
+        "IN",
+        "US",
+        "GB",
+        "NG",
+        "ZA"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        },
+        {
+          "country": "US",
+          "feed": "Google Trends United States"
+        },
+        {
+          "country": "ZA",
+          "feed": "Google Trends South Africa"
+        },
+        {
+          "country": "NG",
+          "feed": "Google Trends Nigeria"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bristol City v West Ham United: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Bristol City vs West Ham - Prediction, where to watch, kick-off time and line-ups 01-01-2027",
+          "url": "https://onefootball.com/en/betting/predictions/bristol-city-vs-west-ham-01-01-2027",
+          "publisher": "OneFootball"
+        },
+        {
+          "title": "Parker hails new belief as West Ham dressing room finds its voice",
+          "url": "https://www.thewesthamway.com/2027/01/01/parker-hails-new-belief-as-west-ham-dressing-room-finds-its-voice/",
+          "publisher": "The West Ham Way"
+        },
+        {
+          "title": "Preview: Bristol City vs West Ham United - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-west-ham-prediction-team-news-lineups_612092.html",
+          "publisher": "Sports Mole"
+        },
+        {
+          "title": "Starting XI | Hammers make one change to start the New Year",
+          "url": "https://www.whufc.com/en/news/starting-xi-or-hammers-make-one-change-to-start-the-new-year",
+          "publisher": "West Ham United"
+        },
+        {
+          "title": "Bristol City vs West Ham Prediction, Betting Tips, Lineups & Odds | 01 Jan 2027",
+          "url": "https://www.sportsgambler.com/betting-tips/football/bristol-city-vs-west-ham-prediction-lineups-odds-2027-01-01/",
+          "publisher": "Sportsgambler"
+        },
+        {
+          "title": "West Bromwich Albion v Stoke City: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cr744exzw78gt",
+          "publisher": "BBC"
+        },
+        {
+          "title": "West Brom vs Stoke Prediction, Betting Tips, Lineups & Odds | 01 Jan 2027",
+          "url": "https://www.sportsgambler.com/betting-tips/football/west-brom-vs-stoke-prediction-lineups-odds-2027-01-01/",
+          "publisher": "Sportsgambler"
+        }
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4b56/live/88a46dd0-04f6-11f2-83aa-1be806eb3ef7.png",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false,
+      "image_lookup_attempted_at": "2027-01-01T14:39:49.839107+00:00",
+      "image_lookup_version": 2,
+      "image_path": "assets/news-images/731b0f26d3b6d9c11128.png"
+    },
+    {
+      "id": "en-96c27b756d",
+      "lang": "en",
+      "slug": "london-offers-message-of-togetherness-as-world-welcomes-in-n-96c27b756d",
+      "url": "en/posts/london-offers-message-of-togetherness-as-world-welcomes-in-n-96c27b756d.html",
+      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "summary": "David Attenborough puts nature centre stage, as Pope Leo talks of hope and UAE sets off world record fireworks shellEurope’s largest new year fireworks display lit up London’s sky and 100,000 people…",
+      "source_summary": "David Attenborough puts nature centre stage, as Pope Leo talks of hope and UAE sets off world record fireworks shellEurope’s largest new year fireworks display lit up London’s sky and 100,000 people gathered along the River Thames to hear David Attenborough declare nature was the “key to our survival”.The 12-minute display featured the music of the late singer Bonnie Tyler, and ended with the voice of the late actor Michael Caine uttering one of his most celebrated film lines: “You were only supposed to blow the bloody doors off.”",
+      "article_body": "",
+      "article_length_chars": 536,
+      "category": "world",
+      "published_at": "2027-01-01T11:24:00+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.21,
+      "market": "AU",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC",
+          "The Independent"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+          "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T10:35:02+00:00"
+        },
+        {
+          "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSXgwNENYLWNkU21BQXo0dTEzXy0xek85N0FJNzhDQkEwMnRIRHB4NnJmRWxoSjA5aTNPZ2ZCUjlXbmdwRWNjNUctcl9zcGVkRjVQdnFTSkQzdElRdDFud3JtNUZJZ04tWDF5Q1VKcGpfcGNlM0RIN1NyYkMyaDBOV2VZT015NDU3Rzd2Vjh5RnV2c1FVR0p4UTJjUkN4ZlE4RDk1My04QndITEprckhFSEZSeXJzWXZpeDBpY1RLaElQMkIyNHRkTEZzVm1mbkE?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T11:24:00+00:00"
+        },
+        {
+          "title": "New Year's Eve Fireworks 2026/27 - How to watch on TV and BBC iPlayer",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2RW8wYU5WUHRyVUpFLTFKei1OMEJFcE0xUkJXQ05fVFVZUE8waWZXY05LS1lodi04eGRIaUhaam0zQzBFSmdIVUVCNDZZN1gwYS15Xzl1Q1VvVUtvUHB4dk9uZzl5WEV2Y3cxV1hvWC16bXNOMkZQSWNsdw?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "UK rings in 2027 with Europe’s largest annual firework display | ITV News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaE1XRGd0dlhXWWprRkg4Y3RYRHQzVDlVUXlMYnlHTlNLaWFab1NTZ01XcVFCSm9CZ2VYWU51MUdQTjdHWkY5OHNQM2d5NHhST3ZKVDZMUERBUTl3WGRyNzI3Z0xyWUNHRi1lbUswbWlMdzR3ZjhuY0xYakw1aUxhYzJpalZ3aUJLeGxBTGdTRlE5SmlybUlz?oc=5",
+          "publisher": "ITVX"
+        },
+        {
+          "title": "New Year revellers see in 2027 with fireworks, drinking and parties across UK",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTBFUEdnV0pYOGNKU25MTk9VSTRzSUhiZVZ2YkhfMFQxRC1IMFlLQUZneURsOGN5el9pcXBsWnZIOVRhNk9NMldyOTNpeW9zWFdfNFRmVW1PYndoYlVDYTVDX1M2cFM3UFc4UG0wbXgxTjR0T2hDV1VXbXJ4RWNVNEFEZWFUSGQ1MlkxYXA1MmhwbTgtRUxJ?oc=5",
+          "publisher": "The Independent"
+        },
+        {
+          "title": "How London saw in 2027: Best pictures and video as hundreds of thousands party in capital",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbGFXdHlzcm1NMk9uSm5UNTdlS0g3YWhlR3U0Sl9Lcm9GTWVsMWhnbWduSVRZb2V4T0xZX2VlNGFldXJaTDFNOVpRcTNsNFNMa1BocTFKNnZfb2hrcmN2MkRQSXhWNGM5TGJHVWVwS04wWlR1RzhRZktsaENZeUFLNDRLZ1FkMzdWODU1alZuaHJkUWtaY3ZTS2pDQ2tGZTU0eVBvWWRkeGE1Tk1VdHlZNHFveUNPc09KeEVqdDIwT1oxUkpL?oc=5",
+          "publisher": "London Evening Standard"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-01b8827498",
+      "lang": "en",
+      "slug": "cm-kamal-yojana-50-lakh-more-women-to-get-10-000-on-thursday-01b8827498",
+      "url": "en/posts/cm-kamal-yojana-50-lakh-more-women-to-get-10-000-on-thursday-01b8827498.html",
+      "title": "CM Kamal Yojana: 50 lakh more women to get ₹10,000 on Thursday, 31 Dec; step-by-step guide to check status, eligibility",
+      "summary": "Livemint: After transferring ₹10,000 to over one crore women recently under the CM Kamal Yojana, the Uttar Pradesh government will release funds for another 50 lakh…\n\nJagran Josh: How to check UP CM…",
+      "source_summary": "Livemint: After transferring ₹10,000 to over one crore women recently under the CM Kamal Yojana, the Uttar Pradesh government will release funds for another 50 lakh…\n\nJagran Josh: How to check UP CM Kamal Yojana status online? The December 22 and December 31, 2026, CM Kamal Scheme instalment transfer rounds are done, and…",
+      "article_body": "Livemint: “After transferring ₹10,000 to over one crore women recently under the CM Kamal Yojana, the Uttar Pradesh government will release funds for another 50 lakh…”\n\nJagran Josh: “How to check UP CM Kamal Yojana status online?”",
+      "article_length_chars": 552,
+      "category": "trending",
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": "check application status cm kamal yojana",
+      "score": 112.66,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "IN": [
+          "Livemint",
+          "NDTV"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [
+        {
+          "country": "IN",
+          "feed": "Google Trends India (daily)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "CM Kamal Yojana: 50 lakh more women to get ₹10,000 on Thursday, 31 Dec; step-by-step guide to check status, eligibility",
+          "url": "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-50-lakh-more-women-to-get-10-000-on-thursday-dec-31-step-by-step-guide-to-check-status-eligibility-11798607059064.html",
+          "publisher": "Livemint"
+        },
+        {
+          "title": "CM Kamal Yojana Status Check Today: UP Releases Next Rs 10,000 Instalment Today, Check Online Link and 2nd Instalment Date",
+          "url": "https://www.jagranjosh.com/general-knowledge/cm-kamal-yojana-status-check-second-installment-date-up-gov-in-1820015387-1",
+          "publisher": "Jagran Josh"
+        },
+        {
+          "title": "Video | CM Kamal Yojana: Yogi Govt's Second Major Payout, 50 Lakh Women To Get ₹10,000 Each",
+          "url": "https://www.ndtv.com/video/cm-kamal-yojana-yogi-govt-s-second-major-payout-50-lakh-women-to-get-10-000-each-1218869",
+          "publisher": "NDTV"
+        }
+      ],
+      "image_url": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/CM_Kamal_Yojana_payment_1798607389946_qZ7Q_1798607397279_jEXk_ae94a806-ad36-40f0-b800-742ab38371dc_j4Jo.png",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-f78acc41b4",
+      "lang": "en",
+      "slug": "record-numbers-sought-help-with-energy-debt-in-2026-says-cit-f78acc41b4",
+      "url": "en/posts/record-numbers-sought-help-with-energy-debt-in-2026-says-cit-f78acc41b4.html",
+      "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+      "summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise A record number of people turned to Citizens Advice for help with energy debt in 2026, and the…",
+      "source_summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise A record number of people turned to Citizens Advice for help with energy debt in 2026, and the charity said it was “bracing” for an increase in inquiries from those on prepayment meters after .More than 100,000 people sought help from the charity for arrears on energy bills, a 15.7% increase year on year and 11% higher than in 2024, the previous record year.",
+      "article_body": "",
+      "article_length_chars": 465,
+      "category": "world",
+      "published_at": "2027-01-01T11:24:00+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 92.21,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC",
+          "The Telegraph"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+          "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T07:00:14+00:00"
+        },
+        {
+          "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSERUd3BLcF9lNUNxbko3SHdVcFJ1WWpZWjFkUFlCWmtaNlN1Ti0wMlFBSzRtODZfenhZb3lyVWVKYmxyUUJyUUZCRG8taVZ5M2ZrWm1rWDQxTnQtNmV5amRlcFFYd2xQZ2RHd3dIMGZ6V3NJZk5uWjVObHZ0RWJPT2R6Z3NtRUR6OUFQMUNzdzE5WFRGUmtV?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T11:24:00+00:00"
+        },
+        {
+          "title": "Energy bills rise for millions as Ofgem's new price cap kicks in",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Q2I3N2k5eWtlb2thYXM5M3dncnVCVHk2MGhQVDR2S25DT2hLN3RZNnJZejZFZU85dkhtWUJ2U05WYjBmNTVXNG1UZDZPMWJMSHRxNV9BelF0a0k?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Energy bills rise for millions of Britons",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05M09YLXZ1TWlWejZWaEwwOG5QWDBMVldaWlVzVTVldERxMkpIWWFiaWtHZUI3bDgtR1FzQk9TM2lYb3B6Zk1PQUFNbERBUl9COTNSZUlTdXpEeHVZbjBmcnV5RGt1clB1R21jV0lvQUItRkItblRJdWF0cw?oc=5",
+          "publisher": "Channel 4"
+        },
+        {
+          "title": "Wind farm costs to keep energy bills high even as gas prices fall",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVlfS2lQMnhRUGxQS01fVHEzZ3BmV3VKWHJWeVoyajRJV0puWHV0Z3dGUFFfRkwyYVREY3prdXhBR1h2MndlYzQ4VGFld1RsYTY3RGtKNzJzd29iYXgzSmZFRWIyakkyeVJ1SWpkcWlNN3A1ZkVFMzdHbVZZeEFtVXFObnR4Q2k0bnN3MDhJZUZKUmVCcXhpRkVGVGRPODRLWjh5REVZY0tHUQ?oc=5",
+          "publisher": "The Telegraph"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-3f22544fc4",
+      "lang": "en",
+      "slug": "louie-perez-co-founder-of-la-bamba-hit-makers-los-lobos-dies-3f22544fc4",
+      "url": "en/posts/louie-perez-co-founder-of-la-bamba-hit-makers-los-lobos-dies-3f22544fc4.html",
+      "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+      "summary": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’Louie Pérez, the songwriter and multi-instrumentalist…",
+      "source_summary": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Los Lobos, has died at 73 from a stroke.The band announced the news on their website, writing: “For more than five decades, we shared a life of music, friendship, laughter and brotherhood. There are no words to express the depth of our loss ... Rest easy, brother. We love you.”",
+      "article_body": "",
+      "article_length_chars": 526,
+      "category": "world",
+      "published_at": "2027-01-01T10:50:00+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 91.9,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "BBC"
+        ],
+        "US": [
+          "The New York Times",
+          "Billboard"
+        ]
+      },
+      "trending_in": [
+        "US",
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+          "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T09:59:43+00:00"
+        },
+        {
+          "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSUFfdDVVcTRFNW1BMGdVUXoyajZCM2JYY3BkLXJOZ1p5WnhfWFc4RGoxT3BUR0htQ19sbWQ2bDdDM050d0N4TEhjUXhhUlRxa3NVczZ4ZzVySmIwZl9uakprX1dLSXJXMm42RHY4VV9URGpsaElpZl82bkdkMzdPSEpvT0VuQkFN?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T10:50:00+00:00"
+        },
+        {
+          "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40WEx1YnBzd3d1clB2NTZNamZNTW9xVXNHUm5sN3Nlbnh4SkRISmVFX2hsczBhd0FOMHF0MnpRcjhCTjhleXpaeV9QMnBPYW9USHlpX1owd3VHR21YZFhYRE9HTm1ZNzhSRFM4SlRYY09BVTB5NFE?oc=5",
+          "publisher": "The New York Times"
+        },
+        {
+          "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMWFNBblJpOC04Q0RBRzJUa051U19WMlFydFU2bEdNZU94SDQtSXRKUnVmUjNJRDN0Z2VrV04zbHV3VHV5dEFyZW9pdFBHdlg3cTVhWVZZUWNOV0U?oc=5",
+          "publisher": "BBC"
+        },
+        {
+          "title": "Famous music group’s co-founder dead at 73: ‘Our beloved brother’",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZllJbXFyNzhRQlRsMzhIdHhzSmRlR3Bhd05vRGNXMDlBS01odDVHS1A0b2N2RVp1dnctWEVEZlhtQ01KQWdhd2N0cmo4T0paNnhVZlNxRGYwaHRHalJkVEo3MXNWWmJhWmwxSlM1VzNiYjI2MDJCV2pDX1YwZnQ2a2tuNm5PakpFZ3NhTzA5ODRUY1pMa0w3RlNDWWVTMVpwQ0dLSDlGV2FhVzZmNzF4ZFRsd9IBxwFBVV95cUxNdGRGT1pISHFvNUdia1pZOXNnWkEwc29CMkJhdnM1bjdfdTRnQkJKWE4tVnB3X0xzLVZnNThON2ZEa0sxTExNWGNNdXk1YkZ1bE5MVVJONzM3NmtOLXFNNGd4d3Uwc0Y4SG9kYmJzYjNBOWM1MTZhTDhtZFpGVzBnSXFINkVJTFA1LV9uSFRVTWxQTzV1UUxxbWZ6TzR6eUM3WTZEN2poR1N1MUNnVTZfdEthOW1obXRlZVhFdmRnSW02bVZRaTVZ?oc=5",
+          "publisher": "Syracuse.com"
+        },
+        {
+          "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX2RIRHFLTzZjaHlDSGZMeEM4UzZPT2tnaHo4NVNPNTlLbkxmcER0bXJva0ZIemZRSDFadnFweTgteFZQb2NtOFN0UVcxQWZUVTBDTm5ZT3NmVmowV3dOLVRxZGpvQmRNbUo4TXRDMzZfVGUzU3Z2V0xzM2ZrcmZmUXc0cVFNdS1aOXc?oc=5",
+          "publisher": "Billboard"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-e86ac41be9",
+      "lang": "en",
+      "slug": "mamdanis-first-year-what-the-new-york-mayor-delivered-on-and-e86ac41be9",
+      "url": "en/posts/mamdanis-first-year-what-the-new-york-mayor-delivered-on-and-e86ac41be9.html",
+      "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+      "summary": "The democratic socialist expanded free childcare and strengthened worker protections – but his first year in office was not without criticismZohran Mamdani has been mayor of New York City for just…",
+      "source_summary": "The democratic socialist expanded free childcare and strengthened worker protections – but his first year in office was not without criticismZohran Mamdani has been mayor of New York City for just one year.In that time, the 35-year-old Democratic socialist has become the “ – he’s appeared in countless videos, neighborhoods, helped residents snow, attended Knicks and , joined , and even surprised couples at the .",
+      "article_body": "",
+      "article_length_chars": 415,
+      "category": "world",
+      "published_at": "2027-01-01T14:00:22+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.66,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "US",
+      "event_countries": [
+        "US"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "US": [
+          "nytimes.com"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T14:00:22+00:00"
+        },
+        {
+          "title": "everywhere mayor”",
+          "url": "https://www.newyorker.com/news/new-york-journal/zohran-mamdani-the-everywhere-mayor",
+          "publisher": "newyorker.com"
+        },
+        {
+          "title": "biked through",
+          "url": "https://www.nytimes.com/2026/08/18/nyregion/mamdani-citi-bike-safety-helmet.html",
+          "publisher": "nytimes.com"
+        },
+        {
+          "title": "shovel",
+          "url": "https://abc7ny.com/live-updates/winter-storm-weekend-nyc-area-northeast-prepare-potential-snow-extreme-cold/18443469/entry/18472194/?userab=abcn_du_cat_topic_feature_holdout-474%2Avariant_b_redesign-1939%2Cabcn_popular_reads_exp-497%2Avariant_c_3days_filter-2078%2Cabcn_ad_cadence-481%2Acontrol-a-1962%2Cabcn_news_for_you_exp-496%2Avariant_a_control-2074%2Cotv_web_content_rec-445%2Avariant_c_trending-1851",
+          "publisher": "abc7ny.com"
+        },
+        {
+          "title": "World Cup matches",
+          "url": "https://www.nbcnewyork.com/world-cup/rikers-island-jail-hosts-world-cup-watch-party-for-inmates-with-mamdani-in-attendance/6525857/",
+          "publisher": "nbcnewyork.com"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-19289d8cf3",
+      "lang": "en",
+      "slug": "chemist-warehouse-says-customer-data-stolen-in-cyber-attack-19289d8cf3",
+      "url": "en/posts/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-19289d8cf3.html",
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breachGet our , or Chemist Warehouse has revealed that…",
+      "source_summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breachGet our , or Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their in a data breach.In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”.",
+      "article_body": "",
+      "article_length_chars": 631,
+      "category": "world",
+      "published_at": "2027-01-01T06:58:16+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 89.75,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "AU",
+      "event_countries": [
+        "AU",
+        "NZ"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "AU": [
+          "The Australian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T06:58:16+00:00"
+        },
+        {
+          "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORkN5Vk5YdjRyWXBoTGk3bm9oUHZhSTVibjlmR3E2ajlpeWlQYXBEOFN3WEx5Z1FYSTVXbzFCTThReloxM091UXJKX3R4eGlIa0xrYlFnMUs2V2xhQ1ZLUHJtdmd1MkVGRWY5N3B4UmtQNGtQZ3lUN1RTbnNWdERLa1oxaF9DOGxVUW1SS01NZVlsenJUazFka3FQU09SM3cyX1lXRnJzV1l2Ml9IM3c0Q1FQb21qcWpPWTRDLUFUS0c5dVdCenJ3S1NLeXlhWjZG?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T04:54:00+00:00"
+        },
+        {
+          "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQajkwYm9sQVRJd1dkWlZ4MUpoUFRQNFR6WDhQZ2F6R1VYUHN0cmdXSnpDQWJjSHBSNkNmQzhKNXZlREZ1NkZvNzByd3JWdVZEQmZCWVk3OEdDdm5lWmVHLXRfMk5HWkdlOHdURHcyY00yMG56MzAzU2JRWDhLcjFHR0xTYzBvc1lBcVRHUnlTTjRmZ2RuMWZoalN5eUFGa0E?oc=5",
+          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Chemist Warehouse confirms 4300 customers impacted by breach",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRE1jeVpmLUpPYTZfYjVTWTB3MmhSS1NpaFVVMmNpakw3a0NEUGNuZ3k1R2NxUXp0MXpmOUkxRkg2aWlrdkJWSVdlR0I0QzlGa1BPbG15V2tpWFFVbkNzQVVzTmpOalRqazR3OGdWUXJibDl1aVpxM3VTdkxvd1Y0dk5OSV83aDJMMlEzckF3dXlVRUF6eHM3NzVqOG9GOFc4dlFXcnZVMUhWMlNWMzdLMEZnRXlUZ0dOdC1za2xnZHE?oc=5",
+          "publisher": "SMH.com.au"
+        },
+        {
+          "title": "Hackers hit Chemist Warehouse, Peter Alexander and Smiggle",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUxDSnhrNFBQQUVZTjM5c3kxTUVzYjZqM2R4allCT19fcUlwV3g2LWZvNDZDd0gxa3FqN1lTWDFkUTh1SDhSdkZaUjIta2xFSDdtN2RHUW5sUHVrbnhQVUlXZ1NlMzVDb1IwN01MM1R6dGJBSmNFcm9wcF9OcEFGUHNIVjNkLXpYem1wMXlKWlVfckVDMUVIX1c4amk0d3BqOFp5NlFCdk8wUFZ3Zjgtb2VVSUFEMUNFcVJPYU9oUVNpVlVzbGo1LUVIQ0ZfaTN4QkpFN0M2WmIySDNzNk1INS1LWEY1YVp2dllCTGdMb1hBdDc1U1JRbnRn?oc=5",
+          "publisher": "The Australian"
+        },
+        {
+          "title": "Chemist Warehouse finds breach of declined payments dataset",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmo5aG1GMEpTMlJvOEFWMnRmV0I1RzV6bU9JVnBEOVJvZzN4cURFZTRwRUItcWFrMnA1UlhEd3ZkYVFtV2hwMHdlM0RSSFRFOElWWHVmaFowcDUyVThxN1lwTHdOLW1rSzUyaEluQ3RxN1NsdVlrM01RZEw1U0ZvZ0ZacWN1cGRNMUpsckJzaEQxUEFoNXcxVXR2RjB2Zw?oc=5",
+          "publisher": "iTnews"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-28cb2b3912",
+      "lang": "en",
+      "slug": "deep-snow-hampers-rescue-efforts-at-avalanche-hit-kashmir-vi-28cb2b3912",
+      "url": "en/posts/deep-snow-hampers-rescue-efforts-at-avalanche-hit-kashmir-vi-28cb2b3912.html",
+      "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+      "summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trappedDeep snow and freezing temperatures are hampering rescue efforts in ⁠a in Indian-administered…",
+      "source_summary": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trappedDeep snow and freezing temperatures are hampering rescue efforts in ⁠a in Indian-administered Kashmir, an army official has said.At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the Gurez valley in the Himalayas, the federal minister, Jitendra Singh, said on Thursday. The disaster was reported three days after it occurred when survivors managed to reach a network signal and call ⁠for help.",
+      "article_body": "",
+      "article_length_chars": 538,
+      "category": "india",
+      "published_at": "2027-01-01T13:02:00+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 93.12,
+      "market": "IN",
+      "feed_country": "",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "none",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ],
+        "IN": [
+          "NDTV",
+          "The Hindu",
+          "Telegraph India",
+          "ThePrint"
+        ]
+      },
+      "trending_in": [
+        "IN"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlE0RzVPbkVMWndvdFF6V3dXSGlFai1EWS0tTHhRakQzWVZKVnRJcVVSUGZOd1ljbTRyXy02OWJkX0tna2t5ODEzS2QwdjluT2M4dHkybzVESlR2T0hXRE53Y1NTY2FkTW9taUwwMUM4SWR3dU5ySUtlMGdwWnNqTTh2UG9XYmtDNmN3Q19LdDdCTG1va1VYMFdn?oc=5",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T13:02:00+00:00"
+        },
+        {
+          "title": "Casualties Feared As Another Avalanche Strikes Jammu And Kashmir's Gurez",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTNra1plYXAzc3JuNlNtWHp6NTFEcVg3bGZ5UjU4MzNkSi1OQUxpdlpEMnRnbmoxSkY0WDkzRkViUUhaakZUVGVLdjZWWWNycm5TVWdfM29DLXdBZllxOTFjel9uamJpeDd0OGhZaTU4ZXJYb3BWZWxseGwtd3hNSXZoazVhQ0R0SGMxWVl6QlUzMUVQaTZFZERHNF9pSDhBQjFEeWxzUVdTcTBrY3RMWjExWk04Ylk4UXhrb0U5cU1NWXBZT1hUalhn0gHSAUFVX3lxTE9vNlJkRVBfekU4SDRQRTZBbWY4NUstQklqblVXRzQzOWhmd29tVXZqTl9YX0liZzhIS2VsMFFWQ2NvOXlCSGhRdUh6MjRuN25STjhaaFhma3NsMnczMTRfZFRxNW5MWGhOcmRzTGZTVkVtYVU2R0ZnOW1VZ0FKVU1VenNGVWFrRTJqQzhKRnpoajRHbEl4Skx2dmNyTk5rQmN5S2NaTW40RDgtcFBIX2FIdkt0c2Rfb1hndWhoVmdldnNvLTNEbHBRVUlCWnUzNXVoQQ?oc=5",
+          "publisher": "NDTV"
+        },
+        {
+          "title": "Top news of the day January 1, 2027",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0hidDhFQXM5dldzeHdNX0FLNzU5X0haUm5QUnotcUx2UGs1cng3NFJNSHhMZ0pUS21RcFliRXotM2ZoZVphZ2M2SUo4SmwxWG05QWxURmVWLUJIcmZZZTAzVERMbDdZNUtrcjg5dm5PdVBabUpOWEtRZTJJbXlHMWRCcmJ0cUVrX2hEStIBkwFBVV95cUxPUVlkOExJTHQ3R2ZJTGhrUWFfQXZGdEozMS1xdGk1NU1CTGdiRVd0NDQ1RVFKQnI0VE9icjB3N0hPSUFaNVZqcmxjOFpxTWhmMlNWM0RmQ2Q4bmprRU5GMVdZZTdBZDBIMlFWRWk2dzY5aHV5UWRiYS1FWThrbHdoMl9XZ1FXV2pnc0pPOTU3eXVtUVU?oc=5",
+          "publisher": "The Hindu"
+        },
+        {
+          "title": "Gurez avalanche: Army evacuates 120 civilians, Air Force airlifts 77; 25 still missing",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdVZENTJFV0hIbTJtWm9WRW1mNHVoRUhwNVJxREN4OXRXMU1VZVNQQ3lKTVhjNVhjQ3N2ZG9QRjdWNVJ2TUVEek5UbGdwUm1TOFRKTWJ2Z3d3UU1MWGtuRjJRU2NuX2JCc1hpbHlfelp0OEVTelVSeVRXZVBncUlPamxINThFa05EN1F1eUNFT0JiRHZ3bHptaXVVTXdKSkpSNDVxalA1cS1YeFd4eDN3LU1lTkpVUjdsRjBXMWFCdW1Ia04zOGlQNFZDbXpvN0I0WkozZ2pMQ1NqNk1JLThRWtIB5gFBVV95cUxOUFZQZDN3dWcxOXNKSm1rQUktUWQxNTBCTUowTmI5ZjhybkZYbjdTTFhYZlBZaFBvUHdiSEd1VkxwUm41RkxjVFJJS0Vfemc1VDlJLUFqUXFlcjlkSGdUMHRLOUExZGxIWjhadmkwbWt2TmR2S1RWSHhMNmVNeXJYNHhHRm12czZsZGVsWjdWTXRzamJFcTFlZTczLURIOUZOY0g2UHZic0JrQWhEZk9MVGNqb0QzazhSYW1EeFEwT1BwQjhFcmJ2UzRPeWQxSEduUDZ0cnRoOThldFVfYzZqcmVRRnZtUQ?oc=5",
+          "publisher": "Telegraph India"
+        },
+        {
+          "title": "J&K govt couldn’t have stopped the avalanches, but should have heeded to residents’ warnings",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1ZmlqcXc5TkJCSDM2bGx4NDFwVzJ3OWRld3FmV1c3bG90MklLSkRrczBzc0NOa1FOWUp6UEx1Q0ZqZEU5akx0d25TWmxZQk94M1JwVkxRZk5tZ09kLXh6UTY1TWF3YzVmRXBkZ0NocldmemRlX2tWd9IBfkFVX3lxTE91VW1hSUYwdDlQZUVtV19pQl9wdEJTc2RvRGlYZnpUWEk5VDUyWlJ0ZktzNEFSWTFSVlUtUU5hcXZjY1d0d245WlVNejQ2ZWdBdlZ4dGlpYXlUR1VXN0QyLXVjS0RReGFMYUNFdEFlTTFKRzB0aW1aWTFVNkZQZw?oc=5",
+          "publisher": "ThePrint"
+        },
+        {
+          "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+          "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T11:52:54+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-86e147b32d",
+      "lang": "en",
+      "slug": "a-role-in-stone-british-teenagers-carve-out-futures-in-medie-86e147b32d",
+      "url": "en/posts/a-role-in-stone-british-teenagers-carve-out-futures-in-medie-86e147b32d.html",
+      "title": "A role in stone: British teenagers carve out futures in medieval building skills",
+      "summary": "Historic St Mary’s church in Beverley, in need of repairs, has turned to local students to fill a skills shortage The tap and tink of chisel on limestone is a very old sound in the Yorkshire market…",
+      "source_summary": "Historic St Mary’s church in Beverley, in need of repairs, has turned to local students to fill a skills shortage The tap and tink of chisel on limestone is a very old sound in the Yorkshire market town of Beverley, where for centuries skilled stonemasons worked on the enormous columns and intricate sculptures of two spectacular medieval churches.One is the town’s immense gothic minster; the other, the 12th-century church of St Mary’s, whose fine and have earned it as one of the most beautiful parish churches in the country.",
+      "article_body": "",
+      "article_length_chars": 530,
+      "category": "business",
+      "published_at": "2027-01-01T12:00:19+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 82.55,
+      "market": "GB",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "low",
+      "source_countries": {
+        "GB": [
+          "The Guardian",
+          "heritageopendays.org.uk"
+        ]
+      },
+      "trending_in": [
+        "GB"
+      ],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "A role in stone: British teenagers carve out futures in medieval building skills",
+          "url": "https://www.theguardian.com/society/2027/jan/01/british-teenagers-carve-out-futures-in-medieval-building-skills-beverley",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T12:00:19+00:00"
+        },
+        {
+          "title": "gorgeous ceilings",
+          "url": "https://www.stmarysbeverley.org/heritage/bosses-project/introducing-the-bosses-of-st-marys/?googsrc=ai-uk",
+          "publisher": "stmarysbeverley.org"
+        },
+        {
+          "title": "praise",
+          "url": "https://www.heritageopendays.org.uk/submission-event/beverley-st-marys-visits-to-the-bell-tower-and-priest-s-room.html",
+          "publisher": "heritageopendays.org.uk"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-95994b60fa",
+      "lang": "en",
+      "slug": "steve-stacey-first-footballer-of-african-american-heritage-t-95994b60fa",
+      "url": "en/posts/steve-stacey-first-footballer-of-african-american-heritage-t-95994b60fa.html",
+      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "summary": "The son of a black GI soldier was born in BristolDefender played 119 times for Wrexham in the 1960sTributes have been paid to Steve Stacey, the first footballer of African-American heritage to play…",
+      "source_summary": "The son of a black GI soldier was born in BristolDefender played 119 times for Wrexham in the 1960sTributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82.Stacey, the son of a black GI soldier, was born in Bristol and played for a number of clubs including Bristol City, Wrexham and Ipswich. The defender made the first of 119 Wrexham appearances in February 1966.",
+      "article_body": "",
+      "article_length_chars": 467,
+      "category": "world",
+      "published_at": "2027-01-01T11:33:45+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 62.3,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "GB",
+      "event_countries": [
+        "GB"
+      ],
+      "event_country_confidence": "high",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+          "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T11:33:45+00:00"
+        }
+      ],
+      "image_url": "",
+      "image_search_title": "",
+      "source_title": "",
+      "translated_from": "",
+      "machine_translated": false,
+      "translation_reviewed": false
+    },
+    {
+      "id": "en-063be4b00a",
+      "lang": "en",
+      "slug": "nfl-playoff-race-bears-and-lions-set-for-winner-take-all-nfc-063be4b00a",
+      "url": "en/posts/nfl-playoff-race-bears-and-lions-set-for-winner-take-all-nfc-063be4b00a.html",
+      "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+      "summary": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revengeThe best division in football reaches its climax on Sunday. It…",
+      "source_summary": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revengeThe best division in football reaches its climax on Sunday. It may even be the best division ever, if the Vikings and Packers win this week. If they do, the NFC North will finish a combined 35-9 against non-division opponents beating the bar set by the 1984 AFC West (31-9). All the better that this quartet’s champion will be decided with a head-to-head showdown. The winner also secures at least the NFC’s No 2 playoff seed with the No 1 seed still on the table. To get the No 1 seed Sunday’s winner would have to win out and get some help from the 49ers’ next two opponents, the Eagles and Cardinals (both 4-11).",
+      "article_body": "",
+      "article_length_chars": 752,
+      "category": "world",
+      "published_at": "2027-01-01T09:00:17+00:00",
+      "generated_at": "2027-01-01T14:37:02.419191+00:00",
+      "kind": "digest",
+      "keyword": null,
+      "score": 60.88,
+      "market": "US",
+      "feed_country": "GB",
+      "country": "",
+      "event_countries": [],
+      "event_country_confidence": "medium",
+      "source_countries": {
+        "GB": [
+          "The Guardian"
+        ]
+      },
+      "trending_in": [],
+      "trend_markets": [],
+      "sources": [
+        {
+          "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+          "publisher": "The Guardian",
+          "feed_timestamp": "2027-01-01T09:00:17+00:00"
         }
       ],
       "image_url": "",
