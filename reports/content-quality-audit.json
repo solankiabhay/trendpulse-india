@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:32:31.164649+00:00",
+  "generated_at": "2027-01-01T05:57:18.511282+00:00",
   "methodology": {
     "purpose": "Mechanical triage signals for editorial review; not a fact-check or quality certification.",
     "context_threshold_words": 60,
@@ -13,47 +13,47 @@
     ]
   },
   "summary": {
-    "total_articles": 1506,
+    "total_articles": 1518,
     "by_language": {
       "en": {
-        "articles": 1175,
+        "articles": 1186,
         "average_quality_score": 82.0,
-        "thin_context": 371,
-        "single_or_zero_source_domain": 408,
-        "noindex": 1157,
+        "thin_context": 373,
+        "single_or_zero_source_domain": 414,
+        "noindex": 1168,
         "pipeline_indexable": 18,
-        "pipeline_blocked": 1157,
+        "pipeline_blocked": 1168,
         "in_sitemap": 18,
         "indexability_reasons": {
-          "article_below_minimum_length": 942,
+          "article_below_minimum_length": 953,
           "english_summary_script_mismatch": 1,
           "source_excerpt_rollup": 528,
           "summary_below_minimum_length": 25,
-          "summary_needs_refresh": 482
+          "summary_needs_refresh": 493
         }
       },
       "hi": {
-        "articles": 331,
-        "average_quality_score": 80.2,
-        "thin_context": 4,
-        "single_or_zero_source_domain": 321,
-        "noindex": 116,
+        "articles": 332,
+        "average_quality_score": 80.1,
+        "thin_context": 5,
+        "single_or_zero_source_domain": 322,
+        "noindex": 117,
         "pipeline_indexable": 215,
-        "pipeline_blocked": 116,
+        "pipeline_blocked": 117,
         "in_sitemap": 215,
         "indexability_reasons": {
-          "article_below_minimum_length": 108,
+          "article_below_minimum_length": 109,
           "headline_rollup_without_article_body": 40,
           "source_excerpt_rollup": 67,
-          "summary_needs_refresh": 86
+          "summary_needs_refresh": 87
         }
       }
     },
     "flag_counts": {
-      "fewer_than_2_distinct_source_domains": 729,
-      "page_is_noindex": 1273,
-      "published_over_7_days_ago": 1271,
-      "thin_context_under_60_words": 375
+      "fewer_than_2_distinct_source_domains": 736,
+      "page_is_noindex": 1285,
+      "published_over_7_days_ago": 1287,
+      "thin_context_under_60_words": 378
     }
   },
   "articles": [
@@ -147,7 +147,7 @@
         "ndtv.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -224,7 +224,7 @@
         "nytimes.com",
         "the-race.com"
       ],
-      "published_age_days": 46,
+      "published_age_days": 47,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -275,7 +275,7 @@
         "katu.com",
         "oregonlive.com"
       ],
-      "published_age_days": 71,
+      "published_age_days": 72,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -351,7 +351,7 @@
         "theaustralian.com.au",
         "theguardian.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -479,7 +479,7 @@
         "thehindu.com",
         "theleaflet.in"
       ],
-      "published_age_days": 73,
+      "published_age_days": 74,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -530,7 +530,7 @@
         "bloomberg.com",
         "reuters.com"
       ],
-      "published_age_days": 63,
+      "published_age_days": 64,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -557,7 +557,7 @@
         "bdcrictime.com",
         "cricketworld.com"
       ],
-      "published_age_days": 61,
+      "published_age_days": 62,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -762,7 +762,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -788,7 +788,7 @@
         "hindustantimes.com",
         "rediff.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -944,7 +944,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -970,7 +970,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1018,7 +1018,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1044,7 +1044,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1070,7 +1070,7 @@
       "distinct_source_domains": [
         "cbc.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1147,7 +1147,7 @@
         "philstar.com",
         "tennishead.net"
       ],
-      "published_age_days": 73,
+      "published_age_days": 74,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1220,7 +1220,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1630,7 +1630,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1656,7 +1656,7 @@
         "play.google.com",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1758,7 +1758,7 @@
         "bloomberg.com",
         "cnbc.com"
       ],
-      "published_age_days": 42,
+      "published_age_days": 43,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1808,7 +1808,7 @@
         "msn.com",
         "thehindubusinessline.com"
       ],
-      "published_age_days": 65,
+      "published_age_days": 66,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1833,7 +1833,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -1937,7 +1937,7 @@
         "ndtv.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 33,
+      "published_age_days": 34,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2170,7 +2170,7 @@
         "in.investing.com",
         "reuters.com"
       ],
-      "published_age_days": 65,
+      "published_age_days": 66,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2295,7 +2295,7 @@
         "itnews.com.au",
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2346,7 +2346,7 @@
         "cricbuzz.com",
         "cricket.com.au"
       ],
-      "published_age_days": 43,
+      "published_age_days": 44,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2395,7 +2395,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2475,7 +2475,7 @@
         "smh.com.au",
         "theguardian.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2549,7 +2549,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2602,7 +2602,7 @@
         "lastwordonsports.com",
         "sportytrader.com"
       ],
-      "published_age_days": 72,
+      "published_age_days": 73,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2655,7 +2655,7 @@
         "business-standard.com",
         "in.investing.com"
       ],
-      "published_age_days": 63,
+      "published_age_days": 64,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2783,7 +2783,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -2959,7 +2959,7 @@
         "indiatoday.in",
         "news18.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3035,7 +3035,7 @@
         "indiatoday.in",
         "sports.ndtv.com"
       ],
-      "published_age_days": 37,
+      "published_age_days": 38,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3085,7 +3085,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3112,7 +3112,7 @@
         "play.google.com",
         "theguardian.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3343,7 +3343,7 @@
         "takingactiononaddiction.org.uk",
         "theguardian.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3419,7 +3419,7 @@
         "soaringdownsouth.com",
         "ynetnews.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3547,7 +3547,7 @@
         "economictimes.indiatimes.com",
         "univest.in"
       ],
-      "published_age_days": 63,
+      "published_age_days": 64,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3701,7 +3701,7 @@
         "afr.com",
         "news24.com.au"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3752,7 +3752,7 @@
         "theguardian.com",
         "thetimes.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -3830,7 +3830,7 @@
         "staradvertiser.com",
         "theguardian.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4000,7 +4000,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4222,7 +4222,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4311,6 +4311,32 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/can-ben-stokes-strengthen-kkr-s-squad-for-ipl-2027-42d9290f14.html",
+      "language": "en",
+      "title": "Can Ben Stokes strengthen KKR's squad for IPL 2027?",
+      "quality_score": 65,
+      "context_word_count": 52,
+      "context_paragraph_count": 1,
+      "source_link_count": 3,
+      "distinct_source_domains": [
+        "crictracker.com",
+        "m.dailyhunt.in",
+        "moneycontrol.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "thin_context_under_60_words",
+        "page_is_noindex"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/canada-launches-first-foreign-spy-agency-to-determine-own-de-eb2a6c7d2c.html",
       "language": "en",
       "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
@@ -4373,7 +4399,7 @@
         "international.canada.ca",
         "theguardian.com"
       ],
-      "published_age_days": 21,
+      "published_age_days": 22,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4630,7 +4656,7 @@
         "ndtv.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4685,7 +4711,7 @@
         "heavy.com",
         "nhl.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4710,7 +4736,7 @@
         "nbcsportsboston.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 36,
+      "published_age_days": 37,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4760,7 +4786,7 @@
         "ctvnews.ca",
         "vocm.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4835,7 +4861,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4860,7 +4886,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4888,7 +4914,7 @@
         "cricinfo.com",
         "icc-cricket.com"
       ],
-      "published_age_days": 61,
+      "published_age_days": 62,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4913,7 +4939,7 @@
         "cricinfo.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 62,
+      "published_age_days": 63,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4965,7 +4991,7 @@
         "si.com",
         "sportsbook.fanduel.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -4990,7 +5016,7 @@
         "bbc.com",
         "chicagofirefc.com"
       ],
-      "published_age_days": 53,
+      "published_age_days": 54,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5041,7 +5067,7 @@
         "news.com.au",
         "thenewdaily.com.au"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5065,7 +5091,7 @@
         "play.google.com",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5190,7 +5216,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5345,7 +5371,7 @@
         "collider.com",
         "extratv.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5368,7 +5394,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5450,7 +5476,7 @@
         "cleveland.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 32,
+      "published_age_days": 33,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5528,7 +5554,7 @@
         "cricket.com.au",
         "foxsports.com.au"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5605,7 +5631,7 @@
         "telegraph.co.uk",
         "variety.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5653,7 +5679,7 @@
         "play.google.com",
         "theguardian.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5804,7 +5830,7 @@
         "health.yahoo.com",
         "patch.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5831,7 +5857,7 @@
         "iranintl.com",
         "thehindu.com"
       ],
-      "published_age_days": 57,
+      "published_age_days": 58,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5856,7 +5882,7 @@
         "cricinfo.com",
         "saca.com.au"
       ],
-      "published_age_days": 45,
+      "published_age_days": 46,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5881,7 +5907,7 @@
         "cricketworld.com",
         "femalecricket.com"
       ],
-      "published_age_days": 72,
+      "published_age_days": 73,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5907,7 +5933,7 @@
         "foxweather.com",
         "weather.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -5932,7 +5958,7 @@
         "foxnews.com",
         "yahoo.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -6122,7 +6148,7 @@
         "kalkine.co.in",
         "moneycontrol.com"
       ],
-      "published_age_days": 73,
+      "published_age_days": 74,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -6401,7 +6427,7 @@
         "thehindu.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -6515,6 +6541,31 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/democrats-won-the-states-now-they-have-a-chance-to-rewrite-t-bd4b84038d.html",
+      "language": "en",
+      "title": "Democrats won the states. Now, they have a chance to rewrite the US’s voting rules",
+      "quality_score": 100,
+      "context_word_count": 94,
+      "context_paragraph_count": 1,
+      "source_link_count": 3,
+      "distinct_source_domains": [
+        "articles.statenavigate.com",
+        "theguardian.com",
+        "wsj.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "page_is_noindex"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/denver-nuggets-vs-minnesota-timberwolves-prediction-picks-od-c563b6a537.html",
       "language": "en",
       "title": "Denver Nuggets vs Minnesota Timberwolves Prediction, Picks & Odds | NBA Thursday",
@@ -6602,7 +6653,7 @@
         "sports.yahoo.com",
         "sportsgambler.com"
       ],
-      "published_age_days": 64,
+      "published_age_days": 65,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -6652,7 +6703,7 @@
         "gov.uk",
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -6676,7 +6727,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -6781,7 +6832,7 @@
         "globalnews.ca",
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -6831,7 +6882,7 @@
         "news.sky.com",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7006,7 +7057,7 @@
         "khaleejtimes.com",
         "thenationalnews.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7031,7 +7082,7 @@
         "timesofindia.indiatimes.com",
         "zeebiz.com"
       ],
-      "published_age_days": 72,
+      "published_age_days": 73,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7158,7 +7209,7 @@
         "thehindu.com",
         "theprint.in"
       ],
-      "published_age_days": 65,
+      "published_age_days": 66,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7183,7 +7234,7 @@
         "wesh.com",
         "winknews.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7208,7 +7259,7 @@
         "theguardian.com",
         "tmz.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7311,7 +7362,7 @@
         "indmoney.com",
         "thehindubusinessline.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7386,7 +7437,7 @@
         "magzter.com",
         "sarkaritel.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7411,7 +7462,7 @@
         "news18.com",
         "newsable.asianetnews.com"
       ],
-      "published_age_days": 44,
+      "published_age_days": 45,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7511,7 +7562,7 @@
         "independent.co.uk",
         "walesonline.co.uk"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7790,7 +7841,7 @@
         "nine.com.au",
         "theguardian.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7815,7 +7866,7 @@
         "news.sky.com",
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -7842,7 +7893,7 @@
         "formula1.com",
         "theguardian.com"
       ],
-      "published_age_days": 39,
+      "published_age_days": 40,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8247,7 +8298,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8504,7 +8555,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8583,7 +8634,7 @@
         "hollywoodreporter.com",
         "yahoo.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8653,7 +8704,7 @@
         "ctvnews.ca",
         "nacionale.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8705,7 +8756,7 @@
         "instagram.com",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8757,7 +8808,7 @@
         "stuff.co.nz",
         "theguardian.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8782,7 +8833,7 @@
         "latination.com",
         "worldsoccertalk.com"
       ],
-      "published_age_days": 33,
+      "published_age_days": 34,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -8802,7 +8853,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -8930,7 +8981,7 @@
         "abc.net.au",
         "cbc.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -9292,7 +9343,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -9344,7 +9395,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -9371,7 +9422,7 @@
         "easternherald.com",
         "sammobile.com"
       ],
-      "published_age_days": 58,
+      "published_age_days": 59,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10076,7 +10127,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10126,7 +10177,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10155,7 +10206,7 @@
         "pasqualepillitteri.it",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10181,7 +10232,7 @@
         "cricbuzz.com",
         "cricinfo.com"
       ],
-      "published_age_days": 51,
+      "published_age_days": 52,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10206,7 +10257,7 @@
         "au.news.yahoo.com",
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10229,7 +10280,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10306,7 +10357,7 @@
         "theguardian.com",
         "x.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10457,7 +10508,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10587,7 +10638,7 @@
         "sg.news.yahoo.com",
         "tvline.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10613,7 +10664,7 @@
         "nytimes.com",
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10686,7 +10737,7 @@
         "soaplandtv.co.uk",
         "thewest.com.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10815,7 +10866,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10840,7 +10891,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -10867,7 +10918,7 @@
         "reuters.com",
         "theguardian.com"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11015,7 +11066,7 @@
         "hitc.com",
         "latimes.com"
       ],
-      "published_age_days": 42,
+      "published_age_days": 43,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11140,7 +11191,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11216,7 +11267,7 @@
         "abc.net.au",
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11343,7 +11394,7 @@
         "climatecouncil.org.au",
         "theguardian.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11423,7 +11474,7 @@
         "latimes.com",
         "stltoday.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11550,7 +11601,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 28,
+      "published_age_days": 29,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11578,7 +11629,7 @@
         "indiatoday.in",
         "robinhood.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11601,7 +11652,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11627,7 +11678,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11679,7 +11730,7 @@
         "equitypandit.com",
         "propnewstime.com"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11757,7 +11808,7 @@
         "newsonair.gov.in",
         "thehindu.com"
       ],
-      "published_age_days": 71,
+      "published_age_days": 72,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11806,7 +11857,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -11860,7 +11911,7 @@
         "cricbuzz.com",
         "cricinfo.com"
       ],
-      "published_age_days": 75,
+      "published_age_days": 76,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12089,7 +12140,7 @@
         "icc-cricket.com",
         "sportstar.thehindu.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12097,7 +12148,8 @@
       ],
       "in_sitemap": false,
       "flags": [
-        "page_is_noindex"
+        "page_is_noindex",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -12138,7 +12190,7 @@
         "moneycontrol.com",
         "ndtvprofit.com"
       ],
-      "published_age_days": 52,
+      "published_age_days": 53,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12698,7 +12750,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -12903,7 +12955,7 @@
         "globalnews.ca",
         "thestar.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13056,7 +13108,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13112,7 +13164,7 @@
         "sports.yahoo.com",
         "theguardian.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13243,7 +13295,7 @@
         "moneycontrol.com",
         "thehindubusinessline.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13253,6 +13305,30 @@
       "in_sitemap": false,
       "flags": [
         "thin_context_under_60_words",
+        "page_is_noindex"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/jarman-impeys-speedboat-death-to-be-examined-by-victoria-pol-a58717c59d.html",
+      "language": "en",
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "quality_score": 80,
+      "context_word_count": 61,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "fewer_than_2_distinct_source_domains",
         "page_is_noindex"
       ]
     },
@@ -13280,6 +13356,32 @@
       "flags": [
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/javokhir-sindarov-gukesh-is-truly-classy-magnus-often-looked-86a6f40ac0.html",
+      "language": "en",
+      "title": "Javokhir Sindarov: ‘Gukesh is truly classy... Magnus often looked down on lot of people’",
+      "quality_score": 65,
+      "context_word_count": 44,
+      "context_paragraph_count": 1,
+      "source_link_count": 3,
+      "distinct_source_domains": [
+        "indianexpress.com",
+        "livemint.com",
+        "sportstar.thehindu.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "thin_context_under_60_words",
+        "page_is_noindex"
       ]
     },
     {
@@ -13320,7 +13422,7 @@
         "icc-cricket.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 45,
+      "published_age_days": 46,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13370,7 +13472,7 @@
         "navbharattimes.indiatimes.com",
         "theopenpress.in"
       ],
-      "published_age_days": 47,
+      "published_age_days": 48,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13418,7 +13520,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13469,7 +13571,7 @@
         "scribd.com",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13521,7 +13623,7 @@
         "espn.in",
         "skysports.com"
       ],
-      "published_age_days": 43,
+      "published_age_days": 44,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13559,6 +13661,30 @@
         "thin_context_under_60_words",
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/joe-burrows-bengals-clinch-afc-north-as-ravens-suffer-anothe-562b994779.html",
+      "language": "en",
+      "title": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
+      "quality_score": 80,
+      "context_word_count": 98,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "fewer_than_2_distinct_source_domains",
+        "page_is_noindex"
       ]
     },
     {
@@ -13624,7 +13750,7 @@
         "gaadiwaadi.com",
         "rushlane.com"
       ],
-      "published_age_days": 34,
+      "published_age_days": 35,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13649,7 +13775,7 @@
         "cnn.com",
         "theguardian.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13772,7 +13898,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13799,7 +13925,7 @@
         "rollingstone.com",
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13850,7 +13976,7 @@
         "telegraphindia.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 35,
+      "published_age_days": 36,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -13954,7 +14080,7 @@
         "ndtv.com",
         "thehindu.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14084,7 +14210,7 @@
         "telegraphindia.com",
         "thehindu.com"
       ],
-      "published_age_days": 64,
+      "published_age_days": 65,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14161,7 +14287,7 @@
         "sports.yahoo.com",
         "washingtonpost.com"
       ],
-      "published_age_days": 42,
+      "published_age_days": 43,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14184,7 +14310,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14417,7 +14543,7 @@
         "theguardian.com",
         "x.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14490,7 +14616,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14515,7 +14641,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14621,7 +14747,7 @@
         "nbcphiladelphia.com",
         "thebiglead.com"
       ],
-      "published_age_days": 48,
+      "published_age_days": 49,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14648,7 +14774,7 @@
         "npr.org",
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -14673,7 +14799,7 @@
         "newsbreak.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -14929,7 +15055,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15061,7 +15187,7 @@
         "cbssports.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15163,7 +15289,7 @@
         "indiantelevision.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 60,
+      "published_age_days": 61,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15261,7 +15387,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15417,7 +15543,7 @@
         "inews.co.uk",
         "skysports.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15490,7 +15616,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15515,7 +15641,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15593,7 +15719,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15619,7 +15745,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15903,7 +16029,7 @@
         "indiatvnews.com",
         "thenewsmill.com"
       ],
-      "published_age_days": 63,
+      "published_age_days": 64,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -15978,7 +16104,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16008,7 +16134,7 @@
         "theguardian.com",
         "tiktok.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16188,7 +16314,7 @@
         "abc.net.au",
         "theguardian.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16265,7 +16391,7 @@
         "mlq.ai",
         "smallbiztrends.com"
       ],
-      "published_age_days": 45,
+      "published_age_days": 46,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16338,7 +16464,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16413,7 +16539,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16902,7 +17028,7 @@
         "economictimes.indiatimes.com",
         "onebullex.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16954,7 +17080,7 @@
         "nytimes.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -16981,7 +17107,7 @@
         "reutersconnect.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 33,
+      "published_age_days": 34,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17008,7 +17134,7 @@
         "clippers.com",
         "si.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17059,7 +17185,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17263,7 +17389,7 @@
         "gsmarena.com",
         "phonearena.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17303,6 +17429,30 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/new-traitors-contestants-include-professional-poker-player-a-5d9121ed05.html",
+      "language": "en",
+      "title": "New Traitors contestants include professional poker player and wrestler",
+      "quality_score": 80,
+      "context_word_count": 79,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "fewer_than_2_distinct_source_domains",
+        "page_is_noindex"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/new-video-shows-moments-before-chinese-chef-jacky-liang-was-d628295703.html",
       "language": "en",
       "title": "New video shows moments before Chinese chef Jacky Liang was fatally beaten on NYC subway",
@@ -17338,7 +17488,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17389,7 +17539,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17493,7 +17643,7 @@
         "goal.com",
         "nytimes.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17518,7 +17668,7 @@
       "distinct_source_domains": [
         "cbc.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17546,7 +17696,7 @@
         "sbnation.com",
         "seahawks.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17574,7 +17724,7 @@
         "sports.yahoo.com",
         "theguardian.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17597,7 +17747,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17676,7 +17826,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17779,7 +17929,7 @@
         "businesstoday.in",
         "economictimes.indiatimes.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17857,7 +18007,7 @@
         "feminegra.com",
         "indiatimes.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17907,7 +18057,7 @@
         "usatoday.com",
         "weather.com"
       ],
-      "published_age_days": 71,
+      "published_age_days": 72,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -17959,7 +18109,7 @@
         "ndtv.com",
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18081,7 +18231,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18184,7 +18334,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18210,7 +18360,7 @@
       "distinct_source_domains": [
         "npr.org"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18288,7 +18438,7 @@
         "cricinfo.com",
         "thehindu.com"
       ],
-      "published_age_days": 51,
+      "published_age_days": 52,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18339,7 +18489,7 @@
         "icc-cricket.com",
         "reuters.com"
       ],
-      "published_age_days": 44,
+      "published_age_days": 45,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18568,7 +18718,7 @@
       "distinct_source_domains": [
         "icc-cricket.com"
       ],
-      "published_age_days": 73,
+      "published_age_days": 74,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18697,7 +18847,7 @@
         "cnn.com",
         "theguardian.com"
       ],
-      "published_age_days": 19,
+      "published_age_days": 20,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18770,7 +18920,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18823,7 +18973,7 @@
         "nokiapoweruser.com",
         "oppo.com"
       ],
-      "published_age_days": 75,
+      "published_age_days": 76,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18848,7 +18998,7 @@
         "ndtv.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -18978,7 +19128,7 @@
         "canberratimes.com.au",
         "foxsports.com.au"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19030,7 +19180,7 @@
         "cricinfo.com",
         "theguardian.com"
       ],
-      "published_age_days": 61,
+      "published_age_days": 62,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19106,7 +19256,7 @@
         "scroll.in",
         "telegraphindia.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19118,6 +19268,30 @@
         "thin_context_under_60_words",
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/panel-approves-trumps-washington-dc-park-renovation-despite-4ee2c5f3cf.html",
+      "language": "en",
+      "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+      "quality_score": 80,
+      "context_word_count": 88,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "fewer_than_2_distinct_source_domains",
+        "page_is_noindex"
       ]
     },
     {
@@ -19133,7 +19307,7 @@
         "cricinfo.com",
         "espn.com"
       ],
-      "published_age_days": 58,
+      "published_age_days": 59,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19160,7 +19334,7 @@
         "telegraphindia.com",
         "theprint.in"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19238,7 +19412,7 @@
         "timesofindia.indiatimes.com",
         "upstox.com"
       ],
-      "published_age_days": 65,
+      "published_age_days": 66,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19337,7 +19511,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19391,7 +19565,7 @@
         "sportsnet.ca",
         "vancouversun.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19520,7 +19694,7 @@
         "cricinfo.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 43,
+      "published_age_days": 44,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19570,7 +19744,7 @@
         "thehindu.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 71,
+      "published_age_days": 72,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19618,7 +19792,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19694,7 +19868,7 @@
         "ndtv.com",
         "thehindu.com"
       ],
-      "published_age_days": 60,
+      "published_age_days": 61,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19721,7 +19895,7 @@
         "gameluster.com",
         "opencritic.com"
       ],
-      "published_age_days": 2,
+      "published_age_days": 3,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -19811,6 +19985,33 @@
       "flags": [
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/potentially-catastrophic-new-year-storm-bears-down-on-califo-b68adeedd3.html",
+      "language": "en",
+      "title": "Potentially catastrophic new year storm bears down on California",
+      "quality_score": 100,
+      "context_word_count": 74,
+      "context_paragraph_count": 1,
+      "source_link_count": 5,
+      "distinct_source_domains": [
+        "cnn.com",
+        "facebook.com",
+        "news.sky.com",
+        "theguardian.com",
+        "x.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "page_is_noindex"
       ]
     },
     {
@@ -19928,7 +20129,7 @@
         "sports.yahoo.com",
         "sportsgambler.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20089,7 +20290,7 @@
         "si.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20370,7 +20571,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20450,7 +20651,7 @@
         "women.com",
         "yahoo.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20552,7 +20753,7 @@
         "thehindu.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 36,
+      "published_age_days": 37,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20577,7 +20778,7 @@
         "theguardian.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 50,
+      "published_age_days": 51,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20832,7 +21033,7 @@
         "theguardian.com",
         "x.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20909,7 +21110,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 21,
+      "published_age_days": 22,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -20935,7 +21136,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21013,7 +21214,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21041,7 +21242,7 @@
         "icc-cricket.com",
         "pcb.com.pk"
       ],
-      "published_age_days": 36,
+      "published_age_days": 37,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21165,7 +21366,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21242,7 +21443,7 @@
         "bbc.com",
         "cnn.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21393,7 +21594,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21624,7 +21825,7 @@
         "indianexpress.com",
         "thehindu.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21647,7 +21848,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21726,7 +21927,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21751,7 +21952,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21874,7 +22075,7 @@
         "valueresearchonline.com",
         "zeebiz.com"
       ],
-      "published_age_days": 65,
+      "published_age_days": 66,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -21976,7 +22177,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22026,7 +22227,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 28,
+      "published_age_days": 29,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22052,7 +22253,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22079,7 +22280,7 @@
         "indiatoday.in",
         "rediff.com"
       ],
-      "published_age_days": 31,
+      "published_age_days": 32,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22201,7 +22402,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22227,7 +22428,7 @@
         "banking.senate.gov",
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22278,7 +22479,7 @@
         "icc-cricket.com",
         "menafn.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22354,7 +22555,7 @@
         "cricinfo.com",
         "thehindu.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22377,7 +22578,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22456,7 +22657,7 @@
         "indiatoday.in",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 61,
+      "published_age_days": 62,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22561,7 +22762,7 @@
         "lansingstatejournal.com",
         "msuspartans.com"
       ],
-      "published_age_days": 44,
+      "published_age_days": 45,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22588,7 +22789,7 @@
         "gameinformer.com",
         "pokemon.com"
       ],
-      "published_age_days": 64,
+      "published_age_days": 65,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22739,7 +22940,7 @@
         "nypost.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22864,7 +23065,7 @@
         "cnbc.com",
         "nbcnews.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -22889,7 +23090,7 @@
         "economictimes.indiatimes.com",
         "moneycontrol.com"
       ],
-      "published_age_days": 63,
+      "published_age_days": 64,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23146,7 +23347,7 @@
         "people.com",
         "thescottishsun.co.uk"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23275,7 +23476,7 @@
         "thehindu.com",
         "theprint.in"
       ],
-      "published_age_days": 37,
+      "published_age_days": 38,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23300,7 +23501,7 @@
         "sportsdunia.com",
         "sportstar.thehindu.com"
       ],
-      "published_age_days": 45,
+      "published_age_days": 46,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23337,6 +23538,30 @@
         "thin_context_under_60_words",
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/tackling-cost-of-living-crisis-at-heart-of-plans-for-2027-sa-10129ae81e.html",
+      "language": "en",
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "quality_score": 80,
+      "context_word_count": 88,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "fewer_than_2_distinct_source_domains",
+        "page_is_noindex"
       ]
     },
     {
@@ -23401,7 +23626,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23509,7 +23734,7 @@
         "thehindu.com",
         "theprint.in"
       ],
-      "published_age_days": 31,
+      "published_age_days": 32,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23767,7 +23992,7 @@
         "hollywoodreporter.com",
         "ign.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23885,7 +24110,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -23988,7 +24213,7 @@
         "axios.com",
         "motortrend.com"
       ],
-      "published_age_days": 50,
+      "published_age_days": 51,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24268,7 +24493,7 @@
         "sg.style.yahoo.com",
         "vogue.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24420,7 +24645,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 27,
+      "published_age_days": 28,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24448,7 +24673,7 @@
         "finance.yahoo.com",
         "nytimes.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24675,7 +24900,7 @@
         "ndtv.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24700,7 +24925,7 @@
         "abc.net.au",
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24802,7 +25027,7 @@
         "theguardian.com",
         "wset.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24878,7 +25103,7 @@
       "distinct_source_domains": [
         "abc.net.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -24904,7 +25129,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25088,7 +25313,7 @@
         "bestsellingcarsblog.com",
         "gaadiwaadi.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25163,7 +25388,7 @@
       "distinct_source_domains": [
         "globalnews.ca"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25233,6 +25458,30 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/tour-bus-cliff-crash-kills-23-tourists-in-eastern-turkey-0b6237e512.html",
+      "language": "en",
+      "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+      "quality_score": 100,
+      "context_word_count": 81,
+      "context_paragraph_count": 1,
+      "source_link_count": 2,
+      "distinct_source_domains": [
+        "cbc.ca",
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "page_is_noindex"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/train-temp-thread-eb7318ef01.html",
       "language": "en",
       "title": "Train... temp thread",
@@ -25271,7 +25520,7 @@
         "livemint.com",
         "sports.ndtv.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25344,7 +25593,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25541,7 +25790,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25642,7 +25891,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 1,
+      "published_age_days": 2,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25692,7 +25941,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25743,7 +25992,7 @@
         "nytimes.com",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25767,7 +26016,7 @@
       "distinct_source_domains": [
         "npr.org"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25797,7 +26046,7 @@
         "ndtv.com",
         "theguardian.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25807,6 +26056,30 @@
       "flags": [
         "page_is_noindex",
         "published_over_7_days_ago"
+      ]
+    },
+    {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/en/posts/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-r-30ecaef0dc.html",
+      "language": "en",
+      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "quality_score": 80,
+      "context_word_count": 108,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "theguardian.com"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "fewer_than_2_distinct_source_domains",
+        "page_is_noindex"
       ]
     },
     {
@@ -25846,7 +26119,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -25997,7 +26270,7 @@
         "cbc.ca",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26022,7 +26295,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26051,7 +26324,7 @@
         "npr.org",
         "nytimes.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26124,7 +26397,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26276,7 +26549,7 @@
         "thehindu.com",
         "vikatan.com"
       ],
-      "published_age_days": 54,
+      "published_age_days": 55,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26377,7 +26650,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26404,7 +26677,7 @@
         "pix11.com",
         "theguardian.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26529,7 +26802,7 @@
       "distinct_source_domains": [
         "cbc.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26557,7 +26830,7 @@
         "theprint.in",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 59,
+      "published_age_days": 60,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26582,7 +26855,7 @@
         "cricbuzz.com",
         "gulfnews.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26706,7 +26979,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 23,
+      "published_age_days": 24,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26883,7 +27156,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -26934,7 +27207,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27010,7 +27283,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27037,7 +27310,7 @@
         "tripurainfo.com",
         "tripurastarnews.com"
       ],
-      "published_age_days": 62,
+      "published_age_days": 63,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27139,7 +27412,7 @@
         "government.economictimes.indiatimes.com",
         "upstox.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27214,7 +27487,7 @@
         "abc.net.au",
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27264,7 +27537,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27471,7 +27744,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27623,7 +27896,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27700,7 +27973,7 @@
       "distinct_source_domains": [
         "cbc.ca"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27728,7 +28001,7 @@
         "insights.dsij.in",
         "moneycontrol.com"
       ],
-      "published_age_days": 62,
+      "published_age_days": 63,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27753,7 +28026,7 @@
         "in.investing.com",
         "msn.com"
       ],
-      "published_age_days": 63,
+      "published_age_days": 64,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27804,7 +28077,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27831,7 +28104,7 @@
         "money.rediff.com",
         "moneycontrol.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -27909,7 +28182,7 @@
         "cricinfo.com",
         "inshorts.com"
       ],
-      "published_age_days": 39,
+      "published_age_days": 40,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28085,7 +28358,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 28,
+      "published_age_days": 29,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28113,7 +28386,7 @@
         "saurenergy.com",
         "tradebrains.in"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28189,7 +28462,7 @@
         "rotowire.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 58,
+      "published_age_days": 59,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28242,7 +28515,7 @@
         "nbcsportsbayarea.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 20,
+      "published_age_days": 21,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28293,7 +28566,7 @@
         "edition.cnn.com",
         "theguardian.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28373,7 +28646,7 @@
         "codesports.com.au",
         "nine.com.au"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28399,7 +28672,7 @@
         "theguardian.com",
         "x.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28479,7 +28752,7 @@
         "memphisartmuseum.org",
         "theguardian.com"
       ],
-      "published_age_days": 21,
+      "published_age_days": 22,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28660,7 +28933,7 @@
         "nfl.com",
         "sports.yahoo.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28808,7 +29081,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 26,
+      "published_age_days": 27,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28939,7 +29212,7 @@
       "distinct_source_domains": [
         "npr.org"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28967,7 +29240,7 @@
         "newsbytesapp.com",
         "tech-insider.org"
       ],
-      "published_age_days": 64,
+      "published_age_days": 65,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -28992,7 +29265,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29096,7 +29369,7 @@
         "tampabay.com",
         "tsn.ca"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29119,7 +29392,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 22,
+      "published_age_days": 23,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29422,7 +29695,7 @@
         "portalobronny.se.pl",
         "ua.news"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29620,7 +29893,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 25,
+      "published_age_days": 26,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29700,7 +29973,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 24,
+      "published_age_days": 25,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29727,7 +30000,7 @@
         "rollingstone.com",
         "theguardian.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29775,7 +30048,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 0,
+      "published_age_days": 1,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29799,7 +30072,7 @@
       "distinct_source_domains": [
         "theguardian.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -29929,7 +30202,7 @@
         "thehindu.com",
         "timesofindia.indiatimes.com"
       ],
-      "published_age_days": 63,
+      "published_age_days": 64,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -30076,7 +30349,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30097,7 +30370,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -30143,7 +30416,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -30261,7 +30534,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -30306,7 +30579,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30374,7 +30647,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30395,13 +30668,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -30415,7 +30689,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30435,7 +30709,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30455,7 +30729,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30495,7 +30769,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30515,7 +30789,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30580,7 +30854,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30621,7 +30895,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30662,7 +30936,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30682,7 +30956,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30723,13 +30997,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -30743,13 +31018,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -30763,13 +31039,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -30783,13 +31060,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -30890,7 +31168,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -30911,7 +31189,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -30937,7 +31215,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -30963,7 +31241,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -31012,7 +31290,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31032,7 +31310,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -31078,7 +31356,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31099,7 +31377,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31160,7 +31438,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -31186,13 +31464,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -31251,7 +31530,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31271,13 +31550,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -31291,7 +31571,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31332,7 +31612,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31352,7 +31632,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31392,7 +31672,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31412,13 +31692,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -31561,7 +31842,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31627,7 +31908,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31647,7 +31928,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31798,7 +32079,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31818,7 +32099,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -31907,7 +32188,7 @@
       "distinct_source_domains": [
         "hindi.business-standard.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -31953,13 +32234,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -31973,7 +32255,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -31993,7 +32275,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -32082,7 +32364,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32184,7 +32466,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32287,7 +32569,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32333,7 +32615,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32482,13 +32764,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -32502,7 +32785,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32522,7 +32805,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32542,7 +32825,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32628,7 +32911,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32648,13 +32931,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -32710,7 +32994,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -32777,7 +33061,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -32818,7 +33102,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -32869,7 +33153,7 @@
         "bhaskar.com",
         "jagran.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -32912,13 +33196,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -33157,7 +33442,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -33182,7 +33467,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -33271,7 +33556,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -33312,7 +33597,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -33466,7 +33751,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -33542,7 +33827,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 12,
+      "published_age_days": 13,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -33563,7 +33848,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -33589,12 +33874,14 @@
         "bhaskar.com",
         "jagran.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
-      "flags": []
+      "flags": [
+        "published_over_7_days_ago"
+      ]
     },
     {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/69-3634ea7248.html",
@@ -33677,7 +33964,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -33698,7 +33985,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 12,
+      "published_age_days": 13,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -33786,7 +34073,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -33806,7 +34093,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -33946,7 +34233,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34028,7 +34315,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34048,7 +34335,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34068,7 +34355,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34089,7 +34376,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34130,7 +34417,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -34174,7 +34461,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34195,7 +34482,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34216,7 +34503,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -34242,7 +34529,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34302,7 +34589,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -34328,7 +34615,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34370,7 +34657,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34466,7 +34753,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -34554,7 +34841,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34621,7 +34908,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34711,7 +34998,7 @@
       "context_paragraph_count": 5,
       "source_link_count": 0,
       "distinct_source_domains": [],
-      "published_age_days": 72,
+      "published_age_days": 73,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -34761,7 +35048,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -34831,7 +35118,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -34858,7 +35145,7 @@
         "bhaskar.com",
         "jagran.com"
       ],
-      "published_age_days": 11,
+      "published_age_days": 12,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34919,7 +35206,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -34980,13 +35267,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -35041,7 +35329,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35117,7 +35405,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35161,7 +35449,7 @@
       "context_paragraph_count": 5,
       "source_link_count": 0,
       "distinct_source_domains": [],
-      "published_age_days": 72,
+      "published_age_days": 73,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35208,7 +35496,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 12,
+      "published_age_days": 13,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -35400,7 +35688,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -35508,6 +35796,31 @@
       ]
     },
     {
+      "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/dar-e-nijaat-movie-tv-f729ff45c9.html",
+      "language": "hi",
+      "title": "Dar-e-Nijaat Movie: TV के बाद अब सिनेमाघरों में उतरेगा 'दर-ए-निजात', जनवरी में दुनिया भर में रिलीज होगी फिल्म",
+      "quality_score": 45,
+      "context_word_count": 41,
+      "context_paragraph_count": 1,
+      "source_link_count": 1,
+      "distinct_source_domains": [
+        "aajtak.in"
+      ],
+      "published_age_days": 0,
+      "robots": "noindex,follow",
+      "is_indexable_by_pipeline": false,
+      "indexability_reasons": [
+        "summary_needs_refresh",
+        "article_below_minimum_length"
+      ],
+      "in_sitemap": false,
+      "flags": [
+        "thin_context_under_60_words",
+        "fewer_than_2_distinct_source_domains",
+        "page_is_noindex"
+      ]
+    },
+    {
       "path": "/home/runner/work/trendpulse-india/trendpulse-india/hi/posts/dmk-ai-rss-dmk-aa73630f27.html",
       "language": "hi",
       "title": "DMK ने AI वीडियो में राहुल को गिरगिट दिखाया: कांग्रेस ने स्टालिन को RSS यूनिफॉर्म में दिखाया; राहुल ने DMK ...",
@@ -35586,7 +35899,7 @@
       "distinct_source_domains": [
         "amarujala.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35655,13 +35968,14 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 7,
+      "published_age_days": 8,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
       "in_sitemap": true,
       "flags": [
-        "fewer_than_2_distinct_source_domains"
+        "fewer_than_2_distinct_source_domains",
+        "published_over_7_days_ago"
       ]
     },
     {
@@ -35699,7 +36013,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35745,7 +36059,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -35828,7 +36142,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35874,7 +36188,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35926,7 +36240,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -35952,7 +36266,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 8,
+      "published_age_days": 9,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -35973,7 +36287,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 5,
+      "published_age_days": 6,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -35993,7 +36307,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 18,
+      "published_age_days": 19,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -36088,7 +36402,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -36189,7 +36503,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -36275,7 +36589,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -36301,7 +36615,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 10,
+      "published_age_days": 11,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -36368,7 +36682,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -36389,7 +36703,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 15,
+      "published_age_days": 16,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -36415,7 +36729,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 6,
+      "published_age_days": 7,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -36503,7 +36817,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 17,
+      "published_age_days": 18,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -36734,7 +37048,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -36899,7 +37213,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -36919,7 +37233,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -36939,7 +37253,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -36990,7 +37304,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 14,
+      "published_age_days": 15,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -37056,7 +37370,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 9,
+      "published_age_days": 10,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -37080,7 +37394,7 @@
         "jagran.com",
         "ndtv.in"
       ],
-      "published_age_days": 75,
+      "published_age_days": 76,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
@@ -37104,7 +37418,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 4,
+      "published_age_days": 5,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -37215,7 +37529,7 @@
       "distinct_source_domains": [
         "bhaskar.com"
       ],
-      "published_age_days": 13,
+      "published_age_days": 14,
       "robots": "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
       "is_indexable_by_pipeline": true,
       "indexability_reasons": [],
@@ -37331,7 +37645,7 @@
       "distinct_source_domains": [
         "aajtak.in"
       ],
-      "published_age_days": 16,
+      "published_age_days": 17,
       "robots": "noindex,follow",
       "is_indexable_by_pipeline": false,
       "indexability_reasons": [
