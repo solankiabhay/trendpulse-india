@@ -1,0 +1,49 @@
+name: Targeted Generated HTML SEO Validation
+on:
+  pull_request:
+    paths:
+      - 'en/business-finance.html'
+      - 'hi/business-finance.html'
+      - 'scripts/seo_audit.py'
+      - 'engine.py'
+      - 'posts.json'
+      - 'config.json'
+  push:
+    paths:
+      - 'en/business-finance.html'
+      - 'hi/business-finance.html'
+      - 'scripts/seo_audit.py'
+      - 'engine.py'
+      - 'posts.json'
+      - 'config.json'
+permissions:
+  contents: read
+concurrency:
+  group: generated-html-seo-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  technical-seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Refresh News Sitemap for SEO audit
+        run: |
+          python - <<'PY'
+          from datetime import datetime, timezone
+          from pathlib import Path
+          import engine
+          cfg = engine.load_config(Path('config.json'))
+          posts = engine.load_posts(Path('posts.json'))['posts']
+          Path('news-sitemap.xml').write_text(
+              engine.news_sitemap_xml(cfg, posts, now=datetime.now(timezone.utc)),
+              encoding='utf-8',
+          )
+          PY
+      - name: Audit generated site HTML and internal links
+        run: python scripts/seo_audit.py --root . --site-url https://trendpulseindia.com
