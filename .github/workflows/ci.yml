@@ -100,6 +100,8 @@ jobs:
             PYTHONPATH=tests python -m unittest tests.test_seo.MarketPages
           elif [ "$HEAD_BRANCH" = "fix/fast-news-brief-publishing" ] || [ "$GITHUB_REF" = "refs/heads/fix/fast-news-brief-publishing" ]; then
             PYTHONPATH=tests python -m unittest tests.test_engine.ReaderVisibleBriefTests
+          elif [ "$HEAD_BRANCH" = "fix/deploy-after-fast-news-publish" ] || [ "$GITHUB_REF" = "refs/heads/fix/deploy-after-fast-news-publish" ]; then
+            PYTHONPATH=tests python -m unittest tests.test_geo.CountryPages tests.test_seo.BusinessFinancePages
           elif [ "$HEAD_BRANCH" = "fix/source-excerpt-rollup-quality-gate" ] || [ "$GITHUB_REF" = "refs/heads/fix/source-excerpt-rollup-quality-gate" ]; then
             PYTHONPATH=tests python -m unittest tests.test_source_excerpt_quality_gate
           elif [ "$HEAD_BRANCH" = "feat/editorial-trust-standards" ] || [ "$GITHUB_REF" = "refs/heads/feat/editorial-trust-standards" ]; then

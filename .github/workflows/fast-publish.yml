@@ -57,7 +57,7 @@ jobs:
             echo "No eligible fresh stories; site remains unchanged."
             exit 0
           fi
-          git commit -m "chore: publish fast breaking-news update [skip ci]"
+          git commit -m "chore: publish fast breaking-news update"
           for attempt in 1 2 3; do
             if git push origin "HEAD:main"; then
               echo "Fast publishing changes pushed on attempt $attempt."

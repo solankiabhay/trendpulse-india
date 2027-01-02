@@ -238,7 +238,8 @@ class CountryPages(unittest.TestCase):
     def setUpClass(cls):
         india_topics = ["flood waters", "metro closure", "school holiday", "bridge repair", "power outage"]
         posts = [mk(f"Mumbai {india_topics[i]} causes major disruption", trend=("IN",), hours_ago=i + 1,
-                    pubs=(("The Hindu", "https://www.thehindu.com/a"), ("NDTV", "https://www.ndtv.com/b"))) for i in range(5)]
+                    pubs=(("The Hindu", "https://www.thehindu.com/a"), ("NDTV", "https://www.ndtv.com/b")),
+                    summary=(f"Verified local reporting on {india_topics[i]}. " + "Officials described the response, public impact and next steps for residents. " * 22)) for i in range(5)]
         us_topics = ["canyon", "coastal", "valley", "foothill"]
         posts += [mk(f"California {us_topics[i]} wildfire: thousands told to evacuate", trend=("US",), hours_ago=i + 1,
                      pubs=(("NPR", "https://www.npr.org/a"), ("CNN", "https://www.cnn.com/b"))) for i in range(4)]
@@ -268,6 +269,29 @@ class CountryPages(unittest.TestCase):
         self.assertIn("/en/country/india.html", sm)
         self.assertNotIn("/en/country/canada.html", sm)
         self.assertNotIn("/hi/country/usa.html", sm)
+
+    def test_reader_visible_briefs_appear_in_country_counts_but_do_not_make_pages_indexable(self):
+        brief = "Officials confirmed the development and shared details with residents. " * 6
+        posts = [
+            mk(f"Market update briefing number {i}", trend=("US",), hours_ago=i + 1,
+               pubs=(("NPR", f"https://www.npr.org/story-{i}"), ("CNN", f"https://www.cnn.com/story-{i}")),
+               summary=brief)
+            for i in range(10)
+        ]
+        for post in posts:
+            self.assertTrue(engine.reader_visible(post, CFG))
+            self.assertFalse(engine.indexable(post, CFG))
+        files = engine.render_site(tmp_root(), CFG, posts, write=False, now=NOW)
+        hub = files["en/countries.html"]
+        self.assertIn("10 trending", hub)
+        self.assertIn("10 from local publishers", hub)
+        usa = files["en/country/usa.html"]
+        self.assertIn("Market update briefing number 0", usa)
+        self.assertIn("noindex", usa.split("</head>")[0])
+        trends = files["en/trends.html"]
+        self.assertIn("10 / 0 / 10", trends)
+        article = files[posts[0]["url"]]
+        self.assertIn("noindex", article.split("</head>")[0])
 
     def test_titles_and_descriptions_are_unique(self):
         keys = [k for k in self.files if "/country/" in k or k.endswith(("countries.html", "trends.html"))]
